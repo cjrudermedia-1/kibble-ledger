@@ -23,9 +23,8 @@ Environment variables (all optional):
   OUTPUT         default "ledger.m3u"
   CACHE_DIR      default "cache"
   CHECK_LINKS    "1" to drop streams that are clearly dead, default "0".
-                 Uses ffprobe (FFmpeg) when installed: it opens each stream
-                 and confirms it holds audio or video. Without ffprobe, only
-                 an HTTP check is done.
+                 Uses FFmpeg when installed: it opens each stream and decodes
+                 real audio/video. Without FFmpeg, only an HTTP check is done.
   WINDOW         number of recent checks remembered per stream, default "6".
   MAX_FAILS      a stream is left out if more than this many of its recent
                  checks failed, default "1". Catches streams that flap
@@ -42,8 +41,19 @@ Environment variables (all optional):
   CHECK_FROZEN   "1" to fail live streams whose playlist stops advancing,
                  default "1".
   LINK_TIMEOUT   seconds per link check, default "10"
-  LINK_BUDGET    total seconds for the link check, default "240". Streams not
-                 checked in time are kept.
+  LINK_BUDGET    seconds a check run (or shard) may spend, default "1200".
+  LINK_WORKERS   streams checked at once per run or shard, default "48".
+  PER_HOST       streams checked at once per server, default "8", so one
+                 server is not flooded and does not start refusing.
+  RETRY_FAILURES "1" to re-test every failed stream once before counting it,
+                 default "1". Filters out one-off network blips.
+
+Stages (for splitting checks across parallel GitHub jobs):
+  run.py                         fetch, check and publish in one go
+  run.py --stage fetch           write work/prep.json
+  run.py --stage check --shard I --shards N
+                                 check every Nth stream, write work/results-I.json
+  run.py --stage publish         read work/*.json, update health, write output
   DEDUPE_BY_ID   "1" to also drop channels whose tvg-id was already seen, default "0"
   SKIP_LABELS    comma list of name labels to drop, e.g. "Not 24/7,Geo-blocked"
   MAX_DEAD_RATIO ignore the link check if it marks more than this share of
@@ -54,7 +64,9 @@ from __future__ import annotations
 
 import gzip
 import hashlib
+import argparse
 import json
+import threading
 import random
 import shutil
 import subprocess
@@ -66,6 +78,7 @@ import time
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, wait
+from urllib.parse import urlsplit
 from urllib.parse import urljoin
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -77,7 +90,7 @@ MAX_OUTPUT_BYTES = 95 * 1024 * 1024
 CACHE_DIR = Path(os.getenv("CACHE_DIR", "cache"))
 CHECK_LINKS = os.getenv("CHECK_LINKS", "0") == "1"
 LINK_TIMEOUT = float(os.getenv("LINK_TIMEOUT", "10"))
-LINK_BUDGET = float(os.getenv("LINK_BUDGET", "420"))
+LINK_BUDGET = float(os.getenv("LINK_BUDGET", "1200"))
 DEDUPE_BY_ID = os.getenv("DEDUPE_BY_ID", "0") == "1"
 SKIP_LABELS = [s.strip().lower() for s in os.getenv("SKIP_LABELS", "").split(",") if s.strip()]
 MAX_DEAD_RATIO = float(os.getenv("MAX_DEAD_RATIO", "0.5"))
@@ -87,7 +100,6 @@ MAX_STARTUP = float(os.getenv("MAX_STARTUP", "8"))
 CHECK_FROZEN = os.getenv("CHECK_FROZEN", "1") == "1"
 MAX_SEGMENT_BYTES = 40 * 1024 * 1024
 HEALTH_FILE = Path(os.getenv("HEALTH_FILE", ".schedule/health.json"))
-FFPROBE = shutil.which("ffprobe")
 FFMPEG = shutil.which("ffmpeg")
 WINDOW = max(2, int(os.getenv("WINDOW", "6")))
 MAX_FAILS = max(0, int(os.getenv("MAX_FAILS", "1")))
@@ -95,7 +107,10 @@ NEW_CLEAN = max(1, int(os.getenv("NEW_CLEAN", "3")))
 DECODE_SECONDS = float(os.getenv("DECODE_SECONDS", "4"))
 FETCH_TIMEOUT = 30
 FETCH_RETRIES = 3
-LINK_WORKERS = 24
+LINK_WORKERS = int(os.getenv("LINK_WORKERS", "48"))
+PER_HOST = max(1, int(os.getenv("PER_HOST", "8")))
+DECODE_SLOTS = max(2, (os.cpu_count() or 2) * 2)
+RETRY_FAILURES = os.getenv("RETRY_FAILURES", "1") == "1"
 FETCH_WORKERS = 8
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 
@@ -316,10 +331,12 @@ def tag_source(entry: Entry, label: str) -> None:
 
 
 ALIVE, DEAD, UNKNOWN = "alive", "dead", "unknown"
+SLOW, FROZEN, BROKEN = "slow", "frozen", "broken"
 
-# ffprobe messages that prove a stream is broken. Anything else (403, 5xx,
-# timeouts) is often geo, referrer or load related, so it counts as unknown.
-FFPROBE_DEAD = (
+# Messages from FFmpeg (and the HTTP check) that prove a stream is broken.
+# Anything else (403, 5xx, timeouts) is often geo, referrer or load related,
+# so it counts as unknown.
+DEAD_SIGNS = (
     "404 not found",
     "410 gone",
     "invalid data found when processing input",
@@ -328,39 +345,33 @@ FFPROBE_DEAD = (
     "name or service not known",
     "no such file or directory",
 )
+UNKNOWN_SIGNS = (
+    "403 forbidden", "5xx server error", "4xx client error", "timed out", "connection reset",
+    "input/output error", "server returned", "tls", "ssl", "certificate", "end of file",
+)
+
+FRAME_RE = re.compile(r"^frame=(\d+)", re.M)
+OUT_RE = re.compile(r"^out_time_us=(\d+)", re.M)
+INF_RE = re.compile(r"#EXTINF:\s*([\d.]+)")
+BW_RE = re.compile(r"BANDWIDTH=(\d+)")
+SEQ_RE = re.compile(r"#EXT-X-MEDIA-SEQUENCE:\s*(\d+)")
+TD_RE = re.compile(r"#EXT-X-TARGETDURATION:\s*([\d.]+)")
+
+_host_locks: dict[str, threading.Semaphore] = {}
+_host_guard = threading.Lock()
+_decode_slots = threading.Semaphore(DECODE_SLOTS)
 
 
-def check_ffprobe(entry: Entry) -> tuple[str, str]:
-    url = entry.url.split("|", 1)[0]
-    headers = entry.headers()
-    cmd = [
-        FFPROBE, "-v", "error", "-hide_banner",
-        "-rw_timeout", str(int(LINK_TIMEOUT * 1_000_000)),
-        "-analyzeduration", "3000000", "-probesize", "2000000",
-        "-show_entries", "stream=codec_type", "-of", "csv=p=0",
-    ]
-    if url.startswith(("http://", "https://")):
-        cmd += ["-user_agent", headers.pop("User-Agent", USER_AGENT)]
-        extra = "".join(f"{k}: {v}\r\n" for k, v in headers.items())
-        if extra:
-            cmd += ["-headers", extra]
-    cmd += ["-i", url]
-    try:
-        proc = subprocess.run(cmd, capture_output=True, text=True, timeout=LINK_TIMEOUT + 10)
-    except subprocess.TimeoutExpired:
-        return UNKNOWN, "timeout"
-    if proc.returncode == 0 and proc.stdout.strip():
-        return ALIVE, ""
-    reason = " ".join(proc.stderr.split())[-160:]
-    if proc.returncode == 0:
-        # Opened but empty. Geo-restricted streams often answer datacenter
-        # IPs (like GitHub's) this way, so this cannot prove the stream is dead.
-        return UNKNOWN, "no audio or video"
-    err = proc.stderr.lower()
-    return (DEAD if any(sig in err for sig in FFPROBE_DEAD) else UNKNOWN), reason
+def host_slot(url: str) -> threading.Semaphore:
+    host = urlsplit(url).netloc.lower() or "local"
+    with _host_guard:
+        if host not in _host_locks:
+            _host_locks[host] = threading.Semaphore(PER_HOST)
+        return _host_locks[host]
 
 
 def check_http(entry: Entry) -> tuple[str, str]:
+    """Fallback when FFmpeg is not installed."""
     url = entry.url.split("|", 1)[0]
     if not url.startswith(("http://", "https://")):
         return UNKNOWN, "not http"
@@ -385,14 +396,8 @@ def check_http(entry: Entry) -> tuple[str, str]:
         return UNKNOWN, str(err)
 
 
-SLOW, FROZEN, BROKEN = "slow", "frozen", "broken"
-
-FRAME_RE = re.compile(r"^frame=(\d+)", re.M)
-OUT_RE = re.compile(r"^out_time_us=(\d+)", re.M)
-
-
 def check_decode(entry: Entry) -> tuple[str, str]:
-    """Decode a few seconds like a player would; the picture must render."""
+    """Open and decode a few seconds like a player would; the picture must render."""
     url = entry.url.split("|", 1)[0]
     headers = entry.headers()
     cmd = [FFMPEG, "-nostdin", "-hide_banner", "-v", "error",
@@ -404,27 +409,28 @@ def check_decode(entry: Entry) -> tuple[str, str]:
             cmd += ["-headers", extra]
     cmd += ["-i", url, "-t", str(DECODE_SECONDS), "-map", "0:v:0?", "-map", "0:a:0?",
             "-f", "null", "-progress", "pipe:1", "-"]
-    try:
-        proc = subprocess.run(cmd, capture_output=True, text=True,
-                              timeout=LINK_TIMEOUT + DECODE_SECONDS + 15)
-    except subprocess.TimeoutExpired:
-        return UNKNOWN, "decode timed out"
+    with _decode_slots:
+        try:
+            proc = subprocess.run(cmd, capture_output=True, text=True,
+                                  timeout=LINK_TIMEOUT + DECODE_SECONDS + 15)
+        except subprocess.TimeoutExpired:
+            return UNKNOWN, "decode timed out"
     frames = max((int(n) for n in FRAME_RE.findall(proc.stdout)), default=0)
     decoded_us = max((int(n) for n in OUT_RE.findall(proc.stdout)), default=0)
-    if decoded_us <= 0 and "does not contain any stream" in proc.stderr:
-        return UNKNOWN, "no audio or video track found"
+    err = proc.stderr.lower()
+    tail = " ".join(proc.stderr.split())[-150:]
     if decoded_us <= 0:
-        tail = " ".join(proc.stderr.split())[-140:] or "nothing decoded"
+        if any(sig in err for sig in DEAD_SIGNS):
+            return DEAD, tail
+        if "does not contain any stream" in err:
+            return UNKNOWN, "no audio or video track found"
+        if not err.strip() or any(sig in err for sig in UNKNOWN_SIGNS):
+            return UNKNOWN, tail or "nothing decoded"
         return BROKEN, f"could not decode: {tail}"
-    clean_end = proc.returncode == 0 and not proc.stderr.strip()
+    clean_end = proc.returncode == 0 and not err.strip()
     if decoded_us < DECODE_SECONDS * 1_000_000 * 0.5 and not clean_end:
         return BROKEN, f"only {decoded_us / 1e6:.1f}s decoded of {DECODE_SECONDS:g}s"
     return ALIVE, f"{frames} frames"
-
-INF_RE = re.compile(r"#EXTINF:\s*([\d.]+)")
-BW_RE = re.compile(r"BANDWIDTH=(\d+)")
-SEQ_RE = re.compile(r"#EXT-X-MEDIA-SEQUENCE:\s*(\d+)")
-TD_RE = re.compile(r"#EXT-X-TARGETDURATION:\s*([\d.]+)")
 
 
 def http_get(url: str, headers: dict[str, str], limit: int) -> tuple[bytes, str]:
@@ -449,17 +455,16 @@ def media_segments(text: str, base: str) -> list[tuple[float, str]]:
     return segs
 
 
-def check_hls_quality(entry: Entry) -> tuple[str, str]:
-    """Measure what a player sees: startup time, download speed against
-    playback speed for the highest-quality variant, and whether a live
-    playlist keeps advancing."""
+def hls_speed(entry: Entry) -> tuple[str, str, dict | None]:
+    """Startup time and download speed for the highest-quality variant.
+    Returns (verdict, reason, state for the frozen check or None)."""
     url = entry.url.split("|", 1)[0]
     headers = entry.headers()
     t0 = time.monotonic()
     body, base = http_get(url, headers, 512_000)
     text = decode(body)
     if not text.lstrip().startswith("#EXTM3U"):
-        return ALIVE, "not HLS"  # progressive stream; ffprobe already confirmed it plays
+        return ALIVE, "not HLS", None
     if "#EXT-X-STREAM-INF" in text:
         variants: list[tuple[int, str]] = []
         lines = text.splitlines()
@@ -470,19 +475,17 @@ def check_hls_quality(entry: Entry) -> tuple[str, str]:
                 if nxt:
                     variants.append((int(bw.group(1)) if bw else 0, urljoin(base, nxt)))
         if not variants:
-            return DEAD, "master playlist has no variants"
+            return DEAD, "master playlist has no variants", None
         media_url = max(variants)[1]  # the quality a player climbs to
         body, base = http_get(media_url, headers, 2_000_000)
         text = decode(body)
     else:
         media_url = url
     if "#EXT-X-BYTERANGE" in text:
-        return ALIVE, ""  # rare layout; playability already confirmed by ffprobe
+        return ALIVE, "byte-range HLS", None
     segs = media_segments(text, base)
     if not segs:
-        return DEAD, "playlist has no segments"
-    live = "#EXT-X-ENDLIST" not in text
-    seq0 = SEQ_RE.search(text)
+        return DEAD, "playlist has no segments", None
     td = TD_RE.search(text)
     target = float(td.group(1)) if td else max(d for d, _ in segs)
 
@@ -499,7 +502,7 @@ def check_hls_quality(entry: Entry) -> tuple[str, str]:
         if n == 0:
             startup = time.monotonic() - t0
         if not data:
-            return DEAD, "empty segment"
+            return DEAD, "empty segment", None
         total_dur += dur
         total_dl += dl
         total_bytes += len(data)
@@ -508,48 +511,82 @@ def check_hls_quality(entry: Entry) -> tuple[str, str]:
     mbps = total_bytes * 8 / total_dl / 1e6
     if speed < MIN_SPEED or worst < MIN_SPEED * 0.75:
         return SLOW, (f"segments download at {speed:.1f}x playback speed (slowest {worst:.1f}x, "
-                      f"{mbps:.1f} Mbps), need {MIN_SPEED:g}x")
+                      f"{mbps:.1f} Mbps), need {MIN_SPEED:g}x"), None
     if startup > MAX_STARTUP:
-        return SLOW, f"took {startup:.1f}s to load the first segment, limit {MAX_STARTUP:g}s"
+        return SLOW, f"took {startup:.1f}s to load the first segment, limit {MAX_STARTUP:g}s", None
+    state = None
+    if "#EXT-X-ENDLIST" not in text:
+        seq = SEQ_RE.search(text)
+        state = {"t0": t0, "url": media_url, "headers": headers, "target": target,
+                 "seq": int(seq.group(1)) if seq else None, "last": segs[-1][1]}
+    return ALIVE, f"{speed:.1f}x, {mbps:.1f} Mbps, start {startup:.1f}s", state
 
-    if live and CHECK_FROZEN:
-        wait_for = min(max(target * 1.5, 4), 15) - (time.monotonic() - t0)
-        if wait_for > 0:
-            time.sleep(wait_for)
-        body2, base2 = http_get(media_url, headers, 2_000_000)
-        text2 = decode(body2)
-        seq1 = SEQ_RE.search(text2)
-        segs2 = media_segments(text2, base2)
-        moved = (seq0 and seq1 and int(seq1.group(1)) > int(seq0.group(1))) or (
-            segs2 and segs2[-1][1] != segs[-1][1]
-        )
-        if not moved:
-            return FROZEN, f"live playlist did not advance in {min(max(target * 1.5, 4), 15):.0f}s"
-    return ALIVE, f"{speed:.1f}x, {mbps:.1f} Mbps, start {startup:.1f}s"
+
+def frozen_check(state: dict) -> tuple[str, str]:
+    """A live playlist must move on within about 1.5 segment lengths."""
+    window = min(max(state["target"] * 1.5, 4), 15)
+    wait_for = window - (time.monotonic() - state["t0"])
+    if wait_for > 0:
+        time.sleep(wait_for)
+    body, base = http_get(state["url"], state["headers"], 2_000_000)
+    text = decode(body)
+    seq = SEQ_RE.search(text)
+    segs = media_segments(text, base)
+    moved = (state["seq"] is not None and seq and int(seq.group(1)) > state["seq"]) or (
+        segs and segs[-1][1] != state["last"])
+    if not moved:
+        return FROZEN, f"live playlist did not advance in {window:.0f}s"
+    return ALIVE, ""
+
+
+def check_once(entry: Entry) -> tuple[str, str]:
+    url = entry.url.split("|", 1)[0]
+    is_http = url.startswith(("http://", "https://"))
+    speed_note, state = "", None
+    # 1. Speed first: its timer then also covers the decode, so the frozen
+    #    check rarely has to wait.
+    if is_http and CHECK_LINKS:
+        try:
+            verdict, speed_note, state = hls_speed(entry)
+            if verdict != ALIVE:
+                return verdict, speed_note
+        except urllib.error.HTTPError as err:
+            return (DEAD if err.code in DEAD_STATUS else UNKNOWN), f"HTTP {err.code}"
+        except urllib.error.URLError as err:
+            dead = isinstance(err.reason, (socket.gaierror, ConnectionRefusedError))
+            return (DEAD if dead else UNKNOWN), f"{err.reason}"
+        except Exception as err:
+            return UNKNOWN, f"{type(err).__name__}: {err}"[:150]
+    # 2. Decode real audio/video.
+    if FFMPEG:
+        verdict, reason = check_decode(entry)
+    else:
+        verdict, reason = check_http(entry)
+    if verdict != ALIVE:
+        return verdict, reason
+    # 3. Live playlists must keep moving.
+    if state and CHECK_FROZEN:
+        try:
+            verdict, why = frozen_check(state)
+            if verdict != ALIVE:
+                return verdict, why
+        except Exception as err:
+            return UNKNOWN, f"frozen check: {err}"[:150]
+    return ALIVE, speed_note or reason
 
 
 def check_stream(entry: Entry) -> tuple[str, str]:
-    try:
-        verdict, reason = check_ffprobe(entry) if FFPROBE else check_http(entry)
-    except Exception as err:
-        return UNKNOWN, str(err)
-    if verdict != ALIVE:
-        return verdict, reason
-    if FFMPEG:
-        verdict, reason = check_decode(entry)
-        if verdict != ALIVE:
-            return verdict, reason
+    """Check once; re-test a failure once so one network blip does not count."""
     url = entry.url.split("|", 1)[0]
-    if not url.startswith(("http://", "https://")):
+    with host_slot(url):
+        verdict, reason = check_once(entry)
+        if RETRY_FAILURES and is_failure(verdict):
+            time.sleep(2)
+            verdict2, reason2 = check_once(entry)
+            if not is_failure(verdict2):
+                return verdict2, reason2 + " (passed on retry)"
+            return verdict2, reason2
         return verdict, reason
-    try:
-        return check_hls_quality(entry)
-    except urllib.error.HTTPError as err:
-        return (DEAD if err.code in DEAD_STATUS else UNKNOWN), f"quality check: HTTP {err.code}"
-    except UnicodeError:
-        return ALIVE, "not HLS"
-    except Exception as err:
-        return UNKNOWN, f"quality check: {err}"
 
 
 def is_failure(verdict: str) -> bool:
@@ -593,32 +630,34 @@ def save_health(health: dict[str, dict]) -> None:
     HEALTH_FILE.write_text(body, encoding="utf-8")
 
 
-def write_summary(rows: list[tuple[str, str, int, int, int]], total: int, note: str) -> None:
+def write_summary(rows: list[tuple[str, str, int, int, int]], total: int, note: str,
+                  reasons: dict[str, int] | None = None) -> None:
     """Add a per-source table to the GitHub Actions run summary page."""
     path = os.getenv("GITHUB_STEP_SUMMARY")
     if not path:
         return
-    lines = [
-        "### Sync",
-        "",
-        f"**{total} channels.** {note}",
-        "",
-        "| Source | Status | In source | Kept | Dead links removed |",
-        "|---|---|---|---|---|",
-    ]
-    for label, status, found, kept, dead in rows:
-        lines.append(f"| {label} | {status} | {found} | {kept} | {dead} |")
+    lines = ["### Sync", "", f"**{total} channels.** {note}", ""]
+    if rows:
+        lines += ["| Source | Status | In source | Kept | Left out |", "|---|---|---|---|---|"]
+        for label, status, found, kept, dead in rows:
+            lines.append(f"| {label} | {status} | {found} | {kept} | {dead} |")
+    if reasons:
+        lines += ["", "| Check result this run | Streams |", "|---|---|"]
+        for name, count in sorted(reasons.items(), key=lambda kv: -kv[1]):
+            lines.append(f"| {name} | {count} |")
     with open(path, "a", encoding="utf-8") as fh:
         fh.write("\n".join(lines) + "\n")
 
 
-def main() -> int:
+# ---------------------------------------------------------------- stages
+
+def stage_fetch() -> dict | None:
+    """Download and merge the sources. Returns the work-in-progress state."""
     sources = read_sources()
     if not sources:
         log(f"no playlists listed in {SOURCES_FILE}")
         write_summary([], 0, f"No playlists listed in {SOURCES_FILE}.")
-        return 1
-
+        return None
     merged: list[tuple[int, Entry]] = []
     seen_urls: set[str] = set()
     seen_ids: set[str] = set()
@@ -628,11 +667,11 @@ def main() -> int:
     skipped_dupes = skipped_labels = 0
 
     with ThreadPoolExecutor(max_workers=FETCH_WORKERS) as pool:
-        results = list(pool.map(lambda src: load_source(*src), sources))
+        loaded_all = list(pool.map(lambda src: load_source(*src), sources))
     prune_cache(sources)
 
     for order, (title, url) in enumerate(sources):
-        loaded = results[order]
+        loaded = loaded_all[order]
         if loaded is None:
             continue
         entries, text, status[order] = loaded
@@ -657,60 +696,90 @@ def main() -> int:
             tag_source(entry, title)
             merged.append((order, entry))
 
-    log(f"removed {skipped_dupes} duplicates, {skipped_labels} by label")
+    log(f"{len(merged)} streams after removing {skipped_dupes} duplicates, {skipped_labels} by label")
     sources_ok = sum(1 for st in status if not st.startswith("FAILED, no"))
-
     if sources_ok == 0:
         log("no sources available; leaving existing output untouched")
         write_summary([(t, status[i], 0, 0, 0) for i, (t, _) in enumerate(sources)], 0,
                       "Every source failed. The existing playlist was left unchanged.")
-        return 1
+        return None
+    return {
+        "sources": sources, "status": status, "found": found, "epg": epg_urls,
+        "entries": [[o, e.extinf, e.url, e.options] for o, e in merged],
+    }
 
+
+def prep_entries(prep: dict) -> list[tuple[int, Entry]]:
+    return [(o, Entry(extinf=x, url=u, options=list(opts))) for o, x, u, opts in prep["entries"]]
+
+
+def shard_of(url_key: str, shards: int) -> int:
+    """Stable shard for a stream, spreading each server's streams across shards."""
+    return int(hashlib.sha1(url_key.encode()).hexdigest()[:8], 16) % shards
+
+
+def stage_check(prep: dict, shard: int = 0, shards: int = 1) -> dict[str, list[str]]:
+    """Check the streams of one shard. Returns {url_key: [verdict, reason]}."""
+    merged = prep_entries(prep)
+    mine = [e for _, e in merged if shard_of(e.url.split("|", 1)[0], shards) == shard]
+    random.shuffle(mine)  # spread hosts over time
+    log(f"shard {shard + 1}/{shards}: checking {len(mine)} of {len(merged)} streams with "
+        f"{'FFmpeg' if FFMPEG else 'HTTP only (FFmpeg not found)'}{', strict' if STRICT else ''}")
+    t0 = time.monotonic()
+    pool = ThreadPoolExecutor(max_workers=LINK_WORKERS)
+    futures = {pool.submit(check_stream, e): e for e in mine}
+    done, pending = wait(futures, timeout=LINK_BUDGET)
+    pool.shutdown(wait=False, cancel_futures=True)
+    results: dict[str, list[str]] = {}
+    for fut in done:
+        try:
+            verdict, reason = fut.result()
+        except Exception as err:
+            verdict, reason = UNKNOWN, str(err)
+        results[futures[fut].url.split("|", 1)[0]] = [verdict, reason]
+    log(f"shard {shard + 1}/{shards}: {len(done)} checked, {len(pending)} not finished, "
+        f"{time.monotonic() - t0:.0f}s")
+    return results
+
+
+def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
+    sources = [tuple(s) for s in prep["sources"]]
+    prune_cache(sources)
+    status, found, epg_urls = prep["status"], prep["found"], prep["epg"]
+    merged = prep_entries(prep)
+    sources_ok = sum(1 for st in status if not st.startswith("FAILED, no"))
     dead_counts = [0] * len(sources)
     note = ""
+    reasons: dict[str, int] = {}
+
     if CHECK_LINKS:
+        unchecked = sum(1 for _, e in merged if e.url.split("|", 1)[0] not in results)
+        verdicts = [v for v, _ in results.values()]
+        for v in verdicts:
+            reasons[v] = reasons.get(v, 0) + 1
+        if unchecked:
+            reasons["not checked"] = unchecked
+            note = f"{unchecked} streams were not checked this run."
+        log("check results: " + ", ".join(f"{n} {v}" for v, n in reasons.items()))
         health = load_health()
-        # Check streams with no record first, then known-bad, then the rest at
-        # random, so very large lists are fully covered over a few runs.
-        order = list(range(len(merged)))
-        random.shuffle(order)
-        def priority(i: int) -> int:
-            rec = health.get(merged[i][1].url.split("|", 1)[0])
-            return 0 if rec is None else (1 if "F" in rec.get("h", "") else 2)
-        order.sort(key=priority)
-        log(f"checking {len(merged)} streams with {'ffprobe' if FFPROBE else 'HTTP only (ffprobe not found)'}"
-            f"{', strict' if STRICT else ''}")
-        pool = ThreadPoolExecutor(max_workers=LINK_WORKERS)
-        futures = {i: pool.submit(check_stream, merged[i][1]) for i in order}
-        done, pending = wait(futures.values(), timeout=LINK_BUDGET)
-        pool.shutdown(wait=False, cancel_futures=True)
-        results = [futures[i].result() if futures[i] in done else (None, "not checked in time")
-                   for i in range(len(merged))]
-        if pending:
-            msg = f"Link check hit its {int(LINK_BUDGET)}s limit; {len(pending)} streams were not checked this run."
-            log(msg)
-            note = msg
-        verdicts = [v for v, _ in results if v is not None]
-        tally = {v: verdicts.count(v) for v in (ALIVE, DEAD, SLOW, FROZEN, UNKNOWN)}
-        log("link check: " + ", ".join(f"{n} {v}" for v, n in tally.items()))
-        if merged and tally[DEAD] > len(merged) * MAX_DEAD_RATIO:
-            msg = (f"Link check marked {tally[DEAD]} of {len(merged)} dead, which points to a network "
-                   f"problem on the runner. Kept the previous playlist.")
+        if merged and verdicts.count(DEAD) > len(merged) * MAX_DEAD_RATIO:
+            msg = (f"{verdicts.count(DEAD)} of {len(merged)} streams looked dead, which points to a "
+                   f"network problem on the runner. Kept the previous playlist.")
             log(msg)
             if OUTPUT.exists():
-                write_summary([], 0, msg)
+                write_summary([], 0, msg, reasons)
                 return 0
-            # First ever run: nothing to fall back on, so publish unchecked.
             note = (note + " " + msg + " No previous playlist, so streams were published unchecked.").strip()
             keep = list(merged)
         else:
             new_health: dict[str, dict] = {}
             keep = []
-            for item, (verdict, reason) in zip(merged, results):
+            for item in merged:
                 key = item[1].url.split("|", 1)[0]
                 rec = dict(health.get(key) or {})
                 hist = rec.get("h", "")
                 was_good = is_good(hist)
+                verdict, reason = results.get(key, (None, ""))
                 if verdict is not None:
                     failed = is_failure(verdict)
                     hist = (hist + ("F" if failed else "P"))[-WINDOW:]
@@ -739,7 +808,6 @@ def main() -> int:
     kept = [0] * len(sources)
     for order, _ in merged:
         kept[order] += 1
-
     first = "#EXTM3U"
     if epg_urls:
         first += f' x-tvg-url="{",".join(epg_urls)}"'
@@ -747,20 +815,19 @@ def main() -> int:
     for i, (title, url) in enumerate(sources):
         header.append(f"# source: {title} | {kept[i]} channels | {url}")
     content = "\n".join(header) + "\n" + "\n".join(entry.render() for _, entry in merged) + "\n"
+    rows = [(t, status[i], found[i], kept[i], dead_counts[i]) for i, (t, _) in enumerate(sources)]
 
     if not merged and OUTPUT.exists() and OUTPUT.read_text(encoding="utf-8").count("#EXTINF"):
         msg = "No streams passed this run. Kept the previous playlist instead of publishing an empty one."
         log(msg)
-        write_summary([], 0, msg)
+        write_summary(rows, 0, msg, reasons)
         return 1
-
     size = len(content.encode("utf-8"))
     if size > MAX_OUTPUT_BYTES:
         msg = f"Output would be {size // (1024 * 1024)} MB, over GitHub's 100 MB file limit. Kept the old file."
         log(msg)
         write_summary([], len(merged), msg)
         return 1
-
     old = OUTPUT.read_text(encoding="utf-8") if OUTPUT.exists() else ""
     if old == content:
         log(f"no changes ({len(merged)} channels)")
@@ -768,11 +835,45 @@ def main() -> int:
     else:
         OUTPUT.write_text(content, encoding="utf-8")
         log(f"wrote {OUTPUT} with {len(merged)} channels from {sources_ok}/{len(sources)} sources")
-    write_summary(
-        [(t, status[i], found[i], kept[i], dead_counts[i]) for i, (t, _) in enumerate(sources)],
-        len(merged), note,
-    )
+    write_summary(rows, len(merged), note, reasons)
     return 0
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description="Merge and check playlists.")
+    ap.add_argument("--stage", choices=["all", "fetch", "check", "publish"], default="all")
+    ap.add_argument("--shard", type=int, default=0)
+    ap.add_argument("--shards", type=int, default=1)
+    ap.add_argument("--work", default="work")
+    args = ap.parse_args()
+    work = Path(args.work)
+
+    if args.stage == "all":
+        prep = stage_fetch()
+        if prep is None:
+            return 1
+        results = stage_check(prep) if CHECK_LINKS else {}
+        return stage_publish(prep, results)
+    if args.stage == "fetch":
+        prep = stage_fetch()
+        if prep is None:
+            return 1
+        work.mkdir(parents=True, exist_ok=True)
+        (work / "prep.json").write_text(json.dumps(prep), encoding="utf-8")
+        print(len(prep["entries"]))
+        return 0
+    prep = json.loads((work / "prep.json").read_text(encoding="utf-8"))
+    if args.stage == "check":
+        results = stage_check(prep, args.shard, max(1, args.shards))
+        (work / f"results-{args.shard}.json").write_text(json.dumps(results), encoding="utf-8")
+        return 0
+    results: dict[str, list[str]] = {}
+    for path in sorted(work.glob("results-*.json")):
+        try:
+            results.update(json.loads(path.read_text(encoding="utf-8")))
+        except (OSError, ValueError) as err:
+            log(f"could not read {path}: {err}")
+    return stage_publish(prep, results)
 
 
 if __name__ == "__main__":

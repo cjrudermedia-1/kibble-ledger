@@ -1,13 +1,11 @@
 name: sync
 
-# GitHub cron cannot run at random intervals. This workflow wakes every
-# 5 minutes (offset from :00, when GitHub's scheduler is busiest) and checks
-# .schedule/next-run. It only does the work when that time has passed, then
-# sets the next run 10 to 20 minutes ahead at random.
-# Editing playlists.txt, sources/ or the script runs it right away.
+# Every 30 minutes (at :07 and :37, away from the top of the hour when
+# GitHub's scheduler is busiest). Editing playlists.txt, sources/ or the
+# script runs it right away.
 on:
   schedule:
-    - cron: "2-59/5 * * * *"
+    - cron: "7,37 * * * *"
   push:
     branches: [main]
     paths:
@@ -24,67 +22,126 @@ concurrency:
   group: sync
   cancel-in-progress: false
 
+env:
+  OUTPUT: "ledger.m3u"
+  CHECK_LINKS: "1"
+  STRICT: "1"
+  MIN_SPEED: "2.0"
+  MAX_STARTUP: "8"
+  CHECK_FROZEN: "1"
+  DECODE_SECONDS: "4"
+  WINDOW: "6"
+  MAX_FAILS: "1"
+  RETRY_FAILURES: "1"
+  PER_HOST: "8"
+  LINK_WORKERS: "48"
+  LINK_BUDGET: "1200"
+  SKIP_LABELS: ""
+  DEDUPE_BY_ID: "0"
+  # Streams per parallel check job, and the most jobs to run at once.
+  STREAMS_PER_SHARD: "300"
+  MAX_SHARDS: "10"
+
 jobs:
-  sync:
+  fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
-    env:
-      OUTPUT: "ledger.m3u"
-      CHECK_LINKS: "1"
-      SKIP_LABELS: ""
-      DEDUPE_BY_ID: "0"
-      LINK_BUDGET: "420"
-      WINDOW: "6"
-      MAX_FAILS: "1"
-      DECODE_SECONDS: "4"
-      STRICT: "1"
-      MIN_SPEED: "2.0"
-      MAX_STARTUP: "8"
-      CHECK_FROZEN: "1"
+    timeout-minutes: 5
+    outputs:
+      shards: ${{ steps.plan.outputs.shards }}
+      matrix: ${{ steps.plan.outputs.matrix }}
     steps:
       - uses: actions/checkout@v6
         with:
           fetch-depth: 1
 
-      - name: Check if a run is due
-        id: gate
+      - name: Fetch and merge sources
+        id: plan
         run: |
-          now=$(date +%s)
-          next=$(cat .schedule/next-run 2>/dev/null || echo 0)
-          if [ "${{ github.event_name }}" != "schedule" ] || [ "$now" -ge "$next" ]; then
-            echo "due=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "due=false" >> "$GITHUB_OUTPUT"
-            echo "Not due. Next run after $(date -u -d @"$next")."
-          fi
+          count=$(python3 scripts/run.py --stage fetch --work work)
+          shards=$(( (count + STREAMS_PER_SHARD - 1) / STREAMS_PER_SHARD ))
+          [ "$shards" -lt 1 ] && shards=1
+          [ "$shards" -gt "$MAX_SHARDS" ] && shards=$MAX_SHARDS
+          echo "$count streams, $shards check jobs"
+          echo "shards=$shards" >> "$GITHUB_OUTPUT"
+          echo "matrix=$(python3 -c "import json;print(json.dumps(list(range($shards))))")" >> "$GITHUB_OUTPUT"
 
-      # ubuntu-latest ships Python 3.12; the script uses only the standard library.
+      - uses: actions/upload-artifact@v7
+        with:
+          name: prep
+          path: |
+            work/prep.json
+            cache/
+          retention-days: 1
+
+  check:
+    needs: fetch
+    if: needs.fetch.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJson(needs.fetch.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 1
+          sparse-checkout: scripts
+
+      - uses: actions/download-artifact@v8
+        with:
+          name: prep
+
       - name: Install FFmpeg
-        if: steps.gate.outputs.due == 'true' && env.CHECK_LINKS == '1'
         run: |
-          if ! command -v ffprobe >/dev/null; then
+          if ! command -v ffmpeg >/dev/null; then
             sudo apt-get update -qq
             sudo apt-get install -y -qq --no-install-recommends ffmpeg >/dev/null
           fi
-          ffprobe -version | head -1
+          ffmpeg -version | head -1
 
-      - name: Run
-        if: steps.gate.outputs.due == 'true'
-        run: python3 scripts/run.py
+      - name: Check streams
+        run: python3 scripts/run.py --stage check --work work --shard ${{ matrix.shard }} --shards ${{ needs.fetch.outputs.shards }}
 
-      - name: Schedule next run (10 to 20 minutes)
-        if: always() && steps.gate.outputs.due == 'true'
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: results-${{ matrix.shard }}
+          path: work/results-${{ matrix.shard }}.json
+          retention-days: 1
+          if-no-files-found: ignore
+
+  publish:
+    needs: [fetch, check]
+    if: always() && needs.fetch.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 1
+
+      - uses: actions/download-artifact@v8
+        with:
+          name: prep
+
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: results-*
+          path: work
+          merge-multiple: true
+
+      - name: Publish
         run: |
-          mkdir -p .schedule
-          delay=$(( 600 + RANDOM % 601 ))
-          echo $(( $(date +%s) + delay )) > .schedule/next-run
-          echo "Next run in $(( delay / 60 )) minutes."
+          ls work
+          python3 scripts/run.py --stage publish --work work
 
       - name: Commit and push
-        if: always() && steps.gate.outputs.due == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p .schedule
+          date -u +%s > .schedule/last-run
           git add -A .schedule
           [ -f "$OUTPUT" ] && git add "$OUTPUT"
           [ -d cache ] && git add -A cache

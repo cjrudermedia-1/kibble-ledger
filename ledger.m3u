@@ -1,7 +1,7 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/cjrudermedia-1/kibble-ledger/guide/ledger.xml.gz" x-tvg-url="https://raw.githubusercontent.com/cjrudermedia-1/kibble-ledger/guide/ledger.xml.gz"
-# source: CeresLabX US TV | 656 channels | https://raw.githubusercontent.com/CeresLabX/us-tv/refs/heads/main/playlist.m3u
-# source: Personal Free TV Kingdavid3g | 917 channels | https://raw.githubusercontent.com/Kingdavid3g/personal-free-tv/refs/heads/main/playlist.m3u
-# source: Streaming-TV | 734 channels | https://raw.githubusercontent.com/arfan-ivan/streaming-tv/28e03470f553add13ac5ebcdae087b72326e4cb3/streams/us_active.m3u
+# source: CeresLabX US TV | 657 channels | https://raw.githubusercontent.com/CeresLabX/us-tv/refs/heads/main/playlist.m3u
+# source: Personal Free TV Kingdavid3g | 915 channels | https://raw.githubusercontent.com/Kingdavid3g/personal-free-tv/refs/heads/main/playlist.m3u
+# source: Streaming-TV | 735 channels | https://raw.githubusercontent.com/arfan-ivan/streaming-tv/refs/heads/main/streams/us_active.m3u
 #EXTINF:-1 tvg-id="ch.0b722ba10448" tvg-logo="https://i.imgur.com/iSVnzR1.png" group-title="Movies" source="CeresLabX US TV",24 Hour Free Movies
 https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8
 #EXTINF:-1 tvg-id="ch.2e9d8feaefd4" tvg-logo="https://i.imgur.com/Q4l2uao.png" group-title="Outdoor" source="CeresLabX US TV",30A Darcizzle Offshore
@@ -164,6 +164,8 @@ https://content.uplynk.com/channel/26bd482ffe364a1282bc3df28bd3c21f.m3u8
 https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior
 #EXTINF:-1 tvg-id="ch.a7efd0f99d53" tvg-logo="https://images-na.ssl-images-amazon.com/images/I/71CZKwin9mL.png" group-title="Business" source="CeresLabX US TV",Ameritrade
 https://tdameritrade-vizio.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ch.eb57e00c48fd" tvg-logo="https://i.imgur.com/NTlC6e7.png" group-title="General" source="CeresLabX US TV",AMGA TV
+https://streamer1.connectto.com/AMGA_WEB_1202/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.53bd9efd629c" tvg-logo="https://i.imgur.com/3ZhrthD.png" group-title="General" source="CeresLabX US TV",AMP 1
 https://dlttx48mxf9m3.cloudfront.net/vod_clients/amp/live/ch1/video.m3u8
 #EXTINF:-1 tvg-id="ch.21c48baf71e5" tvg-logo="https://i.imgur.com/nfur3FR.png" group-title="Culture" source="CeresLabX US TV",AMP 2
@@ -472,8 +474,6 @@ https://estrellatv-oando.amagi.tv/playlist.m3u8
 https://cdn3.wowza.com/1/QjRzVXJtVml5SUVx/WGJRSWxz/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.a037e83d75a1" tvg-logo="https://play-lh.googleusercontent.com/3716tvZCgzpIt-X1giV8jKwCdC8zwOI4eMUfO_ETWzNX6eGKIi2RiUK9a_fr6BCzjw" group-title="Religious" source="CeresLabX US TV",EWTN (United States) Spanish
 https://cdn3.wowza.com/1/TUI5dU5ucnUxdGFD/ZFlVeGRl/hls/live/playlist.m3u8
-#EXTINF:-1 tvg-id="ch.4d7dfaf6e535" tvg-logo="https://i.imgur.com/Z1QVkqu.png" group-title="General" source="CeresLabX US TV",Extrema TV (United States)
-http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.d924eb8a2282" tvg-logo="https://i.imgur.com/cjXzWsI.png" group-title="Sports" source="CeresLabX US TV",F1 Channel
 https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.04b86d2c4e5d" tvg-logo="https://i.imgur.com/VIpQJxL.png" group-title="Comedy" source="CeresLabX US TV",FailArmy
@@ -600,6 +600,8 @@ https://h5cul1yar48um3t.wcetv.com/hls/gdtv.m3u8
 https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
 #EXTINF:-1 tvg-id="ch.5ab95d5ba14c" tvg-logo="https://i.imgur.com/cPrUCFw.png" group-title="Kids" source="CeresLabX US TV",HappyKids
 https://dil9xdvretp0f.cloudfront.net/index.m3u8
+#EXTINF:-1 tvg-id="ch.5a2196fa774c" tvg-logo="" group-title="Religious" source="CeresLabX US TV",Harvest USA
+https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19a098.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.4504da5e7cea" tvg-logo="https://images.pluto.tv/channels/63934c218ef524000757b122/colorLogoPNG.png" group-title="Series" source="CeresLabX US TV",HauntTV
 https://amg01446-blueantmediacan-haunttvaussam-samsungau-vcnai.amagi.tv/playlist/amg01446-blueantmediacan-haunttvaussam-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.cc4abd195b53" tvg-logo="https://i.imgur.com/TY6sx5W.png" group-title="Sports" source="CeresLabX US TV",HBCU-GO Sports
@@ -1936,6 +1938,8 @@ https://d2w9q46ikgrcwx.cloudfront.net/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/
 https://filmex-filmex-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.57125c8abcad" group-title="Xumo" source="Personal Free TV Kingdavid3g",Filmex Clásico (1080p) [Geo-blocked]
 https://filmex-filmexclasico-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3500004M7_20260421T142034SQUARE.png" tvg-id="ch.3b3c73d3327c" group-title="Samsung TV Plus" source="Personal Free TV Kingdavid3g",FilmRise Anime (720p)
+https://dvu7aia8rjlfm.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB32000196O_20260421T133834SQUARE.png" tvg-id="ch.a4f509618227" group-title="Samsung TV Plus" source="Personal Free TV Kingdavid3g",FilmRise Westerns (720p)
 https://dz05z8iljgvbe.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3800004EL_20260421T143340SQUARE.png" tvg-id="ch.bbb7546c75ff" group-title="Samsung TV Plus" source="Personal Free TV Kingdavid3g",Fireplace Vibes (2160p) [Geo-blocked]
@@ -2830,6 +2834,8 @@ https://pb-jc9emctsujawo.akamaized.net/playlist.m3u8
 https://jmp2.uk/plu-5bb1ad55268cae539bcedb08.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/643f035d5a0cd50008361534/colorLogoPNG.png" tvg-id="ch.8af2bd07e838" group-title="Pluto TV" source="Personal Free TV Kingdavid3g",The Price Is Right
 https://jmp2.uk/plu-643f035d5a0cd50008361534.m3u8
+#EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/4ad47ace83b25065955adca3f8e9bdcf/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1669146270546_ROKU_TPIR_LOGO_HUD.png" tvg-id="ch.ac1620f556c5" group-title="Roku Channel" source="Personal Free TV Kingdavid3g",The Price Is Right: The Barker Era (1080p) [Geo-blocked]
+https://amg00145-buzzr-bigballs-tpir-8min-rokuus-otcre.amagi.tv/playlist/amg00145-buzzr-bigballs-tpir-8min-rokuus/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.6380dbb61fdf" group-title="Xumo" source="Personal Free TV Kingdavid3g",The Price is Right: The Barker Era (1080p) [Geo-blocked]
 https://amg00145-letsplayinc-thepriceisright-xumo-eqq6a.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f7791b8372da90007fd45e6/colorLogoPNG.png" tvg-id="ch.3ceef68d139f" group-title="Pluto TV" source="Personal Free TV Kingdavid3g",The Price Is Right: The Barker Era (720p)
@@ -2976,6 +2982,8 @@ https://dfis0p7athkt.cloudfront.net/Van_Helsing.m3u8
 https://jmp2.uk/plu-5f32f26bcd8aea00071240e5.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5fd7b8bf927e090007685853/colorLogoPNG.png" tvg-id="ch.006f25592c39" group-title="Pluto TV" source="Personal Free TV Kingdavid3g",Vevo '80s
 https://jmp2.uk/plu-5fd7b8bf927e090007685853.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5fd7bb1f86d94a000796e2c2/colorLogoPNG.png" tvg-id="ch.d1cb66a7eeb2" group-title="Pluto TV" source="Personal Free TV Kingdavid3g",Vevo '90s
+https://jmp2.uk/plu-5fd7bb1f86d94a000796e2c2.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5fd7bca3e0a4ee0007a38e8c/colorLogoPNG.png" tvg-id="ch.b10364552fe1" group-title="Pluto TV" source="Personal Free TV Kingdavid3g",Vevo 2K
 https://jmp2.uk/plu-5fd7bca3e0a4ee0007a38e8c.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5da0d75e84830900098a1ea0/colorLogoPNG.png" tvg-id="ch.6417feac4717" group-title="Pluto TV" source="Personal Free TV Kingdavid3g",Vevo Country
@@ -3100,10 +3108,6 @@ https://pb-b62f663v8jteu.akamaized.net/Worlds_Most_Evil_Killers.m3u8
 https://d1q60ra9vxbqm1.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US700005ID_20260421T142358SQUARE.png" tvg-id="ch.4c85d052d181" group-title="Samsung TV Plus" source="Personal Free TV Kingdavid3g",WWE Superstar Central (1080p)
 https://dpv6ceilvhyrw.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB320000647_20260512T070257SQUARE.png" tvg-id="ch.661d5e863197" group-title="Samsung TV Plus" source="Personal Free TV Kingdavid3g",XITE 80s Flashback (1080p)
-https://d1n314cytqn9r3.cloudfront.net/XITE_80s_Flashback.m3u8
-#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US46000072L_20260421T141745SQUARE.png" tvg-id="ch.868ad15df345" group-title="Samsung TV Plus" source="Personal Free TV Kingdavid3g",XITE Christian Hits (1080p)
-https://d2tuyivcrvbj81.cloudfront.net/XITE_Christian_Hits.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300011UT_20260421T141856SQUARE.png" tvg-id="ch.e7f3fb682eba" group-title="Samsung TV Plus" source="Personal Free TV Kingdavid3g",XITE Classic Country (1080p) [Geo-blocked]
 https://pb-wgi5ljoabjgdm.akamaized.net/XITE_Countrys_Finest.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/623b92a2ccefed0007b1db48/colorLogoPNG.png" tvg-id="ch.c1b6afa3692e" group-title="Pluto TV" source="Personal Free TV Kingdavid3g",XITE Classic Country (720p)
@@ -3112,18 +3116,10 @@ https://jmp2.uk/plu-623b92a2ccefed0007b1db48.m3u8
 https://pb-5itqeen09owrs.akamaized.net/XITE_Country_Today.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/623b93628e6ded0007337d4d/colorLogoPNG.png" tvg-id="ch.0f85efe95cd9" group-title="Pluto TV" source="Personal Free TV Kingdavid3g",XITE Gospel (720p)
 https://jmp2.uk/plu-623b93628e6ded0007337d4d.m3u8
-#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300007PB_20260421T141851SQUARE.png" tvg-id="ch.6a5c28dd2987" group-title="Samsung TV Plus" source="Personal Free TV Kingdavid3g",XITE Nuevo Latino (1080p)
-https://d3bsgqzbpkrvbb.cloudfront.net/XITE_Nuevo_Latino.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD330000948_20240716T002648SQUARE.png" tvg-id="ch.46942aca861e" group-title="Samsung TV Plus" source="Personal Free TV Kingdavid3g",XITE R&B Classic Jams (1080p) [Geo-blocked]
 https://pb-bakywpoa0kn1n.akamaized.net/XITE_RnB_Classic_Jams.m3u8
-#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4600008JA_20260421T141748SQUARE.png" tvg-id="ch.5eec3675b219" group-title="Samsung TV Plus" source="Personal Free TV Kingdavid3g",XITE Reggae Vibes (1080p)
-https://dw2m7yrngfg8c.cloudfront.net/XITE_Reggae_Vibes.m3u8
-#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB2300004KV_20240716T002654SQUARE.png" tvg-id="ch.96c9f64497ae" group-title="Samsung TV Plus" source="Personal Free TV Kingdavid3g",XITE Rock x Metal (1080p)
-https://d198ro05q94rc4.cloudfront.net/XITE_Rock_On.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/623a1b5188ecdc0007c9ef5a/colorLogoPNG.png" tvg-id="ch.3433403ce690" group-title="Pluto TV" source="Personal Free TV Kingdavid3g",XITE Rock x Metal (720p)
 https://jmp2.uk/plu-623a1b5188ecdc0007c9ef5a.m3u8
-#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300010L9_20260421T141854SQUARE.png" tvg-id="ch.bcc6a88bded7" group-title="Samsung TV Plus" source="Personal Free TV Kingdavid3g",XITE Siempre Latino (1080p)
-https://d1xc25jm9e0l4b.cloudfront.net/XITE_Siempre_Latino.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC2100008DP_20240520T214902SQUARE.png" tvg-id="ch.b02da0cd9d0f" group-title="Samsung TV Plus" source="Personal Free TV Kingdavid3g",Xplore (1080p)
 https://depdwjha9qyli.cloudfront.net/Xplore.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6000a6f4c3f8550008fc9b91/colorLogoPNG_1767745185882.png" tvg-id="ch.96aab934b6de" group-title="Pluto TV" source="Personal Free TV Kingdavid3g",Xtreme Outdoor by HISTORY
@@ -3144,6 +3140,8 @@ https://d7vulbd7rxo7j.cloudfront.net/Yahoo_Sports_Network.m3u8
 https://jmp2.uk/plu-5d14fc31252d35decbc4080b.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1000003G8_20260414T005637SQUARE.png" tvg-id="ch.249e7e3c9569" group-title="Samsung TV Plus" source="Personal Free TV Kingdavid3g",Yu Gi Oh (1080p)
 https://dwgcgcahlni2h.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f4ec10ed9636f00089b8c89/colorLogoPNG.png" tvg-id="ch.da2ed172b6d5" group-title="Pluto TV" source="Personal Free TV Kingdavid3g",Yu-Gi-Oh!
+https://jmp2.uk/plu-5f4ec10ed9636f00089b8c89.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/696998dfa2b623e8b20125a3/colorLogoPNG_1770231337178.png" tvg-id="ch.62c40b75dca8" group-title="Pluto TV" source="Personal Free TV Kingdavid3g",ZenLIFE by Stingray
 https://jmp2.uk/plu-696998dfa2b623e8b20125a3.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC2400019EF_20260414T005640SQUARE.png" tvg-id="ch.77a74520a858" group-title="Samsung TV Plus" source="Personal Free TV Kingdavid3g",ZooMoo (1080p)
@@ -3612,8 +3610,6 @@ http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/65
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/588128d17d64bc0d0f385c34/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c28ca62-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=e31f1ad3-d53a-4c8d-9e63-079c41a20d98
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/65775af3b3801200084a3aa4/colorLogoPNG.png" tvg-id="ch.96e89f785e40" source="Streaming-TV",Feel Good Drama
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/65775af3b3801200084a3aa4/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c28ca63-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=5ff41eae-a60d-46c9-935b-0ae946ce3d24
-#EXTINF:-1 tvg-id="ch.8bc6c3390775" source="Streaming-TV",Fernandina Beach City Meeting (Fernandina Beach FL) (720p) [Not 24/7]
-https://edge-f.swagit.com/live/fernandinabeachfl/live-1-a/playlist.m3u8
 #EXTINF:-1 tvg-logo="http://dtil.tmsimg.com/assets/s121992_ll_h15_aa.png?w=360&h=270" tvg-id="ch.b8d4ba1c6d72" source="Streaming-TV",Fight TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/70e45fc8-1f6c-4492-ac26-9868f70f4e02/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/58e55b14ad8e9c364d55f717/colorLogoPNG.png" tvg-id="ch.6619ec742548" source="Streaming-TV",Flicks of Fury
@@ -4444,6 +4440,8 @@ https://bozztv.com/gusa/gusa-tvsselect/index.m3u8
 https://bozztv.com/gusa/gusa-tvssports/index.m3u8
 #EXTINF:-1 tvg-id="ch.a37171b39684" source="Streaming-TV",TVS Sports Bureau (720p)
 https://bozztv.com/gusa/gusa-tvssportsbureau/index.m3u8
+#EXTINF:-1 tvg-id="ch.cfeef96de8b3" source="Streaming-TV",TVS Talk Network (360p)
+https://bozztv.com/gusa/gusa-TVStalk/index.m3u8
 #EXTINF:-1 tvg-id="ch.2ef29cc9b465" source="Streaming-TV",TVS Tally Ho (360p)
 https://bozztv.com/gusa/gusa-tvstallyho/index.m3u8
 #EXTINF:-1 tvg-id="ch.0cb9130258ca" source="Streaming-TV",TVS Tavern (480p)
@@ -4454,6 +4452,8 @@ https://bozztv.com/gusa/gusa-tvstravel/index.m3u8
 https://bozztv.com/gusa/gusa-tvsturbo/index.m3u8
 #EXTINF:-1 tvg-id="ch.ac3e997a9cab" source="Streaming-TV",TVS Vintage Network (360p)
 https://bozztv.com/gusa/gusa-tvsvintage/index.m3u8
+#EXTINF:-1 tvg-id="ch.0f6a354e9abe" source="Streaming-TV",TVS Western Movie (270p)
+https://bozztv.com/gusa/gusa-tvswesternmovies/index.m3u8
 #EXTINF:-1 tvg-id="ch.543479ca52d6" source="Streaming-TV",TVS Women Sports (720p)
 https://bozztv.com/gusa/gusa-tvswsn/index.m3u8
 #EXTINF:-1 tvg-id="ch.8ef92d968bbd" source="Streaming-TV",TVSConsumerDirect

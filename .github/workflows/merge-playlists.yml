@@ -4,7 +4,7 @@ name: Merge playlists
 # 5 minutes (offset from :00, when GitHub's scheduler is busiest) and checks
 # .schedule/next-run. It only does the work when that time has passed, then
 # sets the next run 10 to 20 minutes ahead at random.
-# Editing playlists.txt or the script runs it right away.
+# Editing playlists.txt, a file in sources/, or the script runs it right away.
 on:
   schedule:
     - cron: "2-59/5 * * * *"
@@ -12,6 +12,7 @@ on:
     branches: [main]
     paths:
       - playlists.txt
+      - sources/**
       - scripts/merge_playlists.py
       - .github/workflows/merge-playlists.yml
   workflow_dispatch:
@@ -31,6 +32,7 @@ jobs:
       OUTPUT: "merged.m3u"
       CHECK_LINKS: "1"
       SKIP_LABELS: ""
+      DEDUPE_BY_ID: "0"
     steps:
       - uses: actions/checkout@v6
         with:

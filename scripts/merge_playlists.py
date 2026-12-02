@@ -7,7 +7,12 @@
   lists every merged playlist, so you can tell where a channel came from.
 - Fetches each source with retries. If a fetch fails or returns no channels,
   the last good copy in cache/ is used.
-- Removes duplicates by stream URL and by tvg-id (first occurrence wins).
+- Removes duplicate stream URLs (first occurrence wins). Optional tvg-id
+  duplicate removal (DEDUPE_BY_ID=1).
+- Sources can be URLs or paths to .m3u files in this repo. Handles gzip,
+  a UTF-8 BOM and Windows line endings.
+- Carries over EPG links (x-tvg-url / url-tvg) from the source playlists.
+- Writes a per-source report to the GitHub Actions run summary.
 - Optional label filter (SKIP_LABELS) and dead-link check (CHECK_LINKS).
 - If the link check would drop more than half the channels, its result is
   ignored (that points to a network problem on the runner, not dead streams).
@@ -19,6 +24,7 @@ Environment variables (all optional):
   CACHE_DIR      default "cache"
   CHECK_LINKS    "1" to drop streams that are clearly dead, default "0"
   LINK_TIMEOUT   seconds per link check, default "10"
+  DEDUPE_BY_ID   "1" to also drop channels whose tvg-id was already seen, default "0"
   SKIP_LABELS    comma list of name labels to drop, e.g. "Not 24/7,Geo-blocked"
   MAX_DEAD_RATIO ignore the link check if it marks more than this share of
                  channels dead, default "0.5"
@@ -26,6 +32,7 @@ Environment variables (all optional):
 
 from __future__ import annotations
 
+import gzip
 import os
 import re
 import socket
@@ -42,6 +49,7 @@ OUTPUT = Path(os.getenv("OUTPUT", "merged.m3u"))
 CACHE_DIR = Path(os.getenv("CACHE_DIR", "cache"))
 CHECK_LINKS = os.getenv("CHECK_LINKS", "0") == "1"
 LINK_TIMEOUT = float(os.getenv("LINK_TIMEOUT", "10"))
+DEDUPE_BY_ID = os.getenv("DEDUPE_BY_ID", "0") == "1"
 SKIP_LABELS = [s.strip().lower() for s in os.getenv("SKIP_LABELS", "").split(",") if s.strip()]
 MAX_DEAD_RATIO = float(os.getenv("MAX_DEAD_RATIO", "0.5"))
 FETCH_TIMEOUT = 30
@@ -54,6 +62,16 @@ USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTM
 DEAD_STATUS = {404, 410}
 
 ATTR_RE = re.compile(r'([\w-]+)="([^"]*)"')
+EPG_RE = re.compile(r'(?:x-tvg-url|url-tvg)="([^"]*)"')
+REPO_ROOT = Path(__file__).resolve().parent.parent
+
+
+def name_start(extinf: str) -> int:
+    """Index of the comma that starts the display name in an #EXTINF line."""
+    last = None
+    for last in ATTR_RE.finditer(extinf):
+        pass
+    return extinf.find(",", last.end() if last else len("#EXTINF:"))
 
 
 @dataclass
@@ -70,7 +88,8 @@ class Entry:
 
     @property
     def name(self) -> str:
-        return self.extinf.rsplit(",", 1)[-1].strip()
+        i = name_start(self.extinf)
+        return self.extinf[i + 1:].strip() if i != -1 else ""
 
     def headers(self) -> dict[str, str]:
         """Request headers the player would send, taken from the entry."""
@@ -81,6 +100,17 @@ class Entry:
                 referrer = opt.split("=", 1)[1]
             elif opt.startswith("#EXTVLCOPT:http-user-agent="):
                 headers["User-Agent"] = opt.split("=", 1)[1]
+        # Kodi style: url|referer=...&user-agent=...
+        if "|" in self.url:
+            for pair in self.url.split("|", 1)[1].split("&"):
+                key, _, value = pair.partition("=")
+                key = key.strip().lower()
+                if key in ("referer", "referrer"):
+                    referrer = value
+                elif key == "user-agent":
+                    headers["User-Agent"] = value
+                elif key == "origin":
+                    headers["Origin"] = value
         if referrer:
             headers["Referer"] = referrer
         return headers
@@ -93,17 +123,33 @@ def log(msg: str) -> None:
     print(msg, file=sys.stderr, flush=True)
 
 
+def decode(data: bytes) -> str:
+    if data[:2] == b"\x1f\x8b":
+        data = gzip.decompress(data)
+    return data.decode("utf-8-sig", errors="replace")
+
+
 def fetch(url: str) -> str:
+    # A source without a scheme is a path to a file in this repo.
+    if "://" not in url:
+        path = (REPO_ROOT / url).resolve()
+        try:
+            text = decode(path.read_bytes())
+        except OSError as err:
+            raise RuntimeError(f"cannot read {url}: {err}") from err
+        if "#EXTINF" not in text:
+            raise RuntimeError(f"{url} is not an M3U playlist")
+        return text
     last_err: Exception | None = None
     for attempt in range(1, FETCH_RETRIES + 1):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
             with urllib.request.urlopen(req, timeout=FETCH_TIMEOUT) as resp:
-                text = resp.read().decode("utf-8", errors="replace")
-            if "#EXTM3U" not in text[:200]:
+                text = decode(resp.read())
+            if "#EXTINF" not in text:
                 raise ValueError("response is not an M3U playlist")
             return text
-        except (urllib.error.URLError, TimeoutError, ValueError, OSError) as err:
+        except (urllib.error.URLError, TimeoutError, ValueError, OSError, EOFError) as err:
             last_err = err
             log(f"  attempt {attempt}/{FETCH_RETRIES} failed for {url}: {err}")
             if attempt < FETCH_RETRIES:
@@ -112,14 +158,14 @@ def fetch(url: str) -> str:
 
 
 def read_sources() -> list[tuple[str, str]]:
-    """Return (group title, url) pairs from the sources file."""
+    """Return (label, url) pairs from the sources file."""
     sources: list[tuple[str, str]] = []
     for n, raw in enumerate(SOURCES_FILE.read_text(encoding="utf-8").splitlines(), 1):
         line = raw.strip()
         if not line or line.startswith("#"):
             continue
         if "|" not in line:
-            log(f"{SOURCES_FILE}:{n}: expected 'Group Title | URL', skipping: {line}")
+            log(f"{SOURCES_FILE}:{n}: expected 'Source Label | URL', skipping: {line}")
             continue
         title, url = (part.strip() for part in line.split("|", 1))
         if not title or not url:
@@ -152,7 +198,8 @@ def parse(text: str) -> list[Entry]:
     return entries
 
 
-def load_source(title: str, url: str) -> list[Entry] | None:
+def load_source(title: str, url: str) -> tuple[list[Entry], str, str] | None:
+    """Return (entries, raw text, status) or None."""
     cache_file = CACHE_DIR / f"{slug(title)}.m3u"
     try:
         text = fetch(url)
@@ -162,13 +209,14 @@ def load_source(title: str, url: str) -> list[Entry] | None:
         CACHE_DIR.mkdir(parents=True, exist_ok=True)
         cache_file.write_text(text, encoding="utf-8")
         log(f"fetched {title}: {len(entries)} channels")
-        return entries
+        return entries, text, "fetched"
     except RuntimeError as err:
         log(str(err))
         if cache_file.exists():
-            entries = parse(cache_file.read_text(encoding="utf-8"))
+            text = cache_file.read_text(encoding="utf-8")
+            entries = parse(text)
             log(f"using cached copy for {title}: {len(entries)} channels")
-            return entries
+            return entries, text, "FAILED, used cached copy"
         log(f"no cache for {title}; skipping")
         return None
 
@@ -179,16 +227,12 @@ SOURCE_RE = re.compile(r'\s*source="[^"]*"')
 def tag_source(entry: Entry, label: str) -> None:
     """Add source="<label>" to the #EXTINF attributes. Players ignore it."""
     extinf = SOURCE_RE.sub("", entry.extinf)
-    # The display name starts at the first comma after the last attribute.
-    last_attr = None
-    for last_attr in ATTR_RE.finditer(extinf):
-        pass
-    search_from = last_attr.end() if last_attr else len("#EXTINF:")
-    comma = extinf.find(",", search_from)
+    comma = name_start(extinf)
     if comma == -1:
         entry.extinf = f'{extinf} source="{label}",'
     else:
         entry.extinf = f'{extinf[:comma].rstrip()} source="{label}"{extinf[comma:]}'
+
 
 
 
@@ -213,29 +257,57 @@ def is_dead(entry: Entry) -> bool:
         return False
 
 
+def write_summary(rows: list[tuple[str, str, int, int, int]], total: int, note: str) -> None:
+    """Add a per-source table to the GitHub Actions run summary page."""
+    path = os.getenv("GITHUB_STEP_SUMMARY")
+    if not path:
+        return
+    lines = [
+        "### Merged playlist",
+        "",
+        f"**{total} channels.** {note}",
+        "",
+        "| Source | Status | In source | Kept | Dead links removed |",
+        "|---|---|---|---|---|",
+    ]
+    for label, status, found, kept, dead in rows:
+        lines.append(f"| {label} | {status} | {found} | {kept} | {dead} |")
+    with open(path, "a", encoding="utf-8") as fh:
+        fh.write("\n".join(lines) + "\n")
+
+
 def main() -> int:
     sources = read_sources()
     if not sources:
         log(f"no playlists listed in {SOURCES_FILE}")
+        write_summary([], 0, f"No playlists listed in {SOURCES_FILE}.")
         return 1
 
     merged: list[tuple[int, Entry]] = []
     seen_urls: set[str] = set()
     seen_ids: set[str] = set()
-    sources_ok = 0
+    epg_urls: list[str] = []
+    status = ["FAILED, no cache"] * len(sources)
+    found = [0] * len(sources)
     skipped_dupes = skipped_labels = 0
 
     for order, (title, url) in enumerate(sources):
-        entries = load_source(title, url)
-        if entries is None:
+        loaded = load_source(title, url)
+        if loaded is None:
             continue
-        sources_ok += 1
+        entries, text, status[order] = loaded
+        found[order] = len(entries)
+        header_line = next((ln for ln in text.splitlines() if ln.startswith("#EXTM3U")), "")
+        for epg in EPG_RE.findall(header_line):
+            for one in epg.split(","):
+                if one.strip() and one.strip() not in epg_urls:
+                    epg_urls.append(one.strip())
         for entry in entries:
             if SKIP_LABELS and any(f"[{label}]" in entry.name.lower() for label in SKIP_LABELS):
                 skipped_labels += 1
                 continue
             url_key = entry.url.split("|", 1)[0]
-            tvg_id = entry.attr("tvg-id")
+            tvg_id = entry.attr("tvg-id") if DEDUPE_BY_ID else ""
             if url_key in seen_urls or (tvg_id and tvg_id in seen_ids):
                 skipped_dupes += 1
                 continue
@@ -246,39 +318,55 @@ def main() -> int:
             merged.append((order, entry))
 
     log(f"removed {skipped_dupes} duplicates, {skipped_labels} by label")
+    sources_ok = sum(1 for st in status if not st.startswith("FAILED, no"))
 
     if sources_ok == 0:
         log("no sources available; leaving existing output untouched")
+        write_summary([(t, status[i], 0, 0, 0) for i, (t, _) in enumerate(sources)], 0,
+                      "Every source failed. The existing playlist was left unchanged.")
         return 1
 
+    dead_counts = [0] * len(sources)
+    note = ""
     if CHECK_LINKS:
         with ThreadPoolExecutor(max_workers=LINK_WORKERS) as pool:
             dead = list(pool.map(lambda item: is_dead(item[1]), merged))
-        dropped = [item[1].name for item, d in zip(merged, dead) if d]
+        dropped = [item for item, d in zip(merged, dead) if d]
         if merged and len(dropped) > len(merged) * MAX_DEAD_RATIO:
-            log(f"link check marked {len(dropped)}/{len(merged)} dead; ignoring it this run")
+            note = f"Link check marked {len(dropped)} of {len(merged)} dead, so it was ignored this run."
+            log(note)
         else:
             merged = [item for item, d in zip(merged, dead) if not d]
+            for order, entry in dropped:
+                dead_counts[order] += 1
+                log(f"  dead: [{sources[order][0]}] {entry.name}")
             log(f"link check dropped {len(dropped)} dead streams")
-            for name in dropped:
-                log(f"  dead: {name}")
 
     # Sources keep the order of playlists.txt; channels are A to Z inside each source.
     merged.sort(key=lambda item: (item[0], item[1].name.lower()))
-    counts = {i: 0 for i in range(len(sources))}
+    kept = [0] * len(sources)
     for order, _ in merged:
-        counts[order] += 1
-    header = ["#EXTM3U", "#PLAYLIST:Merged playlist"]
+        kept[order] += 1
+
+    first = "#EXTM3U"
+    if epg_urls:
+        first += f' x-tvg-url="{",".join(epg_urls)}"'
+    header = [first, "#PLAYLIST:Merged playlist"]
     for i, (title, url) in enumerate(sources):
-        header.append(f"# source: {title} | {counts[i]} channels | {url}")
+        header.append(f"# source: {title} | {kept[i]} channels | {url}")
     content = "\n".join(header) + "\n" + "\n".join(entry.render() for _, entry in merged) + "\n"
 
     old = OUTPUT.read_text(encoding="utf-8") if OUTPUT.exists() else ""
     if old == content:
         log(f"no changes ({len(merged)} channels)")
+        note = (note + " No changes since the last run.").strip()
     else:
         OUTPUT.write_text(content, encoding="utf-8")
         log(f"wrote {OUTPUT} with {len(merged)} channels from {sources_ok}/{len(sources)} sources")
+    write_summary(
+        [(t, status[i], found[i], kept[i], dead_counts[i]) for i, (t, _) in enumerate(sources)],
+        len(merged), note,
+    )
     return 0
 
 

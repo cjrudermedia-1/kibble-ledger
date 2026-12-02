@@ -1,4 +1,11 @@
-# PLAYLISTS:  Label | URL or sources/file.m3u   (one per line, top to bottom, # to disable)
+# CONTROL CENTER. Saving this file starts a sync (about 4 minutes).
+# Three kinds of lines, each "Label | value":
+#   Playlist:  Any Name | https://...m3u   (or sources/file.m3u)
+#   Guide:     EPG Any Name | https://...xml.gz   (label starts with EPG)
+#   Block:     BLOCK | host.example.com   (drops that host's streams everywhere)
+# Put # at the start of a line to turn it off. A "# note" after a URL is fine.
+# A line that cannot be read, or a source that is down, shows as a yellow
+# warning on the run; the sync still finishes and keeps the last good copy.
 # To leave out groups or channels, see lineup.txt (rebuilt every sync).
 
 # Buddy       | https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/Buddy.m3u
@@ -9,7 +16,7 @@ CeresLabX US TV       | https://raw.githubusercontent.com/CeresLabX/us-tv/refs/h
 Personal Free TV Kingdavid3g       | https://raw.githubusercontent.com/Kingdavid3g/personal-free-tv/refs/heads/main/playlist.m3u
 # Roxiestreams       | https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/roxiestreams.m3u
 # Streameast       | https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/streameast.m3u
-Streaming-TV       | https://raw.githubusercontent.com/arfan-ivan/streaming-tv/28e03470f553add13ac5ebcdae087b72326e4cb3/streams/us_active.m3u
+Streaming-TV       | https://raw.githubusercontent.com/arfan-ivan/streaming-tv/refs/heads/main/streams/us_active.m3u
 # The TV App       | https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/thetvapp.m3u
 # VT IP 392       | https://vt-ip.vodep39240327.workers.dev/playlist.m3u8
 
@@ -61,5 +68,4 @@ EPG Pluto TV      | https://i.mjh.nz/PlutoTV/us.xml.gz
 EPG Samsung TV+   | https://i.mjh.nz/SamsungTVPlus/us.xml.gz
 EPG Plex          | https://i.mjh.nz/Plex/us.xml.gz
 EPG Roku          | https://i.mjh.nz/Roku/all.xml.gz
-EPG Stirr         | https://i.mjh.nz/Stirr/all.xml.gz
 EPG epg.pw US     | https://epg.pw/xmltv/epg_US.xml.gz

@@ -26,10 +26,11 @@ RULES: list[tuple[str, str]] = [
                 r"\binfantil\b|\bcr[ií]men(es)?\b|\bcasos\b|\basombros\w*|\ben vivo\b|\bdeportes\b|\bcomedia\b|"
                 r"\bmisterios?\b|\bdel\b|\bsin\b|\bhistorias\b|\bsala de\b|\bm[aá]s\b|\bcanela\w*|\bnovel\w*|\btudn\b|\btve\b|\bvenevisi[oó]n\b|\bquisqueya\b|\bsemillitas\b|\bhispan\w*|\bestrellatv\b|\bacci[oó]n\b|\bteve\b|\bgalavisi[oó]n\b|\bv-?me\b|\bpasiones\b|\bhoy\b|\bfamosos\b"),
     ("Weather", r"weather|accuweather|\bclima\b|\bstorm\b"),
+    ("Ambient & Relaxation", r"\bvibes\b|\bfireplace\b|\byule ?log\b|\bambient\b|\brelax\w*|\bcalm\b|\bsleep\b|\bscreensaver\b|\bzen\b|\blo-?fi\b|\bslow tv\b"),
     ("Live Cams", r"\bcams?\b|\bwebcams?\b|\blive view\b|\bbeach ?cam|\bearthcam\b"),
     ("Business & Finance", r"\bbusiness\b|bloomberg|\bcnbc\b|fox business|\bcheddar\b|\bfinanc|\bmoney\b|"
                            r"\bmarkets?\b|\binvest|\bwall street\b|\bstocks?\b|\btrading\b|\bcrypto"),
-    ("News", r"\bnews\b|\bnewsmax\b|\bnewsnation\b|\bcnn\b|\bmsnbc\b|\bcbsn\b|\blivenow\b|\breuters\b|"
+    ("News", r"\busa today\b|\bthe first\b|\btoday all day\b|\bnews\b|\bnewsmax\b|\bnewsnation\b|\bcnn\b|\bmsnbc\b|\bcbsn\b|\blivenow\b|\breuters\b|"
              r"al jazeera|france 24|\bdw\b|euronews|sky news|\bi24\b|\bnhk world\b|\bcgtn\b|\bwion\b|"
              r"\bc-span\b|\bcspan\b|\bnewsy\b|\bjournal\b|\bheadlines?\b|\breport\b|\bpolitic|\bbreaking\b|\b60 minutes\b|\b20/20\b|\boan\b|\binfowars\b|\bwashington post\b|"
              r"\blife minute\b|\bthe hill\b|\bscripps\b|\bnbc now\b|\bcbs 24/7\b|\bfox weather\b|\bnewsmax\w*|\breal america\'?s voice\b|\bblaze\b"),
@@ -39,18 +40,18 @@ RULES: list[tuple[str, str]] = [
                   r"\bprayer\b|\bsermon|\brevival\b|\bapostolic\b|word network|\bsalvation\b|\bholy\b|\bhope\b|"
                   r"\bgrace\b|\bpraise\b|\bbaptist\b|\bevangel|\bprophe|\btabernacle\b|\bshalom\b|\bmessiah\b|"
                   r"\bsmile\b|\bjuce\b|\bhillsong\b|\bcbn\b|\bgod tv\b|\bfaithful\b|\bspiritual\b"),
-    ("Kids", r"\bkids?\b|\bpeppa\b|\bkartoon\w*|\bmister rogers\b|\bicarly\b|\blittle stars\b|\brainbow ruby\b|\bjack hanna\b|\bcartoons?\b|\bnick\b|nickelodeon|\bnicktoons\b|\bjunior\b|\bjr\.?\b|\btoons?\b|"
+    ("Kids", r"\bninja kidz\b|\bzoomoo\b|\bsensical\b|\bcaillou\b|\bbatterypop\b|\bbrat\b|\bkiddo\+?|\bhi-5\b|\bturtles\b|\bkids?\b|\bpeppa\b|\bkartoon\w*|\bmister rogers\b|\bicarly\b|\blittle stars\b|\brainbow ruby\b|\bjack hanna\b|\bcartoons?\b|\bnick\b|nickelodeon|\bnicktoons\b|\bjunior\b|\bjr\.?\b|\btoons?\b|"
              r"\bbaby\b|babyfirst|pbs kids|sesame|\bbarney\b|teletubbies|pok[eé]mon|paw patrol|\bchildren|"
              r"\bpreschool|\bdora\b|\bblippi\b|\bcocomelon\b|\bspongebob\b|"
              r"\bpbs kids\b|\bduck ?tv\b|\bpowerpuff\b|\bmoonbug\b|\bryan'?s\b|\bstrawberry shortcake\b"),
-    ("Anime & Animation", r"\banime\b|\bsailor moon\b|\bone piece\b|\binuyasha\b|\bgundam\b|crunchyroll|naruto|yu-gi-oh|dragon ball|\banimation\b|\banimated\b|"
+    ("Anime & Animation", r"\byu ?gi ?oh\b|\bretrocrush\b|\bmidnight pulp\b|\bslugterra\b|\bsonic\b|\banime\b|\bsailor moon\b|\bone piece\b|\binuyasha\b|\bgundam\b|crunchyroll|naruto|yu-gi-oh|dragon ball|\banimation\b|\banimated\b|"
                           r"\bfuturama\b|\bsimpsons\b|\bfamily guy\b|\bking of the hill\b|\badult swim\b|\bdbz\b"),
     ("Holiday", r"christmas|\bholiday|\bxmas\b|\bhanukkah\b|\bhalloween\b|\bthanksgiving\b|\bnoel\b|\bsanta\b"),
     ("Game Shows", r"game shows?|\bsupermarket sweep\b|\bwipeout\b|\bgame\+|\bjeopardy\b|wheel of fortune|family feud|price is right|deal or no deal|"
                    r"match game|\bbuzzr\b|who wants to be|\bpress your luck\b|\bweakest link\b|\bgame show\b"),
-    ("Gaming & Esports", r"\bgaming\b|\besports?\b|\bgamer\b|\bvideo ?games?\b|\btwitch\b|\bfortnite\b|"
+    ("Gaming & Esports", r"\bteam liquid\b|\bgaming\b|\besports?\b|\bgamer\b|\bvideo ?games?\b|\btwitch\b|\bfortnite\b|"
                          r"\bminecraft\b|\bmachinima\b|\bign\b"),
-    ("Sports", r"\bsports?\b|\btennis\w*|\bpga\b|\bpokergo\b|\bvsin\b|\bespn\b|\bnfl\b|\bnba\b|\bmlb\b|\bnhl\b|\bmls\b|\bgolf\b|\btennis\b|\bsoccer\b|"
+    ("Sports", r"\bsportszone\b|\bpfl\b|\brugby\w*|\bpickleball\w*|\bracer\b|\bpac[ -]?12\b|\bteam usa\b|\bninja warrior\b|\bvictory\+|\bsports\w*|\bespn\w*|\bfifa\w*|\baccdn\b|\bbig 12\b|\bhard knocks\b|\bthe ocho\b|\bsports?\b|\btennis\w*|\bpga\b|\bpokergo\b|\bvsin\b|\bespn\b|\bnfl\b|\bnba\b|\bmlb\b|\bnhl\b|\bmls\b|\bgolf\b|\btennis\b|\bsoccer\b|"
                r"\bfootball\b|\bbaseball\b|\bbasketball\b|\bhockey\b|\bracing\b|\bnascar\b|\bf1\b|\bformula\b|"
                r"\bmotorsport|\bboxing\b|\bufc\b|\bmma\b|\bwwe\b|\bwrestl|\bfight|\bpoker\b|\bolympic|"
                r"\bfanduel\b|\bdraftkings\b|\bgolf\w*|\bgolazo\b|\bdazn\b|\bsportsgrid\b|\bawsn\b|\bhorse\w*|\bbetting\b|\bstadium\b|\bpickleball\b|\bbowling\b|"
@@ -59,11 +60,11 @@ RULES: list[tuple[str, str]] = [
                r"\bextreme\b|\brodeo\b|\bpbr\b|\bhorse\b|\bequestrian\b|\bswimming\b|\bnhra\b"),
     ("Outdoors", r"\boutdoors?\b|\boutside tv\b|\bpursuit\b|\bhunt|\bfishing\b|\bfish\b|\bcamping\b|\bwilderness\b|\bsportsman\b|"
                  r"\bangler\b|\bboating\b|\bbackcountry\b|\bwaypoint\b|\bmeateater\b|\bnautical\b|\bsailing\b|\bboats?\b"),
-    ("Nature & Animals", r"\bnature\w*|\bbeach\b|\banimals?\b|\bpets?\b|\bdogs?\b|\bcats?\b|\bwildlife\b|\bocean\b|"
+    ("Nature & Animals", r"\bwildearth\b|\bnature\w*|\bbeach\b|\banimals?\b|\bpets?\b|\bdogs?\b|\bcats?\b|\bwildlife\b|\bocean\b|"
                          r"\bearth\b|\bplanet\b|\bzoo\b|\baquarium\b|\bsafari\b|\bwild\b|\bbirds?\b|\bshark\b"),
     ("Science & Tech", r"\bscience\b|\boutersphere\b|\bxplore\b|\bcosmos\b|\btech\b|\btechnology\b|\bspace\b|\bnasa\b|\bastronom|\bengineer|"
                        r"\bmythbusters\b|\bhow it'?s made\b|\binventions?\b|\bgadget"),
-    ("Food & Cooking", r"\bfood\b|\bgordon ramsay\b|\bno reservations\b|\bcook|\bkitchen\b|\bchefs?\b|\brecipes?\b|\bbbq\b|\beats\b|\btastemade\b|"
+    ("Food & Cooking", r"\bjamie oliver\b|\brachael ray\b|\bhungry\b|\bgusto\b|\bhot ones\b|\btasty\b|\bbon app[eé]tit\b|\bsweet escapes\b|\bfood\b|\bgordon ramsay\b|\bno reservations\b|\bcook|\bkitchen\b|\bchefs?\b|\brecipes?\b|\bbbq\b|\beats\b|\btastemade\b|"
                        r"\bbak(e|ing|ers?)\b|\bgourmet\b|\bdiner|\bwine\b|\bgrill"),
     ("Travel", r"\btravel|\broads?\b|\bjourneys?\b|\bdestinations?\b|\bexplore\b|\bvoyage|\bwanderlust\b|\bglobe\b|"
                r"\brick steves\b|\bscenic\b|\bslow tv\b|\btrains?\b|\bcruise\b"),
@@ -71,43 +72,43 @@ RULES: list[tuple[str, str]] = [
                          r"\bfashion\b|\bbeauty\b|\bstyle\b|\bwedding|\bmakeover\b|\breal estate\b|\btiny\b|"
                          r"\bflip|\bcraft"),
     ("Health & Fitness", r"\bfitness\b|\bhealth\b|\byoga\b|\bworkout\b|\bwellness\b|\bmedical\b|\bdoctor\b|"
-                         r"\bnurse|\bhospital\b|\bmeditat|\bcalm\b|\brelax|\bsleep\b|\bmindful"),
-    ("Auto", r"\bcars?\b|\btop gear\b|\bpowernation\b|\brev and roll\b|\bauto\b|\bautos\b|\bmotor ?trend\b|\bgarage\b|\btrucks?\b|\bmotorcycle|"
+                         r"\bnurse|\bhospital\b|\bmeditat|\bmindful"),
+    ("Auto", r"\bchopper\w*|\bhagerty\b|\btest my ride\b|\bautomotion\b|\bmotor\b|\bcars?\b|\btop gear\b|\bpowernation\b|\brev and roll\b|\bauto\b|\bautos\b|\bmotor ?trend\b|\bgarage\b|\btrucks?\b|\bmotorcycle|"
              r"\bmechanic|\bhot rod\b|\bvehicle"),
-    ("True Crime & Justice", r"\btrue crime\b|\blive pd\b|\bcaught in providence\b|\bmost evil\b|\bliving with evil\b|\bamerican crimes\b|\bcrime\b|\bcops\b|\bcourt\b|\bjustice\b|\bforensic|"
+    ("True Crime & Justice", r"\bcrimes?\b|\bkillers?\b|\bcults?\b|\b60 days in\b|\bthe first 48\b|\bnew detectives\b|\btrue crime\b|\blive pd\b|\bcaught in providence\b|\bmost evil\b|\bliving with evil\b|\bamerican crimes\b|\bcrime\b|\bcops\b|\bcourt\b|\bjustice\b|\bforensic|"
                              r"\binvestigat|\bdateline\b|\b48 hours\b|\bunsolved\b|\bjudge\b|\bbench\b|"
                              r"\bpolice\b|\bfbi\b|\bprison\b|\bjail\b|\bmurder\b|\bcold case\b|\binterrogat"),
     ("Crime & Mystery", r"\bmystery\b|\bnash bridges\b|\bperry mason\b|\bsilent witness\b|\bnew tricks\b|\bion\b|\bion plus\b|\bcriminal minds\b|\bblue bloods\b|\bmurder she wrote\b|\bmysteries\b|\bdetective\b|\bthriller|\bcsi\b|\bncis\b|law & order|"
                         r"law and order|\bsherlock\b|\bmidsomer\b|\bcolumbo\b|\bmatlock\b|\bmonk\b|\bwhodunit\b"),
-    ("Sci-Fi & Fantasy", r"sci-?fi|\bgalactica\b|\bdinos?\b|\bdinosaurs?\b|\bscifi\b|star trek|stargate|\bfantasy\b|x-files|doctor who|twilight zone|"
+    ("Sci-Fi & Fantasy", r"\bvan helsing\b|\bwalking dead\b|\bunxplained\b|sci-?fi|\bgalactica\b|\bdinos?\b|\bdinosaurs?\b|\bscifi\b|star trek|stargate|\bfantasy\b|x-files|doctor who|twilight zone|"
                          r"\bsyfy\b|\bsupernatural\b|\bparanormal\b|\baliens?\b|\bufo\b|\bmonsters?\b|\bunexplained\b"),
     ("Horror", r"\bhorror\b|\bhaunt\w*|\bevil\b|\bscream\b|\bfright|\bzombie|\bterror\b|\bscary\b|\bslasher\b|\bghost"),
-    ("Westerns", r"\bwesterns?\b|\brifleman\b|\bwanted:? dead or alive\b|\bcowboys?\b|\bgunsmoke\b|\bbonanza\b|\bfrontier\b|\bgrit\b|\bwild west\b|"
+    ("Westerns", r"\bdeath valley days\b|\bwesterns?\b|\brifleman\b|\bwanted:? dead or alive\b|\bcowboys?\b|\bgunsmoke\b|\bbonanza\b|\bfrontier\b|\bgrit\b|\bwild west\b|"
                  r"\brawhide\b|\byellowstone\b|\bheartland\b"),
-    ("Reality", r"\breality\b|\bamazing race\b|\bproject runway\b|\bfear factor\b|\bbiggest loser\b|\bmasked singer\b|\bcompetition\b|\bdisaster\b|\bantiques?\b|\bnext top model\b|\bbad girls club\b|\bshore\b|\bacapulco\b|\bmaking the team\b|\bvault\b|\bsurvivor\b|bar rescue|\bink\b|\bthe challenge\b|big brother|real housewives|"
+    ("Reality", r"\bforged in fire\b|\bmountain men\b|\boperation repo\b|\bmarried\b|\blittle women\b|\bbring it\b|\bi survived\b|\btalent\b|\bax men\b|\btough jobs\b|\bcaught on tape\b|\bdanger\w*|\buntold stories\b|\bchallenge\b|\bwicked tuna\b|\bsay yes to the dress\b|\bultimate builds\b|\breality\b|\bamazing race\b|\bproject runway\b|\bfear factor\b|\bbiggest loser\b|\bmasked singer\b|\bcompetition\b|\bdisaster\b|\bantiques?\b|\bnext top model\b|\bbad girls club\b|\bshore\b|\bacapulco\b|\bmaking the team\b|\bvault\b|\bsurvivor\b|bar rescue|\bink\b|\bthe challenge\b|big brother|real housewives|"
                 r"\bdating\b|love island|\bpawn\b|\bstorage\b|\bduck dynasty\b|\bdog the\b|\bhoarders\b|"
                 r"\bintervention\b|\bteen mom\b|\bjersey shore\b|\bthe bachelor|\bdance moms\b|\bmillionaire\b|"
                 r"\brescue\b|\bswamp\b|\bdeadliest\b|\bice road\b|\bgold rush\b|\bamerican pickers\b|\bpickers\b"),
-    ("Comedy", r"\bcomedy\b|\banger management\b|\blol\b|\bsketchy\b|\bmst3k\b|\brifftrax\b|\bare we there yet\b|\bfail ?army\b|\bfails?\b|\bpranks?\b|\bridiculousness\b|\blaugh|\bfunny\b|\bsitcoms?\b|stand-?up|\bsnl\b|\bjokes?\b|\bcomedians?\b|"
+    ("Comedy", r"\bnational lampoon\b|\bportlandia\b|\bafv\b|\bfunniest\b|\bhumor\b|\bthe conners\b|\broseanne\b|\btosh\.?0\b|\bcomedy\b|\banger management\b|\blol\b|\bsketchy\b|\bmst3k\b|\brifftrax\b|\bare we there yet\b|\bfail ?army\b|\bfails?\b|\bpranks?\b|\bridiculousness\b|\blaugh|\bfunny\b|\bsitcoms?\b|stand-?up|\bsnl\b|\bjokes?\b|\bcomedians?\b|"
                r"\bimprov\b|\bparody\b|\bseinfeld\b|\bfriends\b|\bthe office\b|\bcheers\b|\bfrasier\b|"
                r"\bthat '?70s show\b|\bhappy days\b|\bthree'?s company\b|\bmash\b|\bm\*a\*s\*h\b"),
-    ("Classic TV", r"\bclassic|\bretro\b|\brewind\b|\bnostalgi|\bmetv\b|\bme tv\b|\bantenna\b|\bi love lucy\b|"
+    ("Classic TV", r"\balfred hitchcock\b|\bgold\b|\blone ranger\b|\b21 jump street\b|\bclassic|\bretro\b|\brewind\b|\bnostalgi|\bmetv\b|\bme tv\b|\bantenna\b|\bi love lucy\b|"
                    r"\bandy griffith\b|\bgilligan|\bbeverly hillbillies\b|\bleave it to beaver\b|\bthe brady\b|"
                    r"\bgreen acres\b|\bbewitched\b|\bstar trek\b|\bdecades\b|\bcozi\b|\bforever\b"),
     ("Black Entertainment", r"\ballblk\b|\bebony\b|\brevolt\b|\bdef jam\b|\bbet\b|\bbounce\b|\bcleo\b|\btv one\b|\bblack\b|\burban\b|\bbronze\b|\bkweli\b|\bthegrio\b|\bthe grio\b|\baspire\b"),
     ("Movies", r"\bmovie\w*|\btribeca\b|\bshout!? factory\b|\bparamount\+? picks\b|\bstories by amc\b|\bfilms?\b|\bcinema\b|\bcine\b|\bflix\b|\btheat(er|re)\b|\bblockbuster|"
                r"\bhallmark\b|\blifetime\b|\bpremiere\b"),
-    ("Music", r"\bmusic\b|\bmtv\b|\bvh1\b|\bcmt\b|\bradio\b|\bhits\b|\brock\b|\bpop\b|\bjazz\b|\bclassical\b|"
+    ("Music", r"\bxite\b|\bbillboard\b|\biheart\w*|\bmusic\b|\bmtv\b|\bvh1\b|\bcmt\b|\bradio\b|\bhits\b|\brock\b|\bpop\b|\bjazz\b|\bclassical\b|"
               r"\bhip ?hop\b|\brap\b|\br&b\b|\breggae\b|\bconcerts?\b|\bkaraoke\b|\bvevo\b|\bstingray\b|"
               r"\bqello\b|\bqwest\w*|\btrace\b|\bjukebox\b|\b[6-9]0s\b|\b(19)?[6-9]0'?s\b|\bfm\b|\bdj\b|\bsongs?\b|\bsoul\b|\bblues\b|"
               r"\bdisco\b|\bmetal\b|\bpunk\b|\bedm\b|\btrance\b|\bhouse music\b|\bbluegrass\b|\bopry\b|"
               r"\bk-?pop\b|\bsalsa\b|\bmariachi\b|\bbanda\b|\bgrupera\b|\bcountry music\b|\bthe country network\b"),
-    ("International", r"\bfran[cç]ais|\brtr\b|\brtvi\b|\bpars\b|\btapesh\b|\bpanou\b|\btele pam\b|\bpacific island\b|\bviki\b|\bmaawj\b|\barmenia\w*|\bguangdong\b|\bmbc\b|\blbc\b|\bguyana\b|\bdiya\b|\bhozour\b|\bfilam\w*|\bsinovision\b|\bntd\b|\bzee\b|\bfrance\b|\bdeutsch|\bgerman\b|\bitalia|\barab|\bhindi\b|\bbollywood\b|"
+    ("International", r"\bk ?stories\b|\bkmovies\b|\bcoreano\b|\bnaija\b|\bmama benz\b|\bfran[cç]ais|\brtr\b|\brtvi\b|\bpars\b|\btapesh\b|\bpanou\b|\btele pam\b|\bpacific island\b|\bviki\b|\bmaawj\b|\barmenia\w*|\bguangdong\b|\bmbc\b|\blbc\b|\bguyana\b|\bdiya\b|\bhozour\b|\bfilam\w*|\bsinovision\b|\bntd\b|\bzee\b|\bfrance\b|\bdeutsch|\bgerman\b|\bitalia|\barab|\bhindi\b|\bbollywood\b|"
                       r"\bkorean?\b|\bk-?drama\b|\bjapan|\bchinese\b|\bmandarin\b|\bcantonese\b|\bportugu|"
                       r"\bbrasil\b|\bbrazil|\bfilipino\b|\bpinoy\b|\btagalog\b|\bvietnam|\brussia|\bpolsk|"
                       r"\bpolish\b|\bgreek\b|\bturk|\bpersian\b|\bfarsi\b|\burdu\b|\bpunjabi\b|\btamil\b|"
                       r"\bafrica|\bnollywood\b|\bcaribbean\b|\bhaiti|\bindia\b|\bukrain|\barmenian\b|\bisrael"),
-    ("Documentary & History", r"\bdocumentar|\bdocs?\b|\bhistory\b|\bhistorical\b|\bbiograph|\bwar\b|"
+    ("Documentary & History", r"\bhistoria\b|\bmagellan\w*|\bcurse of oak island\b|\binwonder\b|\bwonder\b|\bdocumentar|\bdocs?\b|\bhistory\b|\bhistorical\b|\bbiograph|\bwar\b|"
                               r"\bmilitary\b|\bww ?ii\b|\bwwii\b|\bancient\b|\barchaeolog|\bcivilization|"
                               r"\bcuriosity\b|\bsmithsonian\b|\bnat ?geo|\bdiscovery\b|\bpbs\b|\bamerican experience\b"),
     ("Arts & Culture", r"\barts?\b|\bculture\b|\bopera\b|\bballet\b|\bmuseum\b|\bpoetry\b|\bliterat|"
@@ -119,12 +120,12 @@ RULES: list[tuple[str, str]] = [
                                    r"\btown of\b|\bvillage of\b|\bcity tv\b|\bctv\b|\bpeg\b|\blegislat|"
                                    r"\bsenate\b|\bhouse of rep|\bassembly\b|\bcapitol\b|\bpublic affairs\b|"
                                    r"\baccess\s*(tv|channel|\d)|\bgtv\b|\bcatv\b|\bboard of\b|\bschools tv\b"),
-    ("Talk & Variety", r"\btalk\b|\bdr\.? phil\b|\bnosey\b|\bconfess\b|\bcheaters\b|\bjerry springer\b|\bmaury\b|\bsteve wilkos\b|\btonight\b|\blate night\b|\bvariety\b|\bpodcast|\binterview|\bdaytime\b|"
+    ("Talk & Variety", r"\bin depth with\b|\bthe ringer\b|\btony robbins\b|\bconan\b|\bbreakfast club\b|\btalk\b|\bdr\.? phil\b|\bnosey\b|\bconfess\b|\bcheaters\b|\bjerry springer\b|\bmaury\b|\bsteve wilkos\b|\btonight\b|\blate night\b|\bvariety\b|\bpodcast|\binterview|\bdaytime\b|"
                        r"\bconversation"),
     ("Drama", r"\bdrama\b|\bbaywatch\b|\bromance\b|\bhearties\b|\bheartfelt\b|\b90210\b|\bdegrassi\b|\bdynasty\b|\bbeyond the gates\b|\bmelrose\b|\bknots landing\b|\bsoaps?\b|\bmelodrama\b|\bmedical drama\b|\bgrey'?s anatomy\b|\bthis is us\b"),
     ("LGBTQ+", r"\bpride\b|\blgbt|\bqueer\b|\bout ?tv\b|\brevry\b"),
     ("Action & Adventure", r"\baction\b|\bhi-?yah!?|\bmission impossible\b|\bel rey\b|\bflicks of fury\b|\badrenalin\w*|\badventure\b|\bmartial arts\b|\bkung fu\b|\bspy\b|\bheroes?\b"),
-    ("Entertainment", r"\bentertainment\b|\breelz\b|\bmr\.? beast\b|\btrending\b|\bspotlight\b|\bstaff picks\b|\bfavorites\b|\bicons\b|\bspike\b|\blogo\b|\bet\b|\bvegas\b|\bcelebrit|\bhollywood\b|\bpop culture\b|\btmz\b|\bet live\b|"
+    ("Entertainment", r"\bmrbeast\b|\bmark rober\b|\bsmosh\b|\btry guys\b|\bmythical\b|\bhollywire\b|\bvice\b|\bbackstage\b|\bsorrygirls\b|\bceleb\w*|\bbuzzfeed\b|\bdhar mann\b|\bentertainment\b|\breelz\b|\bmr\.? beast\b|\btrending\b|\bspotlight\b|\bstaff picks\b|\bfavorites\b|\bicons\b|\bspike\b|\blogo\b|\bet\b|\bvegas\b|\bcelebrit|\bhollywood\b|\bpop culture\b|\btmz\b|\bet live\b|"
                       r"\baccess hollywood\b|\bvariety\b|\bfame\b|\bstar\b"),
     ("TV Series", r"\bseries\b|\bepisodes?\b|\bbinge\b|\bmarathon\b|\bshows?\b|\btv\s*land\b|\bseason\b"),
     ("Family", r"\bfamily\b|\bfamilies\b|\bparenting\b|\bmom\b|\bdad\b"),

@@ -1,0 +1,499 @@
+#!/usr/bin/env python3
+"""Build one XMLTV guide for every channel in the merged playlist.
+
+For each channel, guide sources are tried in this order:
+  1. The guide its own playlist points to (x-tvg-url / url-tvg in the
+     playlist header, or tvg-url on the channel).
+  2. The EPG lines in playlists.txt, top to bottom.
+  3. A generic guide: evenly spaced blocks titled with the channel name.
+A source only counts for a channel if it has listings for that channel in
+the coming hours; otherwise the next source is tried.
+
+Matching, per source (balanced):
+  1. Exact tvg-id.
+  2. Call sign for local stations (KTRK, WFAA-DT ...), unless the channel is
+     a numbered sub-channel like 5.2.
+  3. Cleaned-up name (quality, region and feed tags removed).
+  4. Close fuzzy name match (very similar names only).
+
+EPG lines in playlists.txt:  EPG <any name> | <URL to .xml or .xml.gz>
+
+Writes:
+  ledger.xml.gz               the guide (name set by GUIDE_OUTPUT)
+  .schedule/epg-map.json      {stream URL: guide channel id}
+  .schedule/guide-meta.json   when it was built and for which channels
+
+Environment variables (all optional):
+  GUIDE_OUTPUT       default "ledger.xml.gz"
+  GUIDE_REFRESH_H    rebuild at most this often unless channels change, default "6"
+  GUIDE_DAYS         days of listings to keep, default "3"
+  GENERIC_BLOCK_MIN  length of generic guide blocks in minutes, default "60"
+  MATCHING           "strict", "balanced" or "aggressive", default "balanced"
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import difflib
+import gzip
+import hashlib
+import json
+import os
+import re
+import sys
+import tempfile
+import time
+import urllib.request
+import xml.etree.ElementTree as ET
+from pathlib import Path
+from xml.sax.saxutils import escape, quoteattr
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import run  # noqa: E402  (shares playlist parsing and settings)
+
+GUIDE_OUTPUT = Path(os.getenv("GUIDE_OUTPUT", "ledger.xml.gz"))
+GUIDE_REFRESH_H = float(os.getenv("GUIDE_REFRESH_H", "6"))
+GUIDE_DAYS = float(os.getenv("GUIDE_DAYS", "3"))
+GENERIC_BLOCK_MIN = max(5, int(os.getenv("GENERIC_BLOCK_MIN", "60")))
+MATCHING = os.getenv("MATCHING", "balanced").lower()
+MAP_FILE = Path(os.getenv("EPG_MAP_FILE", ".schedule/epg-map.json"))
+META_FILE = Path(os.getenv("GUIDE_META_FILE", ".schedule/guide-meta.json"))
+DOWNLOAD_TIMEOUT = 120
+FUZZY_CUTOFF = {"strict": 1.01, "balanced": 0.92, "aggressive": 0.82}.get(MATCHING, 0.92)
+USE_CALLSIGN = MATCHING != "strict"
+
+log = run.log
+
+# ------------------------------------------------------------ name cleanup
+
+NOISE_WORDS = {
+    "hd", "fhd", "uhd", "sd", "4k", "8k", "hevc", "h265", "east", "eastern", "feed", "tv",
+    "channel", "network", "the", "us", "usa", "united", "states", "live", "official",
+    "geo", "blocked", "not", "24", "7",
+}
+SUFFIX_RE = re.compile(r"\.(us\d*|us_[a-z]+\d*|[a-z]{2}\d*)$", re.I)       # .us2, .us_locals1
+TAGS_RE = re.compile(r"\[[^\]]*\]|\([^)]*\d{3,4}p[^)]*\)|\(\s*\d{3,4}p\s*\)", re.I)
+CALLSIGN_RE = re.compile(r"\b([KW][A-Z]{2,3})(?:-?(?:DT|TV|CD|LD|LP|CA|D))?\d?\b")
+SUBCHANNEL_RE = re.compile(r"\b\d{1,2}\.[2-9]\b|\bDT[2-9]\b|-TV[2-9]\b|\b[KW][A-Z]{2,3}\d\b")
+WEST_RE = re.compile(r"\b(pacific|west)\b", re.I)
+
+
+def clean_name(text: str) -> str:
+    t = SUFFIX_RE.sub("", text.strip())
+    t = TAGS_RE.sub(" ", t)
+    t = t.replace("&", " and ").replace("+", " plus ")
+    t = re.sub(r"[._\-/:,'!()]", " ", t).lower()
+    words = [w for w in re.split(r"\s+", t) if w and w not in NOISE_WORDS]
+    return " ".join(words)
+
+
+def name_keys(text: str) -> set[str]:
+    """The cleaned name, plus the parts around a leading abbreviation that
+    spells out the following words ("fs1 fox sports 1" -> "fox sports 1", "fs1")."""
+    key = clean_name(text)
+    keys = {key} if key else set()
+    words = key.split()
+    if len(words) >= 3 and 2 <= len(words[0]) <= 6:
+        abbr = words[0]
+        for k in range(2, min(len(words), 6)):
+            initials = "".join(w[0] for w in words[1:k + 1])
+            if abbr == initials or (abbr[-1].isdigit() and abbr[:-1] == initials[:-1] and abbr[-1] == words[k]):
+                keys.add(" ".join(words[1:]))
+                keys.add(abbr)
+                break
+    return keys
+
+
+def callsigns(*texts: str) -> set[str]:
+    out: set[str] = set()
+    for text in texts:
+        if not text:
+            continue
+        # iptv-org ids look like ABC.us@KTRKTV
+        if "@" in text:
+            feed = text.split("@", 1)[1]
+            m = re.match(r"([KW][A-Z]{3})", feed)
+            if m:
+                out.add(m.group(1))
+        for m in CALLSIGN_RE.finditer(text.upper()):
+            out.add(m.group(1))
+    return out
+
+
+# ------------------------------------------------------------ guide sources
+
+class GuideChannel:
+    __slots__ = ("id", "names", "icon", "west")
+
+    def __init__(self, cid: str, names: list[str], icon: str):
+        self.id = cid
+        self.names = names
+        self.icon = icon
+        self.west = any(WEST_RE.search(n) for n in names + [cid])
+
+
+def download(url: str, dest: Path) -> None:
+    if "://" not in url:
+        src = (run.REPO_ROOT / url).resolve()
+        dest.write_bytes(src.read_bytes())
+        return
+    req = urllib.request.Request(url, headers={"User-Agent": run.USER_AGENT, "Accept": "*/*"})
+    with urllib.request.urlopen(req, timeout=DOWNLOAD_TIMEOUT) as resp, open(dest, "wb") as fh:
+        while True:
+            chunk = resp.read(1 << 20)
+            if not chunk:
+                break
+            fh.write(chunk)
+
+
+def open_xml(path: Path):
+    with open(path, "rb") as fh:
+        magic = fh.read(2)
+    return gzip.open(path, "rb") if magic == b"\x1f\x8b" else open(path, "rb")
+
+
+def read_channels(path: Path) -> dict[str, GuideChannel]:
+    """Read only the <channel> elements (they come before the listings)."""
+    chans: dict[str, GuideChannel] = {}
+    with open_xml(path) as fh:
+        for event, el in ET.iterparse(fh, events=("end",)):
+            if el.tag in ("display-name", "icon", "url", "lcn"):
+                continue
+            if el.tag == "channel":
+                cid = el.get("id", "")
+                names = [d.text.strip() for d in el.findall("display-name") if d.text and d.text.strip()]
+                icon_el = el.find("icon")
+                chans[cid] = GuideChannel(cid, names, icon_el.get("src", "") if icon_el is not None else "")
+                el.clear()
+            elif el.tag == "programme":
+                break
+    return chans
+
+
+def parse_time(value: str) -> dt.datetime | None:
+    try:
+        stamp, _, offset = value.strip().partition(" ")
+        base = dt.datetime.strptime(stamp[:14], "%Y%m%d%H%M%S")
+        if offset and re.fullmatch(r"[+-]\d{4}", offset):
+            sign = 1 if offset[0] == "+" else -1
+            delta = dt.timedelta(hours=int(offset[1:3]), minutes=int(offset[3:5]))
+            base = base - sign * delta
+        return base.replace(tzinfo=dt.timezone.utc)
+    except ValueError:
+        return None
+
+
+def read_programmes(path: Path, wanted: set[str], start: dt.datetime, end: dt.datetime
+                    ) -> dict[str, list[bytes]]:
+    """Collect <programme> elements for the wanted channel ids within the window."""
+    out: dict[str, list[bytes]] = {}
+    root = None
+    with open_xml(path) as fh:
+        for event, el in ET.iterparse(fh, events=("start", "end")):
+            if event == "start":
+                if root is None:
+                    root = el
+                continue
+            if el.tag not in ("programme", "channel"):
+                continue
+            if el.tag == "channel":
+                root.clear()  # drop finished elements so memory stays flat
+                continue
+            cid = el.get("channel", "")
+            if cid in wanted:
+                p_start = parse_time(el.get("start", ""))
+                p_stop = parse_time(el.get("stop", "")) or p_start
+                if p_start and p_stop and p_stop > start and p_start < end:
+                    out.setdefault(cid, []).append(ET.tostring(el, encoding="utf-8"))
+            root.clear()
+    return out
+
+
+class Index:
+    def __init__(self, chans: dict[str, GuideChannel]):
+        self.by_id = chans
+        self.by_lower_id = {cid.lower(): cid for cid in chans}
+        self.by_call: dict[str, list[str]] = {}
+        self.by_name: dict[str, list[str]] = {}
+        for cid, ch in chans.items():
+            for cs in callsigns(cid, *ch.names):
+                self.by_call.setdefault(cs, []).append(cid)
+            for n in [cid] + ch.names:
+                for key in name_keys(n):
+                    self.by_name.setdefault(key, []).append(cid)
+        self.names = list(self.by_name)
+
+    def pick(self, cids: list[str]) -> str:
+        # Prefer the East/main feed over Pacific/West copies.
+        cids = sorted(set(cids), key=lambda c: (self.by_id[c].west, len(c), c))
+        return cids[0]
+
+    def match(self, tvg_id: str, name: str) -> tuple[str, str] | None:
+        if tvg_id and tvg_id in self.by_id:
+            return tvg_id, "id"
+        if tvg_id and tvg_id.lower() in self.by_lower_id:
+            return self.by_lower_id[tvg_id.lower()], "id"
+        if USE_CALLSIGN and not SUBCHANNEL_RE.search(name):
+            calls = callsigns(tvg_id, name)
+            hits = [cid for cs in calls for cid in self.by_call.get(cs, [])]
+            if hits:
+                return self.pick(hits), "call sign"
+        for k in sorted(name_keys(name), key=len, reverse=True):
+            if k in self.by_name:
+                return self.pick(self.by_name[k]), "name"
+        key = clean_name(name)
+        if key and FUZZY_CUTOFF <= 1 and len(key) >= 4:
+            close = difflib.get_close_matches(key, self.names, n=3, cutoff=FUZZY_CUTOFF)
+            # Same first word, so "fox news" never matches "fox sports".
+            close = [c for c in close if c.split()[0] == key.split()[0]]
+            if close:
+                return self.pick(self.by_name[close[0]]), "fuzzy"
+        return None
+
+
+# ------------------------------------------------------------ generic guide
+
+def generic_programmes(out_id: str, title: str, start: dt.datetime, end: dt.datetime) -> list[str]:
+    block = dt.timedelta(minutes=GENERIC_BLOCK_MIN)
+    # Align blocks to the clock (on the hour for 60-minute blocks).
+    epoch = dt.datetime(2000, 1, 1, tzinfo=dt.timezone.utc)
+    t = epoch + ((start - epoch) // block) * block
+    rows = []
+    while t < end:
+        stop = t + block
+        rows.append(
+            f'<programme start="{t:%Y%m%d%H%M%S} +0000" stop="{stop:%Y%m%d%H%M%S} +0000" '
+            f'channel={quoteattr(out_id)}><title lang="en">{escape(title)}</title>'
+            f'<desc lang="en">{escape(title)}. No listings available for this channel.</desc></programme>'
+        )
+        t = stop
+    return rows
+
+
+# ------------------------------------------------------------ main build
+
+def read_epg_lines() -> list[tuple[str, str]]:
+    out = []
+    for raw in run.SOURCES_FILE.read_text(encoding="utf-8").splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#") or "|" not in line:
+            continue
+        label, url = (p.strip() for p in line.split("|", 1))
+        if run.is_epg_label(label) and url:
+            out.append((label, url))
+    return out
+
+
+def plan_hash(prep: dict, epg_lines: list[tuple[str, str]]) -> str:
+    h = hashlib.sha1()
+    for _, xinf, url, _ in prep["entries"]:
+        h.update(url.split("|", 1)[0].encode())
+        h.update(xinf.encode())
+    for label, url in epg_lines:
+        h.update(f"{label}|{url}".encode())
+    h.update(f"{GENERIC_BLOCK_MIN}|{MATCHING}|{GUIDE_DAYS}".encode())
+    return h.hexdigest()[:16]
+
+
+def is_due(prep: dict, epg_lines: list[tuple[str, str]], force: bool) -> bool:
+    if force:
+        return True
+    try:
+        meta = json.loads(META_FILE.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return True
+    if meta.get("plan") != plan_hash(prep, epg_lines):
+        log("guide: channels or EPG list changed, rebuilding")
+        return True
+    age_h = (time.time() - meta.get("built", 0)) / 3600
+    if age_h >= GUIDE_REFRESH_H:
+        return True
+    log(f"guide: built {age_h:.1f}h ago, next rebuild after {GUIDE_REFRESH_H:g}h")
+    return False
+
+
+def out_id_for(tvg_id: str, name: str, url_key: str, used: set[str], prefix: str = "") -> str:
+    base = prefix + (tvg_id or re.sub(r"[^A-Za-z0-9]+", ".", name).strip(".") or "channel")
+    cid = base if base not in used else f"{base}.{hashlib.sha1(url_key.encode()).hexdigest()[:6]}"
+    used.add(cid)
+    return cid
+
+
+def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
+    now = dt.datetime.now(dt.timezone.utc)
+    win_start = now - dt.timedelta(hours=2)
+    win_end = now + dt.timedelta(days=GUIDE_DAYS)
+    soon = now + dt.timedelta(hours=3)
+
+    entries = run.prep_entries(prep)
+    sources = prep["sources"]
+    own_epg: dict[int, list[str]] = {int(k): v for k, v in prep.get("source_epg", {}).items()}
+
+    # Each channel: its candidate guide URLs in priority order.
+    chans = []
+    for order, e in entries:
+        own = [e.attr("tvg-url")] if e.attr("tvg-url") else []
+        own += own_epg.get(order, [])
+        chans.append({"order": order, "entry": e, "key": e.url.split("|", 1)[0],
+                      "tvg": e.attr("tvg-id"), "name": e.name,
+                      "candidates": own + [u for _, u in epg_lines]})
+    all_urls: list[str] = []
+    for c in chans:
+        for u in c["candidates"]:
+            if u not in all_urls:
+                all_urls.append(u)
+    log(f"guide: {len(chans)} channels, {len(all_urls)} guide sources")
+
+    # Load every guide once, recording which channels each one can serve.
+    found: dict[tuple[str, str], tuple[str, str]] = {}   # (key, url) -> (guide channel id, method)
+    programmes: dict[tuple[str, str], list[bytes]] = {}
+    channel_meta: dict[tuple[str, str], GuideChannel] = {}
+    source_stats = []
+
+    with tempfile.TemporaryDirectory() as tmp:
+        for n, url in enumerate(all_urls):
+            todo = [c for c in chans if url in c["candidates"]]
+            if not todo:
+                continue
+            path = Path(tmp) / f"g{n}.xml"
+            t0 = time.monotonic()
+            try:
+                download(url, path)
+                index = Index(read_channels(path))
+            except Exception as err:
+                log(f"guide: could not load {url}: {err}")
+                source_stats.append((url, "failed", 0, 0))
+                continue
+            tentative: dict[str, tuple[str, str]] = {}
+            for c in todo:
+                m = index.match(c["tvg"], c["name"])
+                if m:
+                    tentative[c["key"]] = m
+            wanted = {cid for cid, _ in tentative.values()}
+            progs = read_programmes(path, wanted, win_start, win_end) if wanted else {}
+            used = 0
+            for key, (cid, method) in tentative.items():
+                rows = progs.get(cid, [])
+                # Only count a guide that has listings over the next few hours.
+                if not any(_starts_before(r, soon) for r in rows):
+                    continue
+                found[(key, url)] = (cid, method)
+                programmes[(url, cid)] = rows
+                channel_meta[(url, cid)] = index.by_id[cid]
+                used += 1
+            size_mb = path.stat().st_size / 1e6
+            path.unlink(missing_ok=True)
+            log(f"guide: {url}: {len(index.by_id)} channels, {len(tentative)} matched, "
+                f"{used} with listings ({size_mb:.0f} MB, {time.monotonic() - t0:.0f}s)")
+            source_stats.append((url, "ok", len(tentative), used))
+
+    # Each channel takes the first source in ITS OWN priority order that works:
+    # its playlist's own guide first, then the EPG lines top to bottom.
+    result: dict[str, tuple[str, str, str]] = {}
+    for c in chans:
+        for url in c["candidates"]:
+            hit = found.get((c["key"], url))
+            if hit:
+                result[c["key"]] = (url, hit[0], hit[1])
+                break
+
+    # Write the combined guide.
+    used_ids: set[str] = set()
+    out_ids: dict[tuple[str, str], str] = {}
+    epg_map: dict[str, str] = {}
+    methods: dict[str, int] = {}
+    tmp_out = GUIDE_OUTPUT.with_suffix(".tmp")
+    generic_names = []
+    with gzip.open(tmp_out, "wt", encoding="utf-8", compresslevel=9) as out:
+        out.write('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="ledger">\n')
+        bodies: list[str] = []
+        for c in chans:
+            hit = result.get(c["key"])
+            if hit:
+                url, cid, method = hit
+                if (url, cid) not in out_ids:
+                    oid = cid if cid not in used_ids else f"{cid}.{hashlib.sha1(url.encode()).hexdigest()[:6]}"
+                    used_ids.add(oid)
+                    out_ids[(url, cid)] = oid
+                    meta = channel_meta[(url, cid)]
+                    out.write(f"<channel id={quoteattr(oid)}>")
+                    for dn in (meta.names or [c["name"]])[:3]:
+                        out.write(f"<display-name>{escape(dn)}</display-name>")
+                    if meta.icon:
+                        out.write(f"<icon src={quoteattr(meta.icon)}/>")
+                    out.write("</channel>\n")
+                    for raw in programmes[(url, cid)]:
+                        bodies.append(_retarget(raw, oid))
+                epg_map[c["key"]] = out_ids[(url, cid)]
+                origin = "own playlist guide" if url not in [u for _, u in epg_lines] else \
+                    next(lbl for lbl, u in epg_lines if u == url)
+                methods[f"{origin} ({method})"] = methods.get(f"{origin} ({method})", 0) + 1
+            else:
+                oid = out_id_for(c["tvg"], c["name"], c["key"], used_ids, prefix="generic.")
+                out.write(f"<channel id={quoteattr(oid)}><display-name>{escape(c['name'])}</display-name></channel>\n")
+                bodies.extend(generic_programmes(oid, c["name"], win_start, win_end))
+                epg_map[c["key"]] = oid
+                methods["generic guide"] = methods.get("generic guide", 0) + 1
+                generic_names.append(f"[{sources[c['order']][0]}] {c['name']}")
+        for b in bodies:
+            out.write(b)
+            out.write("\n")
+        out.write("</tv>\n")
+    tmp_out.replace(GUIDE_OUTPUT)
+
+    MAP_FILE.parent.mkdir(parents=True, exist_ok=True)
+    MAP_FILE.write_text(json.dumps(epg_map, indent=0, sort_keys=True) + "\n", encoding="utf-8")
+    META_FILE.write_text(json.dumps({"built": int(time.time()), "plan": plan_hash(prep, epg_lines),
+                                     "methods": methods}, indent=0, sort_keys=True) + "\n", encoding="utf-8")
+    log(f"guide: wrote {GUIDE_OUTPUT} ({GUIDE_OUTPUT.stat().st_size / 1e6:.1f} MB): "
+        + ", ".join(f"{n} {m}" for m, n in sorted(methods.items(), key=lambda kv: -kv[1])))
+    _summary(methods, source_stats, generic_names)
+    return methods
+
+
+def _starts_before(raw: bytes, when: dt.datetime) -> bool:
+    m = re.search(rb'start="([^"]+)"', raw)
+    t = parse_time(m.group(1).decode()) if m else None
+    return bool(t and t < when)
+
+
+def _retarget(raw: bytes, oid: str) -> str:
+    text = raw.decode("utf-8")
+    return re.sub(r'channel="[^"]*"', f"channel={quoteattr(oid)}", text, count=1)
+
+
+def _summary(methods: dict[str, int], stats: list, generic: list[str]) -> None:
+    path = os.getenv("GITHUB_STEP_SUMMARY")
+    if not path:
+        return
+    lines = ["### Guide", "", "| Guide source used | Channels |", "|---|---|"]
+    for m, n in sorted(methods.items(), key=lambda kv: -kv[1]):
+        lines.append(f"| {m} | {n} |")
+    lines += ["", "| Guide file | Status | Matched | With listings |", "|---|---|---|---|"]
+    for url, st, matched, used in stats:
+        lines.append(f"| {url.rsplit('/', 1)[-1]} | {st} | {matched} | {used} |")
+    if generic:
+        lines += ["", f"<details><summary>{len(generic)} channels on the generic guide</summary>", ""]
+        lines += [f"- {g}" for g in generic[:500]]
+        lines += ["", "</details>"]
+    with open(path, "a", encoding="utf-8") as fh:
+        fh.write("\n".join(lines) + "\n")
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description="Build the combined guide.")
+    ap.add_argument("--work", default="work")
+    ap.add_argument("--force", action="store_true")
+    args = ap.parse_args()
+    prep = json.loads((Path(args.work) / "prep.json").read_text(encoding="utf-8"))
+    epg_lines = read_epg_lines()
+    if not is_due(prep, epg_lines, args.force):
+        return 0
+    build(prep, epg_lines)
+    (Path(args.work) / "guide-built").write_text("1", encoding="utf-8")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

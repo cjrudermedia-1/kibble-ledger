@@ -1,4 +1,4 @@
-# Label | URL or sources/file.m3u   (one per line, top to bottom, # to disable)
+# PLAYLISTS:  Label | URL or sources/file.m3u   (one per line, top to bottom, # to disable)
 
 California    | https://iptv-org.github.io/iptv/subdivisions/us-ca.m3u
 Florida       | https://iptv-org.github.io/iptv/subdivisions/us-fl.m3u
@@ -6,3 +6,13 @@ Texas         | https://iptv-org.github.io/iptv/subdivisions/us-tx.m3u
 Massachusetts | https://iptv-org.github.io/iptv/subdivisions/us-ma.m3u
 New York      | https://iptv-org.github.io/iptv/subdivisions/us-ny.m3u
 Georgia       | https://iptv-org.github.io/iptv/subdivisions/us-ga.m3u
+
+# GUIDES:  EPG <name> | URL to .xml or .xml.gz   (label must start with EPG)
+# A playlist's own guide is always used first for its channels. These are
+# the fallbacks, tried top to bottom. Channels none of them cover get a
+# generic guide.
+
+EPG doms9         | https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/TV.xml
+EPG US2           | https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
+EPG US Sports     | https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz
+EPG US Locals     | https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz

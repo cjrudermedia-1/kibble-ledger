@@ -214,6 +214,11 @@ def fetch(url: str) -> str:
     raise RuntimeError(f"giving up on {url}: {last_err}")
 
 
+def is_epg_label(label: str) -> bool:
+    """Lines whose label starts with EPG are guide sources, not playlists."""
+    return label.strip().lower().startswith("epg")
+
+
 def read_sources() -> list[tuple[str, str]]:
     """Return (label, url) pairs from the sources file."""
     sources: list[tuple[str, str]] = []
@@ -225,6 +230,8 @@ def read_sources() -> list[tuple[str, str]]:
             log(f"{SOURCES_FILE}:{n}: expected 'Source Label | URL', skipping: {line}")
             continue
         title, url = (part.strip() for part in line.split("|", 1))
+        if is_epg_label(title):
+            continue
         if not title or not url:
             log(f"{SOURCES_FILE}:{n}: missing title or URL, skipping")
             continue
@@ -316,6 +323,18 @@ def load_source(title: str, url: str) -> tuple[list[Entry], str, str] | None:
 
 
 SOURCE_RE = re.compile(r'\s*source="[^"]*"')
+
+
+def set_attr(entry: Entry, name: str, value: str) -> None:
+    """Set or add an attribute in the #EXTINF line."""
+    pattern = re.compile(rf'\b{re.escape(name)}="[^"]*"')
+    new = f'{name}="{value.replace(chr(34), "")}"'
+    if pattern.search(entry.extinf):
+        entry.extinf = pattern.sub(lambda _m: new, entry.extinf, count=1)
+        return
+    m = re.match(r"(#EXTINF:\s*-?\d+(?:\.\d+)?)", entry.extinf)
+    if m:
+        entry.extinf = f"{m.group(1)} {new}{entry.extinf[m.end():]}"
 
 
 def tag_source(entry: Entry, label: str) -> None:
@@ -662,6 +681,7 @@ def stage_fetch() -> dict | None:
     seen_urls: set[str] = set()
     seen_ids: set[str] = set()
     epg_urls: list[str] = []
+    source_epg: dict[int, list[str]] = {}
     status = ["FAILED, no cache"] * len(sources)
     found = [0] * len(sources)
     skipped_dupes = skipped_labels = 0
@@ -679,8 +699,11 @@ def stage_fetch() -> dict | None:
         header_line = next((ln for ln in text.splitlines() if ln.startswith("#EXTM3U")), "")
         for epg in EPG_RE.findall(header_line):
             for one in epg.split(","):
-                if one.strip() and one.strip() not in epg_urls:
-                    epg_urls.append(one.strip())
+                one = one.strip()
+                if one:
+                    source_epg.setdefault(order, []).append(one)
+                    if one not in epg_urls:
+                        epg_urls.append(one)
         for entry in entries:
             if SKIP_LABELS and any(f"[{label}]" in entry.name.lower() for label in SKIP_LABELS):
                 skipped_labels += 1
@@ -705,6 +728,7 @@ def stage_fetch() -> dict | None:
         return None
     return {
         "sources": sources, "status": status, "found": found, "epg": epg_urls,
+        "source_epg": source_epg,
         "entries": [[o, e.extinf, e.url, e.options] for o, e in merged],
     }
 
@@ -803,13 +827,28 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
         merged = keep
         log(f"left out {sum(dead_counts)} streams")
 
+    # Point each channel at its entry in the combined guide, if one was built.
+    guide_url = os.getenv("GUIDE_URL", "")
+    epg_map: dict[str, str] = {}
+    if guide_url:
+        try:
+            epg_map = json.loads(Path(os.getenv("EPG_MAP_FILE", ".schedule/epg-map.json")).read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            epg_map = {}
+    for _, entry in merged:
+        gid = epg_map.get(entry.url.split("|", 1)[0])
+        if gid:
+            set_attr(entry, "tvg-id", gid)
+
     # Sources keep the order of playlists.txt; channels are A to Z inside each source.
     merged.sort(key=lambda item: (item[0], item[1].name.lower()))
     kept = [0] * len(sources)
     for order, _ in merged:
         kept[order] += 1
     first = "#EXTM3U"
-    if epg_urls:
+    if epg_map:
+        first += f' url-tvg="{guide_url}" x-tvg-url="{guide_url}"'
+    elif epg_urls:
         first += f' x-tvg-url="{",".join(epg_urls)}"'
     header = [first]
     for i, (title, url) in enumerate(sources):

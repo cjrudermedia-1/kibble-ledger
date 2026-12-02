@@ -12,6 +12,7 @@ on:
       - playlists.txt
       - sources/**
       - scripts/run.py
+      - scripts/guide.py
       - .github/workflows/sync.yml
   workflow_dispatch:
 
@@ -38,6 +39,13 @@ env:
   LINK_BUDGET: "1200"
   SKIP_LABELS: ""
   DEDUPE_BY_ID: "0"
+  # Guide: rebuilt at most every GUIDE_REFRESH_H hours, or right away when
+  # channels or EPG lines change.
+  GUIDE_OUTPUT: "ledger.xml.gz"
+  GUIDE_REFRESH_H: "6"
+  GUIDE_DAYS: "3"
+  GENERIC_BLOCK_MIN: "60"
+  MATCHING: "balanced"
   # Streams per parallel check job, and the most jobs to run at once.
   STREAMS_PER_SHARD: "300"
   MAX_SHARDS: "10"
@@ -111,8 +119,39 @@ jobs:
           retention-days: 1
           if-no-files-found: ignore
 
+  guide:
+    needs: fetch
+    if: needs.fetch.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 1
+
+      - uses: actions/download-artifact@v8
+        with:
+          name: prep
+
+      - name: Build guide
+        id: build
+        run: |
+          python3 scripts/guide.py --work work
+          if [ -f work/guide-built ]; then echo "built=true" >> "$GITHUB_OUTPUT"; fi
+
+      - uses: actions/upload-artifact@v7
+        if: steps.build.outputs.built == 'true'
+        with:
+          name: guide
+          include-hidden-files: true
+          path: |
+            ledger.xml.gz
+            .schedule/epg-map.json
+            .schedule/guide-meta.json
+          retention-days: 1
+
   publish:
-    needs: [fetch, check]
+    needs: [fetch, check, guide]
     if: always() && needs.fetch.result == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -131,10 +170,36 @@ jobs:
           path: work
           merge-multiple: true
 
+      - uses: actions/download-artifact@v8
+        if: needs.guide.result == 'success'
+        continue-on-error: true
+        with:
+          name: guide
+
       - name: Publish
+        env:
+          GUIDE_URL: https://raw.githubusercontent.com/${{ github.repository }}/guide/ledger.xml.gz
         run: |
           ls work
           python3 scripts/run.py --stage publish --work work
+
+      # The guide lives on its own "guide" branch, replaced in place each time,
+      # so its history never builds up. Link: .../guide/ledger.xml.gz
+      - name: Publish guide
+        if: hashFiles('ledger.xml.gz') != ''
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          tmp=$(mktemp -d)
+          cp "$GUIDE_OUTPUT" "$tmp/"
+          cd "$tmp"
+          git init -q
+          git checkout -q -b guide
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$GUIDE_OUTPUT"
+          git commit -q -m "guide $(date -u +'%Y-%m-%d %H:%M')"
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" guide
 
       - name: Commit and push
         run: |

@@ -33,6 +33,7 @@ jobs:
       CHECK_LINKS: "1"
       SKIP_LABELS: ""
       DEDUPE_BY_ID: "0"
+      LINK_BUDGET: "240"
     steps:
       - uses: actions/checkout@v6
         with:

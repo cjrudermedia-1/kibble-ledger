@@ -24,6 +24,8 @@ Environment variables (all optional):
   CACHE_DIR      default "cache"
   CHECK_LINKS    "1" to drop streams that are clearly dead, default "0"
   LINK_TIMEOUT   seconds per link check, default "10"
+  LINK_BUDGET    total seconds for the link check, default "240". Streams not
+                 checked in time are kept.
   DEDUPE_BY_ID   "1" to also drop channels whose tvg-id was already seen, default "0"
   SKIP_LABELS    comma list of name labels to drop, e.g. "Not 24/7,Geo-blocked"
   MAX_DEAD_RATIO ignore the link check if it marks more than this share of
@@ -33,6 +35,7 @@ Environment variables (all optional):
 from __future__ import annotations
 
 import gzip
+import hashlib
 import os
 import re
 import socket
@@ -40,7 +43,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, wait
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -49,12 +52,14 @@ OUTPUT = Path(os.getenv("OUTPUT", "merged.m3u"))
 CACHE_DIR = Path(os.getenv("CACHE_DIR", "cache"))
 CHECK_LINKS = os.getenv("CHECK_LINKS", "0") == "1"
 LINK_TIMEOUT = float(os.getenv("LINK_TIMEOUT", "10"))
+LINK_BUDGET = float(os.getenv("LINK_BUDGET", "240"))
 DEDUPE_BY_ID = os.getenv("DEDUPE_BY_ID", "0") == "1"
 SKIP_LABELS = [s.strip().lower() for s in os.getenv("SKIP_LABELS", "").split(",") if s.strip()]
 MAX_DEAD_RATIO = float(os.getenv("MAX_DEAD_RATIO", "0.5"))
 FETCH_TIMEOUT = 30
 FETCH_RETRIES = 3
-LINK_WORKERS = 24
+LINK_WORKERS = 32
+FETCH_WORKERS = 8
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 
 # HTTP codes that mean the stream is gone. Other errors (401, 403, 429, 5xx)
@@ -143,7 +148,7 @@ def fetch(url: str) -> str:
     last_err: Exception | None = None
     for attempt in range(1, FETCH_RETRIES + 1):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "*/*"})
             with urllib.request.urlopen(req, timeout=FETCH_TIMEOUT) as resp:
                 text = decode(resp.read())
             if "#EXTINF" not in text:
@@ -171,12 +176,45 @@ def read_sources() -> list[tuple[str, str]]:
         if not title or not url:
             log(f"{SOURCES_FILE}:{n}: missing title or URL, skipping")
             continue
-        sources.append((title.replace('"', "'"), url))
+        title = title.replace('"', "'")
+        if (title, url) in sources:
+            log(f"{SOURCES_FILE}:{n}: same label and URL listed twice, skipping")
+            continue
+        sources.append((title, url))
     return sources
 
 
 def slug(text: str) -> str:
-    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-") or "source"
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")[:40] or "source"
+
+
+def url_hash(url: str) -> str:
+    return hashlib.sha1(url.encode()).hexdigest()[:8]
+
+
+def cache_name(title: str, url: str) -> str:
+    """Cache file per URL. The label is only there to make the name readable."""
+    return f"{slug(title)}-{url_hash(url)}.m3u"
+
+
+def find_cache(title: str, url: str) -> Path | None:
+    """The cached copy for a URL, even if its label was renamed."""
+    exact = CACHE_DIR / cache_name(title, url)
+    if exact.exists():
+        return exact
+    matches = sorted(CACHE_DIR.glob(f"*-{url_hash(url)}.m3u")) if CACHE_DIR.is_dir() else []
+    return matches[0] if matches else None
+
+
+def prune_cache(sources: list[tuple[str, str]]) -> None:
+    """Delete cached copies of playlists that are no longer listed."""
+    if not CACHE_DIR.is_dir():
+        return
+    keep = {url_hash(u) for _, u in sources}
+    for path in CACHE_DIR.glob("*.m3u"):
+        if path.stem.rsplit("-", 1)[-1] not in keep:
+            path.unlink()
+            log(f"removed old cache file {path.name}")
 
 
 def parse(text: str) -> list[Entry]:
@@ -200,20 +238,24 @@ def parse(text: str) -> list[Entry]:
 
 def load_source(title: str, url: str) -> tuple[list[Entry], str, str] | None:
     """Return (entries, raw text, status) or None."""
-    cache_file = CACHE_DIR / f"{slug(title)}.m3u"
+    cache_file = CACHE_DIR / cache_name(title, url)
     try:
         text = fetch(url)
         entries = parse(text)
         if not entries:
             raise RuntimeError(f"{url} returned no channels")
         CACHE_DIR.mkdir(parents=True, exist_ok=True)
+        for old in CACHE_DIR.glob(f"*-{url_hash(url)}.m3u"):
+            if old != cache_file:
+                old.unlink()
         cache_file.write_text(text, encoding="utf-8")
         log(f"fetched {title}: {len(entries)} channels")
         return entries, text, "fetched"
     except RuntimeError as err:
         log(str(err))
-        if cache_file.exists():
-            text = cache_file.read_text(encoding="utf-8")
+        cached = find_cache(title, url)
+        if cached is not None:
+            text = cached.read_text(encoding="utf-8")
             entries = parse(text)
             log(f"using cached copy for {title}: {len(entries)} channels")
             return entries, text, "FAILED, used cached copy"
@@ -291,8 +333,12 @@ def main() -> int:
     found = [0] * len(sources)
     skipped_dupes = skipped_labels = 0
 
+    with ThreadPoolExecutor(max_workers=FETCH_WORKERS) as pool:
+        results = list(pool.map(lambda src: load_source(*src), sources))
+    prune_cache(sources)
+
     for order, (title, url) in enumerate(sources):
-        loaded = load_source(title, url)
+        loaded = results[order]
         if loaded is None:
             continue
         entries, text, status[order] = loaded
@@ -329,12 +375,21 @@ def main() -> int:
     dead_counts = [0] * len(sources)
     note = ""
     if CHECK_LINKS:
-        with ThreadPoolExecutor(max_workers=LINK_WORKERS) as pool:
-            dead = list(pool.map(lambda item: is_dead(item[1]), merged))
+        pool = ThreadPoolExecutor(max_workers=LINK_WORKERS)
+        futures = [pool.submit(is_dead, entry) for _, entry in merged]
+        done, pending = wait(futures, timeout=LINK_BUDGET)
+        pool.shutdown(wait=False, cancel_futures=True)
+        # Unfinished checks count as alive.
+        dead = [f in done and f.result() for f in futures]
+        if pending:
+            msg = f"Link check hit its {int(LINK_BUDGET)}s limit; {len(pending)} streams were kept unchecked."
+            log(msg)
+            note = msg
         dropped = [item for item, d in zip(merged, dead) if d]
         if merged and len(dropped) > len(merged) * MAX_DEAD_RATIO:
-            note = f"Link check marked {len(dropped)} of {len(merged)} dead, so it was ignored this run."
-            log(note)
+            msg = f"Link check marked {len(dropped)} of {len(merged)} dead, so it was ignored this run."
+            log(msg)
+            note = (note + " " + msg).strip()
         else:
             merged = [item for item, d in zip(merged, dead) if not d]
             for order, entry in dropped:

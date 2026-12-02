@@ -24,7 +24,9 @@ What works on the right side of a line:
 | A gzip-compressed playlist | `https://example.com/list.m3u.gz` |
 | A file in this repo | `sources/my-list.m3u` (upload it to the `sources/` folder) |
 
-Playlists are merged top to bottom. If the same stream URL appears in two playlists, only the first keeps it.
+Playlists are merged top to bottom. If the same stream URL appears in two playlists, only the first keeps it. Playlists are downloaded in parallel, so adding more does not slow the run much.
+
+Before you commit, open each new URL in a browser. It must show text with lines that start with `#EXTINF`. A login page, a web page, or a `github.com/.../blob/...` link will not work. For GitHub files, use the "Raw" link.
 
 ### If a source fails
 
@@ -55,6 +57,7 @@ Set these in the `env:` block of `.github/workflows/merge-playlists.yml`.
 | Variable | Default | Purpose |
 |---|---|---|
 | `CHECK_LINKS` | `1` | Drop streams that are clearly dead (404, 410, unknown host, refused connection). Streams that time out or return 403 are kept, since that is often geo or load related. The check sends each stream's own referrer and user agent, including Kodi-style `url\|referer=...` suffixes. |
+| `LINK_BUDGET` | `240` | Total seconds the link check may take. Streams not checked in time are kept, so large playlists never stall a run. |
 | `SKIP_LABELS` | empty | Drop channels by name label, e.g. `Not 24/7,Geo-blocked` |
 | `DEDUPE_BY_ID` | `0` | Set to `1` to also drop channels whose `tvg-id` was already seen. Off by default because some playlists reuse one `tvg-id` for several feeds. |
 | `OUTPUT` | `merged.m3u` | Output file |
@@ -69,7 +72,7 @@ Safety checks:
 - `sources/`: optional local `.m3u` files.
 - `scripts/merge_playlists.py`: fetches, removes duplicates, tags sources, writes `merged.m3u`. Standard library only.
 - `.github/workflows/merge-playlists.yml`: the scheduled job.
-- `cache/`: last good copy of each playlist.
+- `cache/`: last good copy of each playlist, named by label and a short code from its URL. Renaming a label keeps its cache. Copies of playlists you remove are deleted on the next run.
 - `.schedule/next-run`: Unix time of the next due run.
 
 ## Run it on your computer

@@ -306,7 +306,7 @@ FFPROBE_DEAD = (
 )
 
 
-def check_ffprobe(entry: Entry) -> str:
+def check_ffprobe(entry: Entry) -> tuple[str, str]:
     url = entry.url.split("|", 1)[0]
     headers = entry.headers()
     cmd = [
@@ -324,19 +324,20 @@ def check_ffprobe(entry: Entry) -> str:
     try:
         proc = subprocess.run(cmd, capture_output=True, text=True, timeout=LINK_TIMEOUT + 10)
     except subprocess.TimeoutExpired:
-        return UNKNOWN
+        return UNKNOWN, "timeout"
     if proc.returncode == 0 and proc.stdout.strip():
-        return ALIVE
-    err = proc.stderr.lower()
+        return ALIVE, ""
+    reason = " ".join(proc.stderr.split())[-160:]
     if proc.returncode == 0:
-        return DEAD  # opened, but holds no audio or video
-    return DEAD if any(sig in err for sig in FFPROBE_DEAD) else UNKNOWN
+        return DEAD, "no audio or video"
+    err = proc.stderr.lower()
+    return (DEAD if any(sig in err for sig in FFPROBE_DEAD) else UNKNOWN), reason
 
 
-def check_http(entry: Entry) -> str:
+def check_http(entry: Entry) -> tuple[str, str]:
     url = entry.url.split("|", 1)[0]
     if not url.startswith(("http://", "https://")):
-        return UNKNOWN
+        return UNKNOWN, "not http"
     headers = entry.headers()
     headers["Range"] = "bytes=0-2047"
     try:
@@ -346,22 +347,23 @@ def check_http(entry: Entry) -> str:
             head = resp.read(2048).lstrip()[:200].lower()
         # A web page where a stream should be is an offline or error page.
         if "text/html" in ctype or head.startswith((b"<!doctype", b"<html")):
-            return DEAD
-        return ALIVE
+            return DEAD, "web page instead of stream"
+        return ALIVE, ""
     except urllib.error.HTTPError as err:
-        return DEAD if err.code in DEAD_STATUS else UNKNOWN
+        return (DEAD if err.code in DEAD_STATUS else UNKNOWN), f"HTTP {err.code}"
     except urllib.error.URLError as err:
         reason = err.reason
-        return DEAD if isinstance(reason, (socket.gaierror, ConnectionRefusedError)) else UNKNOWN
-    except Exception:
-        return UNKNOWN
+        dead = isinstance(reason, (socket.gaierror, ConnectionRefusedError))
+        return (DEAD if dead else UNKNOWN), str(reason)
+    except Exception as err:
+        return UNKNOWN, str(err)
 
 
-def check_stream(entry: Entry) -> str:
+def check_stream(entry: Entry) -> tuple[str, str]:
     try:
         return check_ffprobe(entry) if FFPROBE else check_http(entry)
-    except Exception:
-        return UNKNOWN
+    except Exception as err:
+        return UNKNOWN, str(err)
 
 
 def load_health() -> dict[str, int]:
@@ -462,7 +464,8 @@ def main() -> int:
         done, pending = wait(futures, timeout=LINK_BUDGET)
         pool.shutdown(wait=False, cancel_futures=True)
         # Unfinished checks count as unknown.
-        verdicts = [f.result() if f in done else UNKNOWN for f in futures]
+        results = [f.result() if f in done else (UNKNOWN, "not checked in time") for f in futures]
+        verdicts = [v for v, _ in results]
         if pending:
             msg = f"Link check hit its {int(LINK_BUDGET)}s limit; {len(pending)} streams were kept unchecked."
             log(msg)
@@ -477,18 +480,19 @@ def main() -> int:
             health = load_health()
             new_health: dict[str, int] = {}
             keep: list[tuple[int, Entry]] = []
-            for item, verdict in zip(merged, verdicts):
+            for item, (verdict, reason) in zip(merged, results):
                 key = item[1].url.split("|", 1)[0]
                 strikes = health.get(key, 0)
                 if verdict == DEAD:
                     strikes = min(strikes + 1, STRIKES)
+                    log(f"  dead ({strikes}/{STRIKES}): [{sources[item[0]][0]}] {item[1].name}: {reason}")
                 elif verdict == ALIVE:
                     strikes = 0
                 if strikes:
                     new_health[key] = strikes
                 if strikes >= STRIKES:
                     dead_counts[item[0]] += 1
-                    log(f"  dropped ({strikes} dead checks): [{sources[item[0]][0]}] {item[1].name}")
+                    pass
                 else:
                     keep.append(item)
             merged = keep

@@ -14,12 +14,12 @@
 # The sync rewrites INCLUDED every run. It never changes anything under EXCLUDED.
 # Saving this file starts a sync.
 
-# Last sync: 2026-12-02 20:41 UTC (2026-12-02 2:41 PM CT)
-# 3 playlists on, 8 off. 3185 channels listed below, 2333 playing.
+# Last sync: 2026-12-02 20:49 UTC (2026-12-02 2:49 PM CT)
+# 3 playlists on, 8 off. 3185 channels listed below, 2333 playing, 10 kept under Not Working for recordings.
 #
-# ON   CeresLabX US TV: 765 listed, 662 playing (96 from blocked hosts left out)
-# ON   Personal Free TV Kingdavid3g: 1078 listed, 930 playing (89 same stream as an earlier playlist, listed there)
-# ON   Streaming-TV: 1342 listed, 741 playing (165 from blocked hosts left out; 352 same stream as an earlier playlist, listed there)
+# ON   CeresLabX US TV: 765 listed, 665 playing (96 from blocked hosts left out)
+# ON   Personal Free TV Kingdavid3g: 1078 listed, 926 playing (89 same stream as an earlier playlist, listed there)
+# ON   Streaming-TV: 1342 listed, 742 playing (165 from blocked hosts left out; 352 same stream as an earlier playlist, listed there)
 # OFF  Buddy (turned off in playlists.txt)
 # OFF  BuddyChewChew (turned off in playlists.txt)
 # OFF  Doms9 (turned off in playlists.txt)
@@ -54,11 +54,11 @@ CeresLabX US TV | Arts & Culture    (10 channels, 10 playing)
 CeresLabX US TV | Auto    (1 channel, 1 playing)
     CeresLabX US TV | Auto | Rev and Roll    [OK]
 
-CeresLabX US TV | Black Entertainment    (7 channels, 6 playing)
+CeresLabX US TV | Black Entertainment    (7 channels, 5 playing)
     CeresLabX US TV | Black Entertainment | ALLBLK Gems    [OK]
     CeresLabX US TV | Black Entertainment | Aspire TV Life    [BAD: unverified]
     CeresLabX US TV | Black Entertainment | Bounce XL    [OK]
-    CeresLabX US TV | Black Entertainment | Ebony TV by Lionsgate    [OK: last check dead]
+    CeresLabX US TV | Black Entertainment | Ebony TV by Lionsgate    [BAD: dead]
     CeresLabX US TV | Black Entertainment | Maverick Black Cinema    [OK]
     CeresLabX US TV | Black Entertainment | TheGrio TV    [OK]
     CeresLabX US TV | Black Entertainment | TheGrio TV FAST    [OK]
@@ -85,7 +85,7 @@ CeresLabX US TV | Classic TV    (4 channels, 3 playing)
     CeresLabX US TV | Classic TV | Vevo Retro Rock    [BAD: unverified]
 
 CeresLabX US TV | Comedy    (19 channels, 15 playing)
-    CeresLabX US TV | Comedy | 30A Ridiculous TV    [OK: last check slow]
+    CeresLabX US TV | Comedy | 30A Ridiculous TV    [OK]
     CeresLabX US TV | Comedy | AFV    [OK]
     CeresLabX US TV | Comedy | Always Funny Videos    [OK]
     CeresLabX US TV | Comedy | Anger Management Channel    [OK]
@@ -149,10 +149,10 @@ CeresLabX US TV | Education    (19 channels, 18 playing)
     CeresLabX US TV | Education | UCTV    [OK]
     CeresLabX US TV | Education | World Channel    [OK]
 
-CeresLabX US TV | Entertainment    (41 channels, 37 playing)
+CeresLabX US TV | Entertainment    (41 channels, 38 playing)
     CeresLabX US TV | Entertainment | 30A Georgia Hollywood Review    [OK]
     CeresLabX US TV | Entertainment | 30A Sidewalks    [OK]
-    CeresLabX US TV | Entertainment | 30A Television Channel    [BAD: recovering]
+    CeresLabX US TV | Entertainment | 30A Television Channel    [OK]
     CeresLabX US TV | Entertainment | AfroLandTV    [OK]
     CeresLabX US TV | Entertainment | AsianCrush    [OK]
     CeresLabX US TV | Entertainment | Backstage    [OK]
@@ -170,7 +170,7 @@ CeresLabX US TV | Entertainment    (41 channels, 37 playing)
     CeresLabX US TV | Entertainment | Impact Network    [OK]
     CeresLabX US TV | Entertainment | INSP    [OK]
     CeresLabX US TV | Entertainment | K-Content by CJ ENM    [OK]
-    CeresLabX US TV | Entertainment | KNino    [OK]
+    CeresLabX US TV | Entertainment | KNino    [OK: last check slow]
     CeresLabX US TV | Entertainment | LATV    [OK]
     CeresLabX US TV | Entertainment | Lone Star    [BAD: unverified]
     CeresLabX US TV | Entertainment | Made In Hollywood    [OK]
@@ -292,7 +292,7 @@ CeresLabX US TV | Horror    (3 channels, 3 playing)
     CeresLabX US TV | Horror | HauntTV    [OK]
     CeresLabX US TV | Horror | Watch it Scream!    [OK]
 
-CeresLabX US TV | International    (32 channels, 26 playing)
+CeresLabX US TV | International    (32 channels, 27 playing)
     CeresLabX US TV | International | ABN Africa    [OK]
     CeresLabX US TV | International | ABN TV India    [OK]
     CeresLabX US TV | International | ABN Urdu    [OK]
@@ -312,7 +312,7 @@ CeresLabX US TV | International    (32 channels, 26 playing)
     CeresLabX US TV | International | MBC America    [OK]
     CeresLabX US TV | International | MBC Drama USA    [OK]
     CeresLabX US TV | International | MBC Masr USA    [OK]
-    CeresLabX US TV | International | NTD TV    [BAD: recovering]
+    CeresLabX US TV | International | NTD TV    [OK]
     CeresLabX US TV | International | NTD TV English    [OK]
     CeresLabX US TV | International | NTD TV West    [OK]
     CeresLabX US TV | International | Pacific Island Network    [OK]
@@ -326,10 +326,9 @@ CeresLabX US TV | International    (32 channels, 26 playing)
     CeresLabX US TV | International | TV Panou    [BAD: dead]
     CeresLabX US TV | International | VoA TV Persian    [OK]
 
-CeresLabX US TV | Kids    (25 channels, 21 playing)
+CeresLabX US TV | Kids    (24 channels, 21 playing)
     CeresLabX US TV | Kids | Baby Shark TV    [OK]
     CeresLabX US TV | Kids | BabyFirst    [OK]
-    CeresLabX US TV | Kids | BabyFirst Spanish    [BAD: slow]
     CeresLabX US TV | Kids | BabyTV Latin America    [BAD: unverified]
     CeresLabX US TV | Kids | Brat TV    [OK]
     CeresLabX US TV | Kids | Camp Spoopy    [OK]
@@ -356,7 +355,7 @@ CeresLabX US TV | Kids    (25 channels, 21 playing)
 CeresLabX US TV | LGBTQ+    (1 channel, 1 playing)
     CeresLabX US TV | LGBTQ+ | Revry    [OK]
 
-CeresLabX US TV | Local Stations    (143 channels, 135 playing)
+CeresLabX US TV | Local Stations    (142 channels, 136 playing)
     CeresLabX US TV | Local Stations | ABC KAAL    [OK]
     CeresLabX US TV | Local Stations | ABC KATC    [OK]
     CeresLabX US TV | Local Stations | ABC KERO-TV    [OK]
@@ -436,7 +435,7 @@ CeresLabX US TV | Local Stations    (143 channels, 135 playing)
     CeresLabX US TV | Local Stations | KBSV 23.1    [OK]
     CeresLabX US TV | Local Stations | KGW 8 News Portland    [OK]
     CeresLabX US TV | Local Stations | KIIO-LD 10.1    [OK]
-    CeresLabX US TV | Local Stations | KIIO-LD 10.4    [BAD: recovering]
+    CeresLabX US TV | Local Stations | KIIO-LD 10.4    [OK]
     CeresLabX US TV | Local Stations | KMCT-TV 39.1    [OK]
     CeresLabX US TV | Local Stations | KNXV-TV 61.1    [OK]
     CeresLabX US TV | Local Stations | KOCT Channel 18    [OK]
@@ -468,7 +467,6 @@ CeresLabX US TV | Local Stations    (143 channels, 135 playing)
     CeresLabX US TV | Local Stations | NBC WPXI    [OK]
     CeresLabX US TV | Local Stations | NBC WSMV-TV    [OK]
     CeresLabX US TV | Local Stations | NBC WTMJ-TV    [OK]
-    CeresLabX US TV | Local Stations | NBC WTVJ    [BAD: recovering]
     CeresLabX US TV | Local Stations | Outlaw WGGS-TV    [OK]
     CeresLabX US TV | Local Stations | PBS    [OK]
     CeresLabX US TV | Local Stations | PBS KMOS-TV    [BAD: frozen]
@@ -522,7 +520,7 @@ CeresLabX US TV | Movies    (19 channels, 16 playing)
     CeresLabX US TV | Movies | Tribeca Channel    [OK]
     CeresLabX US TV | Movies | Whiplash Cinema    [OK]
 
-CeresLabX US TV | Music    (28 channels, 15 playing)
+CeresLabX US TV | Music    (27 channels, 15 playing)
     CeresLabX US TV | Music | 30A Music    [OK]
     CeresLabX US TV | Music | Avang TV    [OK]
     CeresLabX US TV | Music | Botflix Radioo    [OK]
@@ -537,7 +535,6 @@ CeresLabX US TV | Music    (28 channels, 15 playing)
     CeresLabX US TV | Music | Metaleitor TV    [OK]
     CeresLabX US TV | Music | NEW K-POP    [BAD: unverified]
     CeresLabX US TV | Music | Radio Tele Puissance    [BAD: unverified]
-    CeresLabX US TV | Music | Radio Tele Sentinel    [BAD: recovering]
     CeresLabX US TV | Music | Radio y Television Marti    [OK]
     CeresLabX US TV | Music | Spirit TV    [OK]
     CeresLabX US TV | Music | Stryk TV    [BAD: dead]
@@ -602,18 +599,18 @@ CeresLabX US TV | News    (68 channels, 42 playing)
     CeresLabX US TV | News | LiveNOW from FOX    [OK]
     CeresLabX US TV | News | Local Now    [OK]
     CeresLabX US TV | News | News12 Bronx    [BAD: dead]
-    CeresLabX US TV | News | News12 Brooklyn    [BAD: dead]
+    CeresLabX US TV | News | News12 Brooklyn    [BAD: unverified]
     CeresLabX US TV | News | News12 Conneticut    [BAD: dead]
-    CeresLabX US TV | News | News12 Hudson Valley    [BAD: dead]
+    CeresLabX US TV | News | News12 Hudson Valley    [BAD: unverified]
     CeresLabX US TV | News | News12 Long Island    [BAD: dead]
     CeresLabX US TV | News | News12 New Jersey    [BAD: unverified]
     CeresLabX US TV | News | News12 New York    [OK]
     CeresLabX US TV | News | News12 Westchester    [BAD: dead]
     CeresLabX US TV | News | News12+ Connecticut    [BAD: unverified]
-    CeresLabX US TV | News | News12+ Hudson Valley    [BAD: dead]
+    CeresLabX US TV | News | News12+ Hudson Valley    [BAD: unverified]
     CeresLabX US TV | News | News12+ Long Island    [OK]
     CeresLabX US TV | News | News12+ New Jersey    [BAD: dead]
-    CeresLabX US TV | News | News12+ New York    [BAD: dead]
+    CeresLabX US TV | News | News12+ New York    [BAD: unverified]
     CeresLabX US TV | News | News of the World Arabic    [OK]
     CeresLabX US TV | News | News of the World Spanish    [OK]
     CeresLabX US TV | News | News of the World USA    [OK]
@@ -632,7 +629,7 @@ CeresLabX US TV | News    (68 channels, 42 playing)
     CeresLabX US TV | News | Top Stories by Newsy    [OK]
     CeresLabX US TV | News | USA TODAY    [OK]
 
-CeresLabX US TV | Outdoors    (12 channels, 9 playing)
+CeresLabX US TV | Outdoors    (12 channels, 10 playing)
     CeresLabX US TV | Outdoors | 30A Darcizzle Offshore    [OK]
     CeresLabX US TV | Outdoors | AKC TV    [BAD: frozen]
     CeresLabX US TV | Outdoors | AKC TV Meet the Breeds    [OK]
@@ -643,7 +640,7 @@ CeresLabX US TV | Outdoors    (12 channels, 9 playing)
     CeresLabX US TV | Outdoors | Outside TV    [OK]
     CeresLabX US TV | Outdoors | Pursuit Channel    [OK]
     CeresLabX US TV | Outdoors | PursuitUP    [OK]
-    CeresLabX US TV | Outdoors | Swamiji TV American    [BAD: recovering]
+    CeresLabX US TV | Outdoors | Swamiji TV American    [OK]
     CeresLabX US TV | Outdoors | Waypoint TV    [OK]
 
 CeresLabX US TV | Reality    (9 channels, 9 playing)
@@ -655,9 +652,9 @@ CeresLabX US TV | Reality    (9 channels, 9 playing)
     CeresLabX US TV | Reality | Fear Factor    [OK]
     CeresLabX US TV | Reality | NBC Comedy Vault    [OK]
     CeresLabX US TV | Reality | PBS Antiques Roadshow    [OK]
-    CeresLabX US TV | Reality | Survivor    [OK]
+    CeresLabX US TV | Reality | Survivor    [OK: last check slow]
 
-CeresLabX US TV | Religious    (77 channels, 64 playing)
+CeresLabX US TV | Religious    (74 channels, 64 playing)
     CeresLabX US TV | Religious | Aastha International    [OK]
     CeresLabX US TV | Religious | ABHP TV    [OK]
     CeresLabX US TV | Religious | ABN Afghanistan    [OK]
@@ -666,7 +663,6 @@ CeresLabX US TV | Religious    (77 channels, 64 playing)
     CeresLabX US TV | Religious | Al Horreya TV    [OK]
     CeresLabX US TV | Religious | Al-Fady TV    [OK]
     CeresLabX US TV | Religious | Al-Mahdi TV    [OK]
-    CeresLabX US TV | Religious | Aliento Vision    [BAD: recovering]
     CeresLabX US TV | Religious | Alkarma TV Australia    [OK]
     CeresLabX US TV | Religious | Alkarma TV Middle East    [OK]
     CeresLabX US TV | Religious | Alkarma TV North America & Canada    [OK]
@@ -687,11 +683,10 @@ CeresLabX US TV | Religious    (77 channels, 64 playing)
     CeresLabX US TV | Religious | Daystar TV    [OK]
     CeresLabX US TV | Religious | Dr. Gene Scott    [OK]
     CeresLabX US TV | Religious | Elevation Church Network    [OK]
-    CeresLabX US TV | Religious | ESNE TV    [BAD: slow]
     CeresLabX US TV | Religious | EWTN (United States)    [OK]
     CeresLabX US TV | Religious | EWTN (United States) Spanish    [OK]
     CeresLabX US TV | Religious | Faith TV    [BAD: slow]
-    CeresLabX US TV | Religious | GCN America    [BAD: recovering]
+    CeresLabX US TV | Religious | GCN America    [BAD: slow]
     CeresLabX US TV | Religious | Global Buddhist Network    [BAD: dead]
     CeresLabX US TV | Religious | Gospel Truth TV    [OK]
     CeresLabX US TV | Religious | Harvest USA    [OK]
@@ -731,7 +726,6 @@ CeresLabX US TV | Religious    (77 channels, 64 playing)
     CeresLabX US TV | Religious | TBN Armenia    [OK]
     CeresLabX US TV | Religious | TBN Inspire    [BAD: dead]
     CeresLabX US TV | Religious | TBN Pacific    [OK]
-    CeresLabX US TV | Religious | TBN Ukraine    [BAD: recovering]
     CeresLabX US TV | Religious | The Now Network    [OK]
     CeresLabX US TV | Religious | The Word Network    [OK]
     CeresLabX US TV | Religious | Velayat TV Network    [OK]
@@ -754,7 +748,7 @@ CeresLabX US TV | Spanish    (20 channels, 16 playing)
     CeresLabX US TV | Spanish | Canal de la Fe    [OK]
     CeresLabX US TV | Spanish | Canela TV    [OK]
     CeresLabX US TV | Spanish | Cine Sony    [OK]
-    CeresLabX US TV | Spanish | De Pelicula US    [BAD: dead]
+    CeresLabX US TV | Spanish | De Pelicula US    [BAD: slow]
     CeresLabX US TV | Spanish | Estrella Games    [BAD: unverified]
     CeresLabX US TV | Spanish | Estrella News    [OK]
     CeresLabX US TV | Spanish | Estrella TV    [OK]
@@ -773,7 +767,7 @@ CeresLabX US TV | Spanish    (20 channels, 16 playing)
 
 CeresLabX US TV | Sports    (32 channels, 31 playing)
     CeresLabX US TV | Sports | 30A Golf Kingdom    [OK]
-    CeresLabX US TV | Sports | ACC Digital Network | REPLAY: Football Classic    [OK]
+    CeresLabX US TV | Sports | ACC Digital Network    [OK]
     CeresLabX US TV | Sports | ACL Cornhole TV    [OK]
     CeresLabX US TV | Sports | American Ninja Warrior    [OK]
     CeresLabX US TV | Sports | beIN SPORTS XTRA    [OK]
@@ -789,7 +783,7 @@ CeresLabX US TV | Sports    (32 channels, 31 playing)
     CeresLabX US TV | Sports | NHRA TV    [OK]
     CeresLabX US TV | Sports | Overtime    [OK]
     CeresLabX US TV | Sports | Pac-12 Insider    [OK]
-    CeresLabX US TV | Sports | PGA Tour | REPLAY: 2014 Hero World Challenge    [OK]
+    CeresLabX US TV | Sports | PGA Tour    [OK]
     CeresLabX US TV | Sports | Pickleball TV    [OK]
     CeresLabX US TV | Sports | Rally TV    [OK]
     CeresLabX US TV | Sports | Slopes TV    [OK]
@@ -829,7 +823,7 @@ CeresLabX US TV | True Crime & Justice    (10 channels, 10 playing)
     CeresLabX US TV | True Crime & Justice | Unsolved Mysteries    [OK]
 
 CeresLabX US TV | TV Series    (13 channels, 12 playing)
-    CeresLabX US TV | TV Series | Binge    [OK]
+    CeresLabX US TV | TV Series | Binge    [OK: last check slow]
     CeresLabX US TV | TV Series | Dark Matter TV    [OK]
     CeresLabX US TV | TV Series | Don't Tell The Bride    [OK]
     CeresLabX US TV | TV Series | Impossible Quiz Show    [OK]
@@ -882,6 +876,14 @@ CeresLabX US TV | Other    (34 channels, 28 playing)
     CeresLabX US TV | Other | Whiplash II    [OK]
     CeresLabX US TV | Other | Window TV    [OK]
     CeresLabX US TV | Other | Wired2FishTV    [OK]
+
+CeresLabX US TV | Not Working    (6 channels, 0 playing)
+    CeresLabX US TV | Not Working | Aliento Vision    [LISTED: not working (slow), kept for recordings until Thu 2:49 PM CT]
+    CeresLabX US TV | Not Working | BabyFirst Spanish    [LISTED: not working (slow), kept for recordings until Thu 2:49 PM CT]
+    CeresLabX US TV | Not Working | ESNE TV    [LISTED: not working (slow), kept for recordings until Thu 2:49 PM CT]
+    CeresLabX US TV | Not Working | NBC WTVJ    [LISTED: not working (dead), kept for recordings until Thu 2:49 PM CT]
+    CeresLabX US TV | Not Working | Radio Tele Sentinel    [LISTED: not working (slow), kept for recordings until Thu 2:49 PM CT]
+    CeresLabX US TV | Not Working | TBN Ukraine    [LISTED: not working (slow), kept for recordings until Thu 2:49 PM CT]
 
 Personal Free TV Kingdavid3g | Action & Adventure    (14 channels, 14 playing)
     Personal Free TV Kingdavid3g | Action & Adventure | 50 Cent Action (720p)    [OK]
@@ -947,7 +949,7 @@ Personal Free TV Kingdavid3g | Auto    (12 channels, 12 playing)
     Personal Free TV Kingdavid3g | Auto | Pluto TV Cars    [OK]
     Personal Free TV Kingdavid3g | Auto | POWERNATION    [OK]
     Personal Free TV Kingdavid3g | Auto | POWERNATION (1080p)    [OK]
-    Personal Free TV Kingdavid3g | Auto | Top Gear (720p)    [OK]
+    Personal Free TV Kingdavid3g | Auto | Top Gear (720p)    [OK: last check slow]
     Personal Free TV Kingdavid3g | Auto | Top Gear (720p)    [OK]
     Personal Free TV Kingdavid3g | Auto | Top Gear (720p)    [OK]
 
@@ -986,7 +988,7 @@ Personal Free TV Kingdavid3g | Business & Finance    (10 channels, 10 playing)
 
 Personal Free TV Kingdavid3g | Classic TV    (21 channels, 21 playing)
     Personal Free TV Kingdavid3g | Classic TV | 21 Jump Street (720p)    [OK]
-    Personal Free TV Kingdavid3g | Classic TV | 80s Rewind    [OK]
+    Personal Free TV Kingdavid3g | Classic TV | 80s Rewind    [OK: last check unverified]
     Personal Free TV Kingdavid3g | Classic TV | Alfred Hitchcock Presents (1080p)    [OK]
     Personal Free TV Kingdavid3g | Classic TV | BET Classics    [OK]
     Personal Free TV Kingdavid3g | Classic TV | Beverly Hillbillies    [OK]
@@ -1138,7 +1140,7 @@ Personal Free TV Kingdavid3g | Entertainment    (22 channels, 20 playing)
     Personal Free TV Kingdavid3g | Entertainment | Hollywire (720p)    [OK]
     Personal Free TV Kingdavid3g | Entertainment | Logo Pluto TV    [OK]
     Personal Free TV Kingdavid3g | Entertainment | Mark Rober TV (1080p)    [OK]
-    Personal Free TV Kingdavid3g | Entertainment | Mr. Beast (1080p)    [OK]
+    Personal Free TV Kingdavid3g | Entertainment | Mr. Beast (1080p)    [OK: last check dead]
     Personal Free TV Kingdavid3g | Entertainment | MrBeast (1080p)    [OK]
     Personal Free TV Kingdavid3g | Entertainment | Mythical 24/7 (1080p) [Geo-blocked]    [OK]
     Personal Free TV Kingdavid3g | Entertainment | Pluto TV Franchise Favorites    [OK]
@@ -1192,7 +1194,7 @@ Personal Free TV Kingdavid3g | Food & Cooking    (34 channels, 32 playing)
     Personal Free TV Kingdavid3g | Food & Cooking | The Jamie Oliver Channel (1080p)    [OK]
     Personal Free TV Kingdavid3g | Food & Cooking | Top Chef Vault (1080p)    [OK]
     Personal Free TV Kingdavid3g | Food & Cooking | Warner Bros. TV Sweet Escapes    [OK]
-    Personal Free TV Kingdavid3g | Food & Cooking | Wine Watches & Whiskey (1080p)    [OK: last check slow]
+    Personal Free TV Kingdavid3g | Food & Cooking | Wine Watches & Whiskey (1080p)    [OK]
 
 Personal Free TV Kingdavid3g | Game Shows    (20 channels, 17 playing)
     Personal Free TV Kingdavid3g | Game Shows | BUZZR (720p)    [OK]
@@ -1219,7 +1221,7 @@ Personal Free TV Kingdavid3g | Game Shows    (20 channels, 17 playing)
 Personal Free TV Kingdavid3g | Gaming & Esports    (1 channel, 1 playing)
     Personal Free TV Kingdavid3g | Gaming & Esports | Team Liquid (1080p)    [OK]
 
-Personal Free TV Kingdavid3g | Government & Public Access    (9 channels, 8 playing)
+Personal Free TV Kingdavid3g | Government & Public Access    (8 channels, 8 playing)
     Personal Free TV Kingdavid3g | Government & Public Access | All Babies Channel (720p)    [OK]
     Personal Free TV Kingdavid3g | Government & Public Access | Dove Channel (1080p)    [OK]
     Personal Free TV Kingdavid3g | Government & Public Access | Dove Channel (1080p)    [OK]
@@ -1227,13 +1229,12 @@ Personal Free TV Kingdavid3g | Government & Public Access    (9 channels, 8 play
     Personal Free TV Kingdavid3g | Government & Public Access | Miramax Channel (1080p) [Geo-blocked]    [OK]
     Personal Free TV Kingdavid3g | Government & Public Access | MotoGP Channel (1080p)    [OK]
     Personal Free TV Kingdavid3g | Government & Public Access | The Bob Ross Channel (720p) [Geo-blocked]    [OK]
-    Personal Free TV Kingdavid3g | Government & Public Access | The LEGO Channel (1080p)    [BAD: recovering]
     Personal Free TV Kingdavid3g | Government & Public Access | The Martha Stewart Channel (1080p)    [OK]
 
-Personal Free TV Kingdavid3g | Health & Fitness    (4 channels, 4 playing)
+Personal Free TV Kingdavid3g | Health & Fitness    (4 channels, 3 playing)
     Personal Free TV Kingdavid3g | Health & Fitness | Doctor Who Classic    [OK]
     Personal Free TV Kingdavid3g | Health & Fitness | Doctor Who Classic (720p)    [OK]
-    Personal Free TV Kingdavid3g | Health & Fitness | Doctor Who Classic (1080p)    [OK: last check dead]
+    Personal Free TV Kingdavid3g | Health & Fitness | Doctor Who Classic (1080p)    [BAD: dead]
     Personal Free TV Kingdavid3g | Health & Fitness | Dr. G Medical Examiner (1080p)    [OK]
 
 Personal Free TV Kingdavid3g | Home & Lifestyle    (34 channels, 29 playing)
@@ -1288,7 +1289,7 @@ Personal Free TV Kingdavid3g | International    (5 channels, 4 playing)
     Personal Free TV Kingdavid3g | International | Nolly Africa HD (1080p) [Geo-blocked]    [OK]
     Personal Free TV Kingdavid3g | International | NTD TV English (1080p)    [OK]
 
-Personal Free TV Kingdavid3g | Kids    (40 channels, 37 playing)
+Personal Free TV Kingdavid3g | Kids    (40 channels, 36 playing)
     Personal Free TV Kingdavid3g | Kids | 90's Kids    [OK]
     Personal Free TV Kingdavid3g | Kids | 90s Kids TV 2    [OK]
     Personal Free TV Kingdavid3g | Kids | Baby Einstein (720p)    [OK]
@@ -1301,7 +1302,7 @@ Personal Free TV Kingdavid3g | Kids    (40 channels, 37 playing)
     Personal Free TV Kingdavid3g | Kids | ducktv (720p)    [OK]
     Personal Free TV Kingdavid3g | Kids | Forever Kids    [OK]
     Personal Free TV Kingdavid3g | Kids | iCarly TV    [OK]
-    Personal Free TV Kingdavid3g | Kids | Kartoon Channel (720p)    [OK: last check dead]
+    Personal Free TV Kingdavid3g | Kids | Kartoon Channel (720p)    [BAD: dead]
     Personal Free TV Kingdavid3g | Kids | Kartoon Channel! (720p)    [OK]
     Personal Free TV Kingdavid3g | Kids | Kartoon Channel! (720p)    [OK]
     Personal Free TV Kingdavid3g | Kids | Kids Movie Club    [OK]
@@ -1336,7 +1337,7 @@ Personal Free TV Kingdavid3g | LGBTQ+    (3 channels, 3 playing)
     Personal Free TV Kingdavid3g | LGBTQ+ | Revry (1080p)    [OK]
 
 Personal Free TV Kingdavid3g | Live: MMA    (1 channel, 1 playing)
-    Personal Free TV Kingdavid3g | Live: MMA | Swerve Sports (720p) | 5:02 PM CT: Baddest Babes in MMA: Schneider vs. Bennett    [OK]
+    Personal Free TV Kingdavid3g | Live: MMA | Swerve Sports (720p)    [OK]
 
 Personal Free TV Kingdavid3g | Local Stations    (60 channels, 27 playing)
     Personal Free TV Kingdavid3g | Local Stations | ABC 2 Baltimore MD (WMAR) (720p)    [BAD: dead]
@@ -1716,7 +1717,7 @@ Personal Free TV Kingdavid3g | Shopping    (12 channels, 11 playing)
     Personal Free TV Kingdavid3g | Shopping | Shop LC (1080p)    [OK]
     Personal Free TV Kingdavid3g | Shopping | Shop LC (1080p)    [OK]
 
-Personal Free TV Kingdavid3g | Spanish    (70 channels, 63 playing)
+Personal Free TV Kingdavid3g | Spanish    (70 channels, 61 playing)
     Personal Free TV Kingdavid3g | Spanish | AMC en Español (720p) [Geo-blocked]    [OK]
     Personal Free TV Kingdavid3g | Spanish | BeIN SPORTS XTRA En Espanol (720p)    [BAD: dead]
     Personal Free TV Kingdavid3g | Spanish | beIN Sports XTRA en Espanol (1080p)    [OK]
@@ -1741,7 +1742,7 @@ Personal Free TV Kingdavid3g | Spanish    (70 channels, 63 playing)
     Personal Free TV Kingdavid3g | Spanish | CSI: Miami en español    [OK]
     Personal Free TV Kingdavid3g | Spanish | CSI: NY en español    [OK]
     Personal Free TV Kingdavid3g | Spanish | El Reino Infantil    [OK]
-    Personal Free TV Kingdavid3g | Spanish | Estrella Games (1080p)    [OK: last check dead]
+    Personal Free TV Kingdavid3g | Spanish | Estrella Games (1080p)    [BAD: dead]
     Personal Free TV Kingdavid3g | Spanish | Estrella Games (1080p)    [OK]
     Personal Free TV Kingdavid3g | Spanish | Estrella Games (1080p)    [OK]
     Personal Free TV Kingdavid3g | Spanish | Estrella News (720p)    [OK]
@@ -1751,7 +1752,7 @@ Personal Free TV Kingdavid3g | Spanish    (70 channels, 63 playing)
     Personal Free TV Kingdavid3g | Spanish | Estrella News (1080p)    [OK]
     Personal Free TV Kingdavid3g | Spanish | Estrella News (1080p)    [OK]
     Personal Free TV Kingdavid3g | Spanish | Estrella News (1080p)    [OK]
-    Personal Free TV Kingdavid3g | Spanish | Estrella TV (720p)    [OK: last check dead]
+    Personal Free TV Kingdavid3g | Spanish | Estrella TV (720p)    [BAD: dead]
     Personal Free TV Kingdavid3g | Spanish | Estrella TV (1080p)    [OK]
     Personal Free TV Kingdavid3g | Spanish | Estrella TV (1080p)    [OK]
     Personal Free TV Kingdavid3g | Spanish | Estrella TV East (1080p)    [OK]
@@ -1789,16 +1790,16 @@ Personal Free TV Kingdavid3g | Spanish    (70 channels, 63 playing)
     Personal Free TV Kingdavid3g | Spanish | XITE Siempre Latino (1080p)    [BAD: dead]
 
 Personal Free TV Kingdavid3g | Sports    (85 channels, 74 playing)
-    Personal Free TV Kingdavid3g | Sports | ACC Digital Network (1080p) | REPLAY: Football Classic    [OK]
+    Personal Free TV Kingdavid3g | Sports | ACC Digital Network (1080p)    [OK]
     Personal Free TV Kingdavid3g | Sports | ACCDN (1080p)    [BAD: dead]
     Personal Free TV Kingdavid3g | Sports | American Ninja Warrior (1080p)    [OK]
     Personal Free TV Kingdavid3g | Sports | AWSN (720p)    [OK]
     Personal Free TV Kingdavid3g | Sports | BeIN SPORTS XTRA (720p)    [BAD: dead]
     Personal Free TV Kingdavid3g | Sports | beIN SPORTS XTRA (1080p)    [OK]
     Personal Free TV Kingdavid3g | Sports | BeIN Sports XTRA (1080p)    [OK]
-    Personal Free TV Kingdavid3g | Sports | Bellator MMA | REPLAY: Bellator 125: Manhoef vs Marshall    [OK]
+    Personal Free TV Kingdavid3g | Sports | Bellator MMA    [OK]
     Personal Free TV Kingdavid3g | Sports | Big 12 Studios (1080p)    [OK]
-    Personal Free TV Kingdavid3g | Sports | Big 12 Studios (1080p) | REPLAY: Big 12 Men's College Football Replay    [OK]
+    Personal Free TV Kingdavid3g | Sports | Big 12 Studios (1080p)    [OK]
     Personal Free TV Kingdavid3g | Sports | CBS Sports HQ (720p)    [OK]
     Personal Free TV Kingdavid3g | Sports | Channel Fight (1080p)    [OK]
     Personal Free TV Kingdavid3g | Sports | Cricket Gold (1080p)    [OK]
@@ -1807,7 +1808,7 @@ Personal Free TV Kingdavid3g | Sports    (85 channels, 74 playing)
     Personal Free TV Kingdavid3g | Sports | DraftKings Network (1080p)    [OK]
     Personal Free TV Kingdavid3g | Sports | ESPN8 The Ocho (1080p)    [OK]
     Personal Free TV Kingdavid3g | Sports | FIFA+ (720p)    [OK]
-    Personal Free TV Kingdavid3g | Sports | Fox Sports (720p) | REPLAY: Fox College Football - Big 12: Utah at TCU    [OK]
+    Personal Free TV Kingdavid3g | Sports | Fox Sports (720p)    [OK]
     Personal Free TV Kingdavid3g | Sports | FOX Sports (1080p)    [OK]
     Personal Free TV Kingdavid3g | Sports | FOX Sports (1080p) [Geo-blocked]    [OK]
     Personal Free TV Kingdavid3g | Sports | Fubo Sports Network (1080p) [Geo-blocked]    [BAD: dead]
@@ -1818,7 +1819,7 @@ Personal Free TV Kingdavid3g | Sports    (85 channels, 74 playing)
     Personal Free TV Kingdavid3g | Sports | MLB (720p)    [OK]
     Personal Free TV Kingdavid3g | Sports | MLB (720p) [Not 24/7]    [BAD: dead]
     Personal Free TV Kingdavid3g | Sports | MLB Channel (1080p) [Geo-blocked]    [OK]
-    Personal Free TV Kingdavid3g | Sports | Monster Jam | REPLAY: Monster Jam Replay    [OK]
+    Personal Free TV Kingdavid3g | Sports | Monster Jam    [OK]
     Personal Free TV Kingdavid3g | Sports | MSG SportsZone (720p)    [OK]
     Personal Free TV Kingdavid3g | Sports | Nascar (1080p) [Geo-blocked]    [OK]
     Personal Free TV Kingdavid3g | Sports | NASCAR Channel (1080p)    [OK]
@@ -1826,7 +1827,7 @@ Personal Free TV Kingdavid3g | Sports    (85 channels, 74 playing)
     Personal Free TV Kingdavid3g | Sports | NBC Sports (1080p)    [OK]
     Personal Free TV Kingdavid3g | Sports | NBC Sports NOW (720p)    [OK]
     Personal Free TV Kingdavid3g | Sports | NBC Sports NOW (1080p)    [OK]
-    Personal Free TV Kingdavid3g | Sports | NFL Channel (720p) | REPLAY: NFL Game Re-Airs    [OK]
+    Personal Free TV Kingdavid3g | Sports | NFL Channel (720p)    [OK]
     Personal Free TV Kingdavid3g | Sports | NFL Channel (1080p) [Geo-blocked]    [OK]
     Personal Free TV Kingdavid3g | Sports | NHL Network (1080p)    [BAD: dead]
     Personal Free TV Kingdavid3g | Sports | NHRA TV (720p)    [BAD: dead]
@@ -1835,8 +1836,8 @@ Personal Free TV Kingdavid3g | Sports    (85 channels, 74 playing)
     Personal Free TV Kingdavid3g | Sports | PBR RidePass (720p)    [OK]
     Personal Free TV Kingdavid3g | Sports | PFL (720p)    [OK]
     Personal Free TV Kingdavid3g | Sports | PFL MMA    [OK]
+    Personal Free TV Kingdavid3g | Sports | PGA TOUR    [OK]
     Personal Free TV Kingdavid3g | Sports | PGA Tour (1080p) [Geo-blocked]    [OK]
-    Personal Free TV Kingdavid3g | Sports | PGA TOUR | REPLAY: 2014 Hero World Challenge    [OK]
     Personal Free TV Kingdavid3g | Sports | PickleballTV (1080p) [Geo-blocked]    [OK]
     Personal Free TV Kingdavid3g | Sports | PokerGO    [OK]
     Personal Free TV Kingdavid3g | Sports | RACER Select (1080p)    [OK]
@@ -1854,14 +1855,14 @@ Personal Free TV Kingdavid3g | Sports    (85 channels, 74 playing)
     Personal Free TV Kingdavid3g | Sports | Surfing+ (1080p)    [OK]
     Personal Free TV Kingdavid3g | Sports | Team USA TV (1080p)    [OK]
     Personal Free TV Kingdavid3g | Sports | Tennis Channel 2 (1080p) [Geo-blocked]    [OK]
-    Personal Free TV Kingdavid3g | Sports | TennisChannel 2 (720p) | REPLAY: Australian Open Encore    [OK]
+    Personal Free TV Kingdavid3g | Sports | TennisChannel 2 (720p)    [OK]
     Personal Free TV Kingdavid3g | Sports | The NBA Channel (720p)    [OK]
     Personal Free TV Kingdavid3g | Sports | The NBA Channel (1080p) [Geo-blocked]    [OK]
     Personal Free TV Kingdavid3g | Sports | TNA Wrestling (720p)    [OK]
     Personal Free TV Kingdavid3g | Sports | TNA Wrestling (1080p)    [OK]
-    Personal Free TV Kingdavid3g | Sports | Top Rank Classics | REPLAY: Julio Cesar Chavez vs Ivan Robinson    [OK]
+    Personal Free TV Kingdavid3g | Sports | Top Rank Classics    [OK]
     Personal Free TV Kingdavid3g | Sports | TRACE Sportstar (1080p)    [OK]
-    Personal Free TV Kingdavid3g | Sports | UEFA Champions League (720p) | REPLAY: UCL Match Replay    [OK]
+    Personal Free TV Kingdavid3g | Sports | UEFA Champions League (720p)    [OK]
     Personal Free TV Kingdavid3g | Sports | UFC    [OK]
     Personal Free TV Kingdavid3g | Sports | UFC (1080p)    [OK]
     Personal Free TV Kingdavid3g | Sports | UFC (1080p) [Geo-blocked]    [OK]
@@ -2034,7 +2035,7 @@ Personal Free TV Kingdavid3g | Other    (55 channels, 50 playing)
     Personal Free TV Kingdavid3g | Other | RIG TV (1080p)    [OK]
     Personal Free TV Kingdavid3g | Other | Rig TV (1080p)    [OK]
     Personal Free TV Kingdavid3g | Other | RightNow TV (720p)    [OK]
-    Personal Free TV Kingdavid3g | Other | RVTV (1080p) [Geo-blocked]    [BAD: recovering]
+    Personal Free TV Kingdavid3g | Other | RVTV (1080p) [Geo-blocked]    [BAD: slow]
     Personal Free TV Kingdavid3g | Other | Saved by the Bell (1080p)    [OK]
     Personal Free TV Kingdavid3g | Other | Scares by Shudder    [OK]
     Personal Free TV Kingdavid3g | Other | SLVR (1080p)    [OK]
@@ -2050,6 +2051,9 @@ Personal Free TV Kingdavid3g | Other    (55 channels, 50 playing)
     Personal Free TV Kingdavid3g | Other | Valuetainment (1080p)    [OK]
     Personal Free TV Kingdavid3g | Other | WaypointTV (1080p)    [OK]
     Personal Free TV Kingdavid3g | Other | Zoomer TV (1080p)    [BAD: dead]
+
+Personal Free TV Kingdavid3g | Not Working    (1 channel, 0 playing)
+    Personal Free TV Kingdavid3g | Not Working | The LEGO Channel (1080p)    [LISTED: not working (frozen), kept for recordings until Thu 2:49 PM CT]
 
 Streaming-TV | Action & Adventure    (9 channels, 6 playing)
     Streaming-TV | Action & Adventure | Best Action TV    [OK]
@@ -2110,7 +2114,7 @@ Streaming-TV | Black Entertainment    (21 channels, 11 playing)
     Streaming-TV | Black Entertainment | Revolt (1080p)    [BAD: dead]
     Streaming-TV | Black Entertainment | Revolt Mixtape    [BAD: dead]
     Streaming-TV | Black Entertainment | Trace Urban    [OK]
-    Streaming-TV | Black Entertainment | Trace Urban (720p)    [OK]
+    Streaming-TV | Black Entertainment | Trace Urban (720p)    [OK: last check slow]
     Streaming-TV | Black Entertainment | Urban Action TV    [OK]
 
 Streaming-TV | Business & Finance    (12 channels, 5 playing)
@@ -2387,7 +2391,7 @@ Streaming-TV | Government & Public Access    (98 channels, 34 playing)
     Streaming-TV | Government & Public Access | Stockton GovTV (Stockton CA) (720p)    [BAD: dead]
     Streaming-TV | Government & Public Access | Story Television    [OK]
     Streaming-TV | Government & Public Access | Super Channel Uncovered Canada (720p)    [BAD: dead]
-    Streaming-TV | Government & Public Access | Tampa Bay Communnity Network TBCN (Tampa Bay FL) (480p)    [BAD: unverified]
+    Streaming-TV | Government & Public Access | Tampa Bay Communnity Network TBCN (Tampa Bay FL) (480p)    [BAD: dead]
     Streaming-TV | Government & Public Access | Temecula TV (Temecula CA) (1080p)    [BAD: unverified]
     Streaming-TV | Government & Public Access | The Florida Channel (480p)    [BAD: dead]
     Streaming-TV | Government & Public Access | The Library Channel TV18 (360p)    [BAD: unverified]
@@ -2599,7 +2603,7 @@ Streaming-TV | Local Stations    (236 channels, 62 playing)
     Streaming-TV | Local Stations | KARE-DT1 (1080p)    [OK]
     Streaming-TV | Local Stations | KBEV Spectrum Channel 6 [Beverly Hills] (1080p)    [BAD: unverified]
     Streaming-TV | Local Stations | KBMT-DT1 (1080p)    [OK]
-    Streaming-TV | Local Stations | KCAT Public Media TV (1080p)    [BAD: unverified]
+    Streaming-TV | Local Stations | KCAT Public Media TV (1080p)    [BAD: dead]
     Streaming-TV | Local Stations | KCMN-LD6 (1080p)    [BAD: dead]
     Streaming-TV | Local Stations | KFMB CBS 8    [OK]
     Streaming-TV | Local Stations | KFMB-DT1 (1080p)    [OK]
@@ -2760,8 +2764,8 @@ Streaming-TV | Movies    (24 channels, 17 playing)
     Streaming-TV | Movies | TVS Drive In Movie (360p)    [OK]
     Streaming-TV | Movies | Victor Valley Movies (1080p) [Not 24/7]    [BAD: dead]
 
-Streaming-TV | Music    (40 channels, 27 playing)
-    Streaming-TV | Music | 30A Music Channel    [OK]
+Streaming-TV | Music    (39 channels, 27 playing)
+    Streaming-TV | Music | 30A Music Channel    [OK: last check slow]
     Streaming-TV | Music | 90s Throwback    [OK]
     Streaming-TV | Music | Blues TV    [OK]
     Streaming-TV | Music | California Music Channel    [OK]
@@ -2784,7 +2788,6 @@ Streaming-TV | Music    (40 channels, 27 playing)
     Streaming-TV | Music | Radio Javan TV (1080p)    [BAD: unverified]
     Streaming-TV | Music | Radio Ritmo (1080p) [Not 24/7]    [OK]
     Streaming-TV | Music | Super Simple Songs (1080p)    [BAD: dead]
-    Streaming-TV | Music | The Country Network (720p)    [BAD: unverified]
     Streaming-TV | Music | The Ultimate Music Channel (1080p)    [BAD: dead]
     Streaming-TV | Music | Toonami Aftermath Radio (480p)    [OK]
     Streaming-TV | Music | TVS Music Network (720p)    [OK]
@@ -2802,7 +2805,7 @@ Streaming-TV | Music    (40 channels, 27 playing)
     Streaming-TV | Music | XITE Rock    [OK]
     Streaming-TV | Music | Yo! MTV    [OK]
 
-Streaming-TV | Nature & Animals    (30 channels, 23 playing)
+Streaming-TV | Nature & Animals    (29 channels, 23 playing)
     Streaming-TV | Nature & Animals | 30A The Beach Show (720p)    [OK]
     Streaming-TV | Nature & Animals | BBC Earth    [OK]
     Streaming-TV | Nature & Animals | BBC Earth (720p)    [BAD: dead]
@@ -2817,7 +2820,6 @@ Streaming-TV | Nature & Animals    (30 channels, 23 playing)
     Streaming-TV | Nature & Animals | Cats 24/7    [OK]
     Streaming-TV | Nature & Animals | Coeur Ocean TV    [BAD: dead]
     Streaming-TV | Nature & Animals | Dogs 24/7    [OK]
-    Streaming-TV | Nature & Animals | Fernandina Beach City Meeting (Fernandina Beach FL) (720p) [Not 24/7]    [BAD: recovering]
     Streaming-TV | Nature & Animals | Love Nature 4K    [BAD: dead]
     Streaming-TV | Nature & Animals | Love Nature (1080p)    [BAD: dead]
     Streaming-TV | Nature & Animals | Mad Dog and Merrill (540p) [Not 24/7]    [OK]
@@ -2987,7 +2989,7 @@ Streaming-TV | Reality    (36 channels, 29 playing)
     Streaming-TV | Reality | Ultimate Builds    [OK]
     Streaming-TV | Reality | Warner Bros. TV Say Yes to the Dress    [OK]
 
-Streaming-TV | Religious    (23 channels, 20 playing)
+Streaming-TV | Religious    (22 channels, 20 playing)
     Streaming-TV | Religious | 3ABN Canada    [OK]
     Streaming-TV | Religious | 3ABN Dare To Dream Network    [OK]
     Streaming-TV | Religious | 3ABN English    [OK]
@@ -3004,7 +3006,6 @@ Streaming-TV | Religious    (23 channels, 20 playing)
     Streaming-TV | Religious | EWTN Asia-Pacific (720p) [Not 24/7]    [OK]
     Streaming-TV | Religious | EWTN Europe (720p) [Not 24/7]    [OK]
     Streaming-TV | Religious | God's Learning Channel (480p)    [OK]
-    Streaming-TV | Religious | Gospel Broadcasting Network (GBN) (1080p)    [BAD: slow]
     Streaming-TV | Religious | Hope Channel Africa (1080p)    [OK]
     Streaming-TV | Religious | Life! Christian Broadcasting Network (360p)    [OK]
     Streaming-TV | Religious | Living Faith TV (540p)    [BAD: dead]
@@ -3060,7 +3061,7 @@ Streaming-TV | Shopping    (20 channels, 16 playing)
     Streaming-TV | Shopping | Shop LC (1080p)    [OK]
     Streaming-TV | Shopping | The Shopping Channel (720p)    [OK]
 
-Streaming-TV | Spanish    (72 channels, 43 playing)
+Streaming-TV | Spanish    (72 channels, 44 playing)
     Streaming-TV | Spanish | 3ABN Latino    [OK]
     Streaming-TV | Spanish | AFV en Español (720p) [Not 24/7]    [BAD: dead]
     Streaming-TV | Spanish | AFV en Español (720p) [Not 24/7]    [BAD: dead]
@@ -3118,7 +3119,7 @@ Streaming-TV | Spanish    (72 channels, 43 playing)
     Streaming-TV | Spanish | Sony Canal Competencias    [BAD: dead]
     Streaming-TV | Spanish | Sony Canal Escape Perfecto    [OK]
     Streaming-TV | Spanish | Sony Canal Novelas    [BAD: unverified]
-    Streaming-TV | Spanish | SUMtv Latino (1080p)    [BAD: frozen]
+    Streaming-TV | Spanish | SUMtv Latino (1080p)    [OK]
     Streaming-TV | Spanish | Telemundo Corpus Christi    [OK]
     Streaming-TV | Spanish | Telemundo Noticias California    [BAD: dead]
     Streaming-TV | Spanish | Telemundo Noticias Florida    [BAD: unverified]
@@ -3138,7 +3139,7 @@ Streaming-TV | Sports    (64 channels, 38 playing)
     Streaming-TV | Sports | beIN SPORTS XTRA    [OK]
     Streaming-TV | Sports | BeIN SPORTS XTRA (720p)    [BAD: dead]
     Streaming-TV | Sports | BeIN Sports XTRA (1080p)    [OK]
-    Streaming-TV | Sports | Bellator MMA | REPLAY: Bellator 125: Manhoef vs Marshall    [OK]
+    Streaming-TV | Sports | Bellator MMA    [OK]
     Streaming-TV | Sports | Billiards+    [OK]
     Streaming-TV | Sports | Bleav Football    [BAD: dead]
     Streaming-TV | Sports | Boxing TV (1080p)    [BAD: dead]
@@ -3160,17 +3161,17 @@ Streaming-TV | Sports    (64 channels, 38 playing)
     Streaming-TV | Sports | MLB    [OK]
     Streaming-TV | Sports | MLB (720p) [Not 24/7]    [BAD: dead]
     Streaming-TV | Sports | MMA-TV    [OK]
-    Streaming-TV | Sports | Monster Jam | REPLAY: Monster Jam Replay    [OK]
+    Streaming-TV | Sports | Monster Jam    [OK]
     Streaming-TV | Sports | NBC Sports    [OK]
     Streaming-TV | Sports | NFL (720p)    [BAD: dead]
-    Streaming-TV | Sports | NFL Channel | REPLAY: NFL Game Re-Airs    [OK]
+    Streaming-TV | Sports | NFL Channel    [OK]
     Streaming-TV | Sports | NHL (1080p)    [BAD: dead]
     Streaming-TV | Sports | NHRA TV (720p)    [BAD: dead]
     Streaming-TV | Sports | Origin Sports (1080p)    [BAD: dead]
     Streaming-TV | Sports | Pac 12 Insider (720p)    [OK]
     Streaming-TV | Sports | PBR RidePass    [OK]
     Streaming-TV | Sports | PFL MMA    [OK]
-    Streaming-TV | Sports | PGA Tour | REPLAY: 2014 Hero World Challenge    [OK]
+    Streaming-TV | Sports | PGA Tour    [OK]
     Streaming-TV | Sports | Poker Go (1080p)    [BAD: dead]
     Streaming-TV | Sports | PokerGo    [OK]
     Streaming-TV | Sports | PokerGO    [BAD: dead]
@@ -3183,8 +3184,8 @@ Streaming-TV | Sports    (64 channels, 38 playing)
     Streaming-TV | Sports | The Cycling Channel    [BAD: dead]
     Streaming-TV | Sports | TNA Wrestling    [OK]
     Streaming-TV | Sports | TNA Wrestling (1080p)    [BAD: dead]
+    Streaming-TV | Sports | Top Rank Classics    [OK]
     Streaming-TV | Sports | Top Rank Classics (1080p)    [BAD: dead]
-    Streaming-TV | Sports | Top Rank Classics | REPLAY: Julio Cesar Chavez vs Ivan Robinson    [OK]
     Streaming-TV | Sports | Trace Sports Stars (1080p)    [OK]
     Streaming-TV | Sports | Triton Poker    [OK]
     Streaming-TV | Sports | TVS Bowling Network (720p)    [OK]
@@ -3377,7 +3378,7 @@ Streaming-TV | Other    (170 channels, 106 playing)
     Streaming-TV | Other | GoodLife 45 (720p) [Not 24/7]    [OK]
     Streaming-TV | Other | Grande-ish    [OK]
     Streaming-TV | Other | Heritage Tourism    [OK]
-    Streaming-TV | Other | Heritage+    [OK: last check frozen]
+    Streaming-TV | Other | Heritage+    [OK]
     Streaming-TV | Other | Hoop TV    [OK]
     Streaming-TV | Other | HSN2    [OK]
     Streaming-TV | Other | Humraaz TV [Not 24/7]    [BAD: unverified]
@@ -3480,3 +3481,8 @@ Streaming-TV | Other    (170 channels, 106 playing)
     Streaming-TV | Other | Youtoo America (1080p)    [BAD: dead]
     Streaming-TV | Other | Youtoo America (1080p)    [BAD: dead]
     Streaming-TV | Other | Три Ангела    [OK]
+
+Streaming-TV | Not Working    (3 channels, 0 playing)
+    Streaming-TV | Not Working | Fernandina Beach City Meeting (Fernandina Beach FL) (720p) [Not 24/7]    [LISTED: not working (dead), kept for recordings until Thu 2:49 PM CT]
+    Streaming-TV | Not Working | Gospel Broadcasting Network (GBN) (1080p)    [LISTED: not working (slow), kept for recordings until Thu 2:49 PM CT]
+    Streaming-TV | Not Working | The Country Network (720p)    [LISTED: not working (unverified), kept for recordings until Thu 2:49 PM CT]

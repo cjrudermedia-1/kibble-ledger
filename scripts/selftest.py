@@ -128,6 +128,8 @@ def test_matching() -> None:
         "Fox.News.Channel.HD.us2": guide.GuideChannel("Fox.News.Channel.HD.us2", ["Fox News Channel HD"], ""),
         "KTRK-DT.us_locals1": guide.GuideChannel("KTRK-DT.us_locals1", ["KTRK-DT"], ""),
         "KRGV-DT.us_locals1": guide.GuideChannel("KRGV-DT.us_locals1", ["KRGV-DT"], ""),
+        "5421f71da6af422839419cb3": guide.GuideChannel("5421f71da6af422839419cb3", ["Pluto Totally Different"], ""),
+        "6a16-66635fc0ca7b22f4c3a2d743": guide.GuideChannel("6a16-66635fc0ca7b22f4c3a2d743", ["CW Forever"], ""),
     }
     saved = (guide.USE_CALLSIGN, guide.FUZZY_CUTOFF)
     guide.USE_CALLSIGN, guide.FUZZY_CUTOFF = True, 0.92  # test balanced matching logic
@@ -152,6 +154,15 @@ def _match_cases(chans: dict) -> None:
     for (tvg, name), cid in want.items():
         got = idx.match(tvg, name)
         check(f"match {name!r}", (got[0] if got else None) == cid, f"got {got}")
+    by_url = {
+        "https://jmp2.uk/plu-5421f71da6af422839419cb3.m3u8": "5421f71da6af422839419cb3",
+        "http://x.pluto.tv/stitch/hls/channel/5421f71da6af422839419cb3/master.m3u8?a=1": "5421f71da6af422839419cb3",
+        "https://jmp2.uk/plex-66635fc0ca7b22f4c3a2d743.m3u8": "6a16-66635fc0ca7b22f4c3a2d743",
+        "https://jmp2.uk/plu-000000000000000000000000.m3u8": None,
+    }
+    for url, cid in by_url.items():
+        got = idx.match("pftv.123", "Some Other Name", url)
+        check(f"stream id {url[-40:]!r}", (got[0] if got else None) == cid, f"got {got}")
 
 
 def test_guide_build() -> None:

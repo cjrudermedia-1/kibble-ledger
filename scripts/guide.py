@@ -236,10 +236,31 @@ def read_programmes(path: Path, wanted: set[str], start: dt.datetime, end: dt.da
     return out
 
 
+# Channel ids that FAST services put in their stream links, e.g. Pluto
+# .../channel/<24 hex>/... or jmp2.uk/plu-<id>, Samsung jmp2.uk/sam-<id>,
+# Plex jmp2.uk/plex-<id>, Roku jmp2.uk/rok-<id>. The i.mjh.nz guides use the
+# same ids, so these match exactly even when the channel names differ.
+STREAM_ID_RES = (
+    re.compile(r"/channel/([0-9a-f]{24})(?:[/?]|$)", re.I),
+    re.compile(r"/(?:plu|sam|plex|rok|stv)-([A-Za-z0-9]{8,40})(?:\.m3u8|[/?]|$)"),
+)
+
+
+def stream_ids(url: str) -> list[str]:
+    out: list[str] = []
+    for rx in STREAM_ID_RES:
+        for m in rx.finditer(url):
+            if m.group(1).lower() not in out:
+                out.append(m.group(1).lower())
+    return out
+
+
 class Index:
     def __init__(self, chans: dict[str, GuideChannel]):
         self.by_id = chans
         self.by_lower_id = {cid.lower(): cid for cid in chans}
+        # Plex ids are "<provider>-<channel>": also index the channel part.
+        self.by_tail = {cid.rsplit("-", 1)[-1].lower(): cid for cid in chans if "-" in cid}
         self.by_call: dict[str, list[str]] = {}
         self.by_name: dict[str, list[str]] = {}
         for cid, ch in chans.items():
@@ -255,11 +276,15 @@ class Index:
         cids = sorted(set(cids), key=lambda c: (self.by_id[c].west, len(c), c))
         return cids[0]
 
-    def match(self, tvg_id: str, name: str) -> tuple[str, str] | None:
+    def match(self, tvg_id: str, name: str, url: str = "") -> tuple[str, str] | None:
         if tvg_id and tvg_id in self.by_id:
             return tvg_id, "id"
         if tvg_id and tvg_id.lower() in self.by_lower_id:
             return self.by_lower_id[tvg_id.lower()], "id"
+        for sid in stream_ids(url):
+            cid = self.by_lower_id.get(sid) or self.by_tail.get(sid)
+            if cid:
+                return cid, "stream id"
         if USE_CALLSIGN and not SUBCHANNEL_RE.search(name):
             calls = callsigns(tvg_id, name)
             hits = [cid for cs in calls for cid in self.by_call.get(cs, [])]
@@ -408,7 +433,7 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
                 continue
             tentative: dict[str, tuple[str, str]] = {}
             for c in todo:
-                m = index.match(c["tvg"], c["name"])
+                m = index.match(c["tvg"], c["name"], c["key"])
                 if m:
                     tentative[c["key"]] = m
             wanted = {cid for cid, _ in tentative.values()}
@@ -442,12 +467,15 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
     # Each channel takes the first source in ITS OWN priority order that works:
     # its playlist's own guide first, then the EPG lines top to bottom.
     result: dict[str, tuple[str, str, str]] = {}
+    # An exact match on the channel id inside the stream link wins over
+    # name-based matches from guides listed higher.
     for c in chans:
-        for url in c["candidates"]:
-            hit = found.get((c["key"], url))
-            if hit:
-                result[c["key"]] = (url, hit[0], hit[1])
-                break
+        hits = [(url, found[(c["key"], url)]) for url in c["candidates"] if (c["key"], url) in found]
+        exact = [h for h in hits if h[1][1] in ("id", "stream id")]
+        pick = (exact or hits)[:1]
+        if pick:
+            url, (cid, method) = pick[0]
+            result[c["key"]] = (url, cid, method)
 
     # Write the combined guide. Every channel gets its permanent id; channels
     # that share a guide entry each get their own copy of the listings.

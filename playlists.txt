@@ -1,26 +1,4 @@
-# Playlists to merge into merged.m3u
-#
-# One playlist per line:   Source Label | Playlist URL or file path
-#
-# SWAP A PLAYLIST: replace the URL on its line. Saving this file starts a run.
-# ADD ONE:         add a new line.
-# REMOVE ONE:      delete the line, or put # in front of it.
-#
-# The label is your own name for the playlist. It is written on each channel
-# as source="Label" and listed at the top of merged.m3u. Channels keep the
-# group titles from their own playlist.
-#
-# What works on the right side:
-#   https://example.com/list.m3u                     any public M3U or M3U8 link
-#   https://raw.githubusercontent.com/u/r/main/x.m3u  a playlist in a GitHub repo
-#   https://example.com/list.m3u.gz                  gzip-compressed playlists
-#   sources/my-list.m3u                              a file in this repo's sources/ folder
-#
-# Order matters: playlists are merged top to bottom. If the same stream URL is
-# in two playlists, only the first one keeps it.
-#
-# More iptv-org lists: https://github.com/iptv-org/iptv#playlists
-# (US states: replace the two letters in us-xx.m3u)
+# Label | URL or sources/file.m3u   (one per line, top to bottom, # to disable)
 
 California    | https://iptv-org.github.io/iptv/subdivisions/us-ca.m3u
 Florida       | https://iptv-org.github.io/iptv/subdivisions/us-fl.m3u

@@ -305,7 +305,7 @@ def write_summary(rows: list[tuple[str, str, int, int, int]], total: int, note: 
     if not path:
         return
     lines = [
-        "### Merged playlist",
+        "### Sync",
         "",
         f"**{total} channels.** {note}",
         "",
@@ -406,7 +406,7 @@ def main() -> int:
     first = "#EXTM3U"
     if epg_urls:
         first += f' x-tvg-url="{",".join(epg_urls)}"'
-    header = [first, "#PLAYLIST:Merged playlist"]
+    header = [first]
     for i, (title, url) in enumerate(sources):
         header.append(f"# source: {title} | {kept[i]} channels | {url}")
     content = "\n".join(header) + "\n" + "\n".join(entry.render() for _, entry in merged) + "\n"

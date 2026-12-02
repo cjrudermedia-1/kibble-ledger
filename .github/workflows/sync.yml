@@ -1,10 +1,10 @@
-name: Merge playlists
+name: sync
 
 # GitHub cron cannot run at random intervals. This workflow wakes every
 # 5 minutes (offset from :00, when GitHub's scheduler is busiest) and checks
 # .schedule/next-run. It only does the work when that time has passed, then
 # sets the next run 10 to 20 minutes ahead at random.
-# Editing playlists.txt, a file in sources/, or the script runs it right away.
+# Editing playlists.txt, sources/ or the script runs it right away.
 on:
   schedule:
     - cron: "2-59/5 * * * *"
@@ -13,19 +13,19 @@ on:
     paths:
       - playlists.txt
       - sources/**
-      - scripts/merge_playlists.py
-      - .github/workflows/merge-playlists.yml
+      - scripts/run.py
+      - .github/workflows/sync.yml
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: merge-playlists
+  group: sync
   cancel-in-progress: false
 
 jobs:
-  merge:
+  sync:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
@@ -52,9 +52,9 @@ jobs:
           fi
 
       # ubuntu-latest ships Python 3.12; the script uses only the standard library.
-      - name: Merge playlists
+      - name: Run
         if: steps.gate.outputs.due == 'true'
-        run: python3 scripts/merge_playlists.py
+        run: python3 scripts/run.py
 
       - name: Schedule next run (10 to 20 minutes)
         if: always() && steps.gate.outputs.due == 'true'
@@ -76,7 +76,7 @@ jobs:
             echo "Nothing to commit."
             exit 0
           fi
-          git commit -q -m "Update merged playlist $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git commit -q -m "sync $(date -u +'%Y-%m-%d %H:%M')"
           for i in 1 2 3; do
             git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q && exit 0
             sleep $(( i * 5 ))

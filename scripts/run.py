@@ -26,11 +26,14 @@ Environment variables (all optional):
                  Uses ffprobe (FFmpeg) when installed: it opens each stream
                  and confirms it holds audio or video. Without ffprobe, only
                  an HTTP check is done.
-  STRIKES        a stream is dropped after this many failed checks in a row,
-                 default "2". A stream never seen before is dropped on its
-                 first failure.
-  RECOVER        a dropped stream comes back after this many passed checks
-                 in a row, default "2".
+  WINDOW         number of recent checks remembered per stream, default "6".
+  MAX_FAILS      a stream is left out if more than this many of its recent
+                 checks failed, default "1". Catches streams that flap
+                 between working and failing. A stream must pass its first
+                 check to be added.
+  NEW_CLEAN      a stream with fewer than this many checks must have no
+                 failures at all, default "3".
+  DECODE_SECONDS seconds of video ffmpeg must actually decode, default "4".
   STRICT         "1" to also fail streams that cannot be verified (403,
                  5xx, timeouts, no audio or video), default "1".
   MIN_SPEED      HLS segments must download at least this many times faster
@@ -78,8 +81,6 @@ LINK_BUDGET = float(os.getenv("LINK_BUDGET", "420"))
 DEDUPE_BY_ID = os.getenv("DEDUPE_BY_ID", "0") == "1"
 SKIP_LABELS = [s.strip().lower() for s in os.getenv("SKIP_LABELS", "").split(",") if s.strip()]
 MAX_DEAD_RATIO = float(os.getenv("MAX_DEAD_RATIO", "0.5"))
-STRIKES = max(1, int(os.getenv("STRIKES", "2")))
-RECOVER = max(1, int(os.getenv("RECOVER", "2")))
 STRICT = os.getenv("STRICT", "1") == "1"
 MIN_SPEED = float(os.getenv("MIN_SPEED", "2.0"))
 MAX_STARTUP = float(os.getenv("MAX_STARTUP", "8"))
@@ -87,6 +88,11 @@ CHECK_FROZEN = os.getenv("CHECK_FROZEN", "1") == "1"
 MAX_SEGMENT_BYTES = 40 * 1024 * 1024
 HEALTH_FILE = Path(os.getenv("HEALTH_FILE", ".schedule/health.json"))
 FFPROBE = shutil.which("ffprobe")
+FFMPEG = shutil.which("ffmpeg")
+WINDOW = max(2, int(os.getenv("WINDOW", "6")))
+MAX_FAILS = max(0, int(os.getenv("MAX_FAILS", "1")))
+NEW_CLEAN = max(1, int(os.getenv("NEW_CLEAN", "3")))
+DECODE_SECONDS = float(os.getenv("DECODE_SECONDS", "4"))
 FETCH_TIMEOUT = 30
 FETCH_RETRIES = 3
 LINK_WORKERS = 24
@@ -379,7 +385,39 @@ def check_http(entry: Entry) -> tuple[str, str]:
         return UNKNOWN, str(err)
 
 
-SLOW, FROZEN = "slow", "frozen"
+SLOW, FROZEN, BROKEN = "slow", "frozen", "broken"
+
+FRAME_RE = re.compile(r"^frame=(\d+)", re.M)
+OUT_RE = re.compile(r"^out_time_us=(\d+)", re.M)
+
+
+def check_decode(entry: Entry) -> tuple[str, str]:
+    """Decode a few seconds like a player would; the picture must render."""
+    url = entry.url.split("|", 1)[0]
+    headers = entry.headers()
+    cmd = [FFMPEG, "-nostdin", "-hide_banner", "-v", "error",
+           "-rw_timeout", str(int(LINK_TIMEOUT * 1_000_000))]
+    if url.startswith(("http://", "https://")):
+        cmd += ["-user_agent", headers.pop("User-Agent", USER_AGENT)]
+        extra = "".join(f"{k}: {v}\r\n" for k, v in headers.items())
+        if extra:
+            cmd += ["-headers", extra]
+    cmd += ["-i", url, "-t", str(DECODE_SECONDS), "-map", "0:v:0?", "-map", "0:a:0?",
+            "-f", "null", "-progress", "pipe:1", "-"]
+    try:
+        proc = subprocess.run(cmd, capture_output=True, text=True,
+                              timeout=LINK_TIMEOUT + DECODE_SECONDS + 15)
+    except subprocess.TimeoutExpired:
+        return UNKNOWN, "decode timed out"
+    frames = max((int(n) for n in FRAME_RE.findall(proc.stdout)), default=0)
+    decoded_us = max((int(n) for n in OUT_RE.findall(proc.stdout)), default=0)
+    if decoded_us <= 0:
+        tail = " ".join(proc.stderr.split())[-140:] or "nothing decoded"
+        return BROKEN, f"could not decode: {tail}"
+    clean_end = proc.returncode == 0 and not proc.stderr.strip()
+    if decoded_us < DECODE_SECONDS * 1_000_000 * 0.5 and not clean_end:
+        return BROKEN, f"only {decoded_us / 1e6:.1f}s decoded of {DECODE_SECONDS:g}s"
+    return ALIVE, f"{frames} frames"
 
 INF_RE = re.compile(r"#EXTINF:\s*([\d.]+)")
 BW_RE = re.compile(r"BANDWIDTH=(\d+)")
@@ -446,18 +484,29 @@ def check_hls_quality(entry: Entry) -> tuple[str, str]:
     td = TD_RE.search(text)
     target = float(td.group(1)) if td else max(d for d, _ in segs)
 
-    # Live edge, a little back from the newest segment, like a player.
-    dur, seg_url = segs[-3] if len(segs) >= 3 else segs[-1]
-    t1 = time.monotonic()
-    data, _ = http_get(seg_url, headers, MAX_SEGMENT_BYTES)
-    dl = max(time.monotonic() - t1, 0.001)
-    startup = time.monotonic() - t0
-    if not data:
-        return DEAD, "empty segment"
-    speed = dur / dl
-    mbps = len(data) * 8 / dl / 1e6
-    if speed < MIN_SPEED:
-        return SLOW, f"segment downloads at {speed:.1f}x playback speed ({mbps:.1f} Mbps), need {MIN_SPEED:g}x"
+    # Two consecutive segments near the live edge, like a player buffering.
+    picks = segs[-3:-1] if len(segs) >= 3 else segs[-2:] if len(segs) >= 2 else segs[-1:]
+    total_dur = total_dl = 0.0
+    total_bytes = 0
+    worst = float("inf")
+    startup = 0.0
+    for n, (dur, seg_url) in enumerate(picks):
+        t1 = time.monotonic()
+        data, _ = http_get(seg_url, headers, MAX_SEGMENT_BYTES)
+        dl = max(time.monotonic() - t1, 0.001)
+        if n == 0:
+            startup = time.monotonic() - t0
+        if not data:
+            return DEAD, "empty segment"
+        total_dur += dur
+        total_dl += dl
+        total_bytes += len(data)
+        worst = min(worst, dur / dl)
+    speed = total_dur / total_dl
+    mbps = total_bytes * 8 / total_dl / 1e6
+    if speed < MIN_SPEED or worst < MIN_SPEED * 0.75:
+        return SLOW, (f"segments download at {speed:.1f}x playback speed (slowest {worst:.1f}x, "
+                      f"{mbps:.1f} Mbps), need {MIN_SPEED:g}x")
     if startup > MAX_STARTUP:
         return SLOW, f"took {startup:.1f}s to load the first segment, limit {MAX_STARTUP:g}s"
 
@@ -484,6 +533,10 @@ def check_stream(entry: Entry) -> tuple[str, str]:
         return UNKNOWN, str(err)
     if verdict != ALIVE:
         return verdict, reason
+    if FFMPEG:
+        verdict, reason = check_decode(entry)
+        if verdict != ALIVE:
+            return verdict, reason
     url = entry.url.split("|", 1)[0]
     if not url.startswith(("http://", "https://")):
         return verdict, reason
@@ -498,7 +551,7 @@ def check_stream(entry: Entry) -> tuple[str, str]:
 
 
 def is_failure(verdict: str) -> bool:
-    if verdict in (DEAD, SLOW, FROZEN):
+    if verdict in (DEAD, SLOW, FROZEN, BROKEN):
         return True
     return STRICT and verdict == UNKNOWN
 
@@ -510,11 +563,24 @@ def load_health() -> dict[str, dict]:
         return {}
     out: dict[str, dict] = {}
     for k, v in data.items() if isinstance(data, dict) else []:
-        if isinstance(v, dict):
+        if isinstance(v, dict) and "h" in v:
             out[k] = v
-        elif isinstance(v, int):  # older format: strike count
-            out[k] = {"f": v, "p": 0, "bad": v >= STRIKES}
+        elif isinstance(v, dict):  # older format: fail/pass counters
+            out[k] = {"h": "F" * min(int(v.get("f", 0)) or (2 if v.get("bad") else 0), WINDOW) or "P",
+                      **({"why": v["why"]} if "why" in v else {})}
+        elif isinstance(v, int):  # oldest format: strike count
+            out[k] = {"h": "F" * min(v, WINDOW) or "P"}
     return out
+
+
+def is_good(history: str) -> bool:
+    """history: recent results, oldest first, P = pass, F = fail."""
+    if not history:
+        return False
+    fails = history.count("F")
+    if len(history) < NEW_CLEAN:
+        return fails == 0
+    return fails <= MAX_FAILS
 
 
 def save_health(health: dict[str, dict]) -> None:
@@ -608,7 +674,7 @@ def main() -> int:
         random.shuffle(order)
         def priority(i: int) -> int:
             rec = health.get(merged[i][1].url.split("|", 1)[0])
-            return 0 if rec is None else (1 if rec.get("bad") or rec.get("f") else 2)
+            return 0 if rec is None else (1 if "F" in rec.get("h", "") else 2)
         order.sort(key=priority)
         log(f"checking {len(merged)} streams with {'ffprobe' if FFPROBE else 'HTTP only (ffprobe not found)'}"
             f"{', strict' if STRICT else ''}")
@@ -626,42 +692,42 @@ def main() -> int:
         tally = {v: verdicts.count(v) for v in (ALIVE, DEAD, SLOW, FROZEN, UNKNOWN)}
         log("link check: " + ", ".join(f"{n} {v}" for v, n in tally.items()))
         if merged and tally[DEAD] > len(merged) * MAX_DEAD_RATIO:
-            msg = f"Link check marked {tally[DEAD]} of {len(merged)} dead, so it was ignored this run."
+            msg = (f"Link check marked {tally[DEAD]} of {len(merged)} dead, which points to a network "
+                   f"problem on the runner. Kept the previous playlist.")
             log(msg)
-            note = (note + " " + msg).strip()
-            keep = [item for item in merged if not health.get(item[1].url.split("|", 1)[0], {}).get("bad")]
+            if OUTPUT.exists():
+                write_summary([], 0, msg)
+                return 0
+            # First ever run: nothing to fall back on, so publish unchecked.
+            note = (note + " " + msg + " No previous playlist, so streams were published unchecked.").strip()
+            keep = list(merged)
         else:
             new_health: dict[str, dict] = {}
             keep = []
             for item, (verdict, reason) in zip(merged, results):
                 key = item[1].url.split("|", 1)[0]
                 rec = dict(health.get(key) or {})
-                is_new = not rec
-                rec.setdefault("f", 0); rec.setdefault("p", 0); rec.setdefault("bad", False)
-                if verdict is None:
-                    pass  # not checked this run
-                elif is_failure(verdict):
-                    rec["f"] = min(rec["f"] + 1, STRIKES)
-                    rec["p"] = 0
-                    rec["why"] = f"{verdict}: {reason}"[:200]
-                    if rec["f"] >= STRIKES or is_new:
-                        rec["bad"] = True
-                    log(f"  {verdict} ({rec['f']}/{STRIKES}): [{sources[item[0]][0]}] {item[1].name}: {reason}")
-                else:
-                    rec["p"] = min(rec["p"] + 1, RECOVER)
-                    rec["f"] = 0
-                    rec.pop("why", None)
-                    if rec["bad"] and rec["p"] >= RECOVER:
-                        rec["bad"] = False
-                        log(f"  recovered: [{sources[item[0]][0]}] {item[1].name}")
-                # Never-checked streams are left out in strict mode until they pass.
-                unverified = STRICT and is_new and verdict is None
-                if rec["bad"] or unverified:
-                    dead_counts[item[0]] += 1
-                else:
+                hist = rec.get("h", "")
+                was_good = is_good(hist)
+                if verdict is not None:
+                    failed = is_failure(verdict)
+                    hist = (hist + ("F" if failed else "P"))[-WINDOW:]
+                    if failed:
+                        rec["why"] = f"{verdict}: {reason}"[:200]
+                        log(f"  {verdict} ({hist.count('F')}/{len(hist)} recent fails): "
+                            f"[{sources[item[0]][0]}] {item[1].name}: {reason}")
+                    elif "F" not in hist:
+                        rec.pop("why", None)
+                rec["h"] = hist
+                good = is_good(hist)
+                if good and not was_good and len(hist) > 1:
+                    log(f"  back in: [{sources[item[0]][0]}] {item[1].name}")
+                if good:
                     keep.append(item)
-                if verdict is not None or not is_new:
-                    new_health[key] = {k: rec[k] for k in ("bad", "f", "p", "why") if k in rec}
+                else:
+                    dead_counts[item[0]] += 1
+                if hist:
+                    new_health[key] = {k: rec[k] for k in ("h", "why") if k in rec}
             save_health(new_health)
         merged = keep
         log(f"left out {sum(dead_counts)} streams")
@@ -679,6 +745,12 @@ def main() -> int:
     for i, (title, url) in enumerate(sources):
         header.append(f"# source: {title} | {kept[i]} channels | {url}")
     content = "\n".join(header) + "\n" + "\n".join(entry.render() for _, entry in merged) + "\n"
+
+    if not merged and OUTPUT.exists() and OUTPUT.read_text(encoding="utf-8").count("#EXTINF"):
+        msg = "No streams passed this run. Kept the previous playlist instead of publishing an empty one."
+        log(msg)
+        write_summary([], 0, msg)
+        return 1
 
     size = len(content.encode("utf-8"))
     if size > MAX_OUTPUT_BYTES:

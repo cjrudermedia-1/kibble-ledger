@@ -22,7 +22,7 @@ Group Title | Playlist URL
 - Groups appear in the same order as the lines. Channels are sorted A to Z inside each group.
 - If a stream is in two playlists, it stays only in the first group.
 
-You can edit the file on github.com (pencil icon). The change applies on the next run, or run the workflow by hand from the Actions tab.
+You can edit the file on github.com (pencil icon). Saving it starts a run right away.
 
 ## Files
 
@@ -39,7 +39,13 @@ Set these in the workflow `env:` block.
 | Variable | Default | Purpose |
 |---|---|---|
 | `OUTPUT` | `merged.m3u` | Output file |
-| `CHECK_LINKS` | `0` | Set to `1` to drop streams that do not respond |
+| `CHECK_LINKS` | `1` | Drop streams that are clearly dead (404, 410, unknown host, refused connection). Streams that time out or return 403 are kept, since that is often geo or load related. |
+| `SKIP_LABELS` | empty | Drop channels by iptv-org name label, e.g. `Not 24/7,Geo-blocked` |
+
+Safety checks:
+- A playlist that fails to download, or comes back empty, is replaced by its last good copy in `cache/`.
+- If the link check marks more than half the channels dead, the check is ignored for that run.
+- Duplicates are removed by stream URL and by `tvg-id`. The first group listed keeps the channel.
 
 ## Setup
 
@@ -49,6 +55,6 @@ Set these in the workflow `env:` block.
 
 ## Notes
 
-- GitHub can delay scheduled runs, so real gaps can be longer than 20 minutes.
+- GitHub can delay scheduled runs, so real gaps can be longer than 20 minutes. The 5 minute check is offset from the top of the hour, when GitHub's scheduler is busiest.
 - Each due run commits `.schedule/next-run`. That adds about 70 to 140 commits per day, and it keeps the repo active so GitHub does not turn off the schedule after 60 days.
 - Sources: [iptv-org/iptv](https://github.com/iptv-org/iptv). iptv-org lists only publicly available streams. Check each channel's terms before you share the playlist.

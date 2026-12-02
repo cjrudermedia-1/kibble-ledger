@@ -3,24 +3,30 @@
 
 - Each line of playlists.txt is "Group Title | Playlist URL".
 - Every channel from a playlist is put in that line's group.
-- Fetches each source with retries. If a source fails, the last good copy
-  in cache/ is used so one bad fetch does not empty the playlist.
-- Removes duplicate stream URLs (first occurrence wins).
-- Optional dead-link check (CHECK_LINKS=1).
-- Writes the output only when the channel list changed.
+- Fetches each source with retries. If a fetch fails or returns no channels,
+  the last good copy in cache/ is used.
+- Removes duplicates by stream URL and by tvg-id (first occurrence wins).
+- Optional label filter (SKIP_LABELS) and dead-link check (CHECK_LINKS).
+- If the link check would drop more than half the channels, its result is
+  ignored (that points to a network problem on the runner, not dead streams).
+- Writes the output only when its content changed.
 
 Environment variables (all optional):
-  SOURCES_FILE  default "playlists.txt"
-  OUTPUT        default "merged.m3u"
-  CACHE_DIR     default "cache"
-  CHECK_LINKS   "1" to drop streams that do not respond, default "0"
-  LINK_TIMEOUT  seconds per link check, default "8"
+  SOURCES_FILE   default "playlists.txt"
+  OUTPUT         default "merged.m3u"
+  CACHE_DIR      default "cache"
+  CHECK_LINKS    "1" to drop streams that are clearly dead, default "0"
+  LINK_TIMEOUT   seconds per link check, default "10"
+  SKIP_LABELS    comma list of name labels to drop, e.g. "Not 24/7,Geo-blocked"
+  MAX_DEAD_RATIO ignore the link check if it marks more than this share of
+                 channels dead, default "0.5"
 """
 
 from __future__ import annotations
 
 import os
 import re
+import socket
 import sys
 import time
 import urllib.error
@@ -33,12 +39,20 @@ SOURCES_FILE = Path(os.getenv("SOURCES_FILE", "playlists.txt"))
 OUTPUT = Path(os.getenv("OUTPUT", "merged.m3u"))
 CACHE_DIR = Path(os.getenv("CACHE_DIR", "cache"))
 CHECK_LINKS = os.getenv("CHECK_LINKS", "0") == "1"
-LINK_TIMEOUT = float(os.getenv("LINK_TIMEOUT", "8"))
+LINK_TIMEOUT = float(os.getenv("LINK_TIMEOUT", "10"))
+SKIP_LABELS = [s.strip().lower() for s in os.getenv("SKIP_LABELS", "").split(",") if s.strip()]
+MAX_DEAD_RATIO = float(os.getenv("MAX_DEAD_RATIO", "0.5"))
 FETCH_TIMEOUT = 30
 FETCH_RETRIES = 3
-USER_AGENT = "Mozilla/5.0 (playlist-merger; +https://github.com/iptv-org/iptv)"
+LINK_WORKERS = 24
+USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 
-GROUP_RE = re.compile(r'group-title="([^"]*)"')
+# HTTP codes that mean the stream is gone. Other errors (401, 403, 429, 5xx)
+# are often geo, referrer or load related, so those streams are kept.
+DEAD_STATUS = {404, 410}
+
+ATTR_RE = re.compile(r'([\w-]+)="([^"]*)"')
+GROUP_RE = re.compile(r'group-title="[^"]*"')
 
 
 @dataclass
@@ -47,14 +61,28 @@ class Entry:
     url: str
     options: list[str] = field(default_factory=list)
 
+    def attr(self, name: str) -> str:
+        for key, value in ATTR_RE.findall(self.extinf):
+            if key == name:
+                return value
+        return ""
+
     @property
     def name(self) -> str:
         return self.extinf.rsplit(",", 1)[-1].strip()
 
-    @property
-    def group(self) -> str:
-        m = GROUP_RE.search(self.extinf)
-        return m.group(1) if m else ""
+    def headers(self) -> dict[str, str]:
+        """Request headers the player would send, taken from the entry."""
+        headers = {"User-Agent": self.attr("http-user-agent") or USER_AGENT}
+        referrer = self.attr("http-referrer")
+        for opt in self.options:
+            if opt.startswith("#EXTVLCOPT:http-referrer="):
+                referrer = opt.split("=", 1)[1]
+            elif opt.startswith("#EXTVLCOPT:http-user-agent="):
+                headers["User-Agent"] = opt.split("=", 1)[1]
+        if referrer:
+            headers["Referer"] = referrer
+        return headers
 
     def render(self) -> str:
         return "\n".join([self.extinf, *self.options, self.url])
@@ -77,7 +105,8 @@ def fetch(url: str) -> str:
         except (urllib.error.URLError, TimeoutError, ValueError, OSError) as err:
             last_err = err
             log(f"  attempt {attempt}/{FETCH_RETRIES} failed for {url}: {err}")
-            time.sleep(2 * attempt)
+            if attempt < FETCH_RETRIES:
+                time.sleep(2 * attempt)
     raise RuntimeError(f"giving up on {url}: {last_err}")
 
 
@@ -103,23 +132,6 @@ def slug(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-") or "source"
 
 
-def load_source(title: str, url: str) -> str | None:
-    cache_file = CACHE_DIR / f"{slug(title)}.m3u"
-    try:
-        text = fetch(url)
-        CACHE_DIR.mkdir(parents=True, exist_ok=True)
-        cache_file.write_text(text, encoding="utf-8")
-        log(f"fetched {title}")
-        return text
-    except RuntimeError as err:
-        log(str(err))
-        if cache_file.exists():
-            log(f"using cached copy for {title}")
-            return cache_file.read_text(encoding="utf-8")
-        log(f"no cache for {title}; skipping")
-        return None
-
-
 def parse(text: str) -> list[Entry]:
     entries: list[Entry] = []
     current: Entry | None = None
@@ -139,6 +151,27 @@ def parse(text: str) -> list[Entry]:
     return entries
 
 
+def load_source(title: str, url: str) -> list[Entry] | None:
+    cache_file = CACHE_DIR / f"{slug(title)}.m3u"
+    try:
+        text = fetch(url)
+        entries = parse(text)
+        if not entries:
+            raise RuntimeError(f"{url} returned no channels")
+        CACHE_DIR.mkdir(parents=True, exist_ok=True)
+        cache_file.write_text(text, encoding="utf-8")
+        log(f"fetched {title}: {len(entries)} channels")
+        return entries
+    except RuntimeError as err:
+        log(str(err))
+        if cache_file.exists():
+            entries = parse(cache_file.read_text(encoding="utf-8"))
+            log(f"using cached copy for {title}: {len(entries)} channels")
+            return entries
+        log(f"no cache for {title}; skipping")
+        return None
+
+
 def set_group(entry: Entry, title: str) -> None:
     new_group = f'group-title="{title}"'
     if GROUP_RE.search(entry.extinf):
@@ -148,57 +181,83 @@ def set_group(entry: Entry, title: str) -> None:
         entry.extinf = f"{head} {new_group}{sep}{tail}"
 
 
-def is_alive(url: str) -> bool:
-    # Strip Kodi-style "|header=value" suffixes before checking.
-    clean = url.split("|", 1)[0]
+def is_dead(entry: Entry) -> bool:
+    """True only when the stream is clearly gone."""
+    url = entry.url.split("|", 1)[0]
+    headers = entry.headers()
+    headers["Range"] = "bytes=0-2047"
     try:
-        req = urllib.request.Request(clean, headers={"User-Agent": USER_AGENT, "Range": "bytes=0-1023"})
+        req = urllib.request.Request(url, headers=headers)
         with urllib.request.urlopen(req, timeout=LINK_TIMEOUT) as resp:
-            return resp.status < 400
+            resp.read(2048)
+        return False
+    except urllib.error.HTTPError as err:
+        return err.code in DEAD_STATUS
+    except urllib.error.URLError as err:
+        # DNS failure or refused connection: the host is gone.
+        reason = err.reason
+        return isinstance(reason, (socket.gaierror, ConnectionRefusedError))
     except Exception:
+        # Timeouts, TLS quirks and resets are not proof the stream is dead.
         return False
 
 
 def main() -> int:
-    merged: list[tuple[int, Entry]] = []
-    seen: set[str] = set()
-    sources_ok = 0
-
     sources = read_sources()
     if not sources:
         log(f"no playlists listed in {SOURCES_FILE}")
         return 1
 
+    merged: list[tuple[int, Entry]] = []
+    seen_urls: set[str] = set()
+    seen_ids: set[str] = set()
+    sources_ok = 0
+    skipped_dupes = skipped_labels = 0
+
     for order, (title, url) in enumerate(sources):
-        text = load_source(title, url)
-        if text is None:
+        entries = load_source(title, url)
+        if entries is None:
             continue
         sources_ok += 1
-        for entry in parse(text):
-            key = entry.url.split("|", 1)[0]
-            if key in seen:
+        for entry in entries:
+            if SKIP_LABELS and any(f"[{label}]" in entry.name.lower() for label in SKIP_LABELS):
+                skipped_labels += 1
                 continue
-            seen.add(key)
+            url_key = entry.url.split("|", 1)[0]
+            tvg_id = entry.attr("tvg-id")
+            if url_key in seen_urls or (tvg_id and tvg_id in seen_ids):
+                skipped_dupes += 1
+                continue
+            seen_urls.add(url_key)
+            if tvg_id:
+                seen_ids.add(tvg_id)
             set_group(entry, title)
             merged.append((order, entry))
+
+    log(f"removed {skipped_dupes} duplicates, {skipped_labels} by label")
 
     if sources_ok == 0:
         log("no sources available; leaving existing output untouched")
         return 1
 
     if CHECK_LINKS:
-        with ThreadPoolExecutor(max_workers=16) as pool:
-            alive = list(pool.map(lambda item: is_alive(item[1].url), merged))
-        dropped = len(merged) - sum(alive)
-        merged = [item for item, ok in zip(merged, alive) if ok]
-        log(f"link check dropped {dropped} dead streams")
+        with ThreadPoolExecutor(max_workers=LINK_WORKERS) as pool:
+            dead = list(pool.map(lambda item: is_dead(item[1]), merged))
+        dropped = [item[1].name for item, d in zip(merged, dead) if d]
+        if merged and len(dropped) > len(merged) * MAX_DEAD_RATIO:
+            log(f"link check marked {len(dropped)}/{len(merged)} dead; ignoring it this run")
+        else:
+            merged = [item for item, d in zip(merged, dead) if not d]
+            log(f"link check dropped {len(dropped)} dead streams")
+            for name in dropped:
+                log(f"  dead: {name}")
 
     # Groups keep the order of playlists.txt; channels are A to Z inside each group.
     merged.sort(key=lambda item: (item[0], item[1].name.lower()))
-    body = "\n".join(entry.render() for _, entry in merged)
-    content = f"#EXTM3U\n{body}\n"
+    content = "#EXTM3U\n" + "\n".join(entry.render() for _, entry in merged) + "\n"
 
-    if OUTPUT.exists() and OUTPUT.read_text(encoding="utf-8") == content:
+    old = OUTPUT.read_text(encoding="utf-8") if OUTPUT.exists() else ""
+    if old == content:
         log(f"no changes ({len(merged)} channels)")
     else:
         OUTPUT.write_text(content, encoding="utf-8")

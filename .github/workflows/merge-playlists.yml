@@ -1,12 +1,19 @@
 name: Merge playlists
 
 # GitHub cron cannot run at random intervals. This workflow wakes every
-# 5 minutes and checks .schedule/next-run. It only does the work when that
-# time has passed, then sets the next run 10 to 20 minutes ahead at random.
-# The early-exit runs finish in a few seconds.
+# 5 minutes (offset from :00, when GitHub's scheduler is busiest) and checks
+# .schedule/next-run. It only does the work when that time has passed, then
+# sets the next run 10 to 20 minutes ahead at random.
+# Editing playlists.txt or the script runs it right away.
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "2-59/5 * * * *"
+  push:
+    branches: [main]
+    paths:
+      - playlists.txt
+      - scripts/merge_playlists.py
+      - .github/workflows/merge-playlists.yml
   workflow_dispatch:
 
 permissions:
@@ -22,9 +29,10 @@ jobs:
     timeout-minutes: 10
     env:
       OUTPUT: "merged.m3u"
-      CHECK_LINKS: "0"
+      CHECK_LINKS: "1"
+      SKIP_LABELS: ""
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           fetch-depth: 1
 
@@ -33,21 +41,17 @@ jobs:
         run: |
           now=$(date +%s)
           next=$(cat .schedule/next-run 2>/dev/null || echo 0)
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$now" -ge "$next" ]; then
+          if [ "${{ github.event_name }}" != "schedule" ] || [ "$now" -ge "$next" ]; then
             echo "due=true" >> "$GITHUB_OUTPUT"
           else
             echo "due=false" >> "$GITHUB_OUTPUT"
             echo "Not due. Next run after $(date -u -d @"$next")."
           fi
 
-      - uses: actions/setup-python@v5
-        if: steps.gate.outputs.due == 'true'
-        with:
-          python-version: "3.12"
-
+      # ubuntu-latest ships Python 3.12; the script uses only the standard library.
       - name: Merge playlists
         if: steps.gate.outputs.due == 'true'
-        run: python scripts/merge_playlists.py
+        run: python3 scripts/merge_playlists.py
 
       - name: Schedule next run (10 to 20 minutes)
         if: always() && steps.gate.outputs.due == 'true'
@@ -62,7 +66,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A merged.m3u cache .schedule 2>/dev/null || git add -A .schedule
+          git add -A .schedule
+          [ -f merged.m3u ] && git add merged.m3u
+          [ -d cache ] && git add -A cache
           if git diff --cached --quiet; then
             echo "Nothing to commit."
             exit 0

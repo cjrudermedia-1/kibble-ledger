@@ -43,6 +43,7 @@ import os
 import re
 import sys
 import tempfile
+from concurrent.futures import ThreadPoolExecutor
 import time
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -140,13 +141,22 @@ def download(url: str, dest: Path) -> None:
         src = (run.REPO_ROOT / url).resolve()
         dest.write_bytes(src.read_bytes())
         return
-    req = urllib.request.Request(url, headers={"User-Agent": run.USER_AGENT, "Accept": "*/*"})
-    with urllib.request.urlopen(req, timeout=DOWNLOAD_TIMEOUT) as resp, open(dest, "wb") as fh:
-        while True:
-            chunk = resp.read(1 << 20)
-            if not chunk:
-                break
-            fh.write(chunk)
+    last: Exception | None = None
+    for attempt in range(1, 4):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": run.USER_AGENT, "Accept": "*/*"})
+            with urllib.request.urlopen(req, timeout=DOWNLOAD_TIMEOUT) as resp, open(dest, "wb") as fh:
+                while True:
+                    chunk = resp.read(1 << 20)
+                    if not chunk:
+                        break
+                    fh.write(chunk)
+            return
+        except Exception as err:  # network blips: wait and try again
+            last = err
+            log(f"guide: download attempt {attempt}/3 failed for {url}: {err}")
+            time.sleep(5 * attempt)
+    raise RuntimeError(f"could not download {url}: {last}")
 
 
 def open_xml(path: Path):
@@ -156,20 +166,24 @@ def open_xml(path: Path):
 
 
 def read_channels(path: Path) -> dict[str, GuideChannel]:
-    """Read only the <channel> elements (they come before the listings)."""
+    """Read every <channel> element. Most guides list channels first, but some
+    mix them in with the listings, so the whole file is scanned."""
     chans: dict[str, GuideChannel] = {}
+    root = None
     with open_xml(path) as fh:
-        for event, el in ET.iterparse(fh, events=("end",)):
-            if el.tag in ("display-name", "icon", "url", "lcn"):
+        for event, el in ET.iterparse(fh, events=("start", "end")):
+            if event == "start":
+                if root is None:
+                    root = el
                 continue
             if el.tag == "channel":
                 cid = el.get("id", "")
                 names = [d.text.strip() for d in el.findall("display-name") if d.text and d.text.strip()]
                 icon_el = el.find("icon")
                 chans[cid] = GuideChannel(cid, names, icon_el.get("src", "") if icon_el is not None else "")
-                el.clear()
+                root.clear()
             elif el.tag == "programme":
-                break
+                root.clear()  # skip listings in this pass, keep memory flat
     return chans
 
 
@@ -186,9 +200,10 @@ def parse_time(value: str) -> dt.datetime | None:
         return None
 
 
-def read_programmes(path: Path, wanted: set[str], start: dt.datetime, end: dt.datetime
-                    ) -> dict[str, list[bytes]]:
-    """Collect <programme> elements for the wanted channel ids within the window."""
+def read_programmes(path: Path, wanted: set[str], start: dt.datetime, end: dt.datetime,
+                    span: list | None = None) -> dict[str, list[bytes]]:
+    """Collect <programme> elements for the wanted channel ids within the window.
+    If span is given, it is filled with [earliest start, latest stop] in the file."""
     out: dict[str, list[bytes]] = {}
     root = None
     with open_xml(path) as fh:
@@ -203,6 +218,15 @@ def read_programmes(path: Path, wanted: set[str], start: dt.datetime, end: dt.da
                 root.clear()  # drop finished elements so memory stays flat
                 continue
             cid = el.get("channel", "")
+            if span is not None:
+                # Timestamps compare as text (YYYYmmddHHMMSS); close enough for a date range.
+                st = el.get("start", "")[:14]
+                sp = (el.get("stop", "") or st)[:14]
+                if not span:
+                    span.append([st, sp])
+                else:
+                    span[0][0] = min(span[0][0], st)
+                    span[0][1] = max(span[0][1], sp)
             if cid in wanted:
                 p_start = parse_time(el.get("start", ""))
                 p_stop = parse_time(el.get("stop", "")) or p_start
@@ -292,8 +316,11 @@ def read_epg_lines() -> list[tuple[str, str]]:
 def plan_hash(prep: dict, epg_lines: list[tuple[str, str]]) -> str:
     h = hashlib.sha1()
     for _, xinf, url, _ in prep["entries"]:
+        e = run.Entry(extinf=xinf, url=url)
         h.update(url.split("|", 1)[0].encode())
-        h.update(xinf.encode())
+        h.update(f"{e.attr('tvg-id')}|{e.attr('tvg-url')}|{e.name}".encode())
+    for order in sorted(prep.get("source_epg", {})):
+        h.update(f"{order}:{prep['source_epg'][order]}".encode())
     for label, url in epg_lines:
         h.update(f"{label}|{url}".encode())
     h.update(f"{GENERIC_BLOCK_MIN}|{MATCHING}|{GUIDE_DAYS}|{GUIDE_FORMAT}".encode())
@@ -349,18 +376,35 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
     source_stats = []
 
     with tempfile.TemporaryDirectory() as tmp:
+        paths = {url: Path(tmp) / f"g{n}.xml" for n, url in enumerate(all_urls)}
+        errors: dict[str, str] = {}
+
+        def fetch_one(url: str) -> None:
+            try:
+                download(url, paths[url])
+            except Exception as err:
+                errors[url] = str(err)
+
+        t_dl = time.monotonic()
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            list(pool.map(fetch_one, all_urls))
+        log(f"guide: downloaded {len(all_urls) - len(errors)}/{len(all_urls)} guides in {time.monotonic() - t_dl:.0f}s")
+
         for n, url in enumerate(all_urls):
             todo = [c for c in chans if url in c["candidates"]]
             if not todo:
                 continue
-            path = Path(tmp) / f"g{n}.xml"
+            path = paths[url]
             t0 = time.monotonic()
+            if url in errors:
+                log(f"guide: could not load {url}: {errors[url]}")
+                source_stats.append((url, "failed", 0, 0, ""))
+                continue
             try:
-                download(url, path)
                 index = Index(read_channels(path))
             except Exception as err:
-                log(f"guide: could not load {url}: {err}")
-                source_stats.append((url, "failed", 0, 0))
+                log(f"guide: could not read {url}: {err}")
+                source_stats.append((url, "unreadable", 0, 0, ""))
                 continue
             tentative: dict[str, tuple[str, str]] = {}
             for c in todo:
@@ -368,7 +412,15 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
                 if m:
                     tentative[c["key"]] = m
             wanted = {cid for cid, _ in tentative.values()}
-            progs = read_programmes(path, wanted, win_start, win_end) if wanted else {}
+            span: list = []
+            try:
+                progs = read_programmes(path, wanted, win_start, win_end, span)
+            except Exception as err:
+                log(f"guide: could not read listings in {url}: {err}")
+                progs = {}
+            first_t = parse_time(span[0][0]) if span else None
+            last_t = parse_time(span[0][1]) if span else None
+            listings = (f"{first_t:%b %d} to {last_t:%b %d}" if first_t and last_t else "none")
             used = 0
             for key, (cid, method) in tentative.items():
                 rows = progs.get(cid, [])
@@ -381,9 +433,11 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
                 used += 1
             size_mb = path.stat().st_size / 1e6
             path.unlink(missing_ok=True)
-            log(f"guide: {url}: {len(index.by_id)} channels, {len(tentative)} matched, "
-                f"{used} with listings ({size_mb:.0f} MB, {time.monotonic() - t0:.0f}s)")
-            source_stats.append((url, "ok", len(tentative), used))
+            log(f"guide: {url}: {len(index.by_id)} channels, listings {listings}, {len(tentative)} matched, "
+                f"{used} with current listings ({size_mb:.0f} MB, {time.monotonic() - t0:.0f}s)")
+            stale = last_t is not None and last_t < now
+            source_stats.append((url, "stale" if stale else "ok", len(tentative), used,
+                                 f"{len(index.by_id)} channels, {listings}"))
 
     # Each channel takes the first source in ITS OWN priority order that works:
     # its playlist's own guide first, then the EPG lines top to bottom.
@@ -474,9 +528,9 @@ def _summary(methods: dict[str, int], stats: list, generic: list[str]) -> None:
     lines = ["### Guide", "", "| Guide source used | Channels |", "|---|---|"]
     for m, n in sorted(methods.items(), key=lambda kv: -kv[1]):
         lines.append(f"| {m} | {n} |")
-    lines += ["", "| Guide file | Status | Matched | With listings |", "|---|---|---|---|"]
-    for url, st, matched, used in stats:
-        lines.append(f"| {url.rsplit('/', 1)[-1]} | {st} | {matched} | {used} |")
+    lines += ["", "| Guide file | Status | Contents | Matched | Used |", "|---|---|---|---|---|"]
+    for url, st, matched, used, contents in stats:
+        lines.append(f"| {url.rsplit('/', 1)[-1]} | {st} | {contents} | {matched} | {used} |")
     if generic:
         lines += ["", f"<details><summary>{len(generic)} channels on the generic guide</summary>", ""]
         lines += [f"- {g}" for g in generic[:500]]

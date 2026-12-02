@@ -1,0 +1,183 @@
+#!/usr/bin/env python3
+"""Offline self-test. Runs at the start of every sync; if any check fails,
+the run stops before anything is published, so a broken edit can never
+replace a working playlist or guide. Takes about a second, no network."""
+
+from __future__ import annotations
+
+import datetime as dt
+import gzip
+import json
+import os
+import sys
+import tempfile
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import run  # noqa: E402
+import guide  # noqa: E402
+
+failures: list[str] = []
+
+
+def check(name: str, cond: bool, detail: str = "") -> None:
+    if not cond:
+        failures.append(f"{name} {detail}".strip())
+
+
+def test_playlist_parsing() -> None:
+    text = ('﻿#EXTM3U x-tvg-url="http://e/a.xml"\r\n'
+            '#EXTINF:-1 tvg-id="x" group-title="News",Name, with comma\r\n'
+            '#EXTVLCOPT:http-referrer=https://r/\r\nhttp://s/1\r\n'
+            '#EXTINF:-1,No attrs\nhttp://s/2|referer=https://k/&user-agent=UA\n')
+    entries = run.parse(run.decode(text.encode("utf-8")))
+    check("parse count", len(entries) == 2, str(len(entries)))
+    check("name with comma", entries[0].name == "Name, with comma", entries[0].name)
+    check("group kept", entries[0].attr("group-title") == "News")
+    check("vlc referrer", entries[0].headers().get("Referer") == "https://r/")
+    h = entries[1].headers()
+    check("kodi headers", h.get("Referer") == "https://k/" and h.get("User-Agent") == "UA", str(h))
+    run.tag_source(entries[1], "Lbl")
+    check("source tag", entries[1].attr("source") == "Lbl" and entries[1].name == "No attrs", entries[1].extinf)
+    run.set_attr(entries[1], "tvg-id", "ch.1")
+    run.set_attr(entries[0], "tvg-id", "ch.2")
+    check("set_attr add", entries[1].attr("tvg-id") == "ch.1", entries[1].extinf)
+    check("set_attr replace", entries[0].attr("tvg-id") == "ch.2" and entries[0].name == "Name, with comma")
+    check("stable id", run.stable_id("http://s/1") == run.stable_id("http://s/1")
+          and run.stable_id("http://s/1") != run.stable_id("http://s/2"))
+
+
+def test_sources_file() -> None:
+    with tempfile.TemporaryDirectory() as tmp:
+        p = Path(tmp) / "p.txt"
+        p.write_text("# c\nA | http://a\nEPG X | http://g\nbad\nA | http://a\nB|http://b\n", encoding="utf-8")
+        old = run.SOURCES_FILE
+        run.SOURCES_FILE = p
+        try:
+            check("playlists", run.read_sources() == [("A", "http://a"), ("B", "http://b")], str(run.read_sources()))
+            check("epg lines", guide.read_epg_lines() == [("EPG X", "http://g")], str(guide.read_epg_lines()))
+        finally:
+            run.SOURCES_FILE = old
+
+
+def test_health_rules() -> None:
+    saved = (run.NEW_CLEAN, run.MAX_FAILS)
+    run.NEW_CLEAN, run.MAX_FAILS = 3, 1  # test the logic, not the user's settings
+    try:
+        _health_cases()
+    finally:
+        run.NEW_CLEAN, run.MAX_FAILS = saved
+
+
+def _health_cases() -> None:
+    cases = {"": False, "P": True, "F": False, "PF": False, "PPP": True, "PPF": True,
+             "PPFPPF": False, "PFPFPF": False, "FPPPPP": True, "FFPPPP": False}
+    for hist, want in cases.items():
+        check(f"is_good({hist!r})", run.is_good(hist) == want)
+    check("strict unknown fails", run.is_failure(run.UNKNOWN) == run.STRICT)  # follows the setting
+    check("dead fails", run.is_failure(run.DEAD))
+
+
+def test_matching() -> None:
+    chans = {
+        "ESPN.HD.us2": guide.GuideChannel("ESPN.HD.us2", ["ESPN HD"], ""),
+        "A.and.E.HD.East.us2": guide.GuideChannel("A.and.E.HD.East.us2", ["A&E HD East"], ""),
+        "A.and.E.HD.Pacific.us2": guide.GuideChannel("A.and.E.HD.Pacific.us2", ["A&E HD Pacific"], ""),
+        "FS1.Fox.Sports.1.HD.us2": guide.GuideChannel("FS1.Fox.Sports.1.HD.us2", ["FS1 Fox Sports 1 HD"], ""),
+        "Fox.News.Channel.HD.us2": guide.GuideChannel("Fox.News.Channel.HD.us2", ["Fox News Channel HD"], ""),
+        "KTRK-DT.us_locals1": guide.GuideChannel("KTRK-DT.us_locals1", ["KTRK-DT"], ""),
+        "KRGV-DT.us_locals1": guide.GuideChannel("KRGV-DT.us_locals1", ["KRGV-DT"], ""),
+    }
+    saved = (guide.USE_CALLSIGN, guide.FUZZY_CUTOFF)
+    guide.USE_CALLSIGN, guide.FUZZY_CUTOFF = True, 0.92  # test balanced matching logic
+    try:
+        _match_cases(chans)
+    finally:
+        guide.USE_CALLSIGN, guide.FUZZY_CUTOFF = saved
+
+
+def _match_cases(chans: dict) -> None:
+    idx = guide.Index(chans)
+    want = {
+        ("ESPN.us", "ESPN (1080p)"): "ESPN.HD.us2",
+        ("", "A&E"): "A.and.E.HD.East.us2",
+        ("", "FOX Sports 1"): "FS1.Fox.Sports.1.HD.us2",
+        ("", "Fox News Channel"): "Fox.News.Channel.HD.us2",
+        ("ABC.us@KTRKTV", "ABC KTRK-TV (1080p)"): "KTRK-DT.us_locals1",
+        ("KRGV2.us", "KRGV-TV 5.2 (720p)"): None,      # sub-channel: different programming
+        ("", "Fox Weather"): None,                     # must not fuzzy-match Fox News
+        ("", "Hits Radio 24/7"): None,
+    }
+    for (tvg, name), cid in want.items():
+        got = idx.match(tvg, name)
+        check(f"match {name!r}", (got[0] if got else None) == cid, f"got {got}")
+
+
+def test_guide_build() -> None:
+    now = dt.datetime.now(dt.timezone.utc).replace(minute=0, second=0, microsecond=0)
+    rows = []
+    for i in range(6):
+        s, e = now + dt.timedelta(hours=i - 2), now + dt.timedelta(hours=i - 1)
+        rows.append(f'<programme start="{s:%Y%m%d%H%M%S} +0000" stop="{e:%Y%m%d%H%M%S} +0000" '
+                    f'channel="ESPN.HD.us2"><title>Show {i}</title></programme>')
+    # Listings before the channel element: some guides mix them.
+    xml = ('<?xml version="1.0"?><tv>' + rows[0]
+           + '<channel id="ESPN.HD.us2"><display-name>ESPN HD</display-name><icon src="http://i/e.png"/></channel>'
+           + "".join(rows[1:]) + "</tv>")
+    with tempfile.TemporaryDirectory() as tmp:
+        cwd = os.getcwd()
+        os.chdir(tmp)
+        saved = (run.SOURCES_FILE, guide.GUIDE_OUTPUT, guide.MAP_FILE, guide.META_FILE)
+        try:
+            Path("g.xml.gz").write_bytes(gzip.compress(xml.encode()))
+            Path("p.txt").write_text("EPG T | g.xml.gz\n", encoding="utf-8")
+            run.SOURCES_FILE = Path("p.txt")
+            guide.GUIDE_OUTPUT, guide.MAP_FILE, guide.META_FILE = Path("o.xml.gz"), Path("m.json"), Path("meta.json")
+            prep = {"sources": [["S", "x"]], "source_epg": {},
+                    "entries": [[0, '#EXTINF:-1,ESPN', "http://s/espn", []],
+                                [0, '#EXTINF:-1,Music Box', "http://s/music", []]]}
+            real_root = run.REPO_ROOT
+            run.REPO_ROOT = Path(tmp)
+            try:
+                methods = guide.build(prep, guide.read_epg_lines())
+            finally:
+                run.REPO_ROOT = real_root
+            check("guide methods", methods.get("EPG T (name)") == 1 and methods.get("generic guide") == 1, str(methods))
+            root = ET.fromstring(gzip.decompress(Path("o.xml.gz").read_bytes()))
+            ids = {c.get("id") for c in root.findall("channel")}
+            check("guide ids are stable", ids == {run.stable_id("http://s/espn"), run.stable_id("http://s/music")})
+            by: dict[str, list] = {}
+            for p in root.findall("programme"):
+                by.setdefault(p.get("channel"), []).append((p.get("start")[:14], p.get("stop")[:14]))
+            for cid, spans in by.items():
+                spans.sort()
+                gaps = [1 for a, b in zip(spans, spans[1:]) if b[0] != a[1]]
+                check(f"no gaps {cid}", not gaps, str(len(gaps)))
+                hours = (dt.datetime.strptime(spans[-1][1], "%Y%m%d%H%M%S")
+                         - dt.datetime.strptime(spans[0][0], "%Y%m%d%H%M%S")).total_seconds() / 3600
+                check(f"covers window {cid}", hours >= guide.GUIDE_DAYS * 24, f"{hours:.0f}h")
+            logo = json.loads(Path("m.json").read_text())
+            check("logo map", logo.get("http://s/espn", {}).get("logo") == "http://i/e.png", str(logo))
+        finally:
+            run.SOURCES_FILE, guide.GUIDE_OUTPUT, guide.MAP_FILE, guide.META_FILE = saved
+            os.chdir(cwd)
+
+
+def main() -> int:
+    for test in (test_playlist_parsing, test_sources_file, test_health_rules, test_matching, test_guide_build):
+        try:
+            test()
+        except Exception as err:  # a crash is a failure too
+            failures.append(f"{test.__name__} crashed: {type(err).__name__}: {err}")
+    if failures:
+        print("SELF-TEST FAILED, nothing will be published:", file=sys.stderr)
+        for f in failures:
+            print(f"  - {f}", file=sys.stderr)
+        return 1
+    print("self-test passed", file=sys.stderr)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

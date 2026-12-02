@@ -1,8 +1,11 @@
 name: sync
 
-# Every 30 minutes (at :07 and :37, away from the top of the hour when
-# GitHub's scheduler is busiest). Editing playlists.txt, sources/ or the
-# script runs it right away.
+# Runs every 30 minutes. Two timers, so one missing a beat does not matter:
+#   - an outside timer (cron-job.org) that starts this workflow with
+#     trigger=timer, and
+#   - GitHub's own schedule (:07 and :37), which GitHub runs best-effort.
+# A timed start is skipped if a run finished under 20 minutes ago, so the
+# two timers never double up. Pushes and manual runs always go through.
 on:
   schedule:
     - cron: "7,37 * * * *"
@@ -13,8 +16,14 @@ on:
       - sources/**
       - scripts/run.py
       - scripts/guide.py
+      - scripts/selftest.py
       - .github/workflows/sync.yml
   workflow_dispatch:
+    inputs:
+      trigger:
+        description: "manual or timer"
+        required: false
+        default: "manual"
 
 permissions:
   contents: write
@@ -47,7 +56,7 @@ env:
   GENERIC_BLOCK_MIN: "60"
   MATCHING: "balanced"
   # Streams per parallel check job, and the most jobs to run at once.
-  STREAMS_PER_SHARD: "300"
+  STREAMS_PER_SHARD: "150"
   MAX_SHARDS: "10"
 
 jobs:
@@ -55,6 +64,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     outputs:
+      proceed: ${{ steps.gate.outputs.proceed }}
       shards: ${{ steps.plan.outputs.shards }}
       matrix: ${{ steps.plan.outputs.matrix }}
     steps:
@@ -62,8 +72,28 @@ jobs:
         with:
           fetch-depth: 1
 
+      - name: Skip if a timed run just happened
+        id: gate
+        env:
+          EVENT: ${{ github.event_name }}
+          TRIGGER: ${{ github.event.inputs.trigger }}
+        run: |
+          last=$(cat .schedule/last-run 2>/dev/null || echo 0)
+          age=$(( $(date +%s) - last ))
+          if { [ "$EVENT" = "schedule" ] || [ "$TRIGGER" = "timer" ]; } && [ "$age" -lt 1200 ]; then
+            echo "Last run finished $(( age / 60 )) minutes ago; skipping this timed run."
+            echo "proceed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "proceed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Self-test
+        if: steps.gate.outputs.proceed == 'true'
+        run: python3 scripts/selftest.py
+
       - name: Fetch and merge sources
         id: plan
+        if: steps.gate.outputs.proceed == 'true'
         run: |
           count=$(python3 scripts/run.py --stage fetch --work work)
           shards=$(( (count + STREAMS_PER_SHARD - 1) / STREAMS_PER_SHARD ))
@@ -74,6 +104,7 @@ jobs:
           echo "matrix=$(python3 -c "import json;print(json.dumps(list(range($shards))))")" >> "$GITHUB_OUTPUT"
 
       - uses: actions/upload-artifact@v7
+        if: steps.gate.outputs.proceed == 'true'
         with:
           name: prep
           path: |
@@ -83,7 +114,7 @@ jobs:
 
   check:
     needs: fetch
-    if: needs.fetch.result == 'success'
+    if: needs.fetch.result == 'success' && needs.fetch.outputs.proceed == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     strategy:
@@ -103,8 +134,11 @@ jobs:
       - name: Install FFmpeg
         run: |
           if ! command -v ffmpeg >/dev/null; then
-            sudo apt-get update -qq
-            sudo apt-get install -y -qq --no-install-recommends ffmpeg >/dev/null
+            # Try the runner's existing package index first (fast); refresh it only if that fails.
+            sudo apt-get install -y -qq --no-install-recommends ffmpeg >/dev/null 2>&1 || {
+              sudo apt-get update -qq
+              sudo apt-get install -y -qq --no-install-recommends ffmpeg >/dev/null
+            }
           fi
           ffmpeg -version | head -1
 
@@ -121,7 +155,7 @@ jobs:
 
   guide:
     needs: fetch
-    if: needs.fetch.result == 'success'
+    if: needs.fetch.result == 'success' && needs.fetch.outputs.proceed == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -152,7 +186,7 @@ jobs:
 
   publish:
     needs: [fetch, check, guide]
-    if: always() && needs.fetch.result == 'success'
+    if: always() && needs.fetch.result == 'success' && needs.fetch.outputs.proceed == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:

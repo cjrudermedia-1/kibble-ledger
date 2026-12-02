@@ -109,7 +109,7 @@ FETCH_TIMEOUT = 30
 FETCH_RETRIES = 3
 LINK_WORKERS = int(os.getenv("LINK_WORKERS", "48"))
 PER_HOST = max(1, int(os.getenv("PER_HOST", "8")))
-DECODE_SLOTS = max(2, (os.cpu_count() or 2) * 2)
+DECODE_SLOTS = max(4, (os.cpu_count() or 2) * 4)
 RETRY_FAILURES = os.getenv("RETRY_FAILURES", "1") == "1"
 FETCH_WORKERS = 8
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
@@ -605,13 +605,24 @@ def check_stream(entry: Entry) -> tuple[str, str]:
     url = entry.url.split("|", 1)[0]
     with host_slot(url):
         verdict, reason = check_once(entry)
-        if RETRY_FAILURES and is_failure(verdict):
+        if RETRY_FAILURES and is_failure(verdict) and not is_permanent(reason):
             time.sleep(2)
             verdict2, reason2 = check_once(entry)
             if not is_failure(verdict2):
                 return verdict2, reason2 + " (passed on retry)"
             return verdict2, reason2
         return verdict, reason
+
+
+PERMANENT_SIGNS = ("http 403", "http 404", "http 410", "403 forbidden", "404 not found", "410 gone",
+                   "failed to resolve", "name or service not known", "nodename nor servname",
+                   "errno -2", "errno -3", "connection refused")
+
+
+def is_permanent(reason: str) -> bool:
+    """Answers that will not change two seconds later; not worth a retry."""
+    r = reason.lower()
+    return any(sig in r for sig in PERMANENT_SIGNS)
 
 
 def is_failure(verdict: str) -> bool:

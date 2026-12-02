@@ -249,6 +249,14 @@ def test_lineup() -> None:
                   and "    Florida | General | B    [BAD: dead]" in text
                   and "    Florida | General | A    [OK]" in text)
             check("rules survive rewrite", len(run.read_exclusions()) == 4)
+            run.write_lineup({"groups": [["F", "News", 2, [["A", "OK"], ["A", "OK"]]]],
+                              "summary": ["Last sync: test", "ON   F: 2 listed, 2 playing"]})
+            text = run.LINEUP_FILE.read_text(encoding="utf-8")
+            check("summary + every copy listed", "# Last sync: test" in text
+                  and text.count("    F | News | A    [OK]") == 2
+                  and "F | News    (2 channels, 2 playing)" in text
+                  and "\n".join(mine) in text, text[:600])
+            check("summary lines are not rules", len(run.read_exclusions()) == 4)
             run.LINEUP_FILE.unlink()
             check("no file, no rules", run.read_exclusions() == [])
             run.write_lineup([])
@@ -258,11 +266,45 @@ def test_lineup() -> None:
             run.LINEUP_FILE = saved
 
 
+def test_categories() -> None:
+    import categories as c
+    want = {
+        ("ABC 7 Denver CO (KMGH) (720p)", ""): "Local Stations",
+        ("KGW 8 News Portland", "News"): "Local Stations",
+        ("FOX LOCAL Los Angeles", ""): "Local Stations",
+        ("ABC News Live (720p)", ""): "News",
+        ("Merry Christmas TV", ""): "Holiday",
+        ("Pluto TV Movies", ""): "Movies",
+        ("Telemundo Noticias Noreste", ""): "Spanish",
+        ("WeatherNation New York", ""): "Weather",
+        ("Access Hollywood", ""): "Entertainment",
+        ("WWE", ""): "Sports",
+        ("Daystar", "Religious"): "Religious",
+        ("Beach Cam Miami", ""): "Live Cams",
+        ("CAN TV19", "General"): "Government & Public Access",
+        ("Zzq", "Pluto TV"): "Other",
+        ("Zzq", "Comedy"): "Comedy",
+    }
+    for (name, group), cat in want.items():
+        got = c.categorize(name, group)
+        check(f"category {name!r}", got == cat, f"got {got}")
+    check("genre fallback", c.categorize("Zzq", "Samsung TV Plus", ["Reality", "Drama"]) == "Reality")
+    check("host fallback", c.categorize("Zzq", "", None, "https://livestream.telvue.com/x/y.m3u8")
+          == "Government & Public Access")
+    cats = sorted(["Sports", "Other", "Arts & Culture", "news"], key=c.sort_key)
+    check("categories A-Z, Other last", cats == ["Arts & Culture", "news", "Sports", "Other"], str(cats))
+    names = sorted(["channel 10", "Channel 2", "abc", "Zed"], key=c.name_key)
+    check("names A-Z natural", names == ["abc", "Channel 2", "channel 10", "Zed"], str(names))
+    e = run.Entry(extinf='#EXTINF:-1 group-title="News",A, B', url="http://x")
+    e.rename("A, B (Src)")
+    check("rename keeps attrs", e.name == "A, B (Src)" and e.attr("group-title") == "News", e.extinf)
+
+
 def main() -> int:
     os.environ.pop("GITHUB_STEP_SUMMARY", None)  # keep test output out of the run summary
     os.environ["SYNC_WARNINGS"] = "0"  # test inputs are meant to be messy
     for test in (test_playlist_parsing, test_sources_file, test_messy_sources_file, test_health_rules, test_matching, test_guide_build,
-                 test_lineup):
+                 test_lineup, test_categories):
         try:
             test()
         except Exception as err:  # a crash is a failure too

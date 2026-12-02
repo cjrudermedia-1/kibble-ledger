@@ -2,7 +2,9 @@
 """Merge the playlists listed in playlists.txt into one M3U file (ledger.m3u).
 
 - Each line of playlists.txt is "Source Label | Playlist URL".
-- Each channel keeps the group-title from its own playlist.
+- Each channel is filed under one shared category (scripts/categories.py),
+  written as its group-title. Categories are A to Z (Other last) and
+  channels are A to Z inside each category.
 - Each channel gets a source="<Source Label>" attribute, and the file header
   lists every merged playlist, so you can tell where a channel came from.
 - Fetches each source with retries. If a fetch fails or returns no channels,
@@ -83,6 +85,9 @@ from urllib.parse import urlsplit
 from urllib.parse import urljoin
 from dataclasses import dataclass, field
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import categories  # noqa: E402  (same folder)
 
 SOURCES_FILE = Path(os.getenv("SOURCES_FILE", "playlists.txt"))
 LINEUP_FILE = Path(os.getenv("LINEUP_FILE", "lineup.txt"))
@@ -180,6 +185,11 @@ class Entry:
 
     def render(self) -> str:
         return "\n".join([self.extinf, *self.options, self.url])
+
+    def rename(self, new: str) -> None:
+        i = name_start(self.extinf)
+        if i != -1:
+            self.extinf = self.extinf[:i + 1] + new
 
 
 def log(msg: str) -> None:
@@ -824,11 +834,16 @@ def write_summary(rows: list[tuple[str, str, int, int, int]], total: int, note: 
 # ---------------------------------------------------------------- lineup
 
 LINEUP_HEAD = """\
-# LINEUP: every group and channel from every playlist in playlists.txt.
+# LINEUP: every playlist, category and channel from the latest sync.
+# Rewritten by every sync (about every 30 minutes). Channels are filed under
+# shared categories; each playlist is listed in playlists.txt order, its
+# categories A to Z (Other last) and its channels A to Z. Every copy of a
+# channel is listed with its own status, so the counts match the lines.
 #
 # TO LEAVE SOMETHING OUT: cut its line from INCLUDED and paste it under EXCLUDED.
-#   Playlist | Group              leaves out the whole group
-#   Playlist | Group | Channel    leaves out one channel
+#   Playlist | Category           leaves out the whole category
+#   Playlist | Category | Channel leaves out one channel
+#   (the playlist's own original group names work here too)
 #   * is a wildcard:  Texas | *   (a whole playlist)   * | Religious   (that group in every playlist)
 #
 # TO BRING IT BACK: delete the line from EXCLUDED (or move it back under INCLUDED).
@@ -842,6 +857,68 @@ STATUS_RE = re.compile(r"\s+\[(?:OK|BAD)[^\]]*\]\s*$", re.I)
 STATUS_WORDS = {"dead": "dead", "broken": "broken", "slow": "slow", "frozen": "frozen",
                 "unknown": "unverified"}
 NO_GROUP = "(no group)"
+
+
+def load_genres() -> dict[str, list[str]]:
+    """Genres per stream from the last guide build (.schedule/epg-map.json)."""
+    try:
+        data = json.loads(Path(os.getenv("EPG_MAP_FILE", ".schedule/epg-map.json")).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    return {k: v["genres"] for k, v in data.items() if isinstance(v, dict) and v.get("genres")}
+
+
+def disabled_playlists() -> list[str]:
+    """Labels of playlist lines turned off with '#' in playlists.txt."""
+    out = []
+    try:
+        text = SOURCES_FILE.read_bytes().decode("utf-8-sig", errors="replace")
+    except OSError:
+        return out
+    for raw in text.splitlines():
+        line = raw.strip()
+        if not line.startswith("#"):
+            continue
+        body = line.lstrip("#").strip()
+        if "|" not in body:
+            continue
+        label, value = (p.strip() for p in body.split("|", 1))
+        if label and "://" in value and not is_epg_label(label) and not is_block_label(label) \
+                and " " not in value.split("#")[0].strip() and label not in out:
+            out.append(label)
+    return out
+
+
+def lineup_summary(prep: dict, sources, status_list, listed, kept) -> list[str]:
+    """Header lines for lineup.txt: when it was built and what each playlist gave."""
+    now = time.time()
+    stamp = time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime(now))
+    try:
+        from zoneinfo import ZoneInfo
+        import datetime as _dt
+        local = _dt.datetime.fromtimestamp(now, ZoneInfo("America/Chicago")).strftime("%Y-%m-%d %-I:%M %p CT")
+        stamp += f" ({local})"
+    except Exception:
+        pass
+    total_listed, total_kept = sum(listed), sum(kept)
+    lines = [f"Last sync: {stamp}",
+             f"{len(sources)} playlists on, {len(prep.get('off', []))} off. "
+             f"{total_listed} channels listed below, {total_kept} playing.", ""]
+    blocked = prep.get("blocked") or [0] * len(sources)
+    dupes = prep.get("dupes") or [0] * len(sources)
+    for i, (title, _) in enumerate(sources):
+        extra = []
+        if blocked[i]:
+            extra.append(f"{blocked[i]} from blocked hosts left out")
+        if dupes[i]:
+            extra.append(f"{dupes[i]} same stream as an earlier playlist, listed there")
+        if str(status_list[i]).startswith("FAILED"):
+            extra.append(f"download {status_list[i].lower()}")
+        lines.append(f"ON   {title}: {listed[i]} listed, {kept[i]} playing"
+                     + (f" ({'; '.join(extra)})" if extra else ""))
+    for title in prep.get("off", []):
+        lines.append(f"OFF  {title} (turned off in playlists.txt)")
+    return lines
 
 
 def entry_group(entry: Entry) -> str:
@@ -902,11 +979,18 @@ def is_excluded(rules, playlist: str, group: str, name: str) -> bool:
     return False
 
 
-def write_lineup(groups: list[list]) -> None:
+def write_lineup(groups, summary: list[str] | None = None) -> None:
     """groups: [playlist, group, playing, [channel names or [name, status]]].
-    Re-reads the current [EXCLUDED] block right before writing."""
+    Also accepts {"groups": ..., "summary": [...]}. Re-reads the current
+    [EXCLUDED] block right before writing."""
+    if isinstance(groups, dict):
+        summary = groups.get("summary") or summary
+        groups = groups.get("groups") or []
     excluded = read_excluded_block()
-    out = [LINEUP_HEAD, EXCLUDED_MARK, ""]
+    out = [LINEUP_HEAD]
+    if summary:
+        out += [f"# {line}" if line else "#" for line in summary] + [""]
+    out += [EXCLUDED_MARK, ""]
     out += excluded + ([""] if excluded else [])
     out += ["", INCLUDED_MARK, ""]
     for playlist, group, playing, names in groups:
@@ -940,6 +1024,10 @@ def stage_fetch() -> dict | None:
     rules = read_exclusions()
     blocked_hosts = read_blocked_hosts()
     excluded_count = blocked_count = 0
+    genres = load_genres()
+    orig_groups: list[str] = []
+    blocked_by = [0] * len(sources)
+    dupes_by = [0] * len(sources)
     status = ["FAILED, no cache"] * len(sources)
     found = [0] * len(sources)
     skipped_dupes = skipped_labels = 0
@@ -966,17 +1054,24 @@ def stage_fetch() -> dict | None:
             if SKIP_LABELS and any(f"[{label}]" in entry.name.lower() for label in SKIP_LABELS):
                 skipped_labels += 1
                 continue
-            if rules and is_excluded(rules, title, entry_group(entry), entry.name):
+            url_key = entry.url.split("|", 1)[0]
+            source_group = entry.attr("group-title").strip()
+            category = categories.categorize(entry.name, source_group, genres.get(url_key), url_key)
+            if rules and (is_excluded(rules, title, source_group or NO_GROUP, entry.name)
+                          or is_excluded(rules, title, category, entry.name)):
                 excluded_count += 1
                 continue
-            url_key = entry.url.split("|", 1)[0]
             if blocked_hosts and is_blocked(url_key, blocked_hosts):
                 blocked_count += 1
+                blocked_by[order] += 1
                 continue
             tvg_id = entry.attr("tvg-id") if DEDUPE_BY_ID else ""
             if url_key in seen_urls or (tvg_id and tvg_id in seen_ids):
                 skipped_dupes += 1
+                dupes_by[order] += 1
                 continue
+            set_attr(entry, "group-title", category)
+            orig_groups.append(source_group)
             seen_urls.add(url_key)
             if tvg_id:
                 seen_ids.add(tvg_id)
@@ -996,6 +1091,8 @@ def stage_fetch() -> dict | None:
         "sources": sources, "status": status, "found": found, "epg": epg_urls,
         "source_epg": source_epg,
         "excluded": excluded_count,
+        "blocked": blocked_by, "dupes": dupes_by, "orig_groups": orig_groups,
+        "off": disabled_playlists(),
         "entries": [[o, e.extinf, e.url, e.options] for o, e in merged],
     }
 
@@ -1123,8 +1220,20 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
             if logo and not entry.attr("tvg-logo"):
                 set_attr(entry, "tvg-logo", logo)
 
-    # Sources keep the order of playlists.txt; channels are A to Z inside each source.
-    merged.sort(key=lambda item: (item[0], item[1].name.lower()))
+    # Categories A to Z (Other last); channels A to Z inside each category;
+    # same name in the same category: the playlists.txt order decides, and
+    # each copy gets its playlist name added so the copies can be told apart.
+    merged.sort(key=lambda item: (categories.sort_key(entry_group(item[1])),
+                                  categories.name_key(item[1].name), item[0]))
+    seen_names: dict[tuple[str, str], int] = {}
+    for _, e in merged:
+        k = (entry_group(e), e.name.casefold())
+        seen_names[k] = seen_names.get(k, 0) + 1
+    for order, e in merged:
+        if seen_names[(entry_group(e), e.name.casefold())] > 1:
+            e.rename(f"{e.name} ({sources[order][0]})")
+    merged.sort(key=lambda item: (categories.sort_key(entry_group(item[1])),
+                                  categories.name_key(item[1].name), item[0]))
     kept = [0] * len(sources)
     for order, _ in merged:
         kept[order] += 1
@@ -1162,34 +1271,36 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
         return f"BAD: {word}" if word else "BAD: not checked yet"
 
     lineup = []
-    for (order, group) in sorted(grouped, key=lambda k: (k[0], k[1].lower())):
-        es = grouped[(order, group)]
-        by_name: dict[str, str] = {}
-        def rank(st: str) -> int:  # plain OK beats OK-with-warning beats BAD
-            return 0 if st == "OK" else 1 if st.startswith("OK") else 2
-        for e in es:  # same name twice in a group: show the best copy
-            st = status(e)
-            if e.name not in by_name or rank(st) < rank(by_name[e.name]):
-                by_name[e.name] = st
-        names = [[n, by_name[n]] for n in sorted(by_name, key=str.lower)]
+    ok_lines = 0
+    for (order, group) in sorted(grouped, key=lambda k: (k[0], categories.sort_key(k[1]))):
+        es = sorted(grouped[(order, group)], key=lambda e: categories.name_key(e.name))
+        names = [[e.name, status(e)] for e in es]  # every copy, each with its own status
+        ok_lines += sum(1 for _, st in names if st.startswith("OK"))
         playing = sum(1 for e in es if e.url.split("|", 1)[0] in playing_keys)
         lineup.append([sources[order][0], group, playing, names])
+    # The lineup and the playlist come from the same data; say so if they ever differ.
+    if ok_lines != len(merged):
+        warn(f"lineup.txt lists {ok_lines} OK channels but the playlist has {len(merged)}")
+    summary = lineup_summary(prep, sources, status_list=[st for st in prep["status"]],
+                             listed=[sum(1 for o, _ in prep_entries(prep) if o == i) for i in range(len(sources))],
+                             kept=kept)
+    payload = {"groups": lineup, "summary": summary}
     Path(os.getenv("LINEUP_WORK", "work/lineup.json")).parent.mkdir(parents=True, exist_ok=True)
-    Path(os.getenv("LINEUP_WORK", "work/lineup.json")).write_text(json.dumps(lineup), encoding="utf-8")
-    write_lineup(lineup)
+    Path(os.getenv("LINEUP_WORK", "work/lineup.json")).write_text(json.dumps(payload), encoding="utf-8")
+    write_lineup(payload)
 
     nothing_listed = not prep["entries"]  # everything excluded on purpose
     if not merged and not nothing_listed and OUTPUT.exists() and OUTPUT.read_text(encoding="utf-8").count("#EXTINF"):
         msg = "No streams passed this run. Kept the previous playlist instead of publishing an empty one."
-        log(msg)
+        warn(msg)
         write_summary(rows, 0, msg, reasons)
-        return 1
+        return 0
     size = len(content.encode("utf-8"))
     if size > MAX_OUTPUT_BYTES:
         msg = f"Output would be {size // (1024 * 1024)} MB, over GitHub's 100 MB file limit. Kept the old file."
-        log(msg)
+        warn(msg)
         write_summary([], len(merged), msg)
-        return 1
+        return 0
     old = OUTPUT.read_text(encoding="utf-8") if OUTPUT.exists() else ""
     if old == content:
         log(f"no changes ({len(merged)} channels)")

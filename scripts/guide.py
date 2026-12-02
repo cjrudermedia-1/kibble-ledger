@@ -62,7 +62,7 @@ MAP_FILE = Path(os.getenv("EPG_MAP_FILE", ".schedule/epg-map.json"))
 META_FILE = Path(os.getenv("GUIDE_META_FILE", ".schedule/guide-meta.json"))
 DOWNLOAD_TIMEOUT = 120
 # Bump when the guide format changes, so the next run rebuilds it.
-GUIDE_FORMAT = 2
+GUIDE_FORMAT = 3  # bump to force one rebuild after a format change (3: genres saved)
 FUZZY_CUTOFF = {"strict": 1.01, "balanced": 0.92, "aggressive": 0.82}.get(MATCHING, 0.92)
 USE_CALLSIGN = MATCHING != "strict"
 
@@ -305,6 +305,9 @@ class Index:
 
 # ------------------------------------------------------------ generic guide
 
+CATEGORY_RE = re.compile(rb"<category[^>]*>([^<]{1,60})</category>")
+
+
 def generic_programmes(out_id: str, title: str, start: dt.datetime, end: dt.datetime,
                        align: bool = True) -> list[str]:
     block = dt.timedelta(minutes=GENERIC_BLOCK_MIN)
@@ -511,10 +514,19 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
                 # Fill any gap after the listings end with generic blocks.
                 if last_stop < win_end:
                     bodies.extend(generic_programmes(oid, c["name"], last_stop, win_end, align=False))
+                genre_count: dict[str, int] = {}
+                for raw in rows:
+                    for g in CATEGORY_RE.findall(raw):
+                        g = g.decode("utf-8", "replace").strip()
+                        if g:
+                            genre_count[g] = genre_count.get(g, 0) + 1
+                top = sorted(genre_count, key=lambda g: -genre_count[g])[:3]
                 origin = "own playlist guide" if url not in epg_urls else \
                     next(lbl for lbl, u in epg_lines if u == url)
                 label = f"{origin} ({method})"
                 epg_map[c["key"]] = {"logo": meta.icon} if meta.icon else {}
+                if top:
+                    epg_map[c["key"]]["genres"] = top
             else:
                 out.write(f"<channel id={quoteattr(oid)}><display-name>{escape(c['name'])}</display-name></channel>\n")
                 bodies.extend(generic_programmes(oid, c["name"], win_start, win_end))

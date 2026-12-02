@@ -1139,11 +1139,18 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
             if (prev.get("feed") or events.is_event_feed(e.name)) and not failed:
                 include, ev = True, prev
         if not include:
+            # Not live: label a past game or event airing now as a replay.
+            title = events.replay_now(e.name, listings.get(key), sched, now)
+            if title and key in keep_keys:
+                live[key] = {"label": "", "name": f"{e.name} | REPLAY: {title}", "early": False,
+                             "when": "", "title": title}
             continue
         early = key not in keep_keys
         when = events.time_tag(ev["start"])
         title = ev.get("title") or ""
-        tag = " ".join(p for p in (when, title) if p)
+        started = (events.parse_iso(ev["start"]) or now) <= now
+        head = "LIVE NOW" if started else when
+        tag = f"{head}: {title}" if title else head
         base = prev.get("base") if prev and prev.get("base") else e.name
         info = {"label": ev["label"], "start": ev["start"], "stop": ev.get("stop", ""), "title": title,
                 "base": base, "name": f"{base} | {tag}" if tag else base, "when": when,
@@ -1154,19 +1161,21 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
     for _, e in merged:
         info = live.get(e.url.split("|", 1)[0])
         if info:
-            set_attr(e, "group-title", info["label"])
+            if info["label"]:
+                set_attr(e, "group-title", info["label"])
             e.rename(info["name"])
     for key, info in live.items():
-        if key not in keep_keys:
+        if key not in keep_keys and info["label"]:
             order, e = by_key[key]
             set_attr(e, "group-title", info["label"])
             e.rename(info["name"])
             merged.append((order, e))
     events.STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
     events.STATE_FILE.write_text(json.dumps(state, indent=0, sort_keys=True) + "\n", encoding="utf-8")
-    if live:
-        log(f"live events: {len(live)} channels in Live categories "
-            f"({sum(1 for i in live.values() if i['early'])} added before their feed is up)")
+    n_live = sum(1 for i in live.values() if i["label"])
+    log(f"live events: {n_live} channels in Live categories "
+        f"({sum(1 for i in live.values() if i['early'])} added before their feed is up), "
+        f"{len(live) - n_live} labelled REPLAY")
     return live
 
 
@@ -1336,7 +1345,8 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
     for order, e in prep_entries(prep):
         info = live.get(e.url.split("|", 1)[0])
         if info:
-            set_attr(e, "group-title", info["label"])
+            if info["label"]:
+                set_attr(e, "group-title", info["label"])
             e.rename(info["name"])
         grouped.setdefault((order, entry_group(e)), []).append(e)
     health_now = load_health() if CHECK_LINKS else {}

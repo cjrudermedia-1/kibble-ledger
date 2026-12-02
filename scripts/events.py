@@ -257,8 +257,7 @@ NOT_LIVE_RE = re.compile(
     r"\b(replay|re-?airs?|rerun|encore|classics?|vintage|archives?|film|films|highlights?|recap|preview|"
     r"pregame|postgame|countdown|best of|top \d+|analysis|this week|tonight|daily|show|games of the night|"
     r"spotlight|unbuttoned|uncut|story|stories|history|legends|greatest|rewind|documentary|"
-    r"no commentary|the ultimate fighter|world finals)\b|^\s*(19|20)\d\d\b|\b(19|20)\d\d\s*:|"
-    r"\b(19[5-9]\d|200\d|201\d|202[0-4])\b", re.I)
+    r"no commentary|the ultimate fighter|world finals)\b", re.I)
 SPORTY_CAT_RE = re.compile(r"sport|football|basketball|baseball|hockey|soccer|golf|tennis|racing|mma|"
                            r"boxing|wrestl|rugby|cricket|volleyball|rodeo|lacrosse|softball", re.I)
 
@@ -266,7 +265,7 @@ SPORTY_CAT_RE = re.compile(r"sport|football|basketball|baseball|hockey|soccer|go
 def is_live_listing(title: str, cats: list[str], live_flag: bool, channel: str) -> bool:
     """Without an ESPN match: the guide must flag it live, it must name a
     matchup, carry a sports genre, and show no replay/archive marker."""
-    if NOT_LIVE_RE.search(title):
+    if NOT_LIVE_RE.search(title) or past_year(title, utcnow()):
         return False
     sporty = any(SPORTY_CAT_RE.search(c) for c in cats)
     return live_flag and sporty and bool(MATCHUP_RE.search(title))
@@ -293,7 +292,7 @@ def find_event(name: str, listings: list, sched: Schedule, now: dt.datetime) -> 
             continue
         if not stop and now - start > dt.timedelta(hours=MAX_EVENT_HOURS):
             continue
-        if NOT_LIVE_RE.search(title):
+        if NOT_LIVE_RE.search(title) or past_year(title, now):
             continue
         g = sched.match(title, start)
         if g and not g[3].get("completed"):
@@ -308,6 +307,40 @@ def find_event(name: str, listings: list, sched: Schedule, now: dt.datetime) -> 
         return {"label": label(sport, league), "start": start.isoformat(),
                 "stop": stop.isoformat() if stop else "", "title": title}
     return None
+
+
+YEAR_RE = re.compile(r"(?<!\d)(19[5-9]\d|20\d\d)(?!\d)")
+
+
+def past_year(title: str, now: dt.datetime) -> bool:
+    """Title names a season or event year before the current one ('2013 ACC ...')."""
+    return any(int(y) < now.year for y in YEAR_RE.findall(title))
+
+
+def replay_now(name: str, listings: list, sched: Schedule, now: dt.datetime) -> str:
+    """Title of a past game or event airing on the channel right now ('' if none).
+    A sports matchup or dated sports event counts as a replay when ESPN does not
+    show it as a game happening now, or the listing has a replay/classic/year marker."""
+    for start_s, stop_s, title, cats, live_flag in listings or []:
+        start, stop = parse_iso(start_s), parse_iso(stop_s)
+        if not start or start > now or (stop and stop <= now) or \
+                (not stop and now - start > dt.timedelta(hours=3)):
+            continue
+        text = f"{title} {' '.join(cats)}"
+        sporty = any(SPORTY_CAT_RE.search(c) for c in cats) or league_from_text(text) or sport_from_text(text)
+        if not sporty:
+            continue
+        matchup = bool(MATCHUP_RE.search(title))
+        dated = past_year(title, now)
+        marked = bool(re.search(r"\b(replay|re-?airs?|rerun|encore|classics?|vintage|archives?|"
+                                r"rewind|greatest|legends)\b", title, re.I))
+        if not (matchup or dated or marked):
+            continue
+        g = sched.match(title, start)
+        if g and not g[3].get("completed") and (g[3].get("state") in ("in", "pre")):
+            continue  # a real game happening now: handled as live
+        return title
+    return ""
 
 
 def time_tag(start_iso: str) -> str:

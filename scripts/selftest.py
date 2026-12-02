@@ -326,6 +326,19 @@ def test_live_events() -> None:
     check("event feed tag", ev.is_event_feed("Big 12 Studios (1080p) [Not 24/7]"))
     old = [[iso(-0.5), iso(1), "2014 Hero World Challenge", ["Golf"], True]]
     check("archive year ignored", ev.find_event("PGA Tour", old, sched, now) is None)
+    check("past event labelled replay", ev.replay_now("PGA Tour", old, sched, now) == "2014 Hero World Challenge")
+    this_year = [[iso(-0.5), iso(1), f"{now.year}- PBR Velocity Series", ["Rodeo"], False]]
+    check("this year's event is not a replay", ev.replay_now("PBR", this_year, sched, now) == "")
+    reair = [[iso(-0.5), iso(1), "NFL Game Re-Airs", ["Football"], False]]
+    check("re-air labelled replay", ev.replay_now("NFL Channel", reair, sched, now) == "NFL Game Re-Airs")
+    nowgame = [[iso(-0.5), iso(2), "Pacers at Cavaliers", ["Basketball"], True]]
+    espn_in = {"leagues": {"Basketball|NBA": [dict(espn["leagues"]["Basketball|NBA"][0], start=iso(-0.5), state="in")]}}
+    s_in = ev.Schedule(espn_in)
+    check("game in progress is not a replay", ev.replay_now("X", nowgame, s_in, now) == "")
+    got = ev.find_event("X", nowgame, s_in, now)
+    check("game in progress is live", got and got["label"] == "Live: Basketball - NBA", str(got))
+    talk = [[iso(-0.5), iso(1), "NBA Today", ["Sports talk"], False]]
+    check("studio show not a replay", ev.replay_now("X", talk, sched, now) == "")
     news = [[iso(1), iso(2), "CBS News Texas at 4pm", ["News"], True]]
     check("news 'at' ignored", ev.find_event("CBS News Texas", news, sched, now) is None)
     one = [[iso(2), iso(4), "Pacers at Celtics", ["Basketball"], False]]
@@ -346,7 +359,7 @@ def test_live_events() -> None:
             live = run.live_pass(prep, merged, {a: ["alive", ""], b: ["dead", "HTTP 404"]})
             names = {e.url: (e.name, e.attr("group-title")) for _, e in merged}
             check("early event feed added", b in names and names[b][1] == "Live: Basketball - NBA"
-                  and " CT " in names[b][0] and live[b]["early"], str(names))
+                  and " CT: Pacers at Cavaliers" in names[b][0] and live[b]["early"], str(names))
             check("other channel untouched", names[a] == ("Always On", "Sports"), str(names))
             # Event started, feed now plays: stays; later its feed fails: leaves.
             ev.GUIDE_EVENTS_FILE.write_text("{}", encoding="utf-8")

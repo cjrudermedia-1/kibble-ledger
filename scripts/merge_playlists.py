@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Merge the playlists listed in playlists.txt into one M3U file.
 
-- Each line of playlists.txt is "Group Title | Playlist URL".
-- Every channel from a playlist is put in that line's group.
+- Each line of playlists.txt is "Source Label | Playlist URL".
+- Each channel keeps the group-title from its own playlist.
+- Each channel gets a source="<Source Label>" attribute, and the file header
+  lists every merged playlist, so you can tell where a channel came from.
 - Fetches each source with retries. If a fetch fails or returns no channels,
   the last good copy in cache/ is used.
 - Removes duplicates by stream URL and by tvg-id (first occurrence wins).
@@ -52,7 +54,6 @@ USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTM
 DEAD_STATUS = {404, 410}
 
 ATTR_RE = re.compile(r'([\w-]+)="([^"]*)"')
-GROUP_RE = re.compile(r'group-title="[^"]*"')
 
 
 @dataclass
@@ -172,13 +173,23 @@ def load_source(title: str, url: str) -> list[Entry] | None:
         return None
 
 
-def set_group(entry: Entry, title: str) -> None:
-    new_group = f'group-title="{title}"'
-    if GROUP_RE.search(entry.extinf):
-        entry.extinf = GROUP_RE.sub(new_group, entry.extinf, count=1)
+SOURCE_RE = re.compile(r'\s*source="[^"]*"')
+
+
+def tag_source(entry: Entry, label: str) -> None:
+    """Add source="<label>" to the #EXTINF attributes. Players ignore it."""
+    extinf = SOURCE_RE.sub("", entry.extinf)
+    # The display name starts at the first comma after the last attribute.
+    last_attr = None
+    for last_attr in ATTR_RE.finditer(extinf):
+        pass
+    search_from = last_attr.end() if last_attr else len("#EXTINF:")
+    comma = extinf.find(",", search_from)
+    if comma == -1:
+        entry.extinf = f'{extinf} source="{label}",'
     else:
-        head, sep, tail = entry.extinf.rpartition(",")
-        entry.extinf = f"{head} {new_group}{sep}{tail}"
+        entry.extinf = f'{extinf[:comma].rstrip()} source="{label}"{extinf[comma:]}'
+
 
 
 def is_dead(entry: Entry) -> bool:
@@ -231,7 +242,7 @@ def main() -> int:
             seen_urls.add(url_key)
             if tvg_id:
                 seen_ids.add(tvg_id)
-            set_group(entry, title)
+            tag_source(entry, title)
             merged.append((order, entry))
 
     log(f"removed {skipped_dupes} duplicates, {skipped_labels} by label")
@@ -252,9 +263,15 @@ def main() -> int:
             for name in dropped:
                 log(f"  dead: {name}")
 
-    # Groups keep the order of playlists.txt; channels are A to Z inside each group.
+    # Sources keep the order of playlists.txt; channels are A to Z inside each source.
     merged.sort(key=lambda item: (item[0], item[1].name.lower()))
-    content = "#EXTM3U\n" + "\n".join(entry.render() for _, entry in merged) + "\n"
+    counts = {i: 0 for i in range(len(sources))}
+    for order, _ in merged:
+        counts[order] += 1
+    header = ["#EXTM3U", "#PLAYLIST:Merged playlist"]
+    for i, (title, url) in enumerate(sources):
+        header.append(f"# source: {title} | {counts[i]} channels | {url}")
+    content = "\n".join(header) + "\n" + "\n".join(entry.render() for _, entry in merged) + "\n"
 
     old = OUTPUT.read_text(encoding="utf-8") if OUTPUT.exists() else ""
     if old == content:

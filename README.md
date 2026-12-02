@@ -1,6 +1,6 @@
 # Merged state playlist
 
-`merged.m3u` combines the playlists listed in `playlists.txt` into one file. Each playlist gets its own group. A GitHub Actions workflow refreshes it every 10 to 20 minutes, at random.
+`merged.m3u` combines the playlists listed in `playlists.txt` into one file. Channels keep their original group titles. A GitHub Actions workflow refreshes it every 10 to 20 minutes, at random.
 
 Playlist URL after the first run:
 
@@ -8,26 +8,41 @@ Playlist URL after the first run:
 https://raw.githubusercontent.com/cjrudermedia-1/kibble-ledger/main/merged.m3u
 ```
 
-## Change playlists or group titles
+## Change playlists
 
 Edit `playlists.txt`. One playlist per line:
 
 ```
-Group Title | Playlist URL
+Source Label | Playlist URL
 ```
 
 - Change the URL to swap a playlist.
-- Change the text on the left to rename its group.
+- Change the text on the left to rename its source label.
 - Delete the line, or put `#` in front of it, to remove a playlist.
-- Groups appear in the same order as the lines. Channels are sorted A to Z inside each group.
-- If a stream is in two playlists, it stays only in the first group.
+- Channels keep the `group-title` from their own playlist.
+- Channels are listed by source, in the order of the lines, and A to Z within each source.
+- If a stream is in two playlists, it stays only under the first source.
+
+## How to tell where a channel came from
+
+The top of `merged.m3u` lists every merged playlist:
+
+```
+# source: Texas | 25 channels | https://iptv-org.github.io/iptv/subdivisions/us-tx.m3u
+```
+
+Each channel also carries a `source` attribute. Players ignore it.
+
+```
+#EXTINF:-1 tvg-id="..." group-title="General" source="Texas",ABC KTRK-TV (1080p)
+```
 
 You can edit the file on github.com (pencil icon). Saving it starts a run right away.
 
 ## Files
 
-- `playlists.txt`: the list of playlists and group titles.
-- `scripts/merge_playlists.py`: fetches, removes duplicates, sets groups, writes `merged.m3u`.
+- `playlists.txt`: the list of playlists and their source labels.
+- `scripts/merge_playlists.py`: fetches, removes duplicates, tags sources, writes `merged.m3u`.
 - `.github/workflows/merge-playlists.yml`: the scheduled job.
 - `cache/`: last good copy of each playlist. Used when a fetch fails.
 - `.schedule/next-run`: Unix time of the next due run.
@@ -45,7 +60,7 @@ Set these in the workflow `env:` block.
 Safety checks:
 - A playlist that fails to download, or comes back empty, is replaced by its last good copy in `cache/`.
 - If the link check marks more than half the channels dead, the check is ignored for that run.
-- Duplicates are removed by stream URL and by `tvg-id`. The first group listed keeps the channel.
+- Duplicates are removed by stream URL and by `tvg-id`. The first source listed keeps the channel.
 
 ## Setup
 

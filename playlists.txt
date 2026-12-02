@@ -1,12 +1,14 @@
 # Playlists to merge into merged.m3u
 #
-# One playlist per line:   Group Title | Playlist URL
+# One playlist per line:   Source Label | Playlist URL
 #
-# - Every channel from that playlist goes into the group on the left.
-# - To swap a playlist, change the URL. To rename a group, change the title.
+# - Channels keep the group titles from their own playlist.
+# - The label is written on each channel as source="Label" and listed at the
+#   top of merged.m3u, so you can see which playlist a channel came from.
+# - To swap a playlist, change the URL. To rename a source, change the label.
 # - To remove one, delete the line or put # in front of it.
 # - Lines are merged in this order. If a stream is in two playlists,
-#   it stays only in the first group.
+#   it stays only under the first source.
 #
 # Other US states: replace the two letters in us-xx.m3u
 # (full list: https://github.com/iptv-org/iptv/tree/gh-pages/subdivisions)

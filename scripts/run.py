@@ -91,6 +91,9 @@ import categories  # noqa: E402  (same folder)
 import events  # noqa: E402
 
 SOURCES_FILE = Path(os.getenv("SOURCES_FILE", "playlists.txt"))
+# A failing channel that played within this many hours stays listed under
+# "Not Working" so scheduled TiviMate recordings still find it.
+KEEP_LISTED_H = float(os.getenv("KEEP_LISTED_H", "24"))
 LINEUP_FILE = Path(os.getenv("LINEUP_FILE", "lineup.txt"))
 OUTPUT = Path(os.getenv("OUTPUT", "ledger.m3u"))
 # GitHub rejects files over 100 MB.
@@ -854,7 +857,7 @@ LINEUP_HEAD = """\
 EXCLUDED_MARK = "[EXCLUDED]"
 INCLUDED_MARK = "[INCLUDED]"
 COUNT_RE = re.compile(r"\s+\(\d+ channels?[^)]*\)\s*$")
-STATUS_RE = re.compile(r"\s+\[(?:OK|BAD)[^\]]*\]\s*$", re.I)
+STATUS_RE = re.compile(r"\s+\[(?:OK|BAD|LISTED)[^\]]*\]\s*$", re.I)
 STATUS_WORDS = {"dead": "dead", "broken": "broken", "slow": "slow", "frozen": "frozen",
                 "unknown": "unverified"}
 NO_GROUP = "(no group)"
@@ -890,7 +893,52 @@ def disabled_playlists() -> list[str]:
     return out
 
 
-def lineup_summary(prep: dict, sources, status_list, listed, kept) -> list[str]:
+def recording_safety_check(old_text: str, merged: list, sources) -> None:
+    """TiviMate recordings and favorites follow a channel's id, name and stream.
+    Compare with the last published playlist and warn if this pipeline changed
+    any of them for a channel that is still listed."""
+    try:
+        ids = [e.attr("tvg-id") for _, e in merged]
+        dupes = len(ids) - len(set(ids))
+        if dupes:
+            warn(f"recording safety: {dupes} channels share a tvg-id")
+        old = {}
+        for ent in parse(old_text):
+            old[ent.attr("tvg-id")] = (ent.name, ent.url)
+        labels = tuple(f" ({t})" for t, _ in sources)
+        changed = []
+        for _, e in merged:
+            prev = old.get(e.attr("tvg-id"))
+            if not prev:
+                continue
+            if prev[1] != e.url:
+                changed.append(f"{e.name}: stream URL changed")
+            elif prev[0] != e.name:
+                base_old = next((prev[0][:-len(x)] for x in labels if prev[0].endswith(x)), prev[0])
+                base_new = next((e.name[:-len(x)] for x in labels if e.name.endswith(x)), e.name)
+                if base_old == base_new:  # our duplicate label changed, not the source
+                    changed.append(f"{prev[0]} -> {e.name}")
+                else:
+                    log(f"recording safety: source renamed '{prev[0]}' to '{e.name}'")
+        if changed:
+            warn(f"recording safety: {len(changed)} channel names/streams changed by the sync: "
+                 + "; ".join(changed[:5]))
+        else:
+            log(f"recording safety: {len(merged)} channels keep their id, name and stream")
+    except Exception as err:
+        log(f"recording safety check skipped: {err}")
+
+
+def lineup_time(ts: float) -> str:
+    try:
+        from zoneinfo import ZoneInfo
+        import datetime as _dt
+        return _dt.datetime.fromtimestamp(ts, ZoneInfo("America/Chicago")).strftime("%a %-I:%M %p CT")
+    except Exception:
+        return time.strftime("%a %H:%M UTC", time.gmtime(ts))
+
+
+def lineup_summary(prep: dict, sources, status_list, listed, kept, not_working: int = 0) -> list[str]:
     """Header lines for lineup.txt: when it was built and what each playlist gave."""
     now = time.time()
     stamp = time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime(now))
@@ -904,7 +952,8 @@ def lineup_summary(prep: dict, sources, status_list, listed, kept) -> list[str]:
     total_listed, total_kept = sum(listed), sum(kept)
     lines = [f"Last sync: {stamp}",
              f"{len(sources)} playlists on, {len(prep.get('off', []))} off. "
-             f"{total_listed} channels listed below, {total_kept} playing.", ""]
+             f"{total_listed} channels listed below, {total_kept} playing"
+             + (f", {not_working} kept under Not Working for recordings" if not_working else "") + ".", ""]
     blocked = prep.get("blocked") or [0] * len(sources)
     dupes = prep.get("dupes") or [0] * len(sources)
     for i, (title, _) in enumerate(sources):
@@ -1144,11 +1193,7 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
                 ended = end <= now and bool(prev.get("stop"))
         if not include:
             # Not live: label a past game or event airing now as a replay.
-            title = events.replay_now(e.name, listings.get(key), sched, now)
-            if title and key in keep_keys:
-                live[key] = {"label": "", "name": f"{e.name} | REPLAY: {title}", "early": False,
-                             "when": "", "title": title}
-            continue
+            continue  # replays are labelled in the guide, not in channel names
         early = key not in keep_keys
         when = events.time_tag(ev["start"])
         title = ev.get("title") or ""
@@ -1162,17 +1207,16 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
         state[key] = {k: info[k] for k in ("label", "start", "stop", "title", "base", "feed")}
         live[key] = info
     # Apply to the playlist list.
+    # Channel names never change (TiviMate recordings and favorites follow
+    # them); only the group moves. The event shows in the guide's titles.
     for _, e in merged:
         info = live.get(e.url.split("|", 1)[0])
-        if info:
-            if info["label"]:
-                set_attr(e, "group-title", info["label"])
-            e.rename(info["name"])
+        if info and info["label"]:
+            set_attr(e, "group-title", info["label"])
     for key, info in live.items():
         if key not in keep_keys and info["label"]:
             order, e = by_key[key]
             set_attr(e, "group-title", info["label"])
-            e.rename(info["name"])
             merged.append((order, e))
     events.STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
     events.STATE_FILE.write_text(json.dumps(state, indent=0, sort_keys=True) + "\n", encoding="utf-8")
@@ -1239,6 +1283,7 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
     merged = prep_entries(prep)
     sources_ok = sum(1 for st in status if not st.startswith("FAILED, no"))
     dead_counts = [0] * len(sources)
+    not_working: list = []  # recently played but failing: listed under "Not Working"
     note = ""
     reasons: dict[str, int] = {}
 
@@ -1264,6 +1309,8 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
         else:
             new_health: dict[str, dict] = {}
             keep = []
+            not_working: list = []
+            now_ts = int(time.time())
             for item in merged:
                 key = item[1].url.split("|", 1)[0]
                 rec = dict(health.get(key) or {})
@@ -1279,6 +1326,8 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
                             f"[{sources[item[0]][0]}] {item[1].name}: {reason}")
                     elif "F" not in hist:
                         rec.pop("why", None)
+                    if not failed:
+                        rec["ok"] = now_ts  # last time this stream played
                 rec["h"] = hist
                 good = is_good(hist)
                 if good and not was_good and len(hist) > 1:
@@ -1287,8 +1336,12 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
                     keep.append(item)
                 else:
                     dead_counts[item[0]] += 1
+                    # Keep a channel that played recently listed (in "Not Working"),
+                    # so a scheduled TiviMate recording still finds its channel.
+                    if now_ts - int(rec.get("ok", 0)) < KEEP_LISTED_H * 3600:
+                        not_working.append(item)
                 if hist:
-                    new_health[key] = {k: rec[k] for k in ("h", "why") if k in rec}
+                    new_health[key] = {k: rec[k] for k in ("h", "why", "ok") if k in rec}
             save_health(new_health)
         merged = keep
         log(f"left out {sum(dead_counts)} streams")
@@ -1296,20 +1349,29 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
     # Live events: channels with a game now or within the next hours move to
     # "Live: <Sport> - <League>" (see scripts/events.py).
     live = live_pass(prep, merged, results if CHECK_LINKS else {})
+    listed_keys = {e.url.split("|", 1)[0] for _, e in merged}
+    nw_keys: set[str] = set()
+    for order, e in not_working:
+        k = e.url.split("|", 1)[0]
+        if k not in listed_keys:
+            set_attr(e, "group-title", categories.NOT_WORKING)
+            merged.append((order, e))
+            nw_keys.add(k)
 
     # Point each channel at its permanent id in the combined guide, and fill
     # missing logos from the guide.
     guide_url = os.getenv("GUIDE_URL", "")
-    guide_built = bool(guide_url) and Path(os.getenv("GUIDE_META_FILE", ".schedule/guide-meta.json")).exists()
     epg_map: dict = {}
-    if guide_built:
-        try:
-            epg_map = json.loads(Path(os.getenv("EPG_MAP_FILE", ".schedule/epg-map.json")).read_text(encoding="utf-8"))
-        except (OSError, ValueError):
-            epg_map = {}
-        for _, entry in merged:
-            key = entry.url.split("|", 1)[0]
-            set_attr(entry, "tvg-id", stable_id(key))
+    try:
+        epg_map = json.loads(Path(os.getenv("EPG_MAP_FILE", ".schedule/epg-map.json")).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        epg_map = {}
+    for _, entry in merged:
+        key = entry.url.split("|", 1)[0]
+        # The permanent id is set every run, guide or not: TiviMate ties the
+        # guide (and so scheduled recordings) to it.
+        set_attr(entry, "tvg-id", stable_id(key))
+        if True:
             info = epg_map.get(key)
             logo = info.get("logo", "") if isinstance(info, dict) else ""
             if logo and not entry.attr("tvg-logo"):
@@ -1320,12 +1382,18 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
     # each copy gets its playlist name added so the copies can be told apart.
     merged.sort(key=lambda item: (categories.sort_key(entry_group(item[1])),
                                   categories.name_key(item[1].name), item[0]))
+    # Decided from every listed stream (working or not) and its regular
+    # category, so a channel's name never changes because another copy
+    # stopped working or went live.
     seen_names: dict[tuple[str, str], int] = {}
-    for _, e in merged:
+    base_group: dict[str, str] = {}
+    for _, e in prep_entries(prep):
         k = (entry_group(e), e.name.casefold())
         seen_names[k] = seen_names.get(k, 0) + 1
+        base_group[e.url.split("|", 1)[0]] = entry_group(e)
     for order, e in merged:
-        if seen_names[(entry_group(e), e.name.casefold())] > 1:
+        key = e.url.split("|", 1)[0]
+        if seen_names.get((base_group.get(key, ""), e.name.casefold()), 0) > 1:
             e.rename(f"{e.name} ({sources[order][0]})")
     merged.sort(key=lambda item: (categories.sort_key(entry_group(item[1])),
                                   categories.name_key(item[1].name), item[0]))
@@ -1333,7 +1401,7 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
     for order, _ in merged:
         kept[order] += 1
     first = "#EXTM3U"
-    if guide_built:
+    if guide_url:  # always the same guide address, so TiviMate's EPG source never changes
         first += f' url-tvg="{guide_url}" x-tvg-url="{guide_url}"'
     elif epg_urls:
         first += f' x-tvg-url="{",".join(epg_urls)}"'
@@ -1347,11 +1415,12 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
     playing_keys = {e.url.split("|", 1)[0] for _, e in merged}
     grouped: dict[tuple[int, str], list[Entry]] = {}
     for order, e in prep_entries(prep):
-        info = live.get(e.url.split("|", 1)[0])
-        if info:
-            if info["label"]:
-                set_attr(e, "group-title", info["label"])
-            e.rename(info["name"])
+        k = e.url.split("|", 1)[0]
+        info = live.get(k)
+        if info and info["label"]:
+            set_attr(e, "group-title", info["label"])
+        elif k in nw_keys:
+            set_attr(e, "group-title", categories.NOT_WORKING)
         grouped.setdefault((order, entry_group(e)), []).append(e)
     health_now = load_health() if CHECK_LINKS else {}
 
@@ -1361,6 +1430,10 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
         info = live.get(key)
         if info and info.get("early"):
             return f"OK: live event, starts {info['when']}"
+        if key in nw_keys:
+            word = STATUS_WORDS.get(rec.get("why", "").split(":", 1)[0].strip(), "failing")
+            until = int(rec.get("ok", 0)) + int(KEEP_LISTED_H * 3600)
+            return f"LISTED: not working ({word}), kept for recordings until {lineup_time(until)}"
         if key in playing_keys:
             # Kept under the one-blip allowance, but its latest check failed.
             if rec.get("h", "").endswith("F"):
@@ -1378,15 +1451,20 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
     for (order, group) in sorted(grouped, key=lambda k: (k[0], categories.sort_key(k[1]))):
         es = sorted(grouped[(order, group)], key=lambda e: categories.name_key(e.name))
         names = [[e.name, status(e)] for e in es]  # every copy, each with its own status
-        ok_lines += sum(1 for _, st in names if st.startswith("OK"))
-        playing = sum(1 for e in es if e.url.split("|", 1)[0] in playing_keys)
+        ok_lines += sum(1 for _, st in names if st.startswith(("OK", "LISTED")))
+        playing = sum(1 for e in es if e.url.split("|", 1)[0] in playing_keys
+                      and e.url.split("|", 1)[0] not in nw_keys
+                      and not (live.get(e.url.split("|", 1)[0]) or {}).get("early"))
         lineup.append([sources[order][0], group, playing, names])
     # The lineup and the playlist come from the same data; say so if they ever differ.
     if ok_lines != len(merged):
-        warn(f"lineup.txt lists {ok_lines} OK channels but the playlist has {len(merged)}")
+        warn(f"lineup.txt lists {ok_lines} OK/LISTED channels but the playlist has {len(merged)}")
     summary = lineup_summary(prep, sources, status_list=[st for st in prep["status"]],
                              listed=[sum(1 for o, _ in prep_entries(prep) if o == i) for i in range(len(sources))],
-                             kept=kept)
+                             kept=[sum(1 for o, e in merged if o == i and e.url.split("|", 1)[0] not in nw_keys
+                                       and not (live.get(e.url.split("|", 1)[0]) or {}).get("early"))
+                                   for i in range(len(sources))],
+                             not_working=len(nw_keys))
     payload = {"groups": lineup, "summary": summary}
     Path(os.getenv("LINEUP_WORK", "work/lineup.json")).parent.mkdir(parents=True, exist_ok=True)
     Path(os.getenv("LINEUP_WORK", "work/lineup.json")).write_text(json.dumps(payload), encoding="utf-8")
@@ -1405,6 +1483,7 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
         write_summary([], len(merged), msg)
         return 0
     old = OUTPUT.read_text(encoding="utf-8") if OUTPUT.exists() else ""
+    recording_safety_check(old, merged, sources)
     if old == content:
         log(f"no changes ({len(merged)} channels)")
         note = (note + " No changes since the last run.").strip()

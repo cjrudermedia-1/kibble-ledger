@@ -339,6 +339,15 @@ def test_live_events() -> None:
     check("game in progress is live", got and got["label"] == "Live: Basketball - NBA", str(got))
     talk = [[iso(-0.5), iso(1), "NBA Today", ["Sports talk"], False]]
     check("studio show not a replay", ev.replay_now("X", talk, sched, now) == "")
+    import guide as gd
+    raw = (f'<programme start="{(now + dt.timedelta(hours=2)):%Y%m%d%H%M%S} +0000" channel="x">'
+           f'<title lang="en">Pacers at Cavaliers</title><category>Basketball</category></programme>').encode()
+    check("guide title tagged LIVE", b">LIVE: Pacers at Cavaliers<" in gd.tag_title(raw, "X", sched))
+    raw2 = raw.replace(b"Pacers at Cavaliers", b"NFL Game Re-Airs")
+    check("guide title tagged REPLAY", b">REPLAY: NFL Game Re-Airs<" in gd.tag_title(raw2, "X", sched))
+    raw3 = raw.replace(b"Pacers at Cavaliers", b"Morning Show").replace(b"Basketball", b"Talk")
+    check("non-sports title untouched", gd.tag_title(raw3, "X", sched) == raw3)
+    check("already tagged untouched", gd.tag_title(gd.tag_title(raw, "X", sched), "X", sched).count(b"LIVE:") == 1)
     ff = [[iso(-0.2), iso(1), "Israel Adesanya vs Alex Pereira 2 | FULL FIGHT", ["MMA"], True]]
     check("full fight is a replay, not live", ev.find_event("UFC", ff, sched, now) is None
           and ev.replay_now("UFC", ff, sched, now).startswith("Israel"))
@@ -362,7 +371,7 @@ def test_live_events() -> None:
             live = run.live_pass(prep, merged, {a: ["alive", ""], b: ["dead", "HTTP 404"]})
             names = {e.url: (e.name, e.attr("group-title")) for _, e in merged}
             check("early event feed added", b in names and names[b][1] == "Live: Basketball - NBA"
-                  and " CT: Pacers at Cavaliers" in names[b][0] and live[b]["early"], str(names))
+                  and names[b][0] == "Big 12 Studios [Not 24/7]" and live[b]["early"], str(names))
             check("other channel untouched", names[a] == ("Always On", "Sports"), str(names))
             # Event started, feed now plays: stays; later its feed fails: leaves.
             ev.GUIDE_EVENTS_FILE.write_text("{}", encoding="utf-8")
@@ -391,6 +400,7 @@ def test_live_events() -> None:
 def main() -> int:
     os.environ.pop("GITHUB_STEP_SUMMARY", None)  # keep test output out of the run summary
     os.environ["SYNC_WARNINGS"] = "0"  # test inputs are meant to be messy
+    os.environ["EVENTS_OFFLINE"] = "1"
     for test in (test_playlist_parsing, test_sources_file, test_messy_sources_file, test_health_rules, test_matching, test_guide_build,
                  test_lineup, test_categories, test_live_events):
         try:

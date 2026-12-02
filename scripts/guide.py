@@ -52,6 +52,7 @@ from xml.sax.saxutils import escape, quoteattr
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import run  # noqa: E402  (shares playlist parsing and settings)
+import events  # noqa: E402
 
 GUIDE_OUTPUT = Path(os.getenv("GUIDE_OUTPUT", "ledger.xml.gz"))
 GUIDE_REFRESH_H = float(os.getenv("GUIDE_REFRESH_H", "6"))
@@ -62,7 +63,7 @@ MAP_FILE = Path(os.getenv("EPG_MAP_FILE", ".schedule/epg-map.json"))
 META_FILE = Path(os.getenv("GUIDE_META_FILE", ".schedule/guide-meta.json"))
 DOWNLOAD_TIMEOUT = 120
 # Bump when the guide format changes, so the next run rebuilds it.
-GUIDE_FORMAT = 4  # bump to force one rebuild after a format change (4: live listings saved)
+GUIDE_FORMAT = 5  # bump to force one rebuild after a format change (5: LIVE/REPLAY title tags)
 FUZZY_CUTOFF = {"strict": 1.01, "balanced": 0.92, "aggressive": 0.82}.get(MATCHING, 0.92)
 USE_CALLSIGN = MATCHING != "strict"
 
@@ -312,6 +313,33 @@ SPORTY_RE = re.compile(r"sport|football|basketball|baseball|hockey|soccer|golf|t
                        r"wrestl|rugby|cricket|ufc|nfl|nba|mlb|nhl|\bvs\.?\b|\bv\.\s|\s@\s|\sat\s", re.I)
 
 
+def tag_title(raw: bytes, channel: str, sched) -> bytes:
+    """Prefix sports listings with 'LIVE: ' or 'REPLAY: ' (see events.classify_listing).
+    TiviMate shows the programme title on the info bar and names recordings after it."""
+    if sched is None:
+        return raw
+    try:
+        mt = TITLE_RE.search(raw)
+        ms = re.search(rb'start="([^"]+)"', raw)
+        if not mt or not ms:
+            return raw
+        title = escape_back(mt.group(1).decode("utf-8", "replace"))
+        if title.upper().startswith(("LIVE:", "REPLAY:")):
+            return raw
+        start = parse_time(ms.group(1).decode())
+        if not start:
+            return raw
+        cats = [escape_back(c.decode("utf-8", "replace")) for c in CATEGORY_RE.findall(raw)][:4]
+        kind = events.classify_listing(title, cats, b"<live" in raw, start, channel, sched,
+                                       dt.datetime.now(dt.timezone.utc))
+        if not kind:
+            return raw
+        prefix = b"LIVE: " if kind == "live" else b"REPLAY: "
+        return raw[:mt.start(1)] + prefix + raw[mt.start(1):]
+    except Exception:
+        return raw
+
+
 def live_listings(rows: list[bytes], hours: int = 30) -> list:
     """Upcoming listings that could be live games/events, for scripts/events.py:
     [[start_iso, stop_iso, title, [categories], live_flag], ...]."""
@@ -517,6 +545,11 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
     # that share a guide entry each get their own copy of the listings.
     epg_map: dict[str, dict] = {}
     events_out: dict[str, list] = {}
+    try:  # live/replay tags in programme titles; never blocks the guide
+        sched = events.Schedule(events.refresh_espn())
+    except Exception as err:
+        log(f"guide: live/replay tagging off this build ({err})")
+        sched = None
     methods: dict[str, int] = {}
     tmp_out = GUIDE_OUTPUT.with_suffix(".tmp")
     generic_names = []
@@ -540,7 +573,7 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
                 rows = programmes[(url, cid)]
                 last_stop = win_start
                 for raw in rows:
-                    bodies.append(_retarget(raw, oid))
+                    bodies.append(_retarget(tag_title(raw, c["name"], sched), oid))
                     m = re.search(rb'stop="([^"]+)"', raw)
                     stop = parse_time(m.group(1).decode()) if m else None
                     if stop and stop > last_stop:

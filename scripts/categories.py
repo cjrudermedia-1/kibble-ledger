@@ -16,6 +16,7 @@ import re
 from urllib.parse import urlsplit
 
 OTHER = "Other"
+NOT_WORKING = "Not Working"  # recently played, failing now; kept listed for recordings
 
 # (category, pattern). Patterns run on lowercase text; \b is a word edge.
 # Earlier rules win, so specific ones come before broad ones.
@@ -205,7 +206,7 @@ NOT_CALL_SIGNS = {"KIDS", "WWE", "WOW", "WEST", "WILD", "WAR", "WARS", "WEB", "W
 
 # Category order in the playlist: A-Z, with Other last.
 def sort_key(category: str) -> tuple[int, str]:
-    return (1 if category == OTHER else 0, category.lower())
+    return (2 if category == NOT_WORKING else 1 if category == OTHER else 0, category.lower())
 
 
 _NAT_RE = re.compile(r"(\d+)")

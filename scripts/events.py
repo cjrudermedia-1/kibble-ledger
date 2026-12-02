@@ -153,6 +153,8 @@ def _espn_one(sport: str, league: str, day: str) -> list[dict]:
 
 def refresh_espn(path: Path = ESPN_FILE) -> dict:
     """Download today's and tomorrow's schedules. Keeps the old file on failure."""
+    if os.getenv("EVENTS_OFFLINE") == "1":  # self-test: no network
+        return load_json(path)
     now = utcnow()
     days = sorted({(now + dt.timedelta(hours=h)).strftime("%Y%m%d") for h in (-6, 0, 12, 24)})
     jobs = [(s, l, sp, lg, d) for s, l, sp, lg, _ in LEAGUES for d in days]
@@ -344,6 +346,32 @@ def replay_now(name: str, listings: list, sched: Schedule, now: dt.datetime) -> 
         if g and not g[3].get("completed") and (g[3].get("state") in ("in", "pre")):
             continue  # a real game happening now: handled as live
         return title
+    return ""
+
+
+def classify_listing(title: str, cats: list[str], live_flag: bool, start: dt.datetime,
+                     channel: str, sched: Schedule, now: dt.datetime) -> str:
+    """'live', 'replay' or '' for one guide listing (used to tag guide titles)."""
+    text = f"{title} {' '.join(cats)}"
+    sporty = any(SPORTY_CAT_RE.search(c) for c in cats) or league_from_text(text) or sport_from_text(text)
+    if not sporty:
+        return ""
+    if NOT_LIVE_RE.search(title) and re.search(r"\b(replay|re-?airs?|rerun|encore|classics?|vintage|"
+                                               r"archives?|full fights?|full games?|full match(es)?|vault|"
+                                               r"throwback|flashback|rewind)\b", title, re.I):
+        return "replay"
+    if past_year(title, now):
+        return "replay"
+    matchup = bool(MATCHUP_RE.search(title))
+    g = sched.match(title, start) if matchup else None
+    if g:
+        return "replay" if g[3].get("completed") and g[2] < now - dt.timedelta(hours=MAX_EVENT_HOURS) \
+            else "live"
+    if is_live_listing(title, cats, live_flag, channel):
+        return "live"
+    # A matchup inside the window ESPN covers that matches no scheduled game.
+    if matchup and sched.games and now - dt.timedelta(hours=6) <= start <= now + dt.timedelta(hours=24):
+        return "replay"
     return ""
 
 

@@ -164,9 +164,46 @@ def test_guide_build() -> None:
             os.chdir(cwd)
 
 
+def test_lineup() -> None:
+    with tempfile.TemporaryDirectory() as tmp:
+        saved = run.LINEUP_FILE
+        run.LINEUP_FILE = Path(tmp) / "lineup.txt"
+        try:
+            mine = ["# my note", "California | Legislative    (51 channels, 40 playing)",
+                    "Texas | General | KRGV-TV 5.2 (720p)", "* | Religious", "Georgia | *"]
+            run.LINEUP_FILE.write_text("junk header\n[EXCLUDED]\n\n" + "\n".join(mine)
+                                       + "\n\n[INCLUDED]\nold | stuff\n", encoding="utf-8")
+            rules = run.read_exclusions()
+            check("rule count", len(rules) == 4, str(rules))
+            ex = run.is_excluded
+            check("group rule (count suffix ignored)", ex(rules, "California", "Legislative", "X"))
+            check("group rule case-insensitive", ex(rules, "california", "LEGISLATIVE", "x"))
+            check("channel rule", ex(rules, "Texas", "General", "KRGV-TV 5.2 (720p)"))
+            check("channel rule leaves siblings", not ex(rules, "Texas", "General", "Other"))
+            check("wildcard group everywhere", ex(rules, "Florida", "Religious", "x"))
+            check("wildcard whole playlist", ex(rules, "Georgia", "Anything", "y"))
+            check("not excluded", not ex(rules, "Florida", "General", "z"))
+            check("combined group part", ex(rules, "Florida", "General;Religious", "z"))
+            run.write_lineup([["Florida", "General", 1, ["A", "B"]]])
+            text = run.LINEUP_FILE.read_text(encoding="utf-8")
+            check("EXCLUDED kept verbatim", "\n".join(mine) in text, text[:400])
+            check("INCLUDED rewritten", "old | stuff" not in text
+                  and "Florida | General    (2 channels, 1 playing)" in text
+                  and "    Florida | General | B" in text)
+            check("rules survive rewrite", len(run.read_exclusions()) == 4)
+            run.LINEUP_FILE.unlink()
+            check("no file, no rules", run.read_exclusions() == [])
+            run.write_lineup([])
+            check("fresh file has sections", "[EXCLUDED]" in run.LINEUP_FILE.read_text()
+                  and "[INCLUDED]" in run.LINEUP_FILE.read_text())
+        finally:
+            run.LINEUP_FILE = saved
+
+
 def main() -> int:
     os.environ.pop("GITHUB_STEP_SUMMARY", None)  # keep test output out of the run summary
-    for test in (test_playlist_parsing, test_sources_file, test_health_rules, test_matching, test_guide_build):
+    for test in (test_playlist_parsing, test_sources_file, test_health_rules, test_matching, test_guide_build,
+                 test_lineup):
         try:
             test()
         except Exception as err:  # a crash is a failure too

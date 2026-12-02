@@ -65,6 +65,7 @@ from __future__ import annotations
 import gzip
 import hashlib
 import argparse
+import fnmatch
 import json
 import threading
 import random
@@ -84,6 +85,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 SOURCES_FILE = Path(os.getenv("SOURCES_FILE", "playlists.txt"))
+LINEUP_FILE = Path(os.getenv("LINEUP_FILE", "lineup.txt"))
 OUTPUT = Path(os.getenv("OUTPUT", "ledger.m3u"))
 # GitHub rejects files over 100 MB.
 MAX_OUTPUT_BYTES = 95 * 1024 * 1024
@@ -699,6 +701,101 @@ def write_summary(rows: list[tuple[str, str, int, int, int]], total: int, note: 
         fh.write("\n".join(lines) + "\n")
 
 
+# ---------------------------------------------------------------- lineup
+
+LINEUP_HEAD = """\
+# LINEUP: every group and channel from every playlist in playlists.txt.
+#
+# TO LEAVE SOMETHING OUT: cut its line from INCLUDED and paste it under EXCLUDED.
+#   Playlist | Group              leaves out the whole group
+#   Playlist | Group | Channel    leaves out one channel
+#   * is a wildcard:  Texas | *   (a whole playlist)   * | Religious   (that group in every playlist)
+#
+# TO BRING IT BACK: delete the line from EXCLUDED (or move it back under INCLUDED).
+# The sync rewrites INCLUDED every run. It never changes anything under EXCLUDED.
+# Saving this file starts a sync.
+"""
+EXCLUDED_MARK = "[EXCLUDED]"
+INCLUDED_MARK = "[INCLUDED]"
+COUNT_RE = re.compile(r"\s+\(\d+ channels?[^)]*\)\s*$")
+NO_GROUP = "(no group)"
+
+
+def entry_group(entry: Entry) -> str:
+    return entry.attr("group-title").strip() or NO_GROUP
+
+
+def read_excluded_block() -> list[str]:
+    """The user's lines under [EXCLUDED], exactly as written."""
+    try:
+        lines = LINEUP_FILE.read_text(encoding="utf-8").splitlines()
+    except OSError:
+        return []
+    out, inside = [], False
+    for line in lines:
+        mark = line.strip().upper()
+        if mark.startswith(EXCLUDED_MARK):
+            inside = True
+            continue
+        if mark.startswith(INCLUDED_MARK):
+            break
+        if inside:
+            out.append(line.rstrip())
+    while out and not out[-1].strip():
+        out.pop()
+    while out and not out[0].strip():
+        out.pop(0)
+    return out
+
+
+def read_exclusions() -> list[tuple[str, str, str | None]]:
+    """Rules from [EXCLUDED]: (playlist, group, channel or None), lowercased."""
+    rules = []
+    for raw in read_excluded_block():
+        line = COUNT_RE.sub("", raw.strip())
+        if not line or line.startswith("#") or "|" not in line:
+            continue
+        parts = [p.strip().lower() for p in line.split("|")]
+        if len(parts) == 2 and parts[0] and parts[1]:
+            rules.append((parts[0], parts[1], None))
+        elif len(parts) >= 3 and parts[0] and parts[1]:
+            # A channel name could itself contain "|": rejoin the rest.
+            rules.append((parts[0], parts[1], "|".join(parts[2:]).strip() or None))
+    return rules
+
+
+def _match(pattern: str, value: str) -> bool:
+    return fnmatch.fnmatchcase(value, pattern) if any(c in pattern for c in "*?[") else value == pattern
+
+
+def is_excluded(rules, playlist: str, group: str, name: str) -> bool:
+    pl, gr, nm = playlist.lower(), group.lower(), name.lower()
+    # Combined groups like "General;Religious" also match each part.
+    parts = [gr] + [g.strip() for g in gr.split(";") if g.strip()]
+    for rp, rg, rc in rules:
+        if (_match(rp, pl) and any(_match(rg, g) for g in parts)
+                and (rc is None or _match(rc, nm))):
+            return True
+    return False
+
+
+def write_lineup(groups: list[list]) -> None:
+    """groups: [playlist, group, playing, [channel names]] in display order.
+    Re-reads the current [EXCLUDED] block right before writing."""
+    excluded = read_excluded_block()
+    out = [LINEUP_HEAD, EXCLUDED_MARK, ""]
+    out += excluded + ([""] if excluded else [])
+    out += ["", INCLUDED_MARK, ""]
+    for playlist, group, playing, names in groups:
+        noun = "channel" if len(names) == 1 else "channels"
+        out.append(f"{playlist} | {group}    ({len(names)} {noun}, {playing} playing)")
+        out += [f"    {playlist} | {group} | {n}" for n in names]
+        out.append("")
+    text = "\n".join(out).rstrip() + "\n"
+    if not LINEUP_FILE.exists() or LINEUP_FILE.read_text(encoding="utf-8") != text:
+        LINEUP_FILE.write_text(text, encoding="utf-8")
+
+
 # ---------------------------------------------------------------- stages
 
 def stage_fetch() -> dict | None:
@@ -713,6 +810,8 @@ def stage_fetch() -> dict | None:
     seen_ids: set[str] = set()
     epg_urls: list[str] = []
     source_epg: dict[int, list[str]] = {}
+    rules = read_exclusions()
+    excluded_count = 0
     status = ["FAILED, no cache"] * len(sources)
     found = [0] * len(sources)
     skipped_dupes = skipped_labels = 0
@@ -739,6 +838,9 @@ def stage_fetch() -> dict | None:
             if SKIP_LABELS and any(f"[{label}]" in entry.name.lower() for label in SKIP_LABELS):
                 skipped_labels += 1
                 continue
+            if rules and is_excluded(rules, title, entry_group(entry), entry.name):
+                excluded_count += 1
+                continue
             url_key = entry.url.split("|", 1)[0]
             tvg_id = entry.attr("tvg-id") if DEDUPE_BY_ID else ""
             if url_key in seen_urls or (tvg_id and tvg_id in seen_ids):
@@ -750,7 +852,8 @@ def stage_fetch() -> dict | None:
             tag_source(entry, title)
             merged.append((order, entry))
 
-    log(f"{len(merged)} streams after removing {skipped_dupes} duplicates, {skipped_labels} by label")
+    log(f"{len(merged)} streams after removing {skipped_dupes} duplicates, {skipped_labels} by label, "
+        f"{excluded_count} by lineup.txt ({len(rules)} rules)")
     sources_ok = sum(1 for st in status if not st.startswith("FAILED, no"))
     if sources_ok == 0:
         log("no sources available; leaving existing output untouched")
@@ -760,6 +863,7 @@ def stage_fetch() -> dict | None:
     return {
         "sources": sources, "status": status, "found": found, "epg": epg_urls,
         "source_epg": source_epg,
+        "excluded": excluded_count,
         "entries": [[o, e.extinf, e.url, e.options] for o, e in merged],
     }
 
@@ -892,7 +996,23 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
     content = "\n".join(header) + "\n" + "\n".join(entry.render() for _, entry in merged) + "\n"
     rows = [(t, status[i], found[i], kept[i], dead_counts[i]) for i, (t, _) in enumerate(sources)]
 
-    if not merged and OUTPUT.exists() and OUTPUT.read_text(encoding="utf-8").count("#EXTINF"):
+    # Lineup listing: every non-excluded channel, grouped, with how many are playing.
+    playing_keys = {e.url.split("|", 1)[0] for _, e in merged}
+    grouped: dict[tuple[int, str], list[Entry]] = {}
+    for order, e in prep_entries(prep):
+        grouped.setdefault((order, entry_group(e)), []).append(e)
+    lineup = []
+    for (order, group) in sorted(grouped, key=lambda k: (k[0], k[1].lower())):
+        es = grouped[(order, group)]
+        names = sorted({e.name for e in es}, key=str.lower)
+        playing = sum(1 for e in es if e.url.split("|", 1)[0] in playing_keys)
+        lineup.append([sources[order][0], group, playing, names])
+    Path(os.getenv("LINEUP_WORK", "work/lineup.json")).parent.mkdir(parents=True, exist_ok=True)
+    Path(os.getenv("LINEUP_WORK", "work/lineup.json")).write_text(json.dumps(lineup), encoding="utf-8")
+    write_lineup(lineup)
+
+    nothing_listed = not prep["entries"]  # everything excluded on purpose
+    if not merged and not nothing_listed and OUTPUT.exists() and OUTPUT.read_text(encoding="utf-8").count("#EXTINF"):
         msg = "No streams passed this run. Kept the previous playlist instead of publishing an empty one."
         log(msg)
         write_summary(rows, 0, msg, reasons)
@@ -916,7 +1036,7 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description="Merge and check playlists.")
-    ap.add_argument("--stage", choices=["all", "fetch", "check", "publish"], default="all")
+    ap.add_argument("--stage", choices=["all", "fetch", "check", "publish", "lineup"], default="all")
     ap.add_argument("--shard", type=int, default=0)
     ap.add_argument("--shards", type=int, default=1)
     ap.add_argument("--work", default="work")
@@ -929,6 +1049,10 @@ def main() -> int:
             return 1
         results = stage_check(prep) if CHECK_LINKS else {}
         return stage_publish(prep, results)
+    if args.stage == "lineup":
+        # Rewrite INCLUDED from this run's data, keeping the latest EXCLUDED.
+        write_lineup(json.loads((work / "lineup.json").read_text(encoding="utf-8")))
+        return 0
     if args.stage == "fetch":
         prep = stage_fetch()
         if prep is None:

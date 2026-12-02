@@ -13,6 +13,7 @@ on:
     branches: [main]
     paths:
       - playlists.txt
+      - lineup.txt
       - sources/**
       - scripts/run.py
       - scripts/guide.py
@@ -235,23 +236,39 @@ jobs:
           git commit -q -m "guide $(date -u +'%Y-%m-%d %H:%M')"
           git push -q -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" guide
 
+      # Conflict-safe commit: each attempt starts from the newest main (so any
+      # edit you just made to playlists.txt or lineup.txt is kept), puts back the
+      # files this run produced, and rebuilds lineup.txt around your latest
+      # EXCLUDED section.
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           mkdir -p .schedule
           date -u +%s > .schedule/last-run
-          git add -A .schedule
-          [ -f "$OUTPUT" ] && git add "$OUTPUT"
-          [ -d cache ] && git add -A cache
-          if git diff --cached --quiet; then
-            echo "Nothing to commit."
-            exit 0
-          fi
-          git commit -q -m "sync $(date -u +'%Y-%m-%d %H:%M')"
-          for i in 1 2 3; do
-            git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q && exit 0
+          saved="$RUNNER_TEMP/out"
+          mkdir -p "$saved"
+          cp -a .schedule "$saved/"
+          [ -f "$OUTPUT" ] && cp "$OUTPUT" "$saved/"
+          [ -d cache ] && cp -a cache "$saved/"
+          for i in 1 2 3 4; do
+            git fetch -q origin "${GITHUB_REF_NAME}"
+            git reset -q --hard "origin/${GITHUB_REF_NAME}"
+            rm -rf .schedule cache
+            cp -a "$saved/.schedule" .
+            [ -f "$saved/$OUTPUT" ] && cp "$saved/$OUTPUT" .
+            [ -d "$saved/cache" ] && cp -a "$saved/cache" .
+            python3 scripts/run.py --stage lineup --work work
+            git add -A .schedule cache lineup.txt
+            [ -f "$OUTPUT" ] && git add "$OUTPUT"
+            if git diff --cached --quiet; then
+              echo "Nothing to commit."
+              exit 0
+            fi
+            git commit -q -m "sync $(date -u +'%Y-%m-%d %H:%M')"
+            git push -q && exit 0
+            echo "Push attempt $i failed; retrying from the newest main."
             sleep $(( i * 5 ))
           done
-          echo "Push failed after 3 attempts." >&2
+          echo "Push failed after 4 attempts." >&2
           exit 1

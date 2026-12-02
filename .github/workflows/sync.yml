@@ -34,6 +34,7 @@ jobs:
       SKIP_LABELS: ""
       DEDUPE_BY_ID: "0"
       LINK_BUDGET: "240"
+      STRIKES: "2"
     steps:
       - uses: actions/checkout@v6
         with:
@@ -52,6 +53,15 @@ jobs:
           fi
 
       # ubuntu-latest ships Python 3.12; the script uses only the standard library.
+      - name: Install FFmpeg
+        if: steps.gate.outputs.due == 'true' && env.CHECK_LINKS == '1'
+        run: |
+          if ! command -v ffprobe >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq --no-install-recommends ffmpeg >/dev/null
+          fi
+          ffprobe -version | head -1
+
       - name: Run
         if: steps.gate.outputs.due == 'true'
         run: python3 scripts/run.py

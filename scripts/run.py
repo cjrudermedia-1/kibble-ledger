@@ -22,7 +22,12 @@ Environment variables (all optional):
   SOURCES_FILE   default "playlists.txt"
   OUTPUT         default "ledger.m3u"
   CACHE_DIR      default "cache"
-  CHECK_LINKS    "1" to drop streams that are clearly dead, default "0"
+  CHECK_LINKS    "1" to drop streams that are clearly dead, default "0".
+                 Uses ffprobe (FFmpeg) when installed: it opens each stream
+                 and confirms it holds audio or video. Without ffprobe, only
+                 an HTTP check is done.
+  STRIKES        a stream is dropped after this many dead checks in a row,
+                 default "2". Kept again as soon as it passes.
   LINK_TIMEOUT   seconds per link check, default "10"
   LINK_BUDGET    total seconds for the link check, default "240". Streams not
                  checked in time are kept.
@@ -36,6 +41,9 @@ from __future__ import annotations
 
 import gzip
 import hashlib
+import json
+import shutil
+import subprocess
 import os
 import re
 import socket
@@ -58,9 +66,12 @@ LINK_BUDGET = float(os.getenv("LINK_BUDGET", "240"))
 DEDUPE_BY_ID = os.getenv("DEDUPE_BY_ID", "0") == "1"
 SKIP_LABELS = [s.strip().lower() for s in os.getenv("SKIP_LABELS", "").split(",") if s.strip()]
 MAX_DEAD_RATIO = float(os.getenv("MAX_DEAD_RATIO", "0.5"))
+STRIKES = max(1, int(os.getenv("STRIKES", "2")))
+HEALTH_FILE = Path(os.getenv("HEALTH_FILE", ".schedule/health.json"))
+FFPROBE = shutil.which("ffprobe")
 FETCH_TIMEOUT = 30
 FETCH_RETRIES = 3
-LINK_WORKERS = 32
+LINK_WORKERS = 16 if FFPROBE else 32
 FETCH_WORKERS = 8
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 
@@ -280,25 +291,93 @@ def tag_source(entry: Entry, label: str) -> None:
 
 
 
-def is_dead(entry: Entry) -> bool:
-    """True only when the stream is clearly gone."""
+ALIVE, DEAD, UNKNOWN = "alive", "dead", "unknown"
+
+# ffprobe messages that prove a stream is broken. Anything else (403, 5xx,
+# timeouts) is often geo, referrer or load related, so it counts as unknown.
+FFPROBE_DEAD = (
+    "404 not found",
+    "410 gone",
+    "invalid data found when processing input",
+    "connection refused",
+    "failed to resolve hostname",
+    "name or service not known",
+    "no such file or directory",
+)
+
+
+def check_ffprobe(entry: Entry) -> str:
     url = entry.url.split("|", 1)[0]
+    headers = entry.headers()
+    cmd = [
+        FFPROBE, "-v", "error", "-hide_banner",
+        "-rw_timeout", str(int(LINK_TIMEOUT * 1_000_000)),
+        "-analyzeduration", "3000000", "-probesize", "2000000",
+        "-show_entries", "stream=codec_type", "-of", "csv=p=0",
+    ]
+    if url.startswith(("http://", "https://")):
+        cmd += ["-user_agent", headers.pop("User-Agent", USER_AGENT)]
+        extra = "".join(f"{k}: {v}\r\n" for k, v in headers.items())
+        if extra:
+            cmd += ["-headers", extra]
+    cmd += ["-i", url]
+    try:
+        proc = subprocess.run(cmd, capture_output=True, text=True, timeout=LINK_TIMEOUT + 10)
+    except subprocess.TimeoutExpired:
+        return UNKNOWN
+    if proc.returncode == 0 and proc.stdout.strip():
+        return ALIVE
+    err = proc.stderr.lower()
+    if proc.returncode == 0:
+        return DEAD  # opened, but holds no audio or video
+    return DEAD if any(sig in err for sig in FFPROBE_DEAD) else UNKNOWN
+
+
+def check_http(entry: Entry) -> str:
+    url = entry.url.split("|", 1)[0]
+    if not url.startswith(("http://", "https://")):
+        return UNKNOWN
     headers = entry.headers()
     headers["Range"] = "bytes=0-2047"
     try:
         req = urllib.request.Request(url, headers=headers)
         with urllib.request.urlopen(req, timeout=LINK_TIMEOUT) as resp:
-            resp.read(2048)
-        return False
+            ctype = resp.headers.get("Content-Type", "").lower()
+            head = resp.read(2048).lstrip()[:200].lower()
+        # A web page where a stream should be is an offline or error page.
+        if "text/html" in ctype or head.startswith((b"<!doctype", b"<html")):
+            return DEAD
+        return ALIVE
     except urllib.error.HTTPError as err:
-        return err.code in DEAD_STATUS
+        return DEAD if err.code in DEAD_STATUS else UNKNOWN
     except urllib.error.URLError as err:
-        # DNS failure or refused connection: the host is gone.
         reason = err.reason
-        return isinstance(reason, (socket.gaierror, ConnectionRefusedError))
+        return DEAD if isinstance(reason, (socket.gaierror, ConnectionRefusedError)) else UNKNOWN
     except Exception:
-        # Timeouts, TLS quirks and resets are not proof the stream is dead.
-        return False
+        return UNKNOWN
+
+
+def check_stream(entry: Entry) -> str:
+    try:
+        return check_ffprobe(entry) if FFPROBE else check_http(entry)
+    except Exception:
+        return UNKNOWN
+
+
+def load_health() -> dict[str, int]:
+    try:
+        data = json.loads(HEALTH_FILE.read_text(encoding="utf-8"))
+        return {k: int(v) for k, v in data.items()}
+    except (OSError, ValueError, AttributeError):
+        return {}
+
+
+def save_health(health: dict[str, int]) -> None:
+    body = json.dumps(dict(sorted(health.items())), indent=0) + "\n"
+    if HEALTH_FILE.exists() and HEALTH_FILE.read_text(encoding="utf-8") == body:
+        return
+    HEALTH_FILE.parent.mkdir(parents=True, exist_ok=True)
+    HEALTH_FILE.write_text(body, encoding="utf-8")
 
 
 def write_summary(rows: list[tuple[str, str, int, int, int]], total: int, note: str) -> None:
@@ -377,27 +456,44 @@ def main() -> int:
     dead_counts = [0] * len(sources)
     note = ""
     if CHECK_LINKS:
+        log(f"checking {len(merged)} streams with {'ffprobe' if FFPROBE else 'HTTP only (ffprobe not found)'}")
         pool = ThreadPoolExecutor(max_workers=LINK_WORKERS)
-        futures = [pool.submit(is_dead, entry) for _, entry in merged]
+        futures = [pool.submit(check_stream, entry) for _, entry in merged]
         done, pending = wait(futures, timeout=LINK_BUDGET)
         pool.shutdown(wait=False, cancel_futures=True)
-        # Unfinished checks count as alive.
-        dead = [f in done and f.result() for f in futures]
+        # Unfinished checks count as unknown.
+        verdicts = [f.result() if f in done else UNKNOWN for f in futures]
         if pending:
             msg = f"Link check hit its {int(LINK_BUDGET)}s limit; {len(pending)} streams were kept unchecked."
             log(msg)
             note = msg
-        dropped = [item for item, d in zip(merged, dead) if d]
-        if merged and len(dropped) > len(merged) * MAX_DEAD_RATIO:
-            msg = f"Link check marked {len(dropped)} of {len(merged)} dead, so it was ignored this run."
+        tally = {v: verdicts.count(v) for v in (ALIVE, DEAD, UNKNOWN)}
+        log(f"link check: {tally[ALIVE]} alive, {tally[DEAD]} dead, {tally[UNKNOWN]} unknown")
+        if merged and tally[DEAD] > len(merged) * MAX_DEAD_RATIO:
+            msg = f"Link check marked {tally[DEAD]} of {len(merged)} dead, so it was ignored this run."
             log(msg)
             note = (note + " " + msg).strip()
         else:
-            merged = [item for item, d in zip(merged, dead) if not d]
-            for order, entry in dropped:
-                dead_counts[order] += 1
-                log(f"  dead: [{sources[order][0]}] {entry.name}")
-            log(f"link check dropped {len(dropped)} dead streams")
+            health = load_health()
+            new_health: dict[str, int] = {}
+            keep: list[tuple[int, Entry]] = []
+            for item, verdict in zip(merged, verdicts):
+                key = item[1].url.split("|", 1)[0]
+                strikes = health.get(key, 0)
+                if verdict == DEAD:
+                    strikes = min(strikes + 1, STRIKES)
+                elif verdict == ALIVE:
+                    strikes = 0
+                if strikes:
+                    new_health[key] = strikes
+                if strikes >= STRIKES:
+                    dead_counts[item[0]] += 1
+                    log(f"  dropped ({strikes} dead checks): [{sources[item[0]][0]}] {item[1].name}")
+                else:
+                    keep.append(item)
+            merged = keep
+            save_health(new_health)
+            log(f"dropped {sum(dead_counts)} streams; {len(new_health)} streams have strikes")
 
     # Sources keep the order of playlists.txt; channels are A to Z inside each source.
     merged.sort(key=lambda item: (item[0], item[1].name.lower()))

@@ -65,7 +65,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     outputs:
-      proceed: ${{ steps.gate.outputs.proceed }}
+      proceed: ${{ steps.plan.outputs.proceed || 'false' }}
       shards: ${{ steps.plan.outputs.shards }}
       matrix: ${{ steps.plan.outputs.matrix }}
     steps:
@@ -96,7 +96,15 @@ jobs:
         id: plan
         if: steps.gate.outputs.proceed == 'true'
         run: |
-          count=$(python3 scripts/run.py --stage fetch --work work)
+          count=$(python3 scripts/run.py --stage fetch --work work | tail -n 1)
+          if [ "$count" = "none" ] || [ ! -f work/prep.json ]; then
+            # No playlist lines, or every source failed with no saved copy:
+            # keep the current playlist and finish without an error.
+            echo "Nothing to check this run; the current playlist and guide stay as they are."
+            echo "proceed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "proceed=true" >> "$GITHUB_OUTPUT"
           shards=$(( (count + STREAMS_PER_SHARD - 1) / STREAMS_PER_SHARD ))
           [ "$shards" -lt 1 ] && shards=1
           [ "$shards" -gt "$MAX_SHARDS" ] && shards=$MAX_SHARDS
@@ -105,7 +113,7 @@ jobs:
           echo "matrix=$(python3 -c "import json;print(json.dumps(list(range($shards))))")" >> "$GITHUB_OUTPUT"
 
       - uses: actions/upload-artifact@v7
-        if: steps.gate.outputs.proceed == 'true'
+        if: steps.plan.outputs.proceed == 'true'
         with:
           name: prep
           path: |

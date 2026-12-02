@@ -71,6 +71,36 @@ def test_sources_file() -> None:
             run.SOURCES_FILE = old
 
 
+def test_messy_sources_file() -> None:
+    """Hand edits on github.com or in other editors must still parse."""
+    with tempfile.TemporaryDirectory() as tmp:
+        p = Path(tmp) / "p.txt"
+        p.write_bytes("\ufeffA\t|  raw.example.com/a.m3u   # my note\r\n"
+                      "Blockbuster | https://bb.example/x.m3u\r\n"
+                      "  Blocked Hosts |  https://Bad.Example:8080/live \r\n"
+                      "EPG X | https://g/x.xml.gz\r\nEPG X | https://g/x.xml.gz\r\n"
+                      "only words\r\nC | \r\nD | sources/mine.m3u\r\n".encode("utf-8"))
+        old = run.SOURCES_FILE
+        run.SOURCES_FILE = p
+        try:
+            src = run.read_sources()
+            check("messy playlists", src == [("A", "https://raw.example.com/a.m3u"),
+                                             ("Blockbuster", "https://bb.example/x.m3u"),
+                                             ("D", "sources/mine.m3u")], str(src))
+            check("messy block", run.read_blocked_hosts() == ["bad.example"], str(run.read_blocked_hosts()))
+            check("messy epg", guide.read_epg_lines() == [("EPG X", "https://g/x.xml.gz")],
+                  str(guide.read_epg_lines()))
+        finally:
+            run.SOURCES_FILE = old
+    with tempfile.TemporaryDirectory() as tmp:
+        old = run.SOURCES_FILE
+        run.SOURCES_FILE = Path(tmp) / "missing.txt"
+        try:
+            check("missing file", run.read_sources() == [] and run.read_blocked_hosts() == [])
+        finally:
+            run.SOURCES_FILE = old
+
+
 def test_health_rules() -> None:
     saved = (run.NEW_CLEAN, run.MAX_FAILS)
     run.NEW_CLEAN, run.MAX_FAILS = 3, 1  # test the logic, not the user's settings
@@ -193,6 +223,11 @@ def test_lineup() -> None:
             check("wildcard group everywhere", ex(rules, "Florida", "Religious", "x"))
             check("wildcard whole playlist", ex(rules, "Georgia", "Anything", "y"))
             check("not excluded", not ex(rules, "Florida", "General", "z"))
+            run.LINEUP_FILE.write_bytes("\ufeff[EXCLUDED]\r\nCalifornia  |  Culture\r\n[INCLUDED]\r\n".encode("utf-8"))
+            check("BOM and CRLF lineup", ex(run.read_exclusions(), "California", "Culture", "x"),
+                  str(run.read_exclusions()))
+            run.LINEUP_FILE.write_text("junk header\n[EXCLUDED]\n\n" + "\n".join(mine)
+                                       + "\n\n[INCLUDED]\nold | stuff\n", encoding="utf-8")
             check("copied OK-warning tag ignored", run.STATUS_RE.sub("", "X | Y | Z    [OK: last check frozen]") == "X | Y | Z")
             check("combined group part", ex(rules, "Florida", "General;Religious", "z"))
             run.write_lineup([["Florida", "General", 1, [["A", "OK"], ["B", "BAD: dead"]]]])
@@ -214,7 +249,8 @@ def test_lineup() -> None:
 
 def main() -> int:
     os.environ.pop("GITHUB_STEP_SUMMARY", None)  # keep test output out of the run summary
-    for test in (test_playlist_parsing, test_sources_file, test_health_rules, test_matching, test_guide_build,
+    os.environ["SYNC_WARNINGS"] = "0"  # test inputs are meant to be messy
+    for test in (test_playlist_parsing, test_sources_file, test_messy_sources_file, test_health_rules, test_matching, test_guide_build,
                  test_lineup):
         try:
             test()

@@ -186,6 +186,15 @@ def log(msg: str) -> None:
     print(msg, file=sys.stderr, flush=True)
 
 
+def warn(msg: str) -> None:
+    """Log, and on GitHub also show the message as a yellow note on the run
+    (a warning never fails the run)."""
+    log(msg)
+    if os.getenv("GITHUB_ACTIONS") == "true" and os.getenv("SYNC_WARNINGS", "1") == "1":
+        # stderr: the fetch step reads stdout for the stream count.
+        print(f"::warning::{msg}", file=sys.stderr, flush=True)
+
+
 def decode(data: bytes) -> str:
     if data[:2] == b"\x1f\x8b":
         data = gzip.decompress(data)
@@ -225,22 +234,65 @@ def is_epg_label(label: str) -> bool:
     return label.strip().lower().startswith("epg")
 
 
+BLOCK_LABELS = {"block", "blocked", "block host", "blocked host", "block hosts", "blocked hosts"}
+INLINE_COMMENT_RE = re.compile(r"\s+#.*$")
+
+
 def is_block_label(label: str) -> bool:
     """Lines whose label is BLOCK name a stream host to leave out of every playlist."""
-    return label.strip().lower() == "block"
+    return " ".join(label.strip().lower().split()) in BLOCK_LABELS
+
+
+def normalize_url(value: str) -> str:
+    """Accept a URL typed without https://, but keep repo file paths as they are."""
+    value = value.strip().strip("<>").strip()
+    if "://" in value or not value:
+        return value
+    if (REPO_ROOT / value).exists() or value.startswith(("sources/", "./")):
+        return value
+    first = value.split("/", 1)[0]
+    if "." in first and " " not in first:
+        return "https://" + value
+    return value
+
+
+def source_lines(quiet: bool = True) -> list[tuple[int, str, str]]:
+    """(line number, label, value) for every active 'Label | value' line in
+    playlists.txt. Tolerates a byte-order mark, Windows line endings, tabs,
+    extra spaces and a trailing '# note' after the value. With quiet=False,
+    lines that cannot be understood are reported as warnings."""
+    try:
+        text = SOURCES_FILE.read_bytes().decode("utf-8-sig", errors="replace")
+    except OSError as err:
+        if not quiet:
+            warn(f"cannot read {SOURCES_FILE}: {err}")
+        return []
+    out: list[tuple[int, str, str]] = []
+    for n, raw in enumerate(text.splitlines(), 1):
+        line = raw.replace("\u00a0", " ").replace("\uff5c", "|").strip()
+        if not line or line.startswith("#"):
+            continue
+        if "|" not in line:
+            if not quiet:
+                warn(f"{SOURCES_FILE.name} line {n} ignored (needs 'Label | URL'): {line[:80]}")
+            continue
+        label, value = (part.strip() for part in line.split("|", 1))
+        value = INLINE_COMMENT_RE.sub("", value).strip()
+        if not label or not value:
+            if not quiet:
+                warn(f"{SOURCES_FILE.name} line {n} ignored (label or URL missing): {line[:80]}")
+            continue
+        out.append((n, label, value))
+    return out
 
 
 def read_blocked_hosts() -> list[str]:
     """Hosts from 'BLOCK | host' lines. A host also blocks its subdomains."""
     hosts: list[str] = []
-    for raw in SOURCES_FILE.read_text(encoding="utf-8").splitlines():
-        line = raw.strip()
-        if line.startswith("#") or "|" not in line:
-            continue
-        label, value = (p.strip() for p in line.split("|", 1))
-        if is_block_label(label) and value:
+    for _, label, value in source_lines():
+        if is_block_label(label):
             host = urlsplit(value if "//" in value else "//" + value).hostname or ""
-            if host and host not in hosts:
+            if host and host.lower() not in hosts:
                 hosts.append(host.lower())
     return hosts
 
@@ -250,25 +302,17 @@ def is_blocked(url: str, hosts: list[str]) -> bool:
     return any(host == h or host.endswith("." + h) for h in hosts)
 
 
-def read_sources() -> list[tuple[str, str]]:
-    """Return (label, url) pairs from the sources file."""
+def read_sources(quiet: bool = True) -> list[tuple[str, str]]:
+    """Return (label, url) pairs for the playlist lines."""
     sources: list[tuple[str, str]] = []
-    for n, raw in enumerate(SOURCES_FILE.read_text(encoding="utf-8").splitlines(), 1):
-        line = raw.strip()
-        if not line or line.startswith("#"):
-            continue
-        if "|" not in line:
-            log(f"{SOURCES_FILE}:{n}: expected 'Source Label | URL', skipping: {line}")
-            continue
-        title, url = (part.strip() for part in line.split("|", 1))
+    for n, title, url in source_lines(quiet):
         if is_epg_label(title) or is_block_label(title):
             continue
-        if not title or not url:
-            log(f"{SOURCES_FILE}:{n}: missing title or URL, skipping")
-            continue
         title = title.replace('"', "'")
+        url = normalize_url(url)
         if (title, url) in sources:
-            log(f"{SOURCES_FILE}:{n}: same label and URL listed twice, skipping")
+            if not quiet:
+                warn(f"{SOURCES_FILE.name} line {n}: same playlist listed twice; using it once")
             continue
         sources.append((title, url))
     return sources
@@ -341,15 +385,19 @@ def load_source(title: str, url: str) -> tuple[list[Entry], str, str] | None:
         cache_file.write_text(text, encoding="utf-8")
         log(f"fetched {title}: {len(entries)} channels")
         return entries, text, "fetched"
-    except RuntimeError as err:
-        log(str(err))
-        cached = find_cache(title, url)
-        if cached is not None:
-            text = cached.read_text(encoding="utf-8")
-            entries = parse(text)
-            log(f"using cached copy for {title}: {len(entries)} channels")
-            return entries, text, "FAILED, used cached copy"
-        log(f"no cache for {title}; skipping")
+    except Exception as err:  # any download or parse problem: fall back to the last good copy
+        log(str(err) or type(err).__name__)
+        try:
+            cached = find_cache(title, url)
+            if cached is not None:
+                text = cached.read_text(encoding="utf-8")
+                entries = parse(text)
+                warn(f"playlist '{title}' could not be downloaded; used its last good copy "
+                     f"({len(entries)} channels)")
+                return entries, text, "FAILED, used cached copy"
+        except Exception as err2:
+            log(f"cached copy for {title} unreadable: {err2}")
+        warn(f"playlist '{title}' could not be downloaded and has no saved copy; skipped this run")
         return None
 
 
@@ -803,7 +851,7 @@ def entry_group(entry: Entry) -> str:
 def read_excluded_block() -> list[str]:
     """The user's lines under [EXCLUDED], exactly as written."""
     try:
-        lines = LINEUP_FILE.read_text(encoding="utf-8").splitlines()
+        lines = LINEUP_FILE.read_bytes().decode("utf-8-sig", errors="replace").splitlines()
     except OSError:
         return []
     out, inside = [], False
@@ -830,7 +878,7 @@ def read_exclusions() -> list[tuple[str, str, str | None]]:
         line = STATUS_RE.sub("", COUNT_RE.sub("", raw.strip()))
         if not line or line.startswith("#") or "|" not in line:
             continue
-        parts = [p.strip().lower() for p in line.split("|")]
+        parts = [" ".join(p.split()).lower() for p in line.replace("\uff5c", "|").split("|")]
         if len(parts) == 2 and parts[0] and parts[1]:
             rules.append((parts[0], parts[1], None))
         elif len(parts) >= 3 and parts[0] and parts[1]:
@@ -844,7 +892,7 @@ def _match(pattern: str, value: str) -> bool:
 
 
 def is_excluded(rules, playlist: str, group: str, name: str) -> bool:
-    pl, gr, nm = playlist.lower(), group.lower(), name.lower()
+    pl, gr, nm = (" ".join(v.split()).lower() for v in (playlist, group, name))
     # Combined groups like "General;Religious" also match each part.
     parts = [gr] + [g.strip() for g in gr.split(";") if g.strip()]
     for rp, rg, rc in rules:
@@ -879,9 +927,9 @@ def write_lineup(groups: list[list]) -> None:
 
 def stage_fetch() -> dict | None:
     """Download and merge the sources. Returns the work-in-progress state."""
-    sources = read_sources()
+    sources = read_sources(quiet=False)
     if not sources:
-        log(f"no playlists listed in {SOURCES_FILE}")
+        warn(f"no active playlist lines in {SOURCES_FILE.name}; the current playlist was kept")
         write_summary([], 0, f"No playlists listed in {SOURCES_FILE}.")
         return None
     merged: list[tuple[int, Entry]] = []
@@ -940,7 +988,7 @@ def stage_fetch() -> dict | None:
         f"{blocked_count} from {len(blocked_hosts)} blocked hosts")
     sources_ok = sum(1 for st in status if not st.startswith("FAILED, no"))
     if sources_ok == 0:
-        log("no sources available; leaving existing output untouched")
+        warn("every playlist failed to download; the current playlist was kept")
         write_summary([(t, status[i], 0, 0, 0) for i, (t, _) in enumerate(sources)], 0,
                       "Every source failed. The existing playlist was left unchanged.")
         return None
@@ -1175,7 +1223,8 @@ def main() -> int:
     if args.stage == "fetch":
         prep = stage_fetch()
         if prep is None:
-            return 1
+            print("none")  # nothing to check; the workflow skips the rest
+            return 0
         work.mkdir(parents=True, exist_ok=True)
         (work / "prep.json").write_text(json.dumps(prep), encoding="utf-8")
         print(len(prep["entries"]))

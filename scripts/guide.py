@@ -303,13 +303,11 @@ def generic_programmes(out_id: str, title: str, start: dt.datetime, end: dt.date
 
 def read_epg_lines() -> list[tuple[str, str]]:
     out = []
-    for raw in run.SOURCES_FILE.read_text(encoding="utf-8").splitlines():
-        line = raw.strip()
-        if not line or line.startswith("#") or "|" not in line:
-            continue
-        label, url = (p.strip() for p in line.split("|", 1))
-        if run.is_epg_label(label) and url:
-            out.append((label, url))
+    for _, label, url in run.source_lines():
+        if run.is_epg_label(label):
+            url = run.normalize_url(url)
+            if (label, url) not in out:
+                out.append((label, url))
     return out
 
 
@@ -397,13 +395,15 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
             path = paths[url]
             t0 = time.monotonic()
             if url in errors:
-                log(f"guide: could not load {url}: {errors[url]}")
+                note = run.warn if url in {u for _, u in epg_lines} else log
+                note(f"guide: could not load {url} (its channels used the next guide): {errors[url][:200]}")
                 source_stats.append((url, "failed", 0, 0, ""))
                 continue
             try:
                 index = Index(read_channels(path))
             except Exception as err:
-                log(f"guide: could not read {url}: {err}")
+                note = run.warn if url in {u for _, u in epg_lines} else log
+                note(f"guide: could not read {url} (not a valid XMLTV file?): {str(err)[:200]}")
                 source_stats.append((url, "unreadable", 0, 0, ""))
                 continue
             tentative: dict[str, tuple[str, str]] = {}
@@ -548,7 +548,12 @@ def main() -> int:
     epg_lines = read_epg_lines()
     if not is_due(prep, epg_lines, args.force):
         return 0
-    build(prep, epg_lines)
+    try:
+        build(prep, epg_lines)
+    except Exception as err:  # never fail the run; the previous guide stays published
+        run.warn(f"guide rebuild failed ({type(err).__name__}: {err}); the previous guide was kept")
+        GUIDE_OUTPUT.with_suffix(".tmp").unlink(missing_ok=True)
+        return 0
     (Path(args.work) / "guide-built").write_text("1", encoding="utf-8")
     return 0
 

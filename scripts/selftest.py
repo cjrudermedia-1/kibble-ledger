@@ -51,12 +51,22 @@ def test_playlist_parsing() -> None:
 def test_sources_file() -> None:
     with tempfile.TemporaryDirectory() as tmp:
         p = Path(tmp) / "p.txt"
-        p.write_text("# c\nA | http://a\nEPG X | http://g\nbad\nA | http://a\nB|http://b\n", encoding="utf-8")
+        p.write_text("# c\nA | http://a\nEPG X | http://g\nbad\nA | http://a\nB|http://b\n"
+                     "BLOCK | bad.example\nBLOCK | http://1.2.3.4:8080/x\n# BLOCK | off.example\n", encoding="utf-8")
         old = run.SOURCES_FILE
         run.SOURCES_FILE = p
         try:
             check("playlists", run.read_sources() == [("A", "http://a"), ("B", "http://b")], str(run.read_sources()))
             check("epg lines", guide.read_epg_lines() == [("EPG X", "http://g")], str(guide.read_epg_lines()))
+            hosts = run.read_blocked_hosts()
+            check("block lines", hosts == ["bad.example", "1.2.3.4"], str(hosts))
+            check("block match", run.is_blocked("https://cdn.bad.example/a.m3u8", hosts)
+                  and run.is_blocked("http://1.2.3.4:8080/s", hosts)
+                  and not run.is_blocked("https://notbad.example/a", hosts)
+                  and not run.is_blocked("https://off.example/a", hosts))
+            check("429 is not a verdict", run.is_throttled(run.UNKNOWN, "HTTP 429")
+                  and not run.is_throttled(run.UNKNOWN, "HTTP 403")
+                  and not run.is_throttled(run.DEAD, "HTTP 429"))
         finally:
             run.SOURCES_FILE = old
 

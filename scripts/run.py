@@ -225,6 +225,31 @@ def is_epg_label(label: str) -> bool:
     return label.strip().lower().startswith("epg")
 
 
+def is_block_label(label: str) -> bool:
+    """Lines whose label is BLOCK name a stream host to leave out of every playlist."""
+    return label.strip().lower() == "block"
+
+
+def read_blocked_hosts() -> list[str]:
+    """Hosts from 'BLOCK | host' lines. A host also blocks its subdomains."""
+    hosts: list[str] = []
+    for raw in SOURCES_FILE.read_text(encoding="utf-8").splitlines():
+        line = raw.strip()
+        if line.startswith("#") or "|" not in line:
+            continue
+        label, value = (p.strip() for p in line.split("|", 1))
+        if is_block_label(label) and value:
+            host = urlsplit(value if "//" in value else "//" + value).hostname or ""
+            if host and host not in hosts:
+                hosts.append(host.lower())
+    return hosts
+
+
+def is_blocked(url: str, hosts: list[str]) -> bool:
+    host = (urlsplit(url).hostname or "").lower()
+    return any(host == h or host.endswith("." + h) for h in hosts)
+
+
 def read_sources() -> list[tuple[str, str]]:
     """Return (label, url) pairs from the sources file."""
     sources: list[tuple[str, str]] = []
@@ -236,7 +261,7 @@ def read_sources() -> list[tuple[str, str]]:
             log(f"{SOURCES_FILE}:{n}: expected 'Source Label | URL', skipping: {line}")
             continue
         title, url = (part.strip() for part in line.split("|", 1))
-        if is_epg_label(title):
+        if is_epg_label(title) or is_block_label(title):
             continue
         if not title or not url:
             log(f"{SOURCES_FILE}:{n}: missing title or URL, skipping")
@@ -427,18 +452,53 @@ def check_http(entry: Entry) -> tuple[str, str]:
         return UNKNOWN, str(err)
 
 
-def check_decode(entry: Entry) -> tuple[str, str]:
-    """Open and decode a few seconds like a player would; the picture must render."""
-    url = entry.url.split("|", 1)[0]
+def _hls_extra_opts() -> list[str]:
+    """Newer FFmpeg refuses HLS segments whose URL does not end in a known
+    extension (ad-stitched FAST feeds such as Amagi use URLs like that), so
+    the decode test reported 'no audio or video track found' for streams
+    that play fine in TiviMate. Turn that check off when FFmpeg has it."""
+    global _HLS_OPTS
+    if _HLS_OPTS is None:
+        _HLS_OPTS = []
+        if FFMPEG:
+            try:
+                out = subprocess.run([FFMPEG, "-hide_banner", "-h", "demuxer=hls"],
+                                     capture_output=True, text=True, timeout=20).stdout
+                if "extension_picky" in out:
+                    _HLS_OPTS = ["-extension_picky", "0"]
+            except Exception:
+                pass
+    return _HLS_OPTS
+
+
+_HLS_OPTS: list[str] | None = None
+
+
+def check_decode(entry: Entry, media_url: str | None = None) -> tuple[str, str]:
+    """Open and decode a few seconds like a player would; the picture must render.
+    media_url is the single HLS variant the speed test chose. Decoding that
+    instead of the master playlist matters: with a master, FFmpeg opens every
+    variant, their start times differ, and the 4-second limit can end before
+    the chosen picture starts ('nothing decoded' on streams that play)."""
+    url = media_url or entry.url.split("|", 1)[0]
     headers = entry.headers()
     cmd = [FFMPEG, "-nostdin", "-hide_banner", "-v", "error",
            "-rw_timeout", str(int(LINK_TIMEOUT * 1_000_000))]
+    if media_url:
+        cmd += _hls_extra_opts()
     if url.startswith(("http://", "https://")):
         cmd += ["-user_agent", headers.pop("User-Agent", USER_AGENT)]
         extra = "".join(f"{k}: {v}\r\n" for k, v in headers.items())
         if extra:
             cmd += ["-headers", extra]
-    cmd += ["-i", url, "-t", str(DECODE_SECONDS), "-map", "0:v:0?", "-map", "0:a:0?",
+    # Stop after a number of frames rather than with -t: on live streams whose
+    # timestamps start far from zero (Pluto, telvue, streamhoster, Wowza),
+    # current FFmpeg ends a -t limited output before writing any frame, which
+    # made playing streams look undecodable. Whichever track reaches its
+    # count first ends the test (about DECODE_SECONDS of picture or sound).
+    cmd += ["-i", url, "-map", "0:v:0?", "-map", "0:a:0?",
+            "-frames:v", str(max(1, int(DECODE_SECONDS * 30))),
+            "-frames:a", str(max(1, int(DECODE_SECONDS * 47))),
             "-f", "null", "-progress", "pipe:1", "-"]
     with _decode_slots:
         try:
@@ -450,6 +510,8 @@ def check_decode(entry: Entry) -> tuple[str, str]:
     decoded_us = max((int(n) for n in OUT_RE.findall(proc.stdout)), default=0)
     err = proc.stderr.lower()
     tail = " ".join(proc.stderr.split())[-150:]
+    if frames > 0 and decoded_us <= 0:
+        decoded_us = int(frames / 30 * 1_000_000)  # picture decoded, clock not reported
     if decoded_us <= 0:
         if any(sig in err for sig in DEAD_SIGNS):
             return DEAD, tail
@@ -559,11 +621,10 @@ def hls_speed(entry: Entry) -> tuple[str, str, dict | None]:
                       f"{mbps:.1f} Mbps), need {MIN_SPEED:g}x"), None
     if startup > MAX_STARTUP:
         return SLOW, f"took {startup:.1f}s to load the first segment, limit {MAX_STARTUP:g}s", None
-    state = None
-    if "#EXT-X-ENDLIST" not in text:
-        seq = SEQ_RE.search(text)
-        state = {"t0": t0, "url": media_url, "headers": headers, "target": target,
-                 "seq": int(seq.group(1)) if seq else None, "last": segs[-1][1]}
+    seq = SEQ_RE.search(text)
+    state = {"t0": t0, "url": media_url, "headers": headers, "target": target,
+             "seq": int(seq.group(1)) if seq else None, "last": segs[-1][1],
+             "live": "#EXT-X-ENDLIST" not in text}
     return ALIVE, f"{speed:.1f}x, {mbps:.1f} Mbps, start {startup:.1f}s", state
 
 
@@ -604,13 +665,13 @@ def check_once(entry: Entry) -> tuple[str, str]:
             return UNKNOWN, f"{type(err).__name__}: {err}"[:150]
     # 2. Decode real audio/video.
     if FFMPEG:
-        verdict, reason = check_decode(entry)
+        verdict, reason = check_decode(entry, state["url"] if state else None)
     else:
         verdict, reason = check_http(entry)
     if verdict != ALIVE:
         return verdict, reason
     # 3. Live playlists must keep moving.
-    if state and CHECK_FROZEN:
+    if state and state.get("live") and CHECK_FROZEN:
         try:
             verdict, why = frozen_check(state)
             if verdict != ALIVE:
@@ -643,6 +704,13 @@ def is_permanent(reason: str) -> bool:
     """Answers that will not change two seconds later; not worth a retry."""
     r = reason.lower()
     return any(sig in r for sig in PERMANENT_SIGNS)
+
+
+def is_throttled(verdict: str, reason: str) -> bool:
+    """HTTP 429 means the server is rate-limiting the checker, not that the
+    stream is broken. Such results are dropped (stream counts as not checked)."""
+    r = reason.lower()
+    return verdict == UNKNOWN and ("http 429" in r or "429 too many" in r)
 
 
 def is_failure(verdict: str) -> bool:
@@ -822,7 +890,8 @@ def stage_fetch() -> dict | None:
     epg_urls: list[str] = []
     source_epg: dict[int, list[str]] = {}
     rules = read_exclusions()
-    excluded_count = 0
+    blocked_hosts = read_blocked_hosts()
+    excluded_count = blocked_count = 0
     status = ["FAILED, no cache"] * len(sources)
     found = [0] * len(sources)
     skipped_dupes = skipped_labels = 0
@@ -853,6 +922,9 @@ def stage_fetch() -> dict | None:
                 excluded_count += 1
                 continue
             url_key = entry.url.split("|", 1)[0]
+            if blocked_hosts and is_blocked(url_key, blocked_hosts):
+                blocked_count += 1
+                continue
             tvg_id = entry.attr("tvg-id") if DEDUPE_BY_ID else ""
             if url_key in seen_urls or (tvg_id and tvg_id in seen_ids):
                 skipped_dupes += 1
@@ -864,7 +936,8 @@ def stage_fetch() -> dict | None:
             merged.append((order, entry))
 
     log(f"{len(merged)} streams after removing {skipped_dupes} duplicates, {skipped_labels} by label, "
-        f"{excluded_count} by lineup.txt ({len(rules)} rules)")
+        f"{excluded_count} by lineup.txt ({len(rules)} rules), "
+        f"{blocked_count} from {len(blocked_hosts)} blocked hosts")
     sources_ok = sum(1 for st in status if not st.startswith("FAILED, no"))
     if sources_ok == 0:
         log("no sources available; leaving existing output untouched")
@@ -905,12 +978,19 @@ def stage_check(prep: dict, shard: int = 0, shards: int = 1) -> dict[str, list[s
     done, pending = wait(futures, timeout=LINK_BUDGET)
     pool.shutdown(wait=False, cancel_futures=True)
     results: dict[str, list[str]] = {}
+    throttled = 0
     for fut in done:
         try:
             verdict, reason = fut.result()
         except Exception as err:
             verdict, reason = UNKNOWN, str(err)
+        if is_throttled(verdict, reason):
+            throttled += 1  # not judged this run; keeps its last status
+            continue
         results[futures[fut].url.split("|", 1)[0]] = [verdict, reason]
+    if throttled:
+        log(f"shard {shard + 1}/{shards}: {throttled} streams answered 'too many requests'; "
+            f"they keep their last status")
     log(f"shard {shard + 1}/{shards}: {len(done)} checked, {len(pending)} not finished, "
         f"{time.monotonic() - t0:.0f}s")
     return results

@@ -329,7 +329,9 @@ def check_ffprobe(entry: Entry) -> tuple[str, str]:
         return ALIVE, ""
     reason = " ".join(proc.stderr.split())[-160:]
     if proc.returncode == 0:
-        return DEAD, "no audio or video"
+        # Opened but empty. Geo-restricted streams often answer datacenter
+        # IPs (like GitHub's) this way, so this cannot prove the stream is dead.
+        return UNKNOWN, "no audio or video"
     err = proc.stderr.lower()
     return (DEAD if any(sig in err for sig in FFPROBE_DEAD) else UNKNOWN), reason
 

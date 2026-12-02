@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Merge the playlists listed in playlists.txt into one M3U file.
+"""Merge the playlists listed in playlists.txt into one M3U file (ledger.m3u).
 
 - Each line of playlists.txt is "Source Label | Playlist URL".
 - Each channel keeps the group-title from its own playlist.
@@ -20,7 +20,7 @@
 
 Environment variables (all optional):
   SOURCES_FILE   default "playlists.txt"
-  OUTPUT         default "merged.m3u"
+  OUTPUT         default "ledger.m3u"
   CACHE_DIR      default "cache"
   CHECK_LINKS    "1" to drop streams that are clearly dead, default "0"
   LINK_TIMEOUT   seconds per link check, default "10"
@@ -48,7 +48,9 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 SOURCES_FILE = Path(os.getenv("SOURCES_FILE", "playlists.txt"))
-OUTPUT = Path(os.getenv("OUTPUT", "merged.m3u"))
+OUTPUT = Path(os.getenv("OUTPUT", "ledger.m3u"))
+# GitHub rejects files over 100 MB.
+MAX_OUTPUT_BYTES = 95 * 1024 * 1024
 CACHE_DIR = Path(os.getenv("CACHE_DIR", "cache"))
 CHECK_LINKS = os.getenv("CHECK_LINKS", "0") == "1"
 LINK_TIMEOUT = float(os.getenv("LINK_TIMEOUT", "10"))
@@ -410,6 +412,13 @@ def main() -> int:
     for i, (title, url) in enumerate(sources):
         header.append(f"# source: {title} | {kept[i]} channels | {url}")
     content = "\n".join(header) + "\n" + "\n".join(entry.render() for _, entry in merged) + "\n"
+
+    size = len(content.encode("utf-8"))
+    if size > MAX_OUTPUT_BYTES:
+        msg = f"Output would be {size // (1024 * 1024)} MB, over GitHub's 100 MB file limit. Kept the old file."
+        log(msg)
+        write_summary([], len(merged), msg)
+        return 1
 
     old = OUTPUT.read_text(encoding="utf-8") if OUTPUT.exists() else ""
     if old == content:

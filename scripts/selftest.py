@@ -170,7 +170,7 @@ def test_lineup() -> None:
         run.LINEUP_FILE = Path(tmp) / "lineup.txt"
         try:
             mine = ["# my note", "California | Legislative    (51 channels, 40 playing)",
-                    "Texas | General | KRGV-TV 5.2 (720p)", "* | Religious", "Georgia | *"]
+                    "Texas | General | KRGV-TV 5.2 (720p)    [BAD: slow]", "* | Religious", "Georgia | *"]
             run.LINEUP_FILE.write_text("junk header\n[EXCLUDED]\n\n" + "\n".join(mine)
                                        + "\n\n[INCLUDED]\nold | stuff\n", encoding="utf-8")
             rules = run.read_exclusions()
@@ -184,12 +184,13 @@ def test_lineup() -> None:
             check("wildcard whole playlist", ex(rules, "Georgia", "Anything", "y"))
             check("not excluded", not ex(rules, "Florida", "General", "z"))
             check("combined group part", ex(rules, "Florida", "General;Religious", "z"))
-            run.write_lineup([["Florida", "General", 1, ["A", "B"]]])
+            run.write_lineup([["Florida", "General", 1, [["A", "OK"], ["B", "BAD: dead"]]]])
             text = run.LINEUP_FILE.read_text(encoding="utf-8")
             check("EXCLUDED kept verbatim", "\n".join(mine) in text, text[:400])
             check("INCLUDED rewritten", "old | stuff" not in text
                   and "Florida | General    (2 channels, 1 playing)" in text
-                  and "    Florida | General | B" in text)
+                  and "    Florida | General | B    [BAD: dead]" in text
+                  and "    Florida | General | A    [OK]" in text)
             check("rules survive rewrite", len(run.read_exclusions()) == 4)
             run.LINEUP_FILE.unlink()
             check("no file, no rules", run.read_exclusions() == [])

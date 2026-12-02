@@ -722,6 +722,9 @@ LINEUP_HEAD = """\
 EXCLUDED_MARK = "[EXCLUDED]"
 INCLUDED_MARK = "[INCLUDED]"
 COUNT_RE = re.compile(r"\s+\(\d+ channels?[^)]*\)\s*$")
+STATUS_RE = re.compile(r"\s+\[(?:OK|BAD[^\]]*)\]\s*$", re.I)
+STATUS_WORDS = {"dead": "dead", "broken": "broken", "slow": "slow", "frozen": "frozen",
+                "unknown": "unverified"}
 NO_GROUP = "(no group)"
 
 
@@ -756,7 +759,7 @@ def read_exclusions() -> list[tuple[str, str, str | None]]:
     """Rules from [EXCLUDED]: (playlist, group, channel or None), lowercased."""
     rules = []
     for raw in read_excluded_block():
-        line = COUNT_RE.sub("", raw.strip())
+        line = STATUS_RE.sub("", COUNT_RE.sub("", raw.strip()))
         if not line or line.startswith("#") or "|" not in line:
             continue
         parts = [p.strip().lower() for p in line.split("|")]
@@ -784,7 +787,7 @@ def is_excluded(rules, playlist: str, group: str, name: str) -> bool:
 
 
 def write_lineup(groups: list[list]) -> None:
-    """groups: [playlist, group, playing, [channel names]] in display order.
+    """groups: [playlist, group, playing, [channel names or [name, status]]].
     Re-reads the current [EXCLUDED] block right before writing."""
     excluded = read_excluded_block()
     out = [LINEUP_HEAD, EXCLUDED_MARK, ""]
@@ -793,7 +796,11 @@ def write_lineup(groups: list[list]) -> None:
     for playlist, group, playing, names in groups:
         noun = "channel" if len(names) == 1 else "channels"
         out.append(f"{playlist} | {group}    ({len(names)} {noun}, {playing} playing)")
-        out += [f"    {playlist} | {group} | {n}" for n in names]
+        for n in names:
+            if isinstance(n, list):  # [name, "OK" or "BAD: reason"]
+                out.append(f"    {playlist} | {group} | {n[0]}    [{n[1]}]")
+            else:
+                out.append(f"    {playlist} | {group} | {n}")
         out.append("")
     text = "\n".join(out).rstrip() + "\n"
     if not LINEUP_FILE.exists() or LINEUP_FILE.read_text(encoding="utf-8") != text:
@@ -1009,10 +1016,25 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
     grouped: dict[tuple[int, str], list[Entry]] = {}
     for order, e in prep_entries(prep):
         grouped.setdefault((order, entry_group(e)), []).append(e)
+    health_now = load_health() if CHECK_LINKS else {}
+
+    def status(e: Entry) -> str:
+        key = e.url.split("|", 1)[0]
+        if key in playing_keys:
+            return "OK"
+        why = (health_now.get(key) or {}).get("why", "")
+        word = STATUS_WORDS.get(why.split(":", 1)[0].strip(), "")
+        return f"BAD: {word}" if word else "BAD: not checked yet"
+
     lineup = []
     for (order, group) in sorted(grouped, key=lambda k: (k[0], k[1].lower())):
         es = grouped[(order, group)]
-        names = sorted({e.name for e in es}, key=str.lower)
+        by_name: dict[str, str] = {}
+        for e in es:  # same name twice in a group: OK if any copy plays
+            st = status(e)
+            if by_name.get(e.name) != "OK":
+                by_name[e.name] = st
+        names = [[n, by_name[n]] for n in sorted(by_name, key=str.lower)]
         playing = sum(1 for e in es if e.url.split("|", 1)[0] in playing_keys)
         lineup.append([sources[order][0], group, playing, names])
     Path(os.getenv("LINEUP_WORK", "work/lineup.json")).parent.mkdir(parents=True, exist_ok=True)

@@ -113,6 +113,10 @@ LINK_WORKERS = int(os.getenv("LINK_WORKERS", "48"))
 PER_HOST = max(1, int(os.getenv("PER_HOST", "8")))
 DECODE_SLOTS = max(4, (os.cpu_count() or 2) * 4)
 RETRY_FAILURES = os.getenv("RETRY_FAILURES", "1") == "1"
+# In the workflow, a check job without FFmpeg reports its streams as "not
+# checked" (they keep their last status) instead of judging them with the
+# weaker HTTP-only test.
+REQUIRE_FFMPEG = os.getenv("REQUIRE_FFMPEG", "0") == "1"
 FETCH_WORKERS = 8
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 
@@ -881,6 +885,10 @@ def stage_check(prep: dict, shard: int = 0, shards: int = 1) -> dict[str, list[s
     """Check the streams of one shard. Returns {url_key: [verdict, reason]}."""
     merged = prep_entries(prep)
     mine = [e for _, e in merged if shard_of(e.url.split("|", 1)[0], shards) == shard]
+    if REQUIRE_FFMPEG and not FFMPEG:
+        log(f"shard {shard + 1}/{shards}: FFmpeg is not available, so {len(mine)} streams were not "
+            f"checked this run; they keep their last status")
+        return {}
     random.shuffle(mine)  # spread hosts over time
     log(f"shard {shard + 1}/{shards}: checking {len(mine)} of {len(merged)} streams with "
         f"{'FFmpeg' if FFMPEG else 'HTTP only (FFmpeg not found)'}{', strict' if STRICT else ''}")

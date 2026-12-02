@@ -132,18 +132,52 @@ jobs:
         with:
           name: prep
 
+      # FFmpeg, from the most reliable source first:
+      #   1. already on the runner
+      #   2. this repo's GitHub cache (refreshed weekly)
+      #   3. static build from BtbN/FFmpeg-Builds (served by GitHub itself, ~65 MB)
+      #   4. Ubuntu packages (mirrors can stall, so hard time limits)
+      # This step never fails the job. If all of them fail, the check step
+      # reports this job's streams as "not checked" and they keep their status.
+      - name: FFmpeg cache key
+        id: ffkey
+        run: echo "week=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/cache@v5
+        continue-on-error: true
+        with:
+          path: ~/.ffmpeg-static
+          key: ffmpeg-static-${{ steps.ffkey.outputs.week }}
+
       - name: Install FFmpeg
         run: |
-          install() {
-            timeout 180 sudo apt-get update -qq &&
-            timeout 180 sudo apt-get install -y -qq --no-install-recommends ffmpeg >/dev/null
-          }
-          if ! command -v ffmpeg >/dev/null; then
-            install || { echo "retrying FFmpeg install"; sleep 10; install; }
+          if command -v ffmpeg >/dev/null; then ffmpeg -version | head -1; exit 0; fi
+          dir="$HOME/.ffmpeg-static"; mkdir -p "$dir"
+          if [ -x "$dir/ffmpeg" ] && "$dir/ffmpeg" -version >/dev/null 2>&1; then
+            echo "$dir" >> "$GITHUB_PATH"; echo "FFmpeg restored from cache"; exit 0
           fi
-          ffmpeg -version | head -1
+          url="https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz"
+          for i in 1 2 3; do
+            if curl -sL --fail --retry 2 --retry-delay 5 --connect-timeout 15 --max-time 120 -o "$dir/f.tar.xz" "$url" \
+               && tar -xJf "$dir/f.tar.xz" -C "$dir" --wildcards --strip-components=2 '*/bin/ffmpeg' \
+               && "$dir/ffmpeg" -version >/dev/null; then
+              rm -f "$dir/f.tar.xz"
+              echo "$dir" >> "$GITHUB_PATH"
+              "$dir/ffmpeg" -version | head -1
+              exit 0
+            fi
+            echo "static FFmpeg download attempt $i failed"; sleep $(( i * 5 ))
+          done
+          rm -rf "$dir"  # never cache a partial download
+          if timeout 120 sudo apt-get update -qq && timeout 180 sudo apt-get install -y -qq --no-install-recommends ffmpeg >/dev/null; then
+            ffmpeg -version | head -1; exit 0
+          fi
+          echo "::warning::FFmpeg could not be installed; this job's streams keep their last status this run"
+          exit 0
 
       - name: Check streams
+        env:
+          REQUIRE_FFMPEG: "1"
         run: python3 scripts/run.py --stage check --work work --shard ${{ matrix.shard }} --shards ${{ needs.fetch.outputs.shards }}
 
       - uses: actions/upload-artifact@v7
@@ -222,6 +256,8 @@ jobs:
       # so its history never builds up. Link: .../guide/ledger.xml.gz
       - name: Publish guide
         if: hashFiles('ledger.xml.gz') != ''
+        # A guide problem must never block the playlist commit below.
+        continue-on-error: true
         env:
           TOKEN: ${{ github.token }}
         run: |

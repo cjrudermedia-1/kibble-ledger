@@ -27,14 +27,19 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     env:
       OUTPUT: "ledger.m3u"
       CHECK_LINKS: "1"
       SKIP_LABELS: ""
       DEDUPE_BY_ID: "0"
-      LINK_BUDGET: "240"
+      LINK_BUDGET: "420"
       STRIKES: "2"
+      RECOVER: "2"
+      STRICT: "1"
+      MIN_SPEED: "2.0"
+      MAX_STARTUP: "8"
+      CHECK_FROZEN: "1"
     steps:
       - uses: actions/checkout@v6
         with:

@@ -15,9 +15,7 @@ on:
       - playlists.txt
       - lineup.txt
       - sources/**
-      - scripts/run.py
-      - scripts/guide.py
-      - scripts/selftest.py
+      - scripts/**
       - .github/workflows/sync.yml
   workflow_dispatch:
     inputs:

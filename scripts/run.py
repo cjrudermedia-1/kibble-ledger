@@ -325,6 +325,12 @@ def load_source(title: str, url: str) -> tuple[list[Entry], str, str] | None:
 SOURCE_RE = re.compile(r'\s*source="[^"]*"')
 
 
+def stable_id(url_key: str) -> str:
+    """Permanent guide id for a stream. The playlist and the guide both derive
+    it from the stream URL, so they can never point at different ids."""
+    return "ch." + hashlib.sha1(url_key.encode()).hexdigest()[:12]
+
+
 def set_attr(entry: Entry, name: str, value: str) -> None:
     """Set or add an attribute in the #EXTINF line."""
     pattern = re.compile(rf'\b{re.escape(name)}="[^"]*"')
@@ -827,18 +833,23 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
         merged = keep
         log(f"left out {sum(dead_counts)} streams")
 
-    # Point each channel at its entry in the combined guide, if one was built.
+    # Point each channel at its permanent id in the combined guide, and fill
+    # missing logos from the guide.
     guide_url = os.getenv("GUIDE_URL", "")
-    epg_map: dict[str, str] = {}
-    if guide_url:
+    guide_built = bool(guide_url) and Path(os.getenv("GUIDE_META_FILE", ".schedule/guide-meta.json")).exists()
+    epg_map: dict = {}
+    if guide_built:
         try:
             epg_map = json.loads(Path(os.getenv("EPG_MAP_FILE", ".schedule/epg-map.json")).read_text(encoding="utf-8"))
         except (OSError, ValueError):
             epg_map = {}
-    for _, entry in merged:
-        gid = epg_map.get(entry.url.split("|", 1)[0])
-        if gid:
-            set_attr(entry, "tvg-id", gid)
+        for _, entry in merged:
+            key = entry.url.split("|", 1)[0]
+            set_attr(entry, "tvg-id", stable_id(key))
+            info = epg_map.get(key)
+            logo = info.get("logo", "") if isinstance(info, dict) else ""
+            if logo and not entry.attr("tvg-logo"):
+                set_attr(entry, "tvg-logo", logo)
 
     # Sources keep the order of playlists.txt; channels are A to Z inside each source.
     merged.sort(key=lambda item: (item[0], item[1].name.lower()))
@@ -846,7 +857,7 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
     for order, _ in merged:
         kept[order] += 1
     first = "#EXTM3U"
-    if epg_map:
+    if guide_built:
         first += f' url-tvg="{guide_url}" x-tvg-url="{guide_url}"'
     elif epg_urls:
         first += f' x-tvg-url="{",".join(epg_urls)}"'

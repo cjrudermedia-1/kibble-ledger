@@ -60,6 +60,8 @@ MATCHING = os.getenv("MATCHING", "balanced").lower()
 MAP_FILE = Path(os.getenv("EPG_MAP_FILE", ".schedule/epg-map.json"))
 META_FILE = Path(os.getenv("GUIDE_META_FILE", ".schedule/guide-meta.json"))
 DOWNLOAD_TIMEOUT = 120
+# Bump when the guide format changes, so the next run rebuilds it.
+GUIDE_FORMAT = 2
 FUZZY_CUTOFF = {"strict": 1.01, "balanced": 0.92, "aggressive": 0.82}.get(MATCHING, 0.92)
 USE_CALLSIGN = MATCHING != "strict"
 
@@ -254,14 +256,16 @@ class Index:
 
 # ------------------------------------------------------------ generic guide
 
-def generic_programmes(out_id: str, title: str, start: dt.datetime, end: dt.datetime) -> list[str]:
+def generic_programmes(out_id: str, title: str, start: dt.datetime, end: dt.datetime,
+                       align: bool = True) -> list[str]:
     block = dt.timedelta(minutes=GENERIC_BLOCK_MIN)
-    # Align blocks to the clock (on the hour for 60-minute blocks).
     epoch = dt.datetime(2000, 1, 1, tzinfo=dt.timezone.utc)
-    t = epoch + ((start - epoch) // block) * block
+    # Align blocks to the clock (on the hour for 60-minute blocks). When
+    # filling a gap, start exactly where the real listings stop, then align.
+    t = epoch + ((start - epoch) // block) * block if align else start
     rows = []
     while t < end:
-        stop = t + block
+        stop = epoch + ((t - epoch) // block + 1) * block
         rows.append(
             f'<programme start="{t:%Y%m%d%H%M%S} +0000" stop="{stop:%Y%m%d%H%M%S} +0000" '
             f'channel={quoteattr(out_id)}><title lang="en">{escape(title)}</title>'
@@ -292,7 +296,7 @@ def plan_hash(prep: dict, epg_lines: list[tuple[str, str]]) -> str:
         h.update(xinf.encode())
     for label, url in epg_lines:
         h.update(f"{label}|{url}".encode())
-    h.update(f"{GENERIC_BLOCK_MIN}|{MATCHING}|{GUIDE_DAYS}".encode())
+    h.update(f"{GENERIC_BLOCK_MIN}|{MATCHING}|{GUIDE_DAYS}|{GUIDE_FORMAT}".encode())
     return h.hexdigest()[:16]
 
 
@@ -311,13 +315,6 @@ def is_due(prep: dict, epg_lines: list[tuple[str, str]], force: bool) -> bool:
         return True
     log(f"guide: built {age_h:.1f}h ago, next rebuild after {GUIDE_REFRESH_H:g}h")
     return False
-
-
-def out_id_for(tvg_id: str, name: str, url_key: str, used: set[str], prefix: str = "") -> str:
-    base = prefix + (tvg_id or re.sub(r"[^A-Za-z0-9]+", ".", name).strip(".") or "channel")
-    cid = base if base not in used else f"{base}.{hashlib.sha1(url_key.encode()).hexdigest()[:6]}"
-    used.add(cid)
-    return cid
 
 
 def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
@@ -398,44 +395,51 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
                 result[c["key"]] = (url, hit[0], hit[1])
                 break
 
-    # Write the combined guide.
-    used_ids: set[str] = set()
-    out_ids: dict[tuple[str, str], str] = {}
-    epg_map: dict[str, str] = {}
+    # Write the combined guide. Every channel gets its permanent id; channels
+    # that share a guide entry each get their own copy of the listings.
+    epg_map: dict[str, dict] = {}
     methods: dict[str, int] = {}
     tmp_out = GUIDE_OUTPUT.with_suffix(".tmp")
     generic_names = []
+    epg_urls = [u for _, u in epg_lines]
     with gzip.open(tmp_out, "wt", encoding="utf-8", compresslevel=9) as out:
         out.write('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="ledger">\n')
         bodies: list[str] = []
         for c in chans:
+            oid = run.stable_id(c["key"])
             hit = result.get(c["key"])
             if hit:
                 url, cid, method = hit
-                if (url, cid) not in out_ids:
-                    oid = cid if cid not in used_ids else f"{cid}.{hashlib.sha1(url.encode()).hexdigest()[:6]}"
-                    used_ids.add(oid)
-                    out_ids[(url, cid)] = oid
-                    meta = channel_meta[(url, cid)]
-                    out.write(f"<channel id={quoteattr(oid)}>")
-                    for dn in (meta.names or [c["name"]])[:3]:
-                        out.write(f"<display-name>{escape(dn)}</display-name>")
-                    if meta.icon:
-                        out.write(f"<icon src={quoteattr(meta.icon)}/>")
-                    out.write("</channel>\n")
-                    for raw in programmes[(url, cid)]:
-                        bodies.append(_retarget(raw, oid))
-                epg_map[c["key"]] = out_ids[(url, cid)]
-                origin = "own playlist guide" if url not in [u for _, u in epg_lines] else \
+                meta = channel_meta[(url, cid)]
+                names = [c["name"]] + [n for n in meta.names if n != c["name"]][:2]
+                out.write(f"<channel id={quoteattr(oid)}>")
+                for dn in names:
+                    out.write(f"<display-name>{escape(dn)}</display-name>")
+                if meta.icon:
+                    out.write(f"<icon src={quoteattr(meta.icon)}/>")
+                out.write("</channel>\n")
+                rows = programmes[(url, cid)]
+                last_stop = win_start
+                for raw in rows:
+                    bodies.append(_retarget(raw, oid))
+                    m = re.search(rb'stop="([^"]+)"', raw)
+                    stop = parse_time(m.group(1).decode()) if m else None
+                    if stop and stop > last_stop:
+                        last_stop = stop
+                # Fill any gap after the listings end with generic blocks.
+                if last_stop < win_end:
+                    bodies.extend(generic_programmes(oid, c["name"], last_stop, win_end, align=False))
+                origin = "own playlist guide" if url not in epg_urls else \
                     next(lbl for lbl, u in epg_lines if u == url)
-                methods[f"{origin} ({method})"] = methods.get(f"{origin} ({method})", 0) + 1
+                label = f"{origin} ({method})"
+                epg_map[c["key"]] = {"logo": meta.icon} if meta.icon else {}
             else:
-                oid = out_id_for(c["tvg"], c["name"], c["key"], used_ids, prefix="generic.")
                 out.write(f"<channel id={quoteattr(oid)}><display-name>{escape(c['name'])}</display-name></channel>\n")
                 bodies.extend(generic_programmes(oid, c["name"], win_start, win_end))
-                epg_map[c["key"]] = oid
-                methods["generic guide"] = methods.get("generic guide", 0) + 1
+                epg_map[c["key"]] = {}
+                label = "generic guide"
                 generic_names.append(f"[{sources[c['order']][0]}] {c['name']}")
+            methods[label] = methods.get(label, 0) + 1
         for b in bodies:
             out.write(b)
             out.write("\n")

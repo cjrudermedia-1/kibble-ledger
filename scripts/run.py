@@ -1022,7 +1022,10 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
         key = e.url.split("|", 1)[0]
         if key in playing_keys:
             return "OK"
-        why = (health_now.get(key) or {}).get("why", "")
+        rec = health_now.get(key) or {}
+        if rec.get("h", "").endswith("P"):
+            return "BAD: recovering"  # latest check passed; back in once its record is clean
+        why = rec.get("why", "")
         word = STATUS_WORDS.get(why.split(":", 1)[0].strip(), "")
         return f"BAD: {word}" if word else "BAD: not checked yet"
 

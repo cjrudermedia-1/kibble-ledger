@@ -260,7 +260,8 @@ NOT_LIVE_RE = re.compile(
     r"\b(replay|re-?airs?|rerun|encore|classics?|vintage|archives?|film|films|highlights?|recap|preview|"
     r"pregame|postgame|countdown|best of|top \d+|analysis|this week|tonight|daily|show|games of the night|"
     r"spotlight|unbuttoned|uncut|story|stories|history|legends|greatest|rewind|documentary|"
-    r"no commentary|the ultimate fighter|world finals)\b", re.I)
+    r"no commentary|the ultimate fighter|world finals|full fights?|full games?|full match(es)?|"
+    r"fight library|vault|retro|throwback|flashback|marathon)\b", re.I)
 SPORTY_CAT_RE = re.compile(r"sport|football|basketball|baseball|hockey|soccer|golf|tennis|racing|mma|"
                            r"boxing|wrestl|rugby|cricket|volleyball|rodeo|lacrosse|softball", re.I)
 
@@ -336,7 +337,7 @@ def replay_now(name: str, listings: list, sched: Schedule, now: dt.datetime) -> 
         matchup = bool(MATCHUP_RE.search(title))
         dated = past_year(title, now)
         marked = bool(re.search(r"\b(replay|re-?airs?|rerun|encore|classics?|vintage|archives?|"
-                                r"rewind|greatest|legends)\b", title, re.I))
+                                r"rewind|greatest|legends|full fights?|full games?|full match(es)?|vault|throwback|flashback)\b", title, re.I))
         if not (matchup or dated or marked):
             continue
         g = sched.match(title, start)

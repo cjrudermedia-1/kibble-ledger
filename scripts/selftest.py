@@ -339,6 +339,9 @@ def test_live_events() -> None:
     check("game in progress is live", got and got["label"] == "Live: Basketball - NBA", str(got))
     talk = [[iso(-0.5), iso(1), "NBA Today", ["Sports talk"], False]]
     check("studio show not a replay", ev.replay_now("X", talk, sched, now) == "")
+    ff = [[iso(-0.2), iso(1), "Israel Adesanya vs Alex Pereira 2 | FULL FIGHT", ["MMA"], True]]
+    check("full fight is a replay, not live", ev.find_event("UFC", ff, sched, now) is None
+          and ev.replay_now("UFC", ff, sched, now).startswith("Israel"))
     news = [[iso(1), iso(2), "CBS News Texas at 4pm", ["News"], True]]
     check("news 'at' ignored", ev.find_event("CBS News Texas", news, sched, now) is None)
     one = [[iso(2), iso(4), "Pacers at Celtics", ["Basketball"], False]]

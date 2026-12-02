@@ -183,6 +183,7 @@ def test_lineup() -> None:
             check("wildcard group everywhere", ex(rules, "Florida", "Religious", "x"))
             check("wildcard whole playlist", ex(rules, "Georgia", "Anything", "y"))
             check("not excluded", not ex(rules, "Florida", "General", "z"))
+            check("copied OK-warning tag ignored", run.STATUS_RE.sub("", "X | Y | Z    [OK: last check frozen]") == "X | Y | Z")
             check("combined group part", ex(rules, "Florida", "General;Religious", "z"))
             run.write_lineup([["Florida", "General", 1, [["A", "OK"], ["B", "BAD: dead"]]]])
             text = run.LINEUP_FILE.read_text(encoding="utf-8")

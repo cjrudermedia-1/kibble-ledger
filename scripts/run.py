@@ -722,7 +722,7 @@ LINEUP_HEAD = """\
 EXCLUDED_MARK = "[EXCLUDED]"
 INCLUDED_MARK = "[INCLUDED]"
 COUNT_RE = re.compile(r"\s+\(\d+ channels?[^)]*\)\s*$")
-STATUS_RE = re.compile(r"\s+\[(?:OK|BAD[^\]]*)\]\s*$", re.I)
+STATUS_RE = re.compile(r"\s+\[(?:OK|BAD)[^\]]*\]\s*$", re.I)
 STATUS_WORDS = {"dead": "dead", "broken": "broken", "slow": "slow", "frozen": "frozen",
                 "unknown": "unverified"}
 NO_GROUP = "(no group)"
@@ -1020,9 +1020,13 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
 
     def status(e: Entry) -> str:
         key = e.url.split("|", 1)[0]
-        if key in playing_keys:
-            return "OK"
         rec = health_now.get(key) or {}
+        if key in playing_keys:
+            # Kept under the one-blip allowance, but its latest check failed.
+            if rec.get("h", "").endswith("F"):
+                word = STATUS_WORDS.get(rec.get("why", "").split(":", 1)[0].strip(), "failed")
+                return f"OK: last check {word}"
+            return "OK"
         if rec.get("h", "").endswith("P"):
             return "BAD: recovering"  # latest check passed; back in once its record is clean
         why = rec.get("why", "")
@@ -1033,9 +1037,11 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
     for (order, group) in sorted(grouped, key=lambda k: (k[0], k[1].lower())):
         es = grouped[(order, group)]
         by_name: dict[str, str] = {}
-        for e in es:  # same name twice in a group: OK if any copy plays
+        def rank(st: str) -> int:  # plain OK beats OK-with-warning beats BAD
+            return 0 if st == "OK" else 1 if st.startswith("OK") else 2
+        for e in es:  # same name twice in a group: show the best copy
             st = status(e)
-            if by_name.get(e.name) != "OK":
+            if e.name not in by_name or rank(st) < rank(by_name[e.name]):
                 by_name[e.name] = st
         names = [[n, by_name[n]] for n in sorted(by_name, key=str.lower)]
         playing = sum(1 for e in es if e.url.split("|", 1)[0] in playing_keys)

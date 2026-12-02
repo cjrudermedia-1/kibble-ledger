@@ -132,13 +132,16 @@ def _espn_one(sport: str, league: str, day: str) -> list[dict]:
     out = []
     for ev in data.get("events", []):
         comp = (ev.get("competitions") or [{}])[0]
-        teams = []
+        teams = []  # one list of names per competitor
         for c in comp.get("competitors", []):
             t = c.get("team") or c.get("athlete") or {}
-            for k in ("displayName", "shortDisplayName", "name", "location", "abbreviation"):
+            names = []
+            for k in ("displayName", "shortDisplayName", "name", "location"):
                 v = (t.get(k) or "").strip()
-                if v and len(v) >= 3 and v not in teams:
-                    teams.append(v)
+                if v and len(v) >= 4 and v not in names:
+                    names.append(v)
+            if names:
+                teams.append(names)
         status = ((ev.get("status") or {}).get("type") or {})
         out.append({"start": ev.get("date", ""), "name": ev.get("name", ""), "short": ev.get("shortName", ""),
                     "teams": teams, "state": status.get("state", ""), "completed": bool(status.get("completed"))})
@@ -203,19 +206,26 @@ class Schedule:
                 start = parse_iso(g.get("start", ""))
                 if not start:
                     continue
-                teams = [_norm(t) for t in g.get("teams", []) if len(_norm(t)) >= 3]
-                self.games.append((sport, league, start, g, teams))
+                teams = []
+                for side in g.get("teams", []):
+                    side = [side] if isinstance(side, str) else side
+                    names = [_norm(t) for t in side if len(_norm(t)) >= 4]
+                    if names:
+                        teams.append(names)
+                if len(teams) == 2:  # team games only; golf/racing fields are not matchups
+                    self.games.append((sport, league, start, g, teams))
 
     def match(self, text: str, near: dt.datetime | None = None) -> tuple[str, str, dt.datetime, dict] | None:
         t = _norm(text)
         best = None
+        padded = f" {t} "
         for sport, league, start, g, teams in self.games:
-            hits = sum(1 for tm in teams if f" {tm} " in f" {t} ")
-            if hits < 2 and not (hits == 1 and len(teams) <= 2):
+            # Both sides must be named: "Pacers at Cavaliers", "Utah vs TCU".
+            if not all(any(f" {n} " in padded for n in side) for side in teams):
                 continue
-            if near and abs((start - near).total_seconds()) > 6 * 3600:
+            if near and abs((start - near).total_seconds()) > 3600:
                 continue
-            score = (hits, -abs((start - (near or start)).total_seconds()))
+            score = -abs((start - (near or start)).total_seconds())
             if best is None or score > best[0]:
                 best = (score, (sport, league, start, g))
         return best[1] if best else None
@@ -243,18 +253,23 @@ def label(sport: str, league: str) -> str:
     return "Live: Events"
 
 
+NOT_LIVE_RE = re.compile(
+    r"\b(replay|re-?airs?|rerun|encore|classics?|vintage|archives?|film|films|highlights?|recap|preview|"
+    r"pregame|postgame|countdown|best of|top \d+|analysis|this week|tonight|daily|show|games of the night|"
+    r"spotlight|unbuttoned|uncut|story|stories|history|legends|greatest|rewind|documentary|"
+    r"no commentary|the ultimate fighter|world finals)\b|^\s*(19|20)\d\d\b|\b(19|20)\d\d\s*:|"
+    r"\b(19[5-9]\d|200\d|201\d|202[0-4])\b", re.I)
+SPORTY_CAT_RE = re.compile(r"sport|football|basketball|baseball|hockey|soccer|golf|tennis|racing|mma|"
+                           r"boxing|wrestl|rugby|cricket|volleyball|rodeo|lacrosse|softball", re.I)
+
+
 def is_live_listing(title: str, cats: list[str], live_flag: bool, channel: str) -> bool:
-    """A guide listing that is a live game or event (not a replay or studio show)."""
-    low = title.casefold()
-    if re.search(r"\b(replay|rerun|encore|classic|highlights?|recap|preview|pregame|postgame|"
-                 r"countdown|best of|top \d+|analysis|tonight|daily|show)\b", low):
+    """Without an ESPN match: the guide must flag it live, it must name a
+    matchup, carry a sports genre, and show no replay/archive marker."""
+    if NOT_LIVE_RE.search(title):
         return False
-    sporty = any(re.search(r"sport|football|basketball|baseball|hockey|soccer|golf|tennis|racing|"
-                           r"mma|boxing|wrestl|rugby|cricket", c, re.I) for c in cats)
-    matchup = bool(MATCHUP_RE.search(title))
-    if live_flag and (sporty or matchup or league_from_text(title + " " + channel)):
-        return True
-    return matchup and (sporty or bool(league_from_text(title + " " + channel)))
+    sporty = any(SPORTY_CAT_RE.search(c) for c in cats)
+    return live_flag and sporty and bool(MATCHUP_RE.search(title))
 
 
 def find_event(name: str, listings: list, sched: Schedule, now: dt.datetime) -> dict | None:
@@ -268,9 +283,7 @@ def find_event(name: str, listings: list, sched: Schedule, now: dt.datetime) -> 
                 and now - g[2] < dt.timedelta(hours=MAX_EVENT_HOURS):
             return {"label": label(g[0], g[1]), "start": g[2].isoformat(), "stop": "",
                     "title": g[3].get("short") or g[3].get("name") or ""}
-        lg = league_from_text(name)
-        if lg:
-            return {"label": label(*lg), "start": now.isoformat(), "stop": "", "title": ""}
+
     # 2. Guide listings.
     for start_s, stop_s, title, cats, live_flag in listings or []:
         start, stop = parse_iso(start_s), parse_iso(stop_s)
@@ -280,14 +293,18 @@ def find_event(name: str, listings: list, sched: Schedule, now: dt.datetime) -> 
             continue
         if not stop and now - start > dt.timedelta(hours=MAX_EVENT_HOURS):
             continue
-        if not is_live_listing(title, cats, live_flag, name):
+        if NOT_LIVE_RE.search(title):
             continue
         g = sched.match(title, start)
-        if g:
+        if g and not g[3].get("completed"):
             sport, league = g[0], g[1]
-        else:
+        elif is_live_listing(title, cats, live_flag, name):
             lg = league_from_text(f"{title} {' '.join(cats)} {name}")
             sport, league = lg if lg else (sport_from_text(f"{title} {' '.join(cats)} {name}"), "")
+            if not sport:
+                continue  # cannot name the sport: leave the channel where it is
+        else:
+            continue
         return {"label": label(sport, league), "start": start.isoformat(),
                 "stop": stop.isoformat() if stop else "", "title": title}
     return None

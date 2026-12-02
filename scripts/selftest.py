@@ -306,8 +306,8 @@ def test_live_events() -> None:
     now = ev.utcnow().replace(second=0, microsecond=0)
     iso = lambda h: (now + dt.timedelta(hours=h)).isoformat()
     espn = {"leagues": {"Basketball|NBA": [{"start": iso(2), "name": "Indiana Pacers at Cleveland Cavaliers",
-                                            "short": "IND @ CLE", "teams": ["Indiana Pacers", "Pacers",
-                                            "Cleveland Cavaliers", "Cavaliers"], "state": "pre", "completed": False}]}}
+                                            "short": "IND @ CLE", "teams": [["Indiana Pacers", "Pacers"],
+                                            ["Cleveland Cavaliers", "Cavaliers"]], "state": "pre", "completed": False}]}}
     sched = ev.Schedule(espn)
     lst = [[iso(2), iso(4.5), "Pacers at Cavaliers", ["Sports event", "Basketball"], True]]
     got = ev.find_event("Some Sports Channel", lst, sched, now)
@@ -324,6 +324,12 @@ def test_live_events() -> None:
     got = ev.find_event("X", [[iso(1), iso(3), "Lions vs Tigers", ["Rugby"], True]], ev.Schedule({}), now)
     check("sport only", got and got["label"] == "Live: Rugby", str(got))
     check("event feed tag", ev.is_event_feed("Big 12 Studios (1080p) [Not 24/7]"))
+    old = [[iso(-0.5), iso(1), "2014 Hero World Challenge", ["Golf"], True]]
+    check("archive year ignored", ev.find_event("PGA Tour", old, sched, now) is None)
+    news = [[iso(1), iso(2), "CBS News Texas at 4pm", ["News"], True]]
+    check("news 'at' ignored", ev.find_event("CBS News Texas", news, sched, now) is None)
+    one = [[iso(2), iso(4), "Pacers at Celtics", ["Basketball"], False]]
+    check("one team is not a match", ev.find_event("X", one, sched, now) is None)
 
     # Whole publish-side pass with stubbed files.
     with tempfile.TemporaryDirectory() as tmp:

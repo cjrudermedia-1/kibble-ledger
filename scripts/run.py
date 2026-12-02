@@ -88,6 +88,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import categories  # noqa: E402  (same folder)
+import events  # noqa: E402
 
 SOURCES_FILE = Path(os.getenv("SOURCES_FILE", "playlists.txt"))
 LINEUP_FILE = Path(os.getenv("LINEUP_FILE", "lineup.txt"))
@@ -1097,6 +1098,83 @@ def stage_fetch() -> dict | None:
     }
 
 
+def live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
+    """Move channels with a live event into Live categories and add event feeds
+    early. Changes `merged` in place. Returns {stream: info} for lineup.txt.
+    Never raises: on any problem the playlist is published without live changes."""
+    try:
+        return _live_pass(prep, merged, results)
+    except Exception as err:
+        warn(f"live events skipped this run ({type(err).__name__}: {err})")
+        return {}
+
+
+def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
+    now = events.utcnow()
+    sched = events.Schedule(events.refresh_espn())
+    listings = events.load_json(events.GUIDE_EVENTS_FILE)
+    old_state = events.load_json(events.STATE_FILE)
+    state: dict[str, dict] = {}
+    keep_keys = {e.url.split("|", 1)[0] for _, e in merged}
+    by_key = {e.url.split("|", 1)[0]: (o, e) for o, e in prep_entries(prep)}
+    live: dict[str, dict] = {}
+    grace = dt_minutes(events.START_GRACE_MIN)
+    for key, (order, e) in by_key.items():
+        verdict = (results.get(key) or [None])[0]
+        passed = verdict == ALIVE if verdict is not None else key in keep_keys
+        failed = verdict is not None and is_failure(verdict)
+        good = key in keep_keys
+        prev = old_state.get(key)
+        ev = events.find_event(e.name, listings.get(key), sched, now)
+        include = False
+        if ev:
+            start = events.parse_iso(ev["start"]) or now
+            if start > now:
+                include = True  # within the lead time: add early if its feed is not up
+            elif good or passed or (now - start) < grace or (prev and not failed):
+                include = True
+        elif prev:
+            # Event-only feeds stay until their stream fails; always-on channels
+            # leave once the guide shows no live event.
+            if (prev.get("feed") or events.is_event_feed(e.name)) and not failed:
+                include, ev = True, prev
+        if not include:
+            continue
+        early = key not in keep_keys
+        when = events.time_tag(ev["start"])
+        title = ev.get("title") or ""
+        tag = " ".join(p for p in (when, title) if p)
+        base = prev.get("base") if prev and prev.get("base") else e.name
+        info = {"label": ev["label"], "start": ev["start"], "stop": ev.get("stop", ""), "title": title,
+                "base": base, "name": f"{base} | {tag}" if tag else base, "when": when,
+                "early": early, "feed": bool((prev or {}).get("feed") or early or events.is_event_feed(e.name))}
+        state[key] = {k: info[k] for k in ("label", "start", "stop", "title", "base", "feed")}
+        live[key] = info
+    # Apply to the playlist list.
+    for _, e in merged:
+        info = live.get(e.url.split("|", 1)[0])
+        if info:
+            set_attr(e, "group-title", info["label"])
+            e.rename(info["name"])
+    for key, info in live.items():
+        if key not in keep_keys:
+            order, e = by_key[key]
+            set_attr(e, "group-title", info["label"])
+            e.rename(info["name"])
+            merged.append((order, e))
+    events.STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
+    events.STATE_FILE.write_text(json.dumps(state, indent=0, sort_keys=True) + "\n", encoding="utf-8")
+    if live:
+        log(f"live events: {len(live)} channels in Live categories "
+            f"({sum(1 for i in live.values() if i['early'])} added before their feed is up)")
+    return live
+
+
+def dt_minutes(m: float):
+    import datetime as _dt
+    return _dt.timedelta(minutes=m)
+
+
 def prep_entries(prep: dict) -> list[tuple[int, Entry]]:
     return [(o, Entry(extinf=x, url=u, options=list(opts))) for o, x, u, opts in prep["entries"]]
 
@@ -1202,6 +1280,10 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
         merged = keep
         log(f"left out {sum(dead_counts)} streams")
 
+    # Live events: channels with a game now or within the next hours move to
+    # "Live: <Sport> - <League>" (see scripts/events.py).
+    live = live_pass(prep, merged, results if CHECK_LINKS else {})
+
     # Point each channel at its permanent id in the combined guide, and fill
     # missing logos from the guide.
     guide_url = os.getenv("GUIDE_URL", "")
@@ -1252,12 +1334,19 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
     playing_keys = {e.url.split("|", 1)[0] for _, e in merged}
     grouped: dict[tuple[int, str], list[Entry]] = {}
     for order, e in prep_entries(prep):
+        info = live.get(e.url.split("|", 1)[0])
+        if info:
+            set_attr(e, "group-title", info["label"])
+            e.rename(info["name"])
         grouped.setdefault((order, entry_group(e)), []).append(e)
     health_now = load_health() if CHECK_LINKS else {}
 
     def status(e: Entry) -> str:
         key = e.url.split("|", 1)[0]
         rec = health_now.get(key) or {}
+        info = live.get(key)
+        if info and info.get("early"):
+            return f"OK: live event, starts {info['when']}"
         if key in playing_keys:
             # Kept under the one-blip allowance, but its latest check failed.
             if rec.get("h", "").endswith("F"):

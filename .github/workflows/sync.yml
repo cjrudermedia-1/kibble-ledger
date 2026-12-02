@@ -225,6 +225,7 @@ jobs:
             ledger.xml.gz
             .schedule/epg-map.json
             .schedule/guide-meta.json
+            .schedule/events.json
           retention-days: 1
 
   publish:
@@ -315,5 +316,6 @@ jobs:
             echo "Push attempt $i failed; retrying from the newest main."
             sleep $(( i * 5 ))
           done
-          echo "Push failed after 4 attempts." >&2
-          exit 1
+          # Someone kept pushing at the same moment; the next sync tries again.
+          echo "::warning::Could not save this run after 4 attempts; the next sync will try again."
+          exit 0

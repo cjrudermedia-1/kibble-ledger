@@ -300,11 +300,65 @@ def test_categories() -> None:
     check("rename keeps attrs", e.name == "A, B (Src)" and e.attr("group-title") == "News", e.extinf)
 
 
+def test_live_events() -> None:
+    import datetime as dt
+    import events as ev
+    now = ev.utcnow().replace(second=0, microsecond=0)
+    iso = lambda h: (now + dt.timedelta(hours=h)).isoformat()
+    espn = {"leagues": {"Basketball|NBA": [{"start": iso(2), "name": "Indiana Pacers at Cleveland Cavaliers",
+                                            "short": "IND @ CLE", "teams": ["Indiana Pacers", "Pacers",
+                                            "Cleveland Cavaliers", "Cavaliers"], "state": "pre", "completed": False}]}}
+    sched = ev.Schedule(espn)
+    lst = [[iso(2), iso(4.5), "Pacers at Cavaliers", ["Sports event", "Basketball"], True]]
+    got = ev.find_event("Some Sports Channel", lst, sched, now)
+    check("guide listing -> NBA", got and got["label"] == "Live: Basketball - NBA", str(got))
+    far = [[iso(6), iso(8), "Pacers at Cavaliers", ["Basketball"], True]]
+    check("over 4 hours away: not yet", ev.find_event("X", far, sched, now) is None)
+    replay = [[iso(-0.5), iso(1), "Pacers at Cavaliers (Replay)", ["Basketball"], False]]
+    check("replay ignored", ev.find_event("X", replay, sched, now) is None)
+    studio = [[iso(-0.5), iso(1), "NBA Today", ["Sports talk"], False]]
+    check("studio show ignored", ev.find_event("X", studio, sched, now) is None)
+    soccer = [[iso(-1), iso(1), "Arsenal vs Chelsea", ["Soccer"], True]]
+    got = ev.find_event("Premier League TV", soccer, ev.Schedule({}), now)
+    check("league from text", got and got["label"] == "Live: Soccer - Premier League", str(got))
+    got = ev.find_event("X", [[iso(1), iso(3), "Lions vs Tigers", ["Rugby"], True]], ev.Schedule({}), now)
+    check("sport only", got and got["label"] == "Live: Rugby", str(got))
+    check("event feed tag", ev.is_event_feed("Big 12 Studios (1080p) [Not 24/7]"))
+
+    # Whole publish-side pass with stubbed files.
+    with tempfile.TemporaryDirectory() as tmp:
+        saved = (ev.STATE_FILE, ev.GUIDE_EVENTS_FILE, ev.refresh_espn)
+        ev.STATE_FILE, ev.GUIDE_EVENTS_FILE = Path(tmp) / "live.json", Path(tmp) / "events.json"
+        ev.refresh_espn = lambda path=None: espn
+        try:
+            a = 'http://a/1.m3u8'
+            b = 'http://b/2.m3u8'
+            ev.GUIDE_EVENTS_FILE.write_text(json.dumps({b: lst}), encoding="utf-8")
+            prep = {"entries": [[0, '#EXTINF:-1 group-title="Sports",Always On', a, []],
+                                [0, '#EXTINF:-1 group-title="Sports",Big 12 Studios [Not 24/7]', b, []]]}
+            merged = [(0, run.Entry(extinf=prep["entries"][0][1], url=a))]
+            live = run.live_pass(prep, merged, {a: ["alive", ""], b: ["dead", "HTTP 404"]})
+            names = {e.url: (e.name, e.attr("group-title")) for _, e in merged}
+            check("early event feed added", b in names and names[b][1] == "Live: Basketball - NBA"
+                  and " CT " in names[b][0] and live[b]["early"], str(names))
+            check("other channel untouched", names[a] == ("Always On", "Sports"), str(names))
+            # Event started, feed now plays: stays; later its feed fails: leaves.
+            ev.GUIDE_EVENTS_FILE.write_text("{}", encoding="utf-8")
+            merged = [(0, run.Entry(extinf=prep["entries"][1][1], url=b))]
+            live = run.live_pass(prep, merged, {b: ["alive", ""]})
+            check("event feed kept while playing", b in live, str(live))
+            merged = []
+            live = run.live_pass(prep, merged, {b: ["dead", "HTTP 404"]})
+            check("event feed leaves when broken", b not in live and not merged, str(live))
+        finally:
+            ev.STATE_FILE, ev.GUIDE_EVENTS_FILE, ev.refresh_espn = saved
+
+
 def main() -> int:
     os.environ.pop("GITHUB_STEP_SUMMARY", None)  # keep test output out of the run summary
     os.environ["SYNC_WARNINGS"] = "0"  # test inputs are meant to be messy
     for test in (test_playlist_parsing, test_sources_file, test_messy_sources_file, test_health_rules, test_matching, test_guide_build,
-                 test_lineup, test_categories):
+                 test_lineup, test_categories, test_live_events):
         try:
             test()
         except Exception as err:  # a crash is a failure too

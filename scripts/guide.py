@@ -62,7 +62,7 @@ MAP_FILE = Path(os.getenv("EPG_MAP_FILE", ".schedule/epg-map.json"))
 META_FILE = Path(os.getenv("GUIDE_META_FILE", ".schedule/guide-meta.json"))
 DOWNLOAD_TIMEOUT = 120
 # Bump when the guide format changes, so the next run rebuilds it.
-GUIDE_FORMAT = 3  # bump to force one rebuild after a format change (3: genres saved)
+GUIDE_FORMAT = 4  # bump to force one rebuild after a format change (4: live listings saved)
 FUZZY_CUTOFF = {"strict": 1.01, "balanced": 0.92, "aggressive": 0.82}.get(MATCHING, 0.92)
 USE_CALLSIGN = MATCHING != "strict"
 
@@ -306,6 +306,39 @@ class Index:
 # ------------------------------------------------------------ generic guide
 
 CATEGORY_RE = re.compile(rb"<category[^>]*>([^<]{1,60})</category>")
+TITLE_RE = re.compile(rb"<title[^>]*>([^<]{1,200})</title>")
+EVENTS_FILE = Path(os.getenv("GUIDE_EVENTS_FILE", ".schedule/events.json"))
+SPORTY_RE = re.compile(r"sport|football|basketball|baseball|hockey|soccer|golf|tennis|racing|mma|boxing|"
+                       r"wrestl|rugby|cricket|ufc|nfl|nba|mlb|nhl|\bvs\.?\b|\bv\.\s|\s@\s|\sat\s", re.I)
+
+
+def live_listings(rows: list[bytes], hours: int = 30) -> list:
+    """Upcoming listings that could be live games/events, for scripts/events.py:
+    [[start_iso, stop_iso, title, [categories], live_flag], ...]."""
+    now = dt.datetime.now(dt.timezone.utc)
+    end = now + dt.timedelta(hours=hours)
+    out = []
+    for raw in rows:
+        ms = re.search(rb'start="([^"]+)"', raw)
+        mp = re.search(rb'stop="([^"]+)"', raw)
+        start = parse_time(ms.group(1).decode()) if ms else None
+        stop = parse_time(mp.group(1).decode()) if mp else None
+        if not start or start > end or (stop and stop < now):
+            continue
+        mt = TITLE_RE.search(raw)
+        title = escape_back(mt.group(1).decode("utf-8", "replace")) if mt else ""
+        cats = [escape_back(c.decode("utf-8", "replace")) for c in CATEGORY_RE.findall(raw)][:4]
+        live = b"<live" in raw
+        if live or SPORTY_RE.search(title + " " + " ".join(cats)):
+            out.append([start.isoformat(), stop.isoformat() if stop else "", title, cats, live])
+        if len(out) >= 40:
+            break
+    return out
+
+
+def escape_back(text: str) -> str:
+    return (text.replace("&lt;", "<").replace("&gt;", ">").replace("&quot;", '"')
+            .replace("&apos;", "'").replace("&amp;", "&"))
 
 
 def generic_programmes(out_id: str, title: str, start: dt.datetime, end: dt.datetime,
@@ -483,6 +516,7 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
     # Write the combined guide. Every channel gets its permanent id; channels
     # that share a guide entry each get their own copy of the listings.
     epg_map: dict[str, dict] = {}
+    events_out: dict[str, list] = {}
     methods: dict[str, int] = {}
     tmp_out = GUIDE_OUTPUT.with_suffix(".tmp")
     generic_names = []
@@ -521,6 +555,9 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
                         if g:
                             genre_count[g] = genre_count.get(g, 0) + 1
                 top = sorted(genre_count, key=lambda g: -genre_count[g])[:3]
+                ev = live_listings(rows)
+                if ev:
+                    events_out[c["key"]] = ev
                 origin = "own playlist guide" if url not in epg_urls else \
                     next(lbl for lbl, u in epg_lines if u == url)
                 label = f"{origin} ({method})"
@@ -542,6 +579,10 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
 
     MAP_FILE.parent.mkdir(parents=True, exist_ok=True)
     MAP_FILE.write_text(json.dumps(epg_map, indent=0, sort_keys=True) + "\n", encoding="utf-8")
+    EVENTS_FILE.parent.mkdir(parents=True, exist_ok=True)
+    EVENTS_FILE.write_text(json.dumps(events_out, separators=(",", ":"), sort_keys=True) + "\n", encoding="utf-8")
+    log(f"guide: {sum(len(v) for v in events_out.values())} upcoming sports/live listings "
+        f"on {len(events_out)} channels saved for live events")
     META_FILE.write_text(json.dumps({"built": int(time.time()), "plan": plan_hash(prep, epg_lines),
                                      "methods": methods}, indent=0, sort_keys=True) + "\n", encoding="utf-8")
     log(f"guide: wrote {GUIDE_OUTPUT} ({GUIDE_OUTPUT.stat().st_size / 1e6:.1f} MB): "

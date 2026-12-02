@@ -165,6 +165,7 @@ def test_guide_build() -> None:
 
 
 def main() -> int:
+    os.environ.pop("GITHUB_STEP_SUMMARY", None)  # keep test output out of the run summary
     for test in (test_playlist_parsing, test_sources_file, test_health_rules, test_matching, test_guide_build):
         try:
             test()

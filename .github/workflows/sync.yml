@@ -133,12 +133,12 @@ jobs:
 
       - name: Install FFmpeg
         run: |
+          install() {
+            timeout 180 sudo apt-get update -qq &&
+            timeout 180 sudo apt-get install -y -qq --no-install-recommends ffmpeg >/dev/null
+          }
           if ! command -v ffmpeg >/dev/null; then
-            # Try the runner's existing package index first (fast); refresh it only if that fails.
-            sudo apt-get install -y -qq --no-install-recommends ffmpeg >/dev/null 2>&1 || {
-              sudo apt-get update -qq
-              sudo apt-get install -y -qq --no-install-recommends ffmpeg >/dev/null
-            }
+            install || { echo "retrying FFmpeg install"; sleep 10; install; }
           fi
           ffmpeg -version | head -1
 

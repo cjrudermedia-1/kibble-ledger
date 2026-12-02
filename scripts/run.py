@@ -459,11 +459,25 @@ def check_decode(entry: Entry) -> tuple[str, str]:
 
 
 def http_get(url: str, headers: dict[str, str], limit: int) -> tuple[bytes, str]:
-    """GET up to limit bytes. Returns (body, final URL after redirects)."""
+    """GET up to limit bytes. Returns (body, final URL after redirects).
+    LINK_TIMEOUT limits each wait; the whole download is also capped at
+    3x LINK_TIMEOUT, so a server trickling data cannot hold a check open."""
+    deadline = time.monotonic() + LINK_TIMEOUT * 3
     req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=LINK_TIMEOUT) as resp:
-        body = resp.read(limit)
-        return body, resp.geturl()
+        chunks: list[bytes] = []
+        got = 0
+        while got < limit:
+            # read1 returns whatever has arrived, so the deadline is checked
+            # even when a server sends only a few bytes at a time.
+            chunk = resp.read1(min(256 * 1024, limit - got))
+            if not chunk:
+                break
+            chunks.append(chunk)
+            got += len(chunk)
+            if time.monotonic() > deadline:
+                raise TimeoutError(f"download took over {LINK_TIMEOUT * 3:g}s")
+        return b"".join(chunks), resp.geturl()
 
 
 def media_segments(text: str, base: str) -> list[tuple[float, str]]:
@@ -927,7 +941,10 @@ def main() -> int:
     if args.stage == "check":
         results = stage_check(prep, args.shard, max(1, args.shards))
         (work / f"results-{args.shard}.json").write_text(json.dumps(results), encoding="utf-8")
-        return 0
+        # Exit now: do not wait for any check that is still stuck on a dead server.
+        sys.stderr.flush()
+        sys.stdout.flush()
+        os._exit(0)
     results: dict[str, list[str]] = {}
     for path in sorted(work.glob("results-*.json")):
         try:

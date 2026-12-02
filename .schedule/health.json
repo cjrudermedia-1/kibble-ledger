@@ -3,27 +3,27 @@
 "h": "PPPPPP"
 },
 "http://107.167.7.162:8081/playlist/amhor/playlist.m3u8": {
-"h": "FFFPFF",
-"why": "slow: took 12.8s to load the first segment, limit 8s"
+"h": "FFPFFF",
+"why": "slow: segments download at 1.3x playback speed (slowest 0.7x, 1.7 Mbps), need 2x"
 },
 "http://138.121.15.230:9002/DEPELICULA/index.m3u8": {
-"h": "FPFFFF",
-"why": "slow: segments download at 1.1x playback speed (slowest 0.8x, 0.9 Mbps), need 2x"
+"h": "PFFFFF",
+"why": "slow: segments download at 0.6x playback speed (slowest 0.5x, 0.6 Mbps), need 2x"
 },
 "http://138.59.177.78:9999/play/a0gg/index.m3u8": {
 "h": "PPPPPP"
 },
 "http://168.196.127.137:6001/play/a04y/index.m3u8": {
-"h": "FFPFFF",
-"why": "slow: segments download at 0.8x playback speed (slowest 0.8x, 1.1 Mbps), need 2x"
+"h": "FPFFFF",
+"why": "slow: segments download at 0.7x playback speed (slowest 0.6x, 0.9 Mbps), need 2x"
 },
 "http://168.196.127.137:6001/play/a06j/index.m3u8": {
-"h": "PFPFPP",
-"why": "slow: segments download at 1.2x playback speed (slowest 1.1x, 1.2 Mbps), need 2x"
+"h": "FPFPPF",
+"why": "slow: segments download at 1.0x playback speed (slowest 0.9x, 1.1 Mbps), need 2x"
 },
 "http://168.196.127.137:6001/play/a071/index.m3u8": {
-"h": "FFPFFP",
-"why": "slow: segments download at 1.7x playback speed (slowest 1.4x, 1.7 Mbps), need 2x"
+"h": "FPFFPF",
+"why": "slow: segments download at 1.5x playback speed (slowest 1.5x, 1.4 Mbps), need 2x"
 },
 "http://184.185.54.232/live-10/live/live.m3u8": {
 "h": "FFFFFF",
@@ -59,21 +59,22 @@
 "why": "dead: [Errno 111] Connection refused"
 },
 "http://45.186.254.75:8000/play/a07j/index.m3u8": {
-"h": "PPPPPP"
+"h": "PPPPPF",
+"why": "slow: segments download at 1.9x playback speed (slowest 1.7x, 8.2 Mbps), need 2x"
 },
 "http://45.70.201.81:8000/play/a010/index.m3u8": {
-"h": "PPPFPP",
+"h": "PPFPPP",
 "why": "slow: segments download at 0.6x playback speed (slowest 0.3x, 0.8 Mbps), need 2x"
 },
 "http://45.70.201.81:8000/play/a014/index.m3u8": {
-"h": "PPPFPP",
+"h": "PPFPPP",
 "why": "slow: segments download at 1.7x playback speed (slowest 1.6x, 8.2 Mbps), need 2x"
 },
 "http://65.36.6.216:1935/live/kcwx.smil/playlist.m3u8": {
 "h": "PPPPPP"
 },
 "http://66.242.170.53/hls/live/temp/index.m3u8": {
-"h": "PPFPPP",
+"h": "PFPPPP",
 "why": "frozen: live playlist did not advance in 15s"
 },
 "http://74.115.215.41/live/smil:rjtv.smil/playlist.m3u8": {
@@ -85,15 +86,15 @@
 "why": "dead: HTTP 404"
 },
 "http://api.toonamiaftermath.com:3000/est/playlist.m3u8": {
-"h": "PPPFPP",
+"h": "PPFPPP",
 "why": "unknown: HTTP 503"
 },
 "http://api.toonamiaftermath.com:3000/movies/playlist.m3u8": {
-"h": "PPPFPP",
+"h": "PPFPPP",
 "why": "unknown: HTTP 503"
 },
 "http://api.toonamiaftermath.com:3000/radio/playlist.m3u8": {
-"h": "PPPFPP",
+"h": "PPFPPP",
 "why": "unknown: HTTP 503"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/51c75f7bb6f26ba1cd00002f/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c298db3-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=33174d1f-99cb-4190-85d6-69259af9a54b": {
@@ -328,7 +329,8 @@
 "h": "PPPPPP"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5cf0622da00ca1e2f6fac712/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c28a355-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=73f1f3b5-9aab-48b7-b385-cc16a962802a": {
-"h": "PPPPPP"
+"h": "PPPPPF",
+"why": "unknown: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5cf968040ab7d8f181e6a68b/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c27e000-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=a7f04239-fee6-40d2-9e5e-6893a6d330ec": {
 "h": "PPPPPP"
@@ -343,7 +345,8 @@
 "h": "PPPPPP"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5cf96d351652631e36d4331f/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a02e9-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=dcbebf0b-626f-449a-85cf-4ce663af39d1": {
-"h": "PPPPPP"
+"h": "PPPPPF",
+"why": "unknown: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5cf96dad1652631e36d43320/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c280717-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=970b3112-4df5-46fc-83e4-cefce01e5024": {
 "h": "PPPPPP"
@@ -1015,7 +1018,7 @@
 "h": "PPPPPP"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/649b6898f2ec0000081a9460/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c287c43-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=a1e2a534-715c-495d-a4f3-2d56a6177548": {
-"h": "FPFFFF",
+"h": "PFFFFF",
 "why": "unknown: HTTP 403"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/649ddbfb6f29ec000874ca9e/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2bd7a8-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=ad3c172a-bf6a-40fb-9cea-365b1ae9a63e": {
@@ -1106,7 +1109,8 @@
 "h": "PPPPPP"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/6549322e53fc97000838febc/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c29b4c8-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=c5b47320-1d00-4b39-95eb-9deee99d170e": {
-"h": "PPPPPP"
+"h": "PPPPPF",
+"why": "unknown: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/654932fa4d6d8f00084c4723/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c26ce94-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=b1b96db7-7e31-41b3-b84a-e4af6f3435f5": {
 "h": "PPPPPP"
@@ -1218,7 +1222,7 @@
 "why": "dead: [Errno 111] Connection refused"
 },
 "http://liveen24-manminglobal3.ktcdn.co.kr/liveen24/gcnus_1300k.stream/playlist.m3u8": {
-"h": "PPPPPF",
+"h": "PPPPFP",
 "why": "slow: segments download at 1.9x playback speed (slowest 1.8x, 3.5 Mbps), need 2x"
 },
 "http://livestream.5centscdn.com/shaditv/23abe62a446fc05ce0a6c810f4045308.sdp/index.m3u8": {
@@ -1432,8 +1436,8 @@
 "h": "PPPPPP"
 },
 "https://30a-tv.com/beachy.m3u8": {
-"h": "PFPFPP",
-"why": "slow: segments download at 2.6x playback speed (slowest 0.9x, 5.6 Mbps), need 2x"
+"h": "FPFPPF",
+"why": "slow: segments download at 1.9x playback speed (slowest 1.8x, 4.6 Mbps), need 2x"
 },
 "https://30a-tv.com/darcizzle.m3u8": {
 "h": "PPPPPP"
@@ -1463,7 +1467,7 @@
 "h": "PPPPPP"
 },
 "https://30a-tv.com/gh.m3u8": {
-"h": "PPPFPP",
+"h": "PPFPPP",
 "why": "slow: segments download at 2.6x playback speed (slowest 0.8x, 5.8 Mbps), need 2x"
 },
 "https://30a-tv.com/ln.m3u8": {
@@ -1475,11 +1479,12 @@
 "why": "dead: HTTP 404"
 },
 "https://30a-tv.com/music.m3u8": {
-"h": "FPFPPP",
+"h": "PFPPPP",
 "why": "slow: segments download at 1.1x playback speed (slowest 0.9x, 2.7 Mbps), need 2x"
 },
 "https://30a-tv.com/sidewalks.m3u8": {
-"h": "PPPPPP"
+"h": "PPPPPF",
+"why": "slow: segments download at 1.9x playback speed (slowest 1.4x, 4.1 Mbps), need 2x"
 },
 "https://3abn.bozztv.com/3abn1/PraiseHim/smil:PraiseHim.smil/playlist.m3u8": {
 "h": "PPPPPP"
@@ -1528,7 +1533,7 @@
 "why": "dead: HTTP 404"
 },
 "https://5790d294af2dc.streamlock.net/retrovision/retrovision/playlist.m3u8": {
-"h": "PPPFPF",
+"h": "PPFPFP",
 "why": "slow: segments download at 1.5x playback speed (slowest 1.2x, 1.8 Mbps), need 2x"
 },
 "https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmaNA2.smil/playlist.m3u8": {
@@ -1564,7 +1569,7 @@
 "why": "dead: HTTP 404"
 },
 "https://59d39900ebfb8.streamlock.net/radiotelesentinel/radiotelesentinel/playlist.m3u8": {
-"h": "PPFPPF",
+"h": "PFPPFP",
 "why": "slow: segments download at 1.3x playback speed (slowest 0.7x, 1.4 Mbps), need 2x"
 },
 "https://59e8e1c60a2b2.streamlock.net/509/509.stream/playlist.m3u8": {
@@ -1628,8 +1633,8 @@
 "h": "PPPPPP"
 },
 "https://5d23269b3ec0c.streamlock.net/WEB_Ukraine24/ngrp:Ukraine24.stream-adaptive/playlist.m3u8": {
-"h": "PFPPPP",
-"why": "slow: segments download at 1.8x playback speed (slowest 1.8x, 6.7 Mbps), need 2x"
+"h": "FPPPPF",
+"why": "slow: segments download at 1.8x playback speed (slowest 1.8x, 6.9 Mbps), need 2x"
 },
 "https://5d658d7e9f562.streamlock.net/alfadytv.tv/alfadytv.smil/playlist.m3u8": {
 "h": "PPPPPP"
@@ -1654,8 +1659,8 @@
 "h": "PPPPPP"
 },
 "https://627bb251f23c7.streamlock.net:444/Alientoenvivo/Alientoenvivo/playlist.m3u8": {
-"h": "FFFFPP",
-"why": "slow: segments download at 1.0x playback speed (slowest 0.5x, 2.6 Mbps), need 2x"
+"h": "FFFPPF",
+"why": "slow: segments download at 0.6x playback speed (slowest 0.3x, 1.6 Mbps), need 2x"
 },
 "https://651c69fa2ff4e.streamlock.net/3707/live1/chunklist.m3u8": {
 "h": "PPPPPP"
@@ -1701,7 +1706,7 @@
 "h": "PPPPPP"
 },
 "https://a-cdn.klowdtv.com/live2/countrytv_720p/playlist.m3u8": {
-"h": "FFFFPP",
+"h": "FFFPPP",
 "why": "unknown: decode timed out"
 },
 "https://a-cdn.klowdtv.com/live2/diyatv_720p/playlist.m3u8": {
@@ -2754,7 +2759,7 @@
 "h": "PPPPPP"
 },
 "https://amg00488-foxdigital-fox13seattlekcpq-vizious-a31ok.amagi.tv/playlist/amg00488-foxdigital-fox13seattlekcpq-vizious/playlist.m3u8": {
-"h": "PPFPPP",
+"h": "PFPPPP",
 "why": "slow: segments download at 11.1x playback speed (slowest 0.5x, 58.9 Mbps), need 2x"
 },
 "https://amg00488-foxdigital-fox13tampabaywtvt-vizious-xr5q9.amagi.tv/playlist/amg00488-foxdigital-fox13tampabaywtvt-vizious/playlist.m3u8": {
@@ -3093,7 +3098,7 @@
 "h": "PPPPPP"
 },
 "https://amg01918-cnnus-amg01918c1-vizio-us-1813.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnheadlines-vizious/playlist.m3u8": {
-"h": "PFPPPP",
+"h": "FPPPPP",
 "why": "slow: segments download at 20.0x playback speed (slowest 0.7x, 92.7 Mbps), need 2x"
 },
 "https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8": {
@@ -4116,7 +4121,7 @@
 "h": "PPPPPP"
 },
 "https://bozztv.com/gusa/gusa-tvsmusic/index.m3u8": {
-"h": "PPPPFP",
+"h": "PPPFPP",
 "why": "frozen: live playlist did not advance in 9s"
 },
 "https://bozztv.com/gusa/gusa-tvsmystery/index.m3u8": {
@@ -4144,11 +4149,10 @@
 "h": "PPPPPP"
 },
 "https://bozztv.com/gusa/gusa-tvswesternmovies/index.m3u8": {
-"h": "FPPPPP",
-"why": "frozen: live playlist did not advance in 9s"
+"h": "PPPPPP"
 },
 "https://bozztv.com/gusa/gusa-tvswsn/index.m3u8": {
-"h": "PPPFPP",
+"h": "PPFPPP",
 "why": "unknown: decode timed out"
 },
 "https://bozztv.com/hwotta/playlist/playlist.m3u8": {
@@ -4199,7 +4203,7 @@
 "h": "PPPPPP"
 },
 "https://buenapark.cablecast.tv/live/stream-1/live.m3u8": {
-"h": "FFFFFF",
+"h": "FFFFFP",
 "why": "unknown: HTTP 403"
 },
 "https://buzzr-rigtv-xumo.amagi.tv/playlist.m3u8": {
@@ -4387,11 +4391,11 @@
 "h": "PPPPPP"
 },
 "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-witi-lgus/playlist.m3u8": {
-"h": "PPPPFP",
+"h": "PPPFPP",
 "why": "slow: segments download at 8.1x playback speed (slowest 0.1x, 38.8 Mbps), need 2x"
 },
 "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-wnyw-lgus/playlist.m3u8": {
-"h": "PPPPPF",
+"h": "PPPPFP",
 "why": "slow: segments download at 12.2x playback speed (slowest 0.2x, 69.1 Mbps), need 2x"
 },
 "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00567-estrellamedia-estrellagames-distrotv/playlist.m3u8": {
@@ -4462,7 +4466,7 @@
 },
 "https://cdn.jaybirdtv.com/wfmz/5/live/master.m3u8": {
 "h": "FFFFFF",
-"why": "unknown: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)"
+"why": "dead: HTTP 404"
 },
 "https://cdn.jaybirdtv.com/wfmz/6/live/master.m3u8": {
 "h": "FFFFFF",
@@ -4488,25 +4492,24 @@
 "why": "unknown: HTTP 403"
 },
 "https://cdn.streamingcpanel.com:3784/live/latinzonetvlive.m3u8": {
-"h": "FPPPPP",
-"why": "slow: segments download at 1.9x playback speed (slowest 1.9x, 6.4 Mbps), need 2x"
+"h": "PPPPPP"
 },
 "https://cdn.vegasplus.us/vegas/actv/playlist.m3u8": {
-"h": "PPFPFP",
+"h": "PFPFPP",
 "why": "slow: segments download at 1.3x playback speed (slowest 0.7x, 16.5 Mbps), need 2x"
 },
 "https://cdn.vegasplus.us/vegas/ftv/playlist.m3u8": {
 "h": "PPPPPP"
 },
 "https://cdn.vegasplus.us/vegas/lasvegastonight/playlist.m3u8": {
-"h": "PPFPFP",
-"why": "slow: segments download at 2.0x playback speed (slowest 1.5x, 4.5 Mbps), need 2x"
+"h": "PFPFPF",
+"why": "slow: segments download at 1.6x playback speed (slowest 1.2x, 3.9 Mbps), need 2x"
 },
 "https://cdn.vegasplus.us/vegas/mpin/playlist.m3u8": {
 "h": "PPPPPP"
 },
 "https://cdn.vegasplus.us/vegas/vltv/playlist.m3u8": {
-"h": "PPFPPP",
+"h": "PFPPPP",
 "why": "slow: segments download at 1.6x playback speed (slowest 1.0x, 7.3 Mbps), need 2x"
 },
 "https://cdn.whiplash.cc/whiplash-2/index.m3u8": {
@@ -4560,8 +4563,8 @@
 "h": "PPPPPP"
 },
 "https://cdn3.wowza.com/5/Ny9jK1A1Q3h4N1VZ/live/myStream/playlist.m3u8": {
-"h": "PFPFPP",
-"why": "slow: segments download at 2.8x playback speed (slowest 1.5x, 17.0 Mbps), need 2x"
+"h": "FPFPPF",
+"why": "slow: segments download at 1.4x playback speed (slowest 1.4x, 8.6 Mbps), need 2x"
 },
 "https://cdn3.wowza.com/5/R09KQXpaMWlrRjly/cityoforange/G1025_004/playlist.m3u8": {
 "h": "FFFFFF",
@@ -4696,7 +4699,7 @@
 "why": "dead: HTTP 404"
 },
 "https://cdn3.wowza.com/5/djRwZmQvTEJidmZD/cityftmyers/G2083_002/playlist.m3u8": {
-"h": "PPFPPP",
+"h": "PFPPPP",
 "why": "frozen: live playlist did not advance in 15s"
 },
 "https://cdn3.wowza.com/5/dk84U1p2UUdoMGxT/cupertino/G0067_003/playlist.m3u8": {
@@ -4726,7 +4729,7 @@
 },
 "https://cdn61.liveonlineservices.com/hls/humraaz.m3u8": {
 "h": "FFFFFF",
-"why": "unknown: TimeoutError: The read operation timed out"
+"why": "unknown: HTTP 523"
 },
 "https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8": {
 "h": "PPPPPP"
@@ -4853,7 +4856,7 @@
 "h": "PPPPPP"
 },
 "https://content.uplynk.com/channel/829a8c85f9e840c6bed963856c231428.m3u8": {
-"h": "PPPFFP",
+"h": "PPFFPP",
 "why": "unknown: HTTP 403"
 },
 "https://content.uplynk.com/channel/8975f81e6efd4e609873c3e8e25c7756.m3u8": {
@@ -5276,7 +5279,7 @@
 },
 "https://d28efmnqar6ea8.cloudfront.net/playlist.m3u8": {
 "h": "FFFFFF",
-"why": "slow: segments download at 0.5x playback speed (slowest 0.5x, 3.5 Mbps), need 2x"
+"why": "slow: segments download at 0.6x playback speed (slowest 0.5x, 3.8 Mbps), need 2x"
 },
 "https://d29rvfbwwm1vce.cloudfront.net/scheduler/scheduleMaster/459.m3u8": {
 "h": "PPPPPP"
@@ -5417,7 +5420,7 @@
 },
 "https://d2uvezlpjwbhrx.cloudfront.net/playlist.m3u8": {
 "h": "FFFFFF",
-"why": "slow: segments download at 0.5x playback speed (slowest 0.5x, 3.7 Mbps), need 2x"
+"why": "slow: segments download at 0.4x playback speed (slowest 0.4x, 3.5 Mbps), need 2x"
 },
 "https://d2v2e5kw14egus.cloudfront.net/playlist.m3u8": {
 "h": "PPPPPP"
@@ -5627,7 +5630,7 @@
 },
 "https://d3mznj2vub522l.cloudfront.net/playlist.m3u8": {
 "h": "FFFFFF",
-"why": "slow: segments download at 0.5x playback speed (slowest 0.4x, 3.5 Mbps), need 2x"
+"why": "slow: segments download at 0.5x playback speed (slowest 0.4x, 3.6 Mbps), need 2x"
 },
 "https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8": {
 "h": "PPPPPP"
@@ -5828,7 +5831,7 @@
 "h": "PPPPPP"
 },
 "https://dh18i7whff86v.cloudfront.net/index.m3u8": {
-"h": "PPPPFP",
+"h": "PPPFPF",
 "why": "frozen: live playlist did not advance in 10s"
 },
 "https://dhiy0zcig7ty1.cloudfront.net/scheduler/scheduleMaster/491.m3u8": {
@@ -5883,7 +5886,7 @@
 "h": "PPPPPP"
 },
 "https://dn7vkzd5khpp3.cloudfront.net/master.m3u8": {
-"h": "PPPPFP",
+"h": "PPPFPP",
 "why": "slow: segments download at 20.8x playback speed (slowest 1.2x, 97.2 Mbps), need 2x"
 },
 "https://dn8a6xbnfncub.cloudfront.net/Homeful_US.m3u8": {
@@ -6013,8 +6016,8 @@
 "h": "PPPPPP"
 },
 "https://edge-f.swagit.com/live/fernandinabeachfl/live-1-a/playlist.m3u8": {
-"h": "PPPPFP",
-"why": "slow: took 9.3s to load the first segment, limit 8s"
+"h": "PPPFPF",
+"why": "unknown: TimeoutError: The read operation timed out"
 },
 "https://edge-f.swagit.com/live/fortpiercefl/live-1-a/playlist.m3u8": {
 "h": "PPPPPP"
@@ -6105,8 +6108,8 @@
 "h": "PPPPPP"
 },
 "https://faithnow-hls.secdn.net/faithnow-holland-channel/play/FaithTV.smil/playlist.m3u8": {
-"h": "FPFFFF",
-"why": "slow: segments download at 0.9x playback speed (slowest 0.8x, 3.4 Mbps), need 2x"
+"h": "PFFFFF",
+"why": "slow: segments download at 1.7x playback speed (slowest 1.7x, 7.3 Mbps), need 2x"
 },
 "https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8": {
 "h": "PPPPPP"
@@ -6127,7 +6130,7 @@
 "h": "PPPPPP"
 },
 "https://fffffff110156200.tvustream.com:8298/ryfy.m3u8": {
-"h": "PFFFFF",
+"h": "FFFFFF",
 "why": "dead: [Errno -2] Name or service not known"
 },
 "https://filmex-filmex-xumo.amagi.tv/playlist.m3u8": {
@@ -6642,7 +6645,8 @@
 "h": "PPPPPP"
 },
 "https://jmp2.uk/plu-5dc1cb279c91420009db261d.m3u8": {
-"h": "PPPPPP"
+"h": "PPPPPF",
+"why": "unknown: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)"
 },
 "https://jmp2.uk/plu-5dc48170e280c80009a861ab.m3u8": {
 "h": "PPPPPP"
@@ -6651,7 +6655,7 @@
 "h": "PPPPPP"
 },
 "https://jmp2.uk/plu-5dc9b8223687ff000936ed79.m3u8": {
-"h": "PPPPPF",
+"h": "PPPPFP",
 "why": "slow: segments download at 22.3x playback speed (slowest 0.3x, 56.5 Mbps), need 2x"
 },
 "https://jmp2.uk/plu-5dc9b875e280c80009a8a44a.m3u8": {
@@ -6673,7 +6677,8 @@
 "h": "PPPPPP"
 },
 "https://jmp2.uk/plu-5e54187aae660e00093561d6.m3u8": {
-"h": "PPPPPP"
+"h": "PPPPPF",
+"why": "slow: segments download at 11.6x playback speed (slowest 0.4x, 30.6 Mbps), need 2x"
 },
 "https://jmp2.uk/plu-5e66968a70f34c0007d050be.m3u8": {
 "h": "PPPPPP"
@@ -6907,7 +6912,8 @@
 "h": "PPPPPP"
 },
 "https://jmp2.uk/plu-60f760bbdf090700075d7bfe.m3u8": {
-"h": "PPPPPP"
+"h": "PPPPPF",
+"why": "unknown: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)"
 },
 "https://jmp2.uk/plu-60f85644a9493e0007a1f035.m3u8": {
 "h": "PPPPPP"
@@ -6919,7 +6925,7 @@
 "h": "PPPPPP"
 },
 "https://jmp2.uk/plu-60fb01a24795a6000762fe83.m3u8": {
-"h": "PPPFPP",
+"h": "PPFPPP",
 "why": "slow: segments download at 7.2x playback speed (slowest 0.2x, 16.3 Mbps), need 2x"
 },
 "https://jmp2.uk/plu-60fb040d4795a6000762fe8f.m3u8": {
@@ -6980,7 +6986,7 @@
 "h": "PPPPPP"
 },
 "https://jmp2.uk/plu-61f33318210549000806a530.m3u8": {
-"h": "PPPFPP",
+"h": "PPFPPP",
 "why": "slow: segments download at 44.7x playback speed (slowest 1.0x, 91.0 Mbps), need 2x"
 },
 "https://jmp2.uk/plu-620bfa7df72827000703ddb1.m3u8": {
@@ -7531,7 +7537,8 @@
 "h": "PPPPPP"
 },
 "https://jmp2.uk/plu-69d7ebb726eeec84158e28cb.m3u8": {
-"h": "PPPPPP"
+"h": "PPPPPF",
+"why": "slow: segments download at 40.2x playback speed (slowest 1.4x, 79.4 Mbps), need 2x"
 },
 "https://jmp2.uk/plu-69d7ebff029c431826bd328e.m3u8": {
 "h": "PPPPPP"
@@ -7972,7 +7979,7 @@
 "h": "PPPPPP"
 },
 "https://livefta.malimarcdn.com/ftaedge00/hmongstartv.sdp/playlist.m3u8": {
-"h": "PFPPPP",
+"h": "FPPPPP",
 "why": "dead: HTTP 404"
 },
 "https://livefta.malimarcdn.com/ftaedge00/laothaius.sdp/playlist.m3u8": {
@@ -8019,7 +8026,8 @@
 "h": "PPPPPP"
 },
 "https://livestream.telvue.com/berkscmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8": {
-"h": "PPPPPP"
+"h": "PPPPPF",
+"why": "slow: segments download at 1.9x playback speed (slowest 1.8x, 4.5 Mbps), need 2x"
 },
 "https://livestream.telvue.com/billerica1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8": {
 "h": "PPPPPP"
@@ -8097,7 +8105,7 @@
 "h": "PPPPPP"
 },
 "https://livestream.telvue.com/pacificaca1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8": {
-"h": "PPFPPP",
+"h": "PFPPPP",
 "why": "slow: segments download at 1.8x playback speed (slowest 1.5x, 4.0 Mbps), need 2x"
 },
 "https://livestream.telvue.com/pacificaca2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8": {
@@ -8384,7 +8392,7 @@
 "why": "dead: HTTP 404"
 },
 "https://livevideo01.myfoxzone.com/hls/live/2017381/elvs/live.m3u8": {
-"h": "PPPPPF",
+"h": "PPPPFP",
 "why": "slow: segments download at 24.2x playback speed (slowest 0.4x, 130.7 Mbps), need 2x"
 },
 "https://livevideo01.rocketcitynow.com/hls/live/2011659/elvs/live.m3u8": {
@@ -8442,7 +8450,7 @@
 "h": "PPPPPP"
 },
 "https://localnow-vizio.amagi.tv/playlist.m3u8": {
-"h": "PPFPPP",
+"h": "PFPPPP",
 "why": "frozen: live playlist did not advance in 10s"
 },
 "https://lonestar-rakuten.amagi.tv/playlist.m3u8": {
@@ -8502,40 +8510,40 @@
 "why": "unknown: HTTP 408"
 },
 "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12HH_A1/index_new.m3u8?omap=https": {
-"h": "FFFFFP",
+"h": "FFFFPF",
 "why": "dead: HTTP 404"
 },
 "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12JH_CENT_A1/index_new.m3u8?omap=https": {
 "h": "FFFFFF",
-"why": "dead: HTTP 404"
+"why": "unknown: HTTP 408"
 },
 "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12KH_A1/index_new.m3u8?omap=https": {
 "h": "FFFFFF",
-"why": "unknown: HTTP 408"
+"why": "dead: HTTP 404"
 },
 "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12LH_WEST_A1/index_new.m3u8?omap=https": {
 "h": "FFFFFF",
 "why": "dead: HTTP 404"
 },
 "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_CT_A1/index_new.m3u8": {
-"h": "PFFFFF",
-"why": "unknown: 000000000apple2apple/.rate_4713080/index_new_v_4713080_5.m3u8. Error opening input files: Server returned 4XX Client Error, but not one of 40{0,1,3,4}"
+"h": "FFFFFF",
+"why": "unknown: HTTP 408"
 },
 "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NJ_A1/index_new.m3u8": {
 "h": "FFFFFF",
 "why": "dead: HTTP 404"
 },
 "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NYC_A1/index_new.m3u8": {
-"h": "FFFFFF",
+"h": "FFFFFP",
 "why": "dead: HTTP 404"
 },
 "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_WC_A1/index_new.m3u8": {
-"h": "FPFFFF",
+"h": "PFFFFF",
 "why": "dead: HTTP 404"
 },
 "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12WH_A1/index_new.m3u8?omap=https": {
 "h": "FFFFFF",
-"why": "unknown: HTTP 408"
+"why": "unknown: 000000000apple2apple/.rate_3267180/index_new_v_3267180_5.m3u8. Error opening input files: Server returned 4XX Client Error, but not one of 40{0,1,3,4}"
 },
 "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12XH_A1/index_new.m3u8?omap=https": {
 "h": "FFFFFF",
@@ -8561,11 +8569,11 @@
 "h": "PPPPPP"
 },
 "https://mediaserver.abnvideos.com/streams/abnafghanistan.m3u8": {
-"h": "FFFFPP",
+"h": "FFFPPP",
 "why": "frozen: live playlist did not advance in 9s"
 },
 "https://mediaserver.abnvideos.com/streams/abnafrica.m3u8": {
-"h": "FFFFPP",
+"h": "FFFPPP",
 "why": "frozen: live playlist did not advance in 9s"
 },
 "https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8": {
@@ -8573,27 +8581,27 @@
 "why": "frozen: live playlist did not advance in 9s"
 },
 "https://mediaserver.abnvideos.com/streams/abnchina.m3u8": {
-"h": "FFFPPP",
+"h": "FFPPPP",
 "why": "frozen: live playlist did not advance in 9s"
 },
 "https://mediaserver.abnvideos.com/streams/abntvindia.m3u8": {
-"h": "FFFFPP",
+"h": "FFFPPP",
 "why": "frozen: live playlist did not advance in 9s"
 },
 "https://mediaserver.abnvideos.com/streams/abnurdu.m3u8": {
-"h": "FFFFPP",
+"h": "FFFPPP",
 "why": "frozen: live playlist did not advance in 9s"
 },
 "https://mediaserver.abnvideos.com/streams/freedom_of_speech.m3u8": {
-"h": "FFFFPP",
+"h": "FFFPPP",
 "why": "frozen: live playlist did not advance in 9s"
 },
 "https://mediaserver.abnvideos.com/streams/i_am_.m3u8": {
-"h": "FFFPPP",
+"h": "FFPPPP",
 "why": "frozen: live playlist did not advance in 9s"
 },
 "https://mediaserver.abnvideos.com/streams/son_of_god_.m3u8": {
-"h": "FFFPPP",
+"h": "FFPPPP",
 "why": "frozen: live playlist did not advance in 9s"
 },
 "https://mhz-samsung-linear-us.samsung.wurl.tv/playlist.m3u8": {
@@ -8703,14 +8711,14 @@
 "why": "unknown: HTTP 503"
 },
 "https://nbculocallive.akamaized.net/hls/live/2037096/lx/use1.m3u8": {
-"h": "PPFPPP",
+"h": "PFPPPP",
 "why": "slow: segments download at 23.8x playback speed (slowest 1.0x, 119.9 Mbps), need 2x"
 },
 "https://nbculocallive.akamaized.net/hls/live/2037098/sandiego/stream1/master.m3u8": {
 "h": "PPPPPP"
 },
 "https://nbculocallive.akamaized.net/hls/live/2037498/miami/stream1/master.m3u8": {
-"h": "FPPFPP",
+"h": "PPFPPP",
 "why": "dead: HTTP 404"
 },
 "https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8": {
@@ -8761,7 +8769,7 @@
 "h": "PPPPPP"
 },
 "https://ntd02.akamaized.net/HD-NY/index.m3u8": {
-"h": "PPPFPF",
+"h": "PPFPFP",
 "why": "slow: segments download at 1.7x playback speed (slowest 1.6x, 6.7 Mbps), need 2x"
 },
 "https://ntd02.akamaized.net/NTD-UK/index.m3u8": {
@@ -8777,7 +8785,7 @@
 "h": "PPPPPP"
 },
 "https://oitnhls.wns.live/hls/stream.m3u8": {
-"h": "FFFFPP",
+"h": "FFFPPP",
 "why": "dead: HTTP 404"
 },
 "https://oneamericanews-roku-us.amagi.tv/playlist.m3u8": {
@@ -8787,7 +8795,7 @@
 "h": "PPPPPP"
 },
 "https://otv3.ocfl.net/OrangeTV/smil:OrangeTV.smil/playlist.m3u8": {
-"h": "FPPFPP",
+"h": "PPFPPP",
 "why": "slow: segments download at 2.0x playback speed (slowest 1.9x, 3.9 Mbps), need 2x"
 },
 "https://otv3.ocfl.net/VisionTV/smil:VisionTV.smil/playlist.m3u8": {
@@ -9246,7 +9254,8 @@
 "h": "PPPPPP"
 },
 "https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8": {
-"h": "PPPPPP"
+"h": "PPPPPF",
+"why": "unknown: frozen check: The read operation timed out"
 },
 "https://raycom-accdn-firetv.amagi.tv/playlist.m3u8": {
 "h": "PPPPPP"
@@ -9286,11 +9295,11 @@
 },
 "https://reflect-channel36-la.cablecast.tv/live-3/live/live.m3u8": {
 "h": "FFFFFF",
-"why": "unknown: HTTP 403"
+"why": "dead: pening input file https://reflect-channel36-la.cablecast.tv/live-3/live/live.m3u8. Error opening input files: Invalid data found when processing input"
 },
 "https://reflect-cityofloveland-co.cablecast.tv/live-3/live/live.m3u8": {
 "h": "FFFFFF",
-"why": "unknown: HTTP 403"
+"why": "dead: g input file https://reflect-cityofloveland-co.cablecast.tv/live-3/live/live.m3u8. Error opening input files: Invalid data found when processing input"
 },
 "https://reflect-collier-countyboc.cablecast.tv/live-4/live/live.m3u8": {
 "h": "FFFFFF",
@@ -9342,14 +9351,14 @@
 },
 "https://reflect-mcsb-vod.cablecast.tv/live-16/live/live.m3u8": {
 "h": "FFFFFF",
-"why": "unknown: HTTP 403"
+"why": "unknown: HTTP 502"
 },
 "https://reflect-memphis.cablecast.tv/live-2/live/live.m3u8": {
 "h": "FFFFFF",
 "why": "unknown: HTTP 403"
 },
 "https://reflect-scvtv.cablecast.tv/live-2/live/live.m3u8": {
-"h": "PFFFFF",
+"h": "FFFFFF",
 "why": "unknown: HTTP 403"
 },
 "https://reflect-stream-bronxnet.cablecast.tv/live-10/live/live.m3u8": {
@@ -9362,7 +9371,7 @@
 },
 "https://reflect-stream-bronxnet.cablecast.tv/live-18/live/live.m3u8": {
 "h": "FFFFFF",
-"why": "unknown: HTTP 403"
+"why": "unknown: HTTP 502"
 },
 "https://reflect-stream-bronxnet.cablecast.tv/live-19/live/live.m3u8": {
 "h": "FFFFFF",
@@ -9385,7 +9394,7 @@
 "why": "dead: [Errno -2] Name or service not known"
 },
 "https://reflect-tacm.cablecast.tv/live-3/live/live.m3u8": {
-"h": "FFFPFF",
+"h": "FFPFFF",
 "why": "unknown: HTTP 403"
 },
 "https://reflect-tampa-bay-community.cablecast.tv/live-16/live/live.m3u8": {
@@ -9402,15 +9411,15 @@
 },
 "https://reflect-vod-cmac.cablecast.tv/live-11/live/live.m3u8": {
 "h": "FFFFFF",
-"why": "unknown: HTTP 403"
+"why": "dead: r opening input file https://reflect-vod-cmac.cablecast.tv/live-11/live/live.m3u8. Error opening input files: Invalid data found when processing input"
 },
 "https://reflect-vod-cmac.cablecast.tv/live-12/live/live.m3u8": {
 "h": "FFFFFF",
-"why": "unknown: HTTP 403"
+"why": "dead: r opening input file https://reflect-vod-cmac.cablecast.tv/live-12/live/live.m3u8. Error opening input files: Invalid data found when processing input"
 },
 "https://reflect-vod-cmac.cablecast.tv/live-13/live/live.m3u8": {
 "h": "FFFFFF",
-"why": "unknown: HTTP 403"
+"why": "dead: r opening input file https://reflect-vod-cmac.cablecast.tv/live-13/live/live.m3u8. Error opening input files: Invalid data found when processing input"
 },
 "https://revolttv-xumo.amagi.tv/playlist.m3u8": {
 "h": "FFFFFF",
@@ -9447,7 +9456,7 @@
 "h": "PPPPPP"
 },
 "https://rvtv-stirr.b-cdn.net/rvtv-on-stirr/playlist.m3u8": {
-"h": "PPPFPP",
+"h": "PPFPPP",
 "why": "slow: segments download at 1.5x playback speed (slowest 1.5x, 10.4 Mbps), need 2x"
 },
 "https://ryanandfriends-samsungau.amagi.tv/playlist.m3u8": {
@@ -9529,16 +9538,14 @@
 "h": "PPPPPP"
 },
 "https://securestream10.champds.com/LIVE/KOCTCALIVE2/KOCTCALIVE2.m3u8": {
-"h": "PPPFPP",
+"h": "PPFPPP",
 "why": "unknown: timed out"
 },
 "https://securestream11.champds.com/LIVE/GilletteWYLIVE/GilletteWYLIVE.m3u8": {
-"h": "FPPPPP",
-"why": "unknown: timed out"
+"h": "PPPPPP"
 },
 "https://securestream11.champds.com/LIVE/GilletteWYLIVE3/GilletteWYLIVE3.m3u8": {
-"h": "FPPPPP",
-"why": "unknown: timed out"
+"h": "PPPPPP"
 },
 "https://server40.servistreaming.com:3477/stream/play.m3u8": {
 "h": "FFFFFF",
@@ -9581,7 +9588,7 @@
 "why": "dead: [Errno -2] Name or service not known"
 },
 "https://stirr.b-cdn.net/stirr/playlist.m3u8": {
-"h": "PPPFPP",
+"h": "PPFPPP",
 "why": "slow: segments download at 1.1x playback speed (slowest 0.9x, 4.9 Mbps), need 2x"
 },
 "https://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/6176f39e709f160007ec61c3/master.m3u8?advertisingId={PSID}&appVersion=unknown&deviceDNT={TARGETOPT}&deviceId={PSID}&deviceLat=0&deviceLon=0&deviceMake=samsung&deviceModel=samsung&deviceType=samsung-tvplus&deviceVersion=unknown&embedPartner=samsung-tvplus&profileFloor=&profileLimit=&samsung_app_domain={APP_DOMAIN}&samsung_app_name={APP_NAME}&us_privacy=1YNY": {
@@ -9700,28 +9707,29 @@
 "h": "PPPPPP"
 },
 "https://stream.swamiji.tv/YogaIPTV/smil:YogaStreamUS.smil/playlist.m3u8": {
-"h": "PPFFFF",
-"why": "slow: segments download at 1.5x playback speed (slowest 1.4x, 10.3 Mbps), need 2x"
+"h": "PFFFFF",
+"why": "slow: segments download at 1.8x playback speed (slowest 1.8x, 13.2 Mbps), need 2x"
 },
 "https://stream.talgov.net/WCOT/smil:WCOT.smil/playlist.m3u8": {
-"h": "PPFFPP",
+"h": "PFFPPP",
 "why": "slow: segments download at 1.3x playback speed (slowest 1.2x, 4.8 Mbps), need 2x"
 },
 "https://stream.weathernationtv.com/RAVStirr_poekxujeisurekugzezyg/O1/playlistSCTE35.m3u8": {
 "h": "PPPPPP"
 },
 "https://stream.weathernationtv.com/WNTVStirr_eokxldieulowixkdimn/ND1/playlistSCTE35.m3u8": {
-"h": "PPPPPP"
+"h": "PPPPPF",
+"why": "slow: segments download at 3.1x playback speed (slowest 0.2x, 17.4 Mbps), need 2x"
 },
 "https://stream6.scientology.org/master.m3u8": {
 "h": "PPPPPP"
 },
 "https://streamer1.connectto.com/AABC_WEB_1201/index.m3u8": {
-"h": "PPFPPP",
+"h": "PFPPPP",
 "why": "unknown: HTTP 503"
 },
 "https://streamer1.connectto.com/AMGA_WEB_1202/playlist.m3u8": {
-"h": "PFPPFP",
+"h": "FPPFPF",
 "why": "unknown: HTTP 503"
 },
 "https://streamer1.connectto.com/ARTN_mobile/index.m3u8": {
@@ -9769,7 +9777,7 @@
 "h": "PPPPPP"
 },
 "https://streams2.sofast.tv/WiseM3U8_26/sofast/cleanhls/master.m3u8": {
-"h": "PPPFPP",
+"h": "PPFPPP",
 "why": "frozen: live playlist did not advance in 9s"
 },
 "https://streams2.sofast.tv/WiseM3U8_27/sofast/cleanhls/master.m3u8": {
@@ -9886,7 +9894,7 @@
 "h": "PPPPPP"
 },
 "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/65f99e10-8d57-460a-a6be-731d90cfe7b1/manifest.m3u8": {
-"h": "PFPPPP",
+"h": "FPPPPP",
 "why": "slow: segments download at 2.7x playback speed (slowest 0.3x, 7.6 Mbps), need 2x"
 },
 "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/6a98fce2-bf4c-4bfb-91f4-c43851bb3801/manifest.m3u8": {
@@ -10223,11 +10231,11 @@
 "h": "PPPPPP"
 },
 "https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8": {
-"h": "FFPPPP",
+"h": "FPPPPP",
 "why": "unknown: HTTP 500"
 },
 "https://vs20.live.opencaster.com/metaleitortv_423d3342/index.m3u8": {
-"h": "PPPPFP",
+"h": "PPPFPP",
 "why": "unknown: HTTP 403"
 },
 "https://vs20.live.opencaster.com/remanente_5925b089/index.m3u8": {

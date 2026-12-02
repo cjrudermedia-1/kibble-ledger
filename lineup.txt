@@ -14,19 +14,19 @@
 # The sync rewrites INCLUDED every run. It never changes anything under EXCLUDED.
 # Saving this file starts a sync.
 
-# Last sync: 2026-12-02 22:32 UTC (2026-12-02 4:32 PM CT)
-# 11 playlists on, 0 off. 4401 channels listed below, 2532 playing, 87 kept under Not Working for recordings.
+# Last sync: 2026-12-02 23:02 UTC (2026-12-02 5:02 PM CT)
+# 11 playlists on, 0 off. 4402 channels listed below, 2513 playing, 114 kept under Not Working for recordings.
 #
-# ON   Buddy: 419 listed, 130 playing
+# ON   Buddy: 419 listed, 129 playing
 # ON   BuddyChewChew: 0 listed, 0 playing (419 same stream as an earlier playlist, listed there)
-# ON   CeresLabX US TV: 797 listed, 669 playing (64 same stream as an earlier playlist, listed there)
-# ON   Doms9: 535 listed, 66 playing (132 same stream as an earlier playlist, listed there)
-# ON   FawaNews: 6 listed, 1 playing (16 same stream as an earlier playlist, listed there)
+# ON   CeresLabX US TV: 797 listed, 667 playing (64 same stream as an earlier playlist, listed there)
+# ON   Doms9: 534 listed, 53 playing (132 same stream as an earlier playlist, listed there)
+# ON   FawaNews: 3 listed, 3 playing (14 same stream as an earlier playlist, listed there)
 # ON   Personal Free TV Kingdavid3g: 1075 listed, 923 playing (92 same stream as an earlier playlist, listed there)
 # ON   Roxiestreams: 49 listed, 0 playing (10 same stream as an earlier playlist, listed there)
-# ON   Streameast: 2 listed, 0 playing (1 same stream as an earlier playlist, listed there)
-# ON   Streaming-TV: 1504 listed, 737 playing (355 same stream as an earlier playlist, listed there)
-# ON   The TV App: 14 listed, 6 playing (1 same stream as an earlier playlist, listed there)
+# ON   Streameast: 4 listed, 0 playing (1 same stream as an earlier playlist, listed there)
+# ON   Streaming-TV: 1504 listed, 736 playing (355 same stream as an earlier playlist, listed there)
+# ON   The TV App: 17 listed, 2 playing (2 same stream as an earlier playlist, listed there)
 # ON   VT IP 392: 0 listed, 0 playing (download failed, no cache)
 
 [EXCLUDED]
@@ -117,7 +117,7 @@ Buddy | Kids    (5 channels, 4 playing)
     Buddy | Kids | PBS Kids    [OK]
 
 Buddy | Local Stations    (6 channels, 3 playing)
-    Buddy | Local Stations | ABC    [OK]
+    Buddy | Local Stations | ABC    [OK: last check frozen]
     Buddy | Local Stations | CBS    [BAD: unverified]
     Buddy | Local Stations | CW    [OK]
     Buddy | Local Stations | Fox    [BAD: dead]
@@ -149,7 +149,7 @@ Buddy | News    (18 channels, 17 playing)
     Buddy | News | BBC News    [OK]
     Buddy | News | CBC News Network    [OK]
     Buddy | News | CBS News 24/7    [OK]
-    Buddy | News | CNN    [OK: last check slow]
+    Buddy | News | CNN    [OK]
     Buddy | News | CNN Headlines    [OK]
     Buddy | News | CNN International    [OK]
     Buddy | News | Fox LiveNOW    [OK]
@@ -334,7 +334,7 @@ Buddy | TV Series    (27 channels, 22 playing)
     Buddy | TV Series | Fuse    [OK]
     Buddy | TV Series | FXX    [BAD: unverified]
     Buddy | TV Series | HGTV    [BAD: unverified]
-    Buddy | TV Series | HLN    [OK]
+    Buddy | TV Series | HLN    [OK: last check slow]
     Buddy | TV Series | IFC    [OK]
     Buddy | TV Series | INSP    [BAD: unverified]
     Buddy | TV Series | Laff TV    [OK]
@@ -359,7 +359,7 @@ Buddy | Weather    (4 channels, 4 playing)
 Buddy | Westerns    (1 channel, 1 playing)
     Buddy | Westerns | Heartland    [OK]
 
-Buddy | Other    (152 channels, 2 playing)
+Buddy | Other    (151 channels, 1 playing)
     Buddy | Other | [Basketball World Cup] Chile vs Dominican Republic (FAWA)    [BAD: dead]
     Buddy | Other | [Basketball World Cup] Croatia vs Netherlands (FAWA)    [BAD: dead]
     Buddy | Other | [Basketball World Cup] Germany vs Poland (FAWA)    [BAD: dead]
@@ -498,7 +498,6 @@ Buddy | Other    (152 channels, 2 playing)
     Buddy | Other | [Serie A] Lecce vs Atalanta (iSTRMEAST)    [BAD: dead]
     Buddy | Other | [Serie A] Lecce vs Atalanta | Disney + (STRMXHD)    [BAD: unverified]
     Buddy | Other | [Serie A] Lecce vs Atalanta | Universo (STRMXHD)    [BAD: unverified]
-    Buddy | Other | [Snooker] Snooker UK Championshipe 1 (FAWA)    [OK: last check dead]
     Buddy | Other | [Spanish La Liga] Espanyol vs Getafe 2 (FAWA)    [BAD: unverified]
     Buddy | Other | [Spanish La Liga] Espanyol vs Getafe (FAWA)    [BAD: dead]
     Buddy | Other | [Spanish Segunda Liga] Oviedo vs Celta Vigo B 2 (FAWA)    [BAD: unverified]
@@ -513,13 +512,14 @@ Buddy | Other    (152 channels, 2 playing)
     Buddy | Other | [Turkey Super Lig] Besiktas vs Galatasaray (FAWA)    [BAD: dead]
     Buddy | Other | FloRacing 24/7    [OK]
 
-Buddy | Not Working    (6 channels, 0 playing)
+Buddy | Not Working    (7 channels, 0 playing)
+    Buddy | Not Working | [Snooker] Snooker UK Championshipe 1 (FAWA)    [LISTED: not working (dead), kept for recordings until Thu 4:02 PM CT]
     Buddy | Not Working | [Snooker] Snooker UK Championshipe 2 (FAWA)    [LISTED: not working (dead), kept for recordings until Thu 3:32 PM CT]
     Buddy | Not Working | ACC Network    [LISTED: not working (frozen), kept for recordings until Thu 3:06 PM CT]
     Buddy | Not Working | Disney Channel    [LISTED: not working (slow), kept for recordings until Thu 3:06 PM CT]
     Buddy | Not Working | History Channel    [LISTED: not working (slow), kept for recordings until Thu 3:32 PM CT]
     Buddy | Not Working | Nat Geo    [LISTED: not working (slow), kept for recordings until Thu 4:02 PM CT]
-    Buddy | Not Working | Nick Jr    [LISTED: not working (unverified), kept for recordings until Thu 4:32 PM CT]
+    Buddy | Not Working | Nick Jr    [LISTED: not working (unverified), kept for recordings until Thu 5:02 PM CT]
 
 CeresLabX US TV | Action & Adventure    (2 channels, 1 playing)
     CeresLabX US TV | Action & Adventure | Star Action    [OK]
@@ -529,16 +529,15 @@ CeresLabX US TV | Anime & Animation    (2 channels, 2 playing)
     CeresLabX US TV | Anime & Animation | Adult Swim West    [OK]
     CeresLabX US TV | Anime & Animation | Midnight Pulp    [OK]
 
-CeresLabX US TV | Arts & Culture    (10 channels, 10 playing)
+CeresLabX US TV | Arts & Culture    (9 channels, 9 playing)
     CeresLabX US TV | Arts & Culture | AMP 2    [OK]
-    CeresLabX US TV | Arts & Culture | Asian Culture TV    [OK: last check frozen]
+    CeresLabX US TV | Arts & Culture | Asian Culture TV    [OK]
     CeresLabX US TV | Arts & Culture | ATXN3    [OK]
     CeresLabX US TV | Arts & Culture | FNX    [OK]
     CeresLabX US TV | Arts & Culture | Hmong TV Network    [OK]
     CeresLabX US TV | Arts & Culture | Kajou TV    [OK]
     CeresLabX US TV | Arts & Culture | MCN6 Arts Channel    [OK]
-    CeresLabX US TV | Arts & Culture | Midpen Media Center Channel 30    [OK: last check unverified]
-    CeresLabX US TV | Arts & Culture | Midpen Media Center Channel 75    [OK: last check dead]
+    CeresLabX US TV | Arts & Culture | Midpen Media Center Channel 75    [OK]
     CeresLabX US TV | Arts & Culture | Olelo 53    [OK]
 
 CeresLabX US TV | Auto    (1 channel, 1 playing)
@@ -568,9 +567,10 @@ CeresLabX US TV | Business & Finance    (12 channels, 11 playing)
     CeresLabX US TV | Business & Finance | FINTECH.TV    [OK]
     CeresLabX US TV | Business & Finance | Schwab Network    [OK]
 
-CeresLabX US TV | Classic TV    (3 channels, 2 playing)
+CeresLabX US TV | Classic TV    (4 channels, 3 playing)
     CeresLabX US TV | Classic TV | 30A TV Classic Movies    [OK]
     CeresLabX US TV | Classic TV | AVI Rewind    [OK]
+    CeresLabX US TV | Classic TV | Retro vision TV    [OK]
     CeresLabX US TV | Classic TV | Vevo Retro Rock    [BAD: unverified]
 
 CeresLabX US TV | Comedy    (22 channels, 16 playing)
@@ -628,7 +628,7 @@ CeresLabX US TV | Education    (17 channels, 16 playing)
     CeresLabX US TV | Education | DKN    [OK]
     CeresLabX US TV | Education | Leominster TV Educational    [OK]
     CeresLabX US TV | Education | MCPSS TV    [BAD: dead]
-    CeresLabX US TV | Education | Midpen Media Center Channel 28    [OK: last check frozen]
+    CeresLabX US TV | Education | Midpen Media Center Channel 28    [OK]
     CeresLabX US TV | Education | Nashua ETV    [OK]
     CeresLabX US TV | Education | Natick Education Channel    [OK]
     CeresLabX US TV | Education | Payam Javan TV    [OK]
@@ -676,7 +676,7 @@ CeresLabX US TV | Entertainment    (39 channels, 35 playing)
     CeresLabX US TV | Entertainment | Tin TV    [OK]
     CeresLabX US TV | Entertainment | TMZ    [OK]
     CeresLabX US TV | Entertainment | Turismo HD    [OK]
-    CeresLabX US TV | Entertainment | Vegas Life TV    [OK]
+    CeresLabX US TV | Entertainment | Vegas Life TV    [OK: last check slow]
     CeresLabX US TV | Entertainment | Young Hollywood    [OK]
     CeresLabX US TV | Entertainment | YTA TV    [OK]
 
@@ -719,13 +719,13 @@ CeresLabX US TV | Government & Public Access    (59 channels, 58 playing)
     CeresLabX US TV | Government & Public Access | CMAP Channel 19    [OK]
     CeresLabX US TV | Government & Public Access | CMAP Channel 20    [OK]
     CeresLabX US TV | Government & Public Access | CTV (United States)    [OK]
-    CeresLabX US TV | Government & Public Access | CVTV Channel 192    [OK]
+    CeresLabX US TV | Government & Public Access | CVTV Channel 192    [OK: last check slow]
     CeresLabX US TV | Government & Public Access | CVTV Channel 194    [OK]
     CeresLabX US TV | Government & Public Access | Elbeshara GTV    [OK]
     CeresLabX US TV | Government & Public Access | Gillette Public Access Television Channel 189    [OK]
     CeresLabX US TV | Government & Public Access | Gillette Public Access Television Channel 190    [OK]
     CeresLabX US TV | Government & Public Access | Leominster TV Public    [OK]
-    CeresLabX US TV | Government & Public Access | Midpen Media Center Channel 26    [OK: last check dead]
+    CeresLabX US TV | Government & Public Access | Midpen Media Center Channel 26    [OK]
     CeresLabX US TV | Government & Public Access | MRVTV Channel 44    [OK]
     CeresLabX US TV | Government & Public Access | MRVTV Channel 45    [OK]
     CeresLabX US TV | Government & Public Access | Natick Public Access Channel    [OK]
@@ -810,7 +810,7 @@ CeresLabX US TV | International    (32 channels, 27 playing)
     CeresLabX US TV | International | PBC Tapesh TV    [OK]
     CeresLabX US TV | International | RTR-Planeta US    [OK]
     CeresLabX US TV | International | RTVi US    [OK]
-    CeresLabX US TV | International | Shemaroo Bollywood    [BAD: dead]
+    CeresLabX US TV | International | Shemaroo Bollywood    [BAD: unverified]
     CeresLabX US TV | International | Tele Pam    [BAD: dead]
     CeresLabX US TV | International | The Young Turks    [OK]
     CeresLabX US TV | International | TV Panou    [BAD: dead]
@@ -819,7 +819,7 @@ CeresLabX US TV | International    (32 channels, 27 playing)
 CeresLabX US TV | Kids    (29 channels, 24 playing)
     CeresLabX US TV | Kids | Baby Shark TV    [OK]
     CeresLabX US TV | Kids | BabyFirst    [OK]
-    CeresLabX US TV | Kids | BabyFirst Spanish    [OK]
+    CeresLabX US TV | Kids | BabyFirst Spanish    [OK: last check slow]
     CeresLabX US TV | Kids | BabyTV Latin America    [BAD: unverified]
     CeresLabX US TV | Kids | Brat TV    [OK]
     CeresLabX US TV | Kids | Camp Spoopy    [OK]
@@ -946,7 +946,7 @@ CeresLabX US TV | Local Stations    (141 channels, 135 playing)
     CeresLabX US TV | Local Stations | NBC KOAA-TV    [OK]
     CeresLabX US TV | Local Stations | NBC KRIS-TV    [OK]
     CeresLabX US TV | Local Stations | NBC KSBY    [OK]
-    CeresLabX US TV | Local Stations | NBC KSHB-TV    [OK]
+    CeresLabX US TV | Local Stations | NBC KSHB-TV    [OK: last check slow]
     CeresLabX US TV | Local Stations | NBC KTVH-DT    [OK]
     CeresLabX US TV | Local Stations | NBC WBTS-CD    [OK]
     CeresLabX US TV | Local Stations | NBC West    [BAD: unverified]
@@ -1018,20 +1018,19 @@ CeresLabX US TV | Movies    (23 channels, 18 playing)
     CeresLabX US TV | Movies | Universal Cinema    [OK]
     CeresLabX US TV | Movies | Whiplash Cinema    [OK]
 
-CeresLabX US TV | Music    (31 channels, 18 playing)
+CeresLabX US TV | Music    (30 channels, 18 playing)
     CeresLabX US TV | Music | 30A Music    [OK]
     CeresLabX US TV | Music | Avang TV    [OK]
     CeresLabX US TV | Music | AXS TV    [OK]
     CeresLabX US TV | Music | Botflix Radioo    [OK]
-    CeresLabX US TV | Music | BPX TV Radio    [BAD: dead]
     CeresLabX US TV | Music | California Music Channel    [OK]
     CeresLabX US TV | Music | Cinevault 80s    [OK]
-    CeresLabX US TV | Music | CMC-USA Country Music Channel    [OK]
+    CeresLabX US TV | Music | CMC-USA Country Music Channel    [OK: last check unverified]
     CeresLabX US TV | Music | Concert Channel    [OK]
     CeresLabX US TV | Music | Fox Soul    [OK]
     CeresLabX US TV | Music | HBO Hits    [BAD: unverified]
     CeresLabX US TV | Music | High Vision TV    [OK]
-    CeresLabX US TV | Music | La Que Buena Atlanta    [BAD: unverified]
+    CeresLabX US TV | Music | La Que Buena Atlanta    [BAD: dead]
     CeresLabX US TV | Music | LIVExLIVE    [OK]
     CeresLabX US TV | Music | Metaleitor TV    [OK]
     CeresLabX US TV | Music | NEW K-POP    [BAD: unverified]
@@ -1061,7 +1060,7 @@ CeresLabX US TV | Nature & Animals    (8 channels, 8 playing)
     CeresLabX US TV | Nature & Animals | Real Wild    [OK]
     CeresLabX US TV | Nature & Animals | Samsung Wildlife    [OK]
 
-CeresLabX US TV | News    (69 channels, 44 playing)
+CeresLabX US TV | News    (67 channels, 44 playing)
     CeresLabX US TV | News | 30A Lionel Nation    [BAD: dead]
     CeresLabX US TV | News | ABC News Live 1    [OK]
     CeresLabX US TV | News | ABC News Live 2    [BAD: dead]
@@ -1104,16 +1103,14 @@ CeresLabX US TV | News    (69 channels, 44 playing)
     CeresLabX US TV | News | LiveNOW from FOX    [OK]
     CeresLabX US TV | News | Local Now    [OK]
     CeresLabX US TV | News | MS NOW    [OK]
-    CeresLabX US TV | News | News12 Bronx    [BAD: dead]
-    CeresLabX US TV | News | News12 Brooklyn    [BAD: unverified]
-    CeresLabX US TV | News | News12 Conneticut    [BAD: dead]
+    CeresLabX US TV | News | News12 Brooklyn    [BAD: dead]
     CeresLabX US TV | News | News12 Hudson Valley    [BAD: dead]
     CeresLabX US TV | News | News12 New Jersey    [BAD: dead]
     CeresLabX US TV | News | News12 New York    [OK]
-    CeresLabX US TV | News | News12 Westchester    [BAD: unverified]
+    CeresLabX US TV | News | News12 Westchester    [BAD: dead]
     CeresLabX US TV | News | News12+ Connecticut    [BAD: dead]
     CeresLabX US TV | News | News12+ Long Island    [OK]
-    CeresLabX US TV | News | News12+ New Jersey    [BAD: dead]
+    CeresLabX US TV | News | News12+ New Jersey    [BAD: unverified]
     CeresLabX US TV | News | News12+ New York    [BAD: unverified]
     CeresLabX US TV | News | News of the World Arabic    [OK]
     CeresLabX US TV | News | News of the World Spanish    [OK]
@@ -1157,7 +1154,7 @@ CeresLabX US TV | Reality    (9 channels, 9 playing)
     CeresLabX US TV | Reality | PBS Antiques Roadshow    [OK]
     CeresLabX US TV | Reality | Survivor    [OK]
 
-CeresLabX US TV | Religious    (74 channels, 66 playing)
+CeresLabX US TV | Religious    (73 channels, 65 playing)
     CeresLabX US TV | Religious | Aastha International    [OK]
     CeresLabX US TV | Religious | ABHP TV    [OK]
     CeresLabX US TV | Religious | ABN Afghanistan    [OK]
@@ -1188,7 +1185,6 @@ CeresLabX US TV | Religious    (74 channels, 66 playing)
     CeresLabX US TV | Religious | Elevation Church Network    [OK]
     CeresLabX US TV | Religious | EWTN (United States)    [OK]
     CeresLabX US TV | Religious | EWTN (United States) Spanish    [OK]
-    CeresLabX US TV | Religious | GCN America    [OK]
     CeresLabX US TV | Religious | Global Buddhist Network    [BAD: dead]
     CeresLabX US TV | Religious | Gospel Truth TV    [OK]
     CeresLabX US TV | Religious | Harvest USA    [OK]
@@ -1246,11 +1242,10 @@ CeresLabX US TV | Science & Tech    (4 channels, 4 playing)
 CeresLabX US TV | Shopping    (1 channel, 1 playing)
     CeresLabX US TV | Shopping | Deal or No Deal    [OK]
 
-CeresLabX US TV | Spanish    (21 channels, 15 playing)
+CeresLabX US TV | Spanish    (20 channels, 14 playing)
     CeresLabX US TV | Spanish | America TeVe    [OK]
     CeresLabX US TV | Spanish | Canal de la Fe    [OK]
     CeresLabX US TV | Spanish | Canela TV    [OK]
-    CeresLabX US TV | Spanish | Cine Sony    [OK]
     CeresLabX US TV | Spanish | De Pelicula US    [BAD: slow]
     CeresLabX US TV | Spanish | ESPN Deportes HD    [BAD: unverified]
     CeresLabX US TV | Spanish | Estrella Games    [BAD: unverified]
@@ -1269,7 +1264,8 @@ CeresLabX US TV | Spanish    (21 channels, 15 playing)
     CeresLabX US TV | Spanish | UniMas Mountain    [OK]
     CeresLabX US TV | Spanish | Venevision Internacional    [OK]
 
-CeresLabX US TV | Sports    (36 channels, 30 playing)
+CeresLabX US TV | Sports    (37 channels, 31 playing)
+    CeresLabX US TV | Sports | 30A Golf Kingdom    [OK]
     CeresLabX US TV | Sports | ACC Digital Network    [OK]
     CeresLabX US TV | Sports | ACL Cornhole TV    [OK]
     CeresLabX US TV | Sports | American Ninja Warrior    [OK]
@@ -1346,11 +1342,9 @@ CeresLabX US TV | Westerns    (2 channels, 2 playing)
     CeresLabX US TV | Westerns | Grit Xtra    [OK]
     CeresLabX US TV | Westerns | Grjngo Western Movies    [OK]
 
-CeresLabX US TV | Other    (35 channels, 28 playing)
+CeresLabX US TV | Other    (33 channels, 27 playing)
     CeresLabX US TV | Other | Access Humboldt    [BAD: unverified]
-    CeresLabX US TV | Other | AMGA TV    [OK]
     CeresLabX US TV | Other | AMP 1    [OK]
-    CeresLabX US TV | Other | ARTN TV    [BAD: unverified]
     CeresLabX US TV | Other | ATXN2    [OK]
     CeresLabX US TV | Other | AWE    [OK]
     CeresLabX US TV | Other | AWE International    [OK]
@@ -1383,26 +1377,32 @@ CeresLabX US TV | Other    (35 channels, 28 playing)
     CeresLabX US TV | Other | Window TV    [OK]
     CeresLabX US TV | Other | Wired2FishTV    [OK]
 
-CeresLabX US TV | Not Working    (19 channels, 0 playing)
-    CeresLabX US TV | Not Working | 30A Golf Kingdom    [LISTED: not working (slow), kept for recordings until Thu 4:32 PM CT]
-    CeresLabX US TV | Not Working | Aliento Vision    [LISTED: not working (slow), kept for recordings until Thu 3:32 PM CT]
+CeresLabX US TV | Not Working    (25 channels, 0 playing)
+    CeresLabX US TV | Not Working | Aliento Vision    [LISTED: not working (slow), kept for recordings until Thu 5:02 PM CT]
     CeresLabX US TV | Not Working | American Horrors    [LISTED: not working (slow), kept for recordings until Thu 3:32 PM CT]
-    CeresLabX US TV | Not Working | Binge    [LISTED: not working (slow), kept for recordings until Thu 4:32 PM CT]
+    CeresLabX US TV | Not Working | AMGA TV    [LISTED: not working (unverified), kept for recordings until Thu 4:32 PM CT]
+    CeresLabX US TV | Not Working | ARTN TV    [LISTED: not working (unverified), kept for recordings until Thu 5:02 PM CT]
+    CeresLabX US TV | Not Working | Binge    [LISTED: not working (slow), kept for recordings until Thu 5:02 PM CT]
+    CeresLabX US TV | Not Working | BPX TV Radio    [LISTED: not working (dead), kept for recordings until Thu 5:02 PM CT]
+    CeresLabX US TV | Not Working | Cine Sony    [LISTED: not working (broken), kept for recordings until Thu 4:32 PM CT]
     CeresLabX US TV | Not Working | DerryTV 23    [LISTED: not working (unverified), kept for recordings until Thu 4:02 PM CT]
-    CeresLabX US TV | Not Working | Disney Channel (United States)    [LISTED: not working (frozen), kept for recordings until Thu 4:32 PM CT]
+    CeresLabX US TV | Not Working | Disney Channel (United States)    [LISTED: not working (frozen), kept for recordings until Thu 5:02 PM CT]
     CeresLabX US TV | Not Working | ESNE TV    [LISTED: not working (slow), kept for recordings until Thu 4:02 PM CT]
     CeresLabX US TV | Not Working | Faith TV    [LISTED: not working (slow), kept for recordings until Thu 3:32 PM CT]
-    CeresLabX US TV | Not Working | KIIO-LD 10.4    [LISTED: not working (unverified), kept for recordings until Thu 4:32 PM CT]
-    CeresLabX US TV | Not Working | KNino    [LISTED: not working (slow), kept for recordings until Thu 4:32 PM CT]
+    CeresLabX US TV | Not Working | GCN America    [LISTED: not working (slow), kept for recordings until Thu 4:32 PM CT]
+    CeresLabX US TV | Not Working | KIIO-LD 10.4    [LISTED: not working (unverified), kept for recordings until Thu 5:02 PM CT]
+    CeresLabX US TV | Not Working | KNino    [LISTED: not working (slow), kept for recordings until Thu 5:02 PM CT]
+    CeresLabX US TV | Not Working | Midpen Media Center Channel 30    [LISTED: not working (dead), kept for recordings until Thu 4:02 PM CT]
+    CeresLabX US TV | Not Working | News12 Bronx    [LISTED: not working (dead), kept for recordings until Thu 5:02 PM CT]
+    CeresLabX US TV | Not Working | News12 Conneticut    [LISTED: not working (dead), kept for recordings until Thu 5:02 PM CT]
     CeresLabX US TV | Not Working | News12 Long Island    [LISTED: not working (unverified), kept for recordings until Thu 4:32 PM CT]
-    CeresLabX US TV | Not Working | News12+ Hudson Valley    [LISTED: not working (unverified), kept for recordings until Thu 2:52 PM CT]
-    CeresLabX US TV | Not Working | People Are Awesome    [LISTED: not working (dead), kept for recordings until Thu 3:32 PM CT]
-    CeresLabX US TV | Not Working | Retro vision TV    [LISTED: not working (slow), kept for recordings until Thu 4:32 PM CT]
-    CeresLabX US TV | Not Working | Starz West    [LISTED: not working (unverified), kept for recordings until Thu 4:32 PM CT]
+    CeresLabX US TV | Not Working | News12+ Hudson Valley    [LISTED: not working (dead), kept for recordings until Thu 2:52 PM CT]
+    CeresLabX US TV | Not Working | People Are Awesome    [LISTED: not working (dead), kept for recordings until Thu 5:02 PM CT]
+    CeresLabX US TV | Not Working | Starz West    [LISTED: not working (unverified), kept for recordings until Thu 5:02 PM CT]
     CeresLabX US TV | Not Working | Swamiji TV American    [LISTED: not working (slow), kept for recordings until Thu 3:06 PM CT]
-    CeresLabX US TV | Not Working | TBN Ukraine    [LISTED: not working (slow), kept for recordings until Thu 3:06 PM CT]
+    CeresLabX US TV | Not Working | TBN Ukraine    [LISTED: not working (slow), kept for recordings until Thu 5:02 PM CT]
     CeresLabX US TV | Not Working | TyC Sports USA    [LISTED: not working (unverified), kept for recordings until Thu 3:06 PM CT]
-    CeresLabX US TV | Not Working | WCOT    [LISTED: not working (slow), kept for recordings until Thu 4:32 PM CT]
+    CeresLabX US TV | Not Working | WCOT    [LISTED: not working (slow), kept for recordings until Thu 5:02 PM CT]
 
 Doms9 | Black Entertainment    (1 channel, 1 playing)
     Doms9 | Black Entertainment | TV ONE    [OK]
@@ -1456,15 +1456,32 @@ Doms9 | Kids    (2 channels, 2 playing)
     Doms9 | Kids | Cartoon Network    [OK]
     Doms9 | Kids | Nickelodeon    [OK]
 
+Doms9 | Live: Basketball - NBA    (10 channels, 0 playing)
+    Doms9 | Live: Basketball - NBA | [NBA] Detroit Pistons vs Memphis Grizzlies | Disney (STRMXHD)    [OK: live event, starts 6:00 PM CT]
+    Doms9 | Live: Basketball - NBA | [NBA] Detroit Pistons vs Memphis Grizzlies | Español 1 (LA18)    [OK: live event, starts 6:00 PM CT]
+    Doms9 | Live: Basketball - NBA | [NBA] Detroit Pistons vs Memphis Grizzlies | Inglés 1 (LA18)    [OK: live event, starts 6:00 PM CT]
+    Doms9 | Live: Basketball - NBA | [NBA] Detroit Pistons vs Memphis Grizzlies | NBA League Pass 1 (STRMXHD)    [OK: live event, starts 6:00 PM CT]
+    Doms9 | Live: Basketball - NBA | [NBA] Grizzlies vs Pistons 1 (STP)    [OK: live event, starts 6:00 PM CT]
+    Doms9 | Live: Basketball - NBA | [NBA] Grizzlies vs Pistons 1 (STRMX723)    [OK: live event, starts 6:00 PM CT]
+    Doms9 | Live: Basketball - NBA | [NBA] Grizzlies vs Pistons 2 (STP)    [OK: live event, starts 6:00 PM CT]
+    Doms9 | Live: Basketball - NBA | [NBA] Philadelphia 76ers vs Denver Nuggets 1 (STP)    [OK: live event, starts 6:00 PM CT]
+    Doms9 | Live: Basketball - NBA | [NBA] Philadelphia 76ers vs Denver Nuggets | Inglés 1 (LA18)    [OK: live event, starts 6:00 PM CT]
+    Doms9 | Live: Basketball - NBA | [NBA] Philadelphia 76ers vs Denver Nuggets | NBA League Pass 2 (STRMXHD)    [OK: live event, starts 6:00 PM CT]
+
+Doms9 | Live: Soccer - MLS    (3 channels, 0 playing)
+    Doms9 | Live: Soccer - MLS | [MLS] New England Revolution vs Philadelphia Union | Apple TV Español (STRMXHD)    [OK: live event, starts 6:00 PM CT]
+    Doms9 | Live: Soccer - MLS | [MLS] New England vs Philadelphia Union 1 (STP)    [OK: live event, starts 6:00 PM CT]
+    Doms9 | Live: Soccer - MLS | [MLS] New England vs Philadelphia Union 1 (STRMX723)    [OK: live event, starts 6:00 PM CT]
+
 Doms9 | Local Stations    (11 channels, 6 playing)
     Doms9 | Local Stations | [Copa KNVB] Eindhoven vs Quick Boys | ESPN 3 NL (TVF90)    [BAD: unverified]
     Doms9 | Local Stations | [Copa KNVB] Fortuna Sittard vs Twente | ESPN NL  (TVF90)    [BAD: unverified]
     Doms9 | Local Stations | [Copa KNVB] Fortuna Sittard vs Twente | ESPN NL | OP2 (TVF90)    [BAD: unverified]
     Doms9 | Local Stations | [Copa KNVB] Fortuna Sittard vs Twente | ESPN NL | OP3 (TVF90)    [BAD: unverified]
     Doms9 | Local Stations | [Copa KNVB] Heerenveen vs De Treffers | ESPN 2 NL (TVF90)    [BAD: unverified]
-    Doms9 | Local Stations | [Dutch KNVB Beker] Eindhoven FC vs Quick Boys (FAWA)    [OK]
+    Doms9 | Local Stations | [Dutch KNVB Beker] Eindhoven FC vs Quick Boys (FAWA)    [OK: last check dead]
     Doms9 | Local Stations | [Dutch KNVB Beker] Fortuna Sittard vs FC Twente (FAWA)    [OK]
-    Doms9 | Local Stations | ABC    [OK]
+    Doms9 | Local Stations | ABC    [OK: last check unverified]
     Doms9 | Local Stations | CBS    [OK]
     Doms9 | Local Stations | Fox    [OK]
     Doms9 | Local Stations | NBC    [OK]
@@ -1486,21 +1503,19 @@ Doms9 | Music    (2 channels, 0 playing)
     Doms9 | Music | [NHL] Penguins vs Blues (WEBCAST)    [BAD: unverified]
     Doms9 | Music | [NHL] St. Louis Blues vs Pittsburgh Penguins | Disney + (STRMXHD)    [BAD: unverified]
 
-Doms9 | News    (9 channels, 9 playing)
+Doms9 | News    (7 channels, 7 playing)
     Doms9 | News | CNN    [OK]
     Doms9 | News | DW News    [OK]
     Doms9 | News | Euronews    [OK]
     Doms9 | News | Fox News    [OK]
     Doms9 | News | France 24    [OK]
-    Doms9 | News | News24    [OK]
-    Doms9 | News | News24 World    [OK]
     Doms9 | News | NewsNation    [OK]
     Doms9 | News | NHK World Japan    [OK]
 
 Doms9 | Science & Tech    (1 channel, 1 playing)
     Doms9 | Science & Tech | Space City Home Network    [OK]
 
-Doms9 | Spanish    (73 channels, 1 playing)
+Doms9 | Spanish    (71 channels, 1 playing)
     Doms9 | Spanish | [Brasileirão] Palmeiras vs Coritiba | Español 1 (LA18)    [BAD: unverified]
     Doms9 | Spanish | [Brasileirão] Palmeiras vs Coritiba | Español 2 (LA18)    [BAD: unverified]
     Doms9 | Spanish | [Brasileirão] Palmeiras vs Coritiba | Español 3 (LA18)    [BAD: unverified]
@@ -1545,10 +1560,8 @@ Doms9 | Spanish    (73 channels, 1 playing)
     Doms9 | Spanish | [Liga MX] Toluca vs Cruz Azul | Semifinal Ida | Canal 5 MX (STRMXHD)    [BAD: unverified]
     Doms9 | Spanish | [Liga MX] Toluca vs Cruz Azul | Semifinal Ida | TUDN MX (STRMXHD)    [BAD: unverified]
     Doms9 | Spanish | [Liga MX] Toluca vs Cruz Azul | Semifinal Ida | TUDN USA (STRMXHD)    [BAD: unverified]
-    Doms9 | Spanish | [MLS] New England Revolution vs Philadelphia Union | Apple TV Español (STRMXHD)    [BAD: unverified]
     Doms9 | Spanish | [MLS] San Jose Earthquakes vs Houston Dynamo | Apple TV Español (STRMXHD)    [BAD: unverified]
     Doms9 | Spanish | [MLS] St. Louis City vs Los Angeles FC | Apple TV Español (STRMXHD)    [BAD: unverified]
-    Doms9 | Spanish | [NBA] Detroit Pistons vs Memphis Grizzlies | Español 1 (LA18)    [BAD: unverified]
     Doms9 | Spanish | [NHL] Montreal Canadiens vs Tampa Bay Lightning | Español 1 (LA18)    [BAD: unverified]
     Doms9 | Spanish | [NHL] Montreal Canadiens vs Tampa Bay Lightning | Español 2 (LA18)    [BAD: unverified]
     Doms9 | Spanish | [NHL] St. Louis Blues vs Pittsburgh Penguins | Español 1 (LA18)    [BAD: unverified]
@@ -1575,7 +1588,7 @@ Doms9 | Spanish    (73 channels, 1 playing)
     Doms9 | Spanish | [World Cup] Women - Qualification Concacaf: Panamá Femenil vs Haití Femenil | Español 3 (LA18)    [BAD: unverified]
     Doms9 | Spanish | Telemundo Internacional    [OK]
 
-Doms9 | Sports    (79 channels, 12 playing)
+Doms9 | Sports    (74 channels, 11 playing)
     Doms9 | Sports | [Brasileirão] Athletico-PR vs São Paulo 1 (STP)    [BAD: dead]
     Doms9 | Sports | [Brasileirão] Athletico-PR vs São Paulo 1 (STRMX723)    [BAD: unverified]
     Doms9 | Sports | [Brasileirão] Athletico-PR vs São Paulo | Evento 1 (STRMXHD)    [BAD: unverified]
@@ -1606,12 +1619,10 @@ Doms9 | Sports    (79 channels, 12 playing)
     Doms9 | Sports | [NBA] Atlanta Hawks vs Indiana Pacers | NBA League Pass 9 (STRMXHD)    [BAD: unverified]
     Doms9 | Sports | [NBA] Boston Celtics vs Charlotte Hornets | NBA League Pass 3 (STRMXHD)    [BAD: unverified]
     Doms9 | Sports | [NBA] Dallas Mavericks vs Orlando Magic | NBA League Pass 7 (STRMXHD)    [BAD: unverified]
-    Doms9 | Sports | [NBA] Detroit Pistons vs Memphis Grizzlies | NBA League Pass 1 (STRMXHD)    [BAD: unverified]
     Doms9 | Sports | [NBA] Los Angeles Clippers vs Minnesota Timberwolves | NBA League Pass 11 (STRMXHD)    [BAD: unverified]
     Doms9 | Sports | [NBA] Milwaukee Bucks vs New York Knicks | NBA League Pass 8 (STRMXHD)    [BAD: unverified]
     Doms9 | Sports | [NBA] New Orleans Pelicans vs Los Angeles Lakers | NBA League Pass 5 (STRMXHD)    [BAD: unverified]
     Doms9 | Sports | [NBA] Oklahoma City Thunder vs Brooklyn Nets | NBA League Pass 4 (STRMXHD)    [BAD: unverified]
-    Doms9 | Sports | [NBA] Philadelphia 76ers vs Denver Nuggets | NBA League Pass 2 (STRMXHD)    [BAD: unverified]
     Doms9 | Sports | [NBA] Phoenix Suns vs Sacramento Kings | NBA League Pass 10 (STRMXHD)    [BAD: unverified]
     Doms9 | Sports | [NBA] San Antonio Spurs vs Toronto Raptors | NBA League Pass 6 (STRMXHD)    [BAD: unverified]
     Doms9 | Sports | [NHL] Montreal Canadiens vs Tampa Bay Lightning | ESPN 3 (STRMXHD)    [BAD: unverified]
@@ -1637,7 +1648,6 @@ Doms9 | Sports    (79 channels, 12 playing)
     Doms9 | Sports | [Primera A] Once Caldas vs Medellín | Win Sports + | OP3 (TVF90)    [BAD: unverified]
     Doms9 | Sports | [Primera B] Recoleta vs San Luis | TNT Sports Chile (TVF90)    [BAD: unverified]
     Doms9 | Sports | [Primera B] San Marcos vs Antofagasta | TNT Sports Chile (TVF90)    [BAD: unverified]
-    Doms9 | Sports | Altitude Sports    [BAD: unverified]
     Doms9 | Sports | Chicago Sports Network    [BAD: unverified]
     Doms9 | Sports | ESPNEWS    [OK]
     Doms9 | Sports | Fox Sports 2    [OK]
@@ -1649,23 +1659,22 @@ Doms9 | Sports    (79 channels, 12 playing)
     Doms9 | Sports | Sky Sports Main Event    [OK]
     Doms9 | Sports | Sky Sports Mix    [OK]
     Doms9 | Sports | Sky Sports Racing    [BAD: unverified]
-    Doms9 | Sports | Sky Sports Tennis    [OK]
     Doms9 | Sports | SportsNet New York    [OK]
-    Doms9 | Sports | TNT Sports 3    [BAD: unverified]
-    Doms9 | Sports | TNT Sports 4    [BAD: frozen]
+    Doms9 | Sports | TNT Sports 4    [BAD: unverified]
     Doms9 | Sports | TSN 4    [OK]
     Doms9 | Sports | TSN 5    [BAD: unverified]
 
 Doms9 | Travel    (1 channel, 1 playing)
     Doms9 | Travel | The Travel Channel    [OK]
 
-Doms9 | TV Series    (3 channels, 3 playing)
+Doms9 | TV Series    (2 channels, 2 playing)
     Doms9 | TV Series | FXX    [OK]
-    Doms9 | TV Series | HGTV    [OK]
     Doms9 | TV Series | MS NOW    [OK]
 
-Doms9 | Other    (253 channels, 23 playing)
+Doms9 | Other    (231 channels, 14 playing)
+    Doms9 | Other | [ARG COPA] Platense vs Boca Juniors | English (STRMGATE)    [BAD: dead]
     Doms9 | Other | [Bolivia Division Profesional] Always Ready vs Blooming (FAWA)    [BAD: dead]
+    Doms9 | Other | [Bolivia Division Profesional] The Strongest vs Nacional Potosi (FAWA)    [OK]
     Doms9 | Other | [Bosnia and Herzegovina Premier League] FK Sarajevo vs Velez Mostar (FAWA)    [BAD: dead]
     Doms9 | Other | [Brasileirão] Bahia vs Atlético Mineiro 1 (STP)    [BAD: unverified]
     Doms9 | Other | [Brasileirão] Bahia vs Atlético Mineiro 1 (STRMX723)    [BAD: unverified]
@@ -1687,6 +1696,7 @@ Doms9 | Other    (253 channels, 23 playing)
     Doms9 | Other | [Brasileirão] Vasco da Gama vs Vitória 1 (STP)    [BAD: unverified]
     Doms9 | Other | [Brasileirão] Vasco da Gama vs Vitória 1 (STRMX723)    [BAD: unverified]
     Doms9 | Other | [Brasileirão] Vasco da Gama vs Vitória | Prime Video (STRMXHD)    [BAD: unverified]
+    Doms9 | Other | [Chile Copa] OHiggins vs Colo Colo (FAWA)    [OK]
     Doms9 | Other | [Copa Argentina] Boca Juniors vs Platense - Final 1 (STP)    [BAD: unverified]
     Doms9 | Other | [Copa Argentina] Boca Juniors vs Platense - Final 1 (STRMX723)    [BAD: unverified]
     Doms9 | Other | [Copa Argentina] Boca Juniors vs Platense - Final 2 (STP)    [BAD: unverified]
@@ -1712,14 +1722,11 @@ Doms9 | Other    (253 channels, 23 playing)
     Doms9 | Other | [Copa del Rey] Sestao River vs Villarreal 1 (STP)    [BAD: unverified]
     Doms9 | Other | [Copa del Rey] Sestao River vs Villarreal 1 (STRMX723)    [BAD: unverified]
     Doms9 | Other | [Copa Italia] Como vs Cremonese | DSports 2 (STRMXHD)    [BAD: unverified]
-    Doms9 | Other | [Coppa Italia] Como vs Cremonese (FAWA)    [OK: last check dead]
-    Doms9 | Other | [Coppa Italia] Como vs Cremonese (iSTRMEAST)    [OK: last check dead]
     Doms9 | Other | [Coppa Italia] Como vs Cremonese | Main Feed (FUTBOLX)    [OK]
     Doms9 | Other | [Cyprus League] Apollon vs Omonia Aradippou (FAWA)    [BAD: dead]
     Doms9 | Other | [Cyprus League] Karmiotissa vs APOEL (FAWA)    [BAD: dead]
     Doms9 | Other | [Cyprus League] Ol Nicosia vs Anorthosis (FAWA)    [BAD: dead]
     Doms9 | Other | [Czech Chance Liga] Liberec vs Ostrava (FAWA)    [BAD: dead]
-    Doms9 | Other | [Denmark SuperLiga] FC Copenhagen vs Midtjylland (FAWA)    [OK: last check dead]
     Doms9 | Other | [DFB Pokal] Bayer Leverkusen vs RB Leipzig 2 (STRMX723)    [BAD: unverified]
     Doms9 | Other | [DFB Pokal] Bayer Leverkusen vs RB Leipzig 3 (STRMX723)    [BAD: unverified]
     Doms9 | Other | [DFB Pokal] Bayer Leverkusen vs RB Leipzig 4 (STRMX723)    [BAD: unverified]
@@ -1737,10 +1744,6 @@ Doms9 | Other    (253 channels, 23 playing)
     Doms9 | Other | [DFB Pokal] Kaiserslautern vs Freiburg 2 (STRMX723)    [BAD: unverified]
     Doms9 | Other | [DFB Pokal] Kaiserslautern vs Freiburg 3 (STRMX723)    [BAD: unverified]
     Doms9 | Other | [DFB Pokal] Kaiserslautern vs Freiburg | DSports (TVF90)    [BAD: unverified]
-    Doms9 | Other | [English Premier League] Aston Villa vs Everton 3 (FAWA)    [OK: last check dead]
-    Doms9 | Other | [English Premier League] Bournemouth vs Brighton 3 (FAWA)    [OK: last check dead]
-    Doms9 | Other | [English Premier League] Brentford vs Arsenal 3 (FAWA)    [OK: last check dead]
-    Doms9 | Other | [English Premier League] Newcastle vs Manchester United 3 (FAWA)    [OK: last check dead]
     Doms9 | Other | [EPL] Aston Villa vs Everton | Main Feed (FUTBOLX)    [OK]
     Doms9 | Other | [EPL] Bournemouth vs Brighton | Main Feed (FUTBOLX)    [OK]
     Doms9 | Other | [EPL] Brentford vs Arsenal | Main Feed (FUTBOLX)    [OK]
@@ -1787,7 +1790,6 @@ Doms9 | Other    (253 channels, 23 playing)
     Doms9 | Other | [Greece Cup] Kalamata vs PAOK (FAWA)    [BAD: dead]
     Doms9 | Other | [Greece Cup] Niki Volos vs Marko (FAWA)    [BAD: dead]
     Doms9 | Other | [Greece Cup] Olympiacos vs Panathinaikos (FAWA)    [BAD: dead]
-    Doms9 | Other | [Israel Ligat ha'Al] Maccabi Haifa vs Beitar Jerusalem (FAWA)    [BAD: dead]
     Doms9 | Other | [ITA COPPA ITALIA] Cremonese vs Como | English (STRMGATE)    [BAD: dead]
     Doms9 | Other | [La Liga] Real Madrid vs Real Sociedad | English (STRMGATE)    [BAD: dead]
     Doms9 | Other | [LaLiga] Barcelona vs Atlético de Madrid | Inglés 1 (LA18)    [BAD: unverified]
@@ -1801,8 +1803,8 @@ Doms9 | Other    (253 channels, 23 playing)
     Doms9 | Other | [LaLiga] Barcelona vs Atlético Madrid | DSports (TVF90)    [BAD: unverified]
     Doms9 | Other | [LaLiga] Barcelona vs Atlético Madrid | DSports | OP2 (TVF90)    [BAD: unverified]
     Doms9 | Other | [LaLiga] Barcelona vs Atlético Madrid | DSports | OP3 (TVF90)    [BAD: unverified]
-    Doms9 | Other | [LaLiga] Barcelona vs Atlético Madrid | Main Feed (FUTBOLX)    [OK]
-    Doms9 | Other | [LaLiga] FC Barcelona vs Atlético Madrid (iSTRMEAST)    [OK]
+    Doms9 | Other | [LaLiga] Barcelona vs Atlético Madrid | Main Feed (FUTBOLX)    [OK: last check dead]
+    Doms9 | Other | [LaLiga] FC Barcelona vs Atlético Madrid (iSTRMEAST)    [OK: last check dead]
     Doms9 | Other | [LaLiga] Real Sociedad vs Real Madrid 1 (STRMX723)    [BAD: unverified]
     Doms9 | Other | [LaLiga] Real Sociedad vs Real Madrid 2 (STP)    [BAD: unverified]
     Doms9 | Other | [LaLiga] Real Sociedad vs Real Madrid 2 (STRMX723)    [BAD: unverified]
@@ -1812,7 +1814,6 @@ Doms9 | Other    (253 channels, 23 playing)
     Doms9 | Other | [LaLiga] Real Sociedad vs Real Madrid 4 (STRMX723)    [BAD: unverified]
     Doms9 | Other | [LaLiga] Real Sociedad vs Real Madrid 5 (STRMX723)    [BAD: unverified]
     Doms9 | Other | [LaLiga] Real Sociedad vs Real Madrid 6 (STRMX723)    [BAD: unverified]
-    Doms9 | Other | [LaLiga] Real Sociedad vs Real Madrid (iSTRMEAST)    [BAD: dead]
     Doms9 | Other | [LaLiga] Real Sociedad vs Real Madrid | Disney + (STRMXHD)    [BAD: unverified]
     Doms9 | Other | [LaLiga] Real Sociedad vs Real Madrid | Inglés 1 (LA18)    [BAD: unverified]
     Doms9 | Other | [Liga BetPlay] Once Caldas vs Medellín 1 (STP)    [BAD: unverified]
@@ -1824,8 +1825,6 @@ Doms9 | Other    (253 channels, 23 playing)
     Doms9 | Other | [Liga MX] Toluca vs Cruz Azul 4 (STP)    [BAD: unverified]
     Doms9 | Other | [Liga MX] Toluca vs Cruz Azul 4 (STRMX723)    [BAD: unverified]
     Doms9 | Other | [Liga MX] Toluca vs Cruz Azul 5 (STRMX723)    [BAD: unverified]
-    Doms9 | Other | [MLS] New England vs Philadelphia Union 1 (STP)    [BAD: unverified]
-    Doms9 | Other | [MLS] New England vs Philadelphia Union 1 (STRMX723)    [BAD: unverified]
     Doms9 | Other | [MLS] SJ Earthquakes vs Houston Dynamo 1 (STP)    [BAD: unverified]
     Doms9 | Other | [MLS] SJ Earthquakes vs Houston Dynamo 1 (STRMX723)    [BAD: unverified]
     Doms9 | Other | [NBA] Atlanta Hawks vs Indiana Pacers 1 (STP)    [BAD: unverified]
@@ -1833,19 +1832,13 @@ Doms9 | Other    (253 channels, 23 playing)
     Doms9 | Other | [NBA] Boston Celtics vs Charlotte Hornets 1 (STP)    [BAD: unverified]
     Doms9 | Other | [NBA] Boston Celtics vs Charlotte Hornets | Inglés 1 (LA18)    [BAD: unverified]
     Doms9 | Other | [NBA] Dallas Mavericks vs Orlando Magic 1 (STP)    [BAD: unverified]
-    Doms9 | Other | [NBA] Detroit Pistons vs Memphis Grizzlies | Disney (STRMXHD)    [BAD: unverified]
-    Doms9 | Other | [NBA] Detroit Pistons vs Memphis Grizzlies | Inglés 1 (LA18)    [BAD: unverified]
-    Doms9 | Other | [NBA] Grizzlies vs Pistons 1 (STP)    [BAD: unverified]
-    Doms9 | Other | [NBA] Grizzlies vs Pistons 1 (STRMX723)    [BAD: unverified]
-    Doms9 | Other | [NBA] Grizzlies vs Pistons 2 (STP)    [BAD: unverified]
     Doms9 | Other | [NBA] LA Clippers vs Minnesota Timberwolves 1 (STP)    [BAD: dead]
     Doms9 | Other | [NBA] Milwaukee Bucks vs New York Knicks 1 (STP)    [BAD: unverified]
     Doms9 | Other | [NBA] New Orleans Pelicans vs Los Angeles Lakers 1 (STP)    [BAD: unverified]
     Doms9 | Other | [NBA] New Orleans Pelicans vs Los Angeles Lakers | Inglés 1 (LA18)    [BAD: unverified]
-    Doms9 | Other | [NBA] Philadelphia 76ers vs Denver Nuggets 1 (STP)    [BAD: unverified]
-    Doms9 | Other | [NBA] Philadelphia 76ers vs Denver Nuggets | Inglés 1 (LA18)    [BAD: unverified]
     Doms9 | Other | [NBA] Phoenix Suns vs Sacramento Kings 1 (STP)    [BAD: unverified]
     Doms9 | Other | [NBA] San Antonio Spurs vs Toronto Raptors 1 (STP)    [BAD: unverified]
+    Doms9 | Other | [NCAA Women] Florida Gators vs Miami Florida Hurricanes (iSTRMEAST)    [OK]
     Doms9 | Other | [NED CUP] FC Twente vs Fortuna Sittard | English (STRMGATE)    [BAD: dead]
     Doms9 | Other | [NED CUP] Quick Boys vs FC Eindhoven | English (STRMGATE)    [BAD: dead]
     Doms9 | Other | [NFL] Chiefs vs Rams (WEBCAST)    [BAD: unverified]
@@ -1853,8 +1846,8 @@ Doms9 | Other    (253 channels, 23 playing)
     Doms9 | Other | [NHL] Lightning vs Canadiens (WEBCAST)    [BAD: unverified]
     Doms9 | Other | [NHL] Utah Mammoth vs Winnipeg Jets | Disney + (STRMXHD)    [BAD: unverified]
     Doms9 | Other | [PAR 1] Sportivo Luqueño vs Deportivo Recoleta | English (STRMGATE)    [BAD: dead]
+    Doms9 | Other | [Paraguay Copa] Recoleta vs Sp Luqueno (FAWA)    [OK]
     Doms9 | Other | [Poland Cup] Odra Opole vs Ruch Chorzow (FAWA)    [BAD: dead]
-    Doms9 | Other | [Poland Ekstraklasa] Polonia Warszawa vs Rakow (FAWA)    [OK: last check dead]
     Doms9 | Other | [Premier League] AFC Bournemouth vs Brighton & Hove Albion 1 (STP)    [BAD: unverified]
     Doms9 | Other | [Premier League] AFC Bournemouth vs Brighton & Hove Albion 1 (STRMX723)    [BAD: unverified]
     Doms9 | Other | [Premier League] AFC Bournemouth vs Brighton & Hove Albion 2 (STRMX723)    [BAD: unverified]
@@ -1862,9 +1855,7 @@ Doms9 | Other    (253 channels, 23 playing)
     Doms9 | Other | [Premier League] Aston Villa vs Everton 1 (STP)    [BAD: unverified]
     Doms9 | Other | [Premier League] Aston Villa vs Everton 1 (STRMX723)    [BAD: unverified]
     Doms9 | Other | [Premier League] Aston Villa vs Everton 2 (STRMX723)    [BAD: unverified]
-    Doms9 | Other | [Premier League] Aston Villa vs Everton (iSTRMEAST)    [OK: last check dead]
     Doms9 | Other | [Premier League] Aston Villa vs Everton | Disney + (STRMXHD)    [BAD: unverified]
-    Doms9 | Other | [Premier League] Bournemouth vs Brighton & Hove Albion (iSTRMEAST)    [OK: last check dead]
     Doms9 | Other | [Premier League] Bournemouth vs Brighton | Disney + (STRMXHD)    [BAD: unverified]
     Doms9 | Other | [Premier League] Brentford vs Arsenal 1 (STP)    [BAD: unverified]
     Doms9 | Other | [Premier League] Brentford vs Arsenal 1 (STRMX723)    [BAD: unverified]
@@ -1873,7 +1864,6 @@ Doms9 | Other    (253 channels, 23 playing)
     Doms9 | Other | [Premier League] Brentford vs Arsenal 3 (STRMX723)    [BAD: unverified]
     Doms9 | Other | [Premier League] Brentford vs Arsenal 4 (STRMX723)    [BAD: unverified]
     Doms9 | Other | [Premier League] Brentford vs Arsenal 5 (STRMX723)    [BAD: unverified]
-    Doms9 | Other | [Premier League] Brentford vs Arsenal (iSTRMEAST)    [OK: last check dead]
     Doms9 | Other | [Premier League] Brentford vs Arsenal | Disney + (STRMXHD)    [BAD: unverified]
     Doms9 | Other | [Premier League] Chelsea vs Crystal Palace 1 (STP)    [BAD: unverified]
     Doms9 | Other | [Premier League] Chelsea vs Crystal Palace 1 (STRMX723)    [BAD: unverified]
@@ -1898,9 +1888,8 @@ Doms9 | Other    (253 channels, 23 playing)
     Doms9 | Other | [Premier League] Newcastle United vs Manchester United 1 (STP)    [BAD: unverified]
     Doms9 | Other | [Premier League] Newcastle United vs Manchester United 1 (STRMX723)    [BAD: unverified]
     Doms9 | Other | [Premier League] Newcastle United vs Manchester United 2 (STRMX723)    [BAD: unverified]
-    Doms9 | Other | [Premier League] Newcastle United vs Manchester United (iSTRMEAST)    [OK: last check dead]
     Doms9 | Other | [Premier League] Newcastle United vs Manchester United | Disney + (STRMXHD)    [BAD: unverified]
-    Doms9 | Other | [Premier League] Sunderland vs Liverpool | English (STRMGATE)    [BAD: frozen]
+    Doms9 | Other | [Premier League] Sunderland vs Liverpool | English (STRMGATE)    [BAD: dead]
     Doms9 | Other | [Romania Cup] Politehnica Timisoara vs Corvinul (FAWA)    [BAD: dead]
     Doms9 | Other | [SCO 1] Aberdeen vs Heart of Midlothian | English (STRMGATE)    [BAD: dead]
     Doms9 | Other | [SCO 1] Celtic vs Dundee | English (STRMGATE)    [BAD: dead]
@@ -1911,21 +1900,22 @@ Doms9 | Other    (253 channels, 23 playing)
     Doms9 | Other | [Scottish Premiership] Kilmarnock vs Hibernian 2 (FAWA)    [BAD: unverified]
     Doms9 | Other | [Spanish Copa del Rey] Cultural Leonesa vs Castellon (FAWA)    [BAD: dead]
     Doms9 | Other | [Spanish Copa del Rey] Sabadell vs Gijon (FAWA)    [BAD: dead]
-    Doms9 | Other | [Spanish La Liga] FC Barcelona vs Atletico Madrid 2 (FAWA)    [OK: last check unverified]
-    Doms9 | Other | [Spanish La Liga] FC Barcelona vs Atletico Madrid 3 (FAWA)    [OK]
-    Doms9 | Other | [Spanish La Liga] Real Sociedad vs Real Madrid 3 (FAWA)    [BAD: dead]
-    Doms9 | Other | [Swiss Cup] St Gallen vs Lugano (FAWA)    [BAD: dead]
-    Doms9 | Other | [Swiss Cup] Wil vs Luzern (FAWA)    [BAD: dead]
+    Doms9 | Other | [Spanish La Liga] FC Barcelona vs Atletico Madrid 3 (FAWA)    [OK: last check dead]
     Doms9 | Other | [Swiss Cup] Young Boys vs FC Basel (FAWA)    [BAD: dead]
     Doms9 | Other | teleSUR    [OK]
 
-Doms9 | Not Working    (54 channels, 0 playing)
+Doms9 | Not Working    (72 channels, 0 playing)
     Doms9 | Not Working | [Bosnia and Herzegovina Premier League] Zrinjski vs Borac Banja Luka (FAWA)    [LISTED: not working (dead), kept for recordings until Thu 3:32 PM CT]
+    Doms9 | Not Working | [Coppa Italia] Como vs Cremonese (FAWA)    [LISTED: not working (dead), kept for recordings until Thu 4:02 PM CT]
+    Doms9 | Not Working | [Coppa Italia] Como vs Cremonese (iSTRMEAST)    [LISTED: not working (dead), kept for recordings until Thu 4:02 PM CT]
     Doms9 | Not Working | [DFB Pokal] Eintracht Frankfurt vs Borussia Dortmund (iSTRMEAST)    [LISTED: not working (dead), kept for recordings until Thu 3:32 PM CT]
-    Doms9 | Not Working | [DFB-Pokal] Frankfurt vs Dortmund | Main Feed (FUTBOLX)    [LISTED: not working (dead), kept for recordings until Thu 3:32 PM CT]
+    Doms9 | Not Working | [DFB-Pokal] Frankfurt vs Dortmund | Main Feed (FUTBOLX)    [LISTED: not working (frozen), kept for recordings until Thu 3:32 PM CT]
     Doms9 | Not Working | [English Premier League] Aston Villa vs Everton 2 (FAWA)    [LISTED: not working (unverified), kept for recordings until Thu 3:32 PM CT]
+    Doms9 | Not Working | [English Premier League] Aston Villa vs Everton 3 (FAWA)    [LISTED: not working (dead), kept for recordings until Thu 4:02 PM CT]
     Doms9 | Not Working | [English Premier League] Bournemouth vs Brighton 2 (FAWA)    [LISTED: not working (unverified), kept for recordings until Thu 3:32 PM CT]
+    Doms9 | Not Working | [English Premier League] Bournemouth vs Brighton 3 (FAWA)    [LISTED: not working (dead), kept for recordings until Thu 4:02 PM CT]
     Doms9 | Not Working | [English Premier League] Brentford vs Arsenal 2 (FAWA)    [LISTED: not working (unverified), kept for recordings until Thu 3:32 PM CT]
+    Doms9 | Not Working | [English Premier League] Brentford vs Arsenal 3 (FAWA)    [LISTED: not working (dead), kept for recordings until Thu 4:02 PM CT]
     Doms9 | Not Working | [English Premier League] Chelsea vs Crystal Palace 2 (FAWA)    [LISTED: not working (dead), kept for recordings until Thu 3:32 PM CT]
     Doms9 | Not Working | [English Premier League] Chelsea vs Crystal Palace 3 (FAWA)    [LISTED: not working (unverified), kept for recordings until Thu 3:06 PM CT]
     Doms9 | Not Working | [English Premier League] Hull City vs Nottingham Forest 2 (FAWA)    [LISTED: not working (dead), kept for recordings until Thu 3:32 PM CT]
@@ -1935,21 +1925,27 @@ Doms9 | Not Working    (54 channels, 0 playing)
     Doms9 | Not Working | [English Premier League] Manchester City vs Leeds United 2 (FAWA)    [LISTED: not working (dead), kept for recordings until Thu 3:32 PM CT]
     Doms9 | Not Working | [English Premier League] Manchester City vs Leeds United 3 (FAWA)    [LISTED: not working (unverified), kept for recordings until Thu 3:06 PM CT]
     Doms9 | Not Working | [English Premier League] Newcastle vs Manchester United 2 (FAWA)    [LISTED: not working (unverified), kept for recordings until Thu 3:32 PM CT]
+    Doms9 | Not Working | [English Premier League] Newcastle vs Manchester United 3 (FAWA)    [LISTED: not working (dead), kept for recordings until Thu 4:02 PM CT]
     Doms9 | Not Working | [EPL] Chelsea vs Crystal Palace | Main Feed (FUTBOLX)    [LISTED: not working (dead), kept for recordings until Thu 3:32 PM CT]
     Doms9 | Not Working | [EPL] Hull City vs Nottingham Forest | Main Feed (FUTBOLX)    [LISTED: not working (dead), kept for recordings until Thu 3:32 PM CT]
     Doms9 | Not Working | [EPL] Liverpool vs Sunderland | Main Feed (FUTBOLX)    [LISTED: not working (dead), kept for recordings until Thu 3:32 PM CT]
     Doms9 | Not Working | [EPL] Man City vs Leeds United | Main Feed (FUTBOLX)    [LISTED: not working (dead), kept for recordings until Thu 3:32 PM CT]
     Doms9 | Not Working | [GER DFB POKAL] Borussia Dortmund vs Eintracht Frankfurt | English (STRMGATE)    [LISTED: not working (dead), kept for recordings until Thu 3:32 PM CT]
-    Doms9 | Not Working | [GER DFB POKAL] FC Augsburg vs VfL Bochum | English (STRMGATE)    [LISTED: not working (slow), kept for recordings until Thu 4:32 PM CT]
+    Doms9 | Not Working | [GER DFB POKAL] FC Augsburg vs VfL Bochum | English (STRMGATE)    [LISTED: not working (dead), kept for recordings until Thu 4:32 PM CT]
     Doms9 | Not Working | [German DFB Pokal] Bochum vs Augsburg (FAWA)    [LISTED: not working (dead), kept for recordings until Thu 3:32 PM CT]
     Doms9 | Not Working | [German DFB Pokal] Eintracht Frankfurt vs Borussia Dortmund (FAWA)    [LISTED: not working (dead), kept for recordings until Thu 3:32 PM CT]
-    Doms9 | Not Working | [La Liga] Atlético Madrid vs Barcelona | English (STRMGATE)    [LISTED: not working (slow), kept for recordings until Thu 4:32 PM CT]
-    Doms9 | Not Working | [Premier League] Brighton & Hove Albion vs AFC Bournemouth | English (STRMGATE)    [LISTED: not working (slow), kept for recordings until Thu 4:32 PM CT]
+    Doms9 | Not Working | [La Liga] Atlético Madrid vs Barcelona | English (STRMGATE)    [LISTED: not working (slow), kept for recordings until Thu 5:02 PM CT]
+    Doms9 | Not Working | [Poland Ekstraklasa] Polonia Warszawa vs Rakow (FAWA)    [LISTED: not working (dead), kept for recordings until Thu 4:02 PM CT]
+    Doms9 | Not Working | [Premier League] Aston Villa vs Everton (iSTRMEAST)    [LISTED: not working (dead), kept for recordings until Thu 4:02 PM CT]
+    Doms9 | Not Working | [Premier League] Bournemouth vs Brighton & Hove Albion (iSTRMEAST)    [LISTED: not working (dead), kept for recordings until Thu 4:02 PM CT]
+    Doms9 | Not Working | [Premier League] Brentford vs Arsenal (iSTRMEAST)    [LISTED: not working (dead), kept for recordings until Thu 4:02 PM CT]
+    Doms9 | Not Working | [Premier League] Brighton & Hove Albion vs AFC Bournemouth | English (STRMGATE)    [LISTED: not working (dead), kept for recordings until Thu 4:32 PM CT]
     Doms9 | Not Working | [Premier League] Chelsea vs Crystal Palace (iSTRMEAST)    [LISTED: not working (dead), kept for recordings until Thu 3:32 PM CT]
     Doms9 | Not Working | [Premier League] Hull City vs Nottingham Forest (iSTRMEAST)    [LISTED: not working (dead), kept for recordings until Thu 3:32 PM CT]
     Doms9 | Not Working | [Premier League] Liverpool FC vs Sunderland (iSTRMEAST)    [LISTED: not working (dead), kept for recordings until Thu 3:32 PM CT]
     Doms9 | Not Working | [Premier League] Manchester City vs Leeds United (iSTRMEAST)    [LISTED: not working (dead), kept for recordings until Thu 3:06 PM CT]
-    Doms9 | Not Working | [Premier League] Manchester United vs Newcastle United | English (STRMGATE)    [LISTED: not working (slow), kept for recordings until Thu 4:32 PM CT]
+    Doms9 | Not Working | [Premier League] Manchester United vs Newcastle United | English (STRMGATE)    [LISTED: not working (dead), kept for recordings until Thu 4:32 PM CT]
+    Doms9 | Not Working | [Premier League] Newcastle United vs Manchester United (iSTRMEAST)    [LISTED: not working (dead), kept for recordings until Thu 4:02 PM CT]
     Doms9 | Not Working | [Scottish Premiership] Dundee FC vs Celtic 2 (FAWA)    [LISTED: not working (unverified), kept for recordings until Thu 3:32 PM CT]
     Doms9 | Not Working | [Scottish Premiership] Falkirk vs Motherwell 2 (FAWA)    [LISTED: not working (unverified), kept for recordings until Thu 3:32 PM CT]
     Doms9 | Not Working | [Scottish Premiership] Falkirk vs Motherwell (FAWA)    [LISTED: not working (dead), kept for recordings until Thu 3:32 PM CT]
@@ -1966,22 +1962,26 @@ Doms9 | Not Working    (54 channels, 0 playing)
     Doms9 | Not Working | [Spanish Copa del Rey] Rayo Majadahonda vs Mallorca (FAWA)    [LISTED: not working (dead), kept for recordings until Thu 4:32 PM CT]
     Doms9 | Not Working | [Spanish Copa del Rey] Sestao vs Villarreal (FAWA)    [LISTED: not working (dead), kept for recordings until Thu 4:02 PM CT]
     Doms9 | Not Working | [Spanish Copa del Rey] Zamora vs Valladolid (FAWA)    [LISTED: not working (dead), kept for recordings until Thu 3:32 PM CT]
+    Doms9 | Not Working | [Spanish La Liga] FC Barcelona vs Atletico Madrid 2 (FAWA)    [LISTED: not working (unverified), kept for recordings until Thu 4:02 PM CT]
+    Doms9 | Not Working | Altitude Sports    [LISTED: not working (unverified), kept for recordings until Thu 5:02 PM CT]
     Doms9 | Not Working | BET    [LISTED: not working (unverified), kept for recordings until Thu 3:32 PM CT]
     Doms9 | Not Working | FX Movie Channel    [LISTED: not working (unverified), kept for recordings until Thu 4:32 PM CT]
-    Doms9 | Not Working | INSP    [LISTED: not working (unverified), kept for recordings until Thu 4:02 PM CT]
+    Doms9 | Not Working | HGTV    [LISTED: not working (unverified), kept for recordings until Thu 4:32 PM CT]
+    Doms9 | Not Working | INSP    [LISTED: not working (unverified), kept for recordings until Thu 5:02 PM CT]
+    Doms9 | Not Working | News24    [LISTED: not working (slow), kept for recordings until Thu 4:32 PM CT]
     Doms9 | Not Working | News24 Weather    [LISTED: not working (slow), kept for recordings until Thu 3:32 PM CT]
-    Doms9 | Not Working | Sky Sports Football    [LISTED: not working (slow), kept for recordings until Thu 3:32 PM CT]
-    Doms9 | Not Working | Sky Sports Golf    [LISTED: not working (slow), kept for recordings until Thu 3:32 PM CT]
-    Doms9 | Not Working | TNT Sports 1    [LISTED: not working (slow), kept for recordings until Thu 3:32 PM CT]
-    Doms9 | Not Working | TNT Sports 2    [LISTED: not working (unverified), kept for recordings until Thu 4:02 PM CT]
+    Doms9 | Not Working | News24 World    [LISTED: not working (slow), kept for recordings until Thu 4:32 PM CT]
+    Doms9 | Not Working | Sky Sports Football    [LISTED: not working (slow), kept for recordings until Thu 5:02 PM CT]
+    Doms9 | Not Working | Sky Sports Golf    [LISTED: not working (slow), kept for recordings until Thu 5:02 PM CT]
+    Doms9 | Not Working | Sky Sports Tennis    [LISTED: not working (slow), kept for recordings until Thu 4:32 PM CT]
+    Doms9 | Not Working | TNT Sports 1    [LISTED: not working (slow), kept for recordings until Thu 5:02 PM CT]
+    Doms9 | Not Working | TNT Sports 2    [LISTED: not working (unverified), kept for recordings until Thu 5:02 PM CT]
+    Doms9 | Not Working | TNT Sports 3    [LISTED: not working (unverified), kept for recordings until Thu 5:02 PM CT]
 
-FawaNews | Other    (6 channels, 1 playing)
-    FawaNews | Other | Aston Villa vs Everton - CH 2 [4:15 PM ET]    [BAD: unverified]
-    FawaNews | Other | Bournemouth vs Brighton - CH 2 [4:15 PM ET]    [BAD: unverified]
-    FawaNews | Other | Brentford vs Arsenal - CH 2 [4:15 PM ET]    [BAD: unverified]
+FawaNews | Other    (3 channels, 3 playing)
+    FawaNews | Other | Boca Juniors vs Platense [7:00 PM ET]    [OK]
     FawaNews | Other | Brought to you by 1 Pix Media    [OK]
-    FawaNews | Other | FC Barcelona vs Atletico Madrid - CH 2 [4:30 PM ET]    [BAD: unverified]
-    FawaNews | Other | Newcastle vs Manchester United - CH 2 [4:15 PM ET]    [BAD: unverified]
+    FawaNews | Other | Once Caldas vs Ind Medellin [7:20 PM ET]    [OK]
 
 Personal Free TV Kingdavid3g | Action & Adventure    (14 channels, 14 playing)
     Personal Free TV Kingdavid3g | Action & Adventure | 50 Cent Action (720p)    [OK]
@@ -3150,16 +3150,19 @@ Personal Free TV Kingdavid3g | Other    (55 channels, 51 playing)
     Personal Free TV Kingdavid3g | Other | Zoomer TV (1080p)    [BAD: dead]
 
 Personal Free TV Kingdavid3g | Not Working    (1 channel, 0 playing)
-    Personal Free TV Kingdavid3g | Not Working | The LEGO Channel (1080p)    [LISTED: not working (frozen), kept for recordings until Thu 3:32 PM CT]
+    Personal Free TV Kingdavid3g | Not Working | The LEGO Channel (1080p)    [LISTED: not working (frozen), kept for recordings until Thu 5:02 PM CT]
+
+Roxiestreams | Live: Basketball - NBA    (2 channels, 0 playing)
+    Roxiestreams | Live: Basketball - NBA | Denver Nuggets vs Philadelphia 76ers - Dec 02 (7:00 PM EST) EST    [OK: live event, starts 6:00 PM CT]
+    Roxiestreams | Live: Basketball - NBA | Memphis Grizzlies vs Detroit Pistons - Dec 02 (7:00 PM EST) EST    [OK: live event, starts 6:00 PM CT]
 
 Roxiestreams | Music    (1 channel, 0 playing)
     Roxiestreams | Music | Pittsburgh Penguins vs St. Louis Blues - Dec 02 (8:00 PM EST) EST    [BAD: unverified]
 
-Roxiestreams | Sports    (48 channels, 0 playing)
+Roxiestreams | Sports    (46 channels, 0 playing)
     Roxiestreams | Sports | AEW - Dec 02 (8:00 PM EST) EST    [BAD: unverified]
     Roxiestreams | Sports | Arsenal vs Brentford - Dec 02 (3:15 PM EST) EST    [BAD: unverified]
     Roxiestreams | Sports | Aston Villa vs Everton - Dec 02 (3:15 PM EST) EST    [BAD: unverified]
-    Roxiestreams | Sports | Athletico-PR vs SÃ£o Paulo - Dec 02 (7:30 PM EST) EST    [BAD: unverified]
     Roxiestreams | Sports | Athletico-PR vs SÃ£o Paulo - Dec 02 (7:30 PM EST) EST (Stream 2)    [BAD: unverified]
     Roxiestreams | Sports | Athletico-PR vs SÃ£o Paulo - Dec 02 (7:30 PM EST) EST (Stream 3)    [BAD: unverified]
     Roxiestreams | Sports | Bahia vs AtlÃ©tico Mineiro - Dec 02 (7:30 PM EST) EST    [BAD: unverified]
@@ -3171,7 +3174,6 @@ Roxiestreams | Sports    (48 channels, 0 playing)
     Roxiestreams | Sports | Chelsea vs Crystal Palace - Dec 02 (2:30 PM EST) EST    [BAD: unverified]
     Roxiestreams | Sports | Chelsea vs Crystal Palace - Dec 02 (2:30 PM EST) EST (Stream 2)    [BAD: unverified]
     Roxiestreams | Sports | Cruzeiro vs Internacional - Dec 02 (7:30 PM EST) EST    [BAD: unverified]
-    Roxiestreams | Sports | Denver Nuggets vs Philadelphia 76ers - Dec 02 (7:00 PM EST) EST    [BAD: unverified]
     Roxiestreams | Sports | Dortmund vs Frankfurt - Dec 02 (2:45 PM EST) EST    [BAD: unverified]
     Roxiestreams | Sports | Dundee vs Celtic - Dec 02 (2:45 PM EST) EST    [BAD: unverified]
     Roxiestreams | Sports | Flamengo vs Chapecoense - Dec 02 (7:30 PM EST) EST    [BAD: unverified]
@@ -3182,7 +3184,6 @@ Roxiestreams | Sports    (48 channels, 0 playing)
     Roxiestreams | Sports | Liverpool vs Sunderland - Dec 02 (2:30 PM EST) EST (Stream 2)    [BAD: unverified]
     Roxiestreams | Sports | Los Angeles Lakers vs New Orleans Pelicans - Dec 02 (8:00 PM EST) EST    [BAD: unverified]
     Roxiestreams | Sports | Manchester City vs Leeds United - Dec 02 (2:30 PM EST) EST    [BAD: unverified]
-    Roxiestreams | Sports | Memphis Grizzlies vs Detroit Pistons - Dec 02 (7:00 PM EST) EST    [BAD: unverified]
     Roxiestreams | Sports | Minnesota Timberwolves vs Los Angeles Clippers - Dec 02 (10:30 PM EST) EST    [BAD: unverified]
     Roxiestreams | Sports | New York Knicks vs Milwaukee Bucks - Dec 02 (8:00 PM EST) EST    [BAD: unverified]
     Roxiestreams | Sports | Newcastle United vs Manchester United - Dec 02 (3:15 PM EST) EST    [BAD: unverified]
@@ -3200,14 +3201,21 @@ Roxiestreams | Sports    (48 channels, 0 playing)
     Roxiestreams | Sports | Sacramento Kings vs Phoenix Suns - Dec 02 (9:00 PM EST) EST    [BAD: unverified]
     Roxiestreams | Sports | Santos vs Botafogo - Dec 02 (7:30 PM EST) EST    [BAD: unverified]
     Roxiestreams | Sports | Santos vs Botafogo - Dec 02 (7:30 PM EST) EST (Stream 2)    [BAD: unverified]
+    Roxiestreams | Sports | Santos vs Botafogo - Dec 02 (7:30 PM EST) EST (Stream 3)    [BAD: unverified]
     Roxiestreams | Sports | St. Louis City vs Los Angeles FC - Dec 02 (8:30 PM EST) EST    [BAD: unverified]
     Roxiestreams | Sports | Tampa Bay Lightning vs Montreal Canadiens - Dec 02 (7:30 PM EST) EST    [BAD: unverified]
     Roxiestreams | Sports | Toronto Raptors vs San Antonio Spurs - Dec 02 (8:00 PM EST) EST    [BAD: unverified]
     Roxiestreams | Sports | Vasco Da Gama vs VitÃ³ria - Dec 02 (7:30 PM EST) EST    [BAD: unverified]
 
+Streameast | Live: Basketball - College Basketball    (1 channel, 0 playing)
+    Streameast | Live: Basketball - College Basketball | Michigan State vs Minnesota    [OK: live event, starts 5:30 PM CT]
+
+Streameast | Live: Basketball - Women's College Basketball    (1 channel, 0 playing)
+    Streameast | Live: Basketball - Women's College Basketball | Connecticut Huskies vs UNLV Rebels    [OK: live event, starts 5:30 PM CT]
+
 Streameast | Other    (2 channels, 0 playing)
-    Streameast | Other | FC Barcelona vs Atlético Madrid    [BAD: dead]
     Streameast | Other | Florida Gators vs Miami Florida Hurricanes    [BAD: dead]
+    Streameast | Other | New Hampshire vs Harvard    [BAD: dead]
 
 Streaming-TV | Action & Adventure    (10 channels, 7 playing)
     Streaming-TV | Action & Adventure | Best Action TV    [OK]
@@ -3489,7 +3497,7 @@ Streaming-TV | Game Shows    (13 channels, 9 playing)
     Streaming-TV | Game Shows | The Price Is Right: The Barker Era    [OK]
     Streaming-TV | Game Shows | Wipeout Xtra (720p)    [BAD: dead]
 
-Streaming-TV | Government & Public Access    (97 channels, 33 playing)
+Streaming-TV | Government & Public Access    (96 channels, 32 playing)
     Streaming-TV | Government & Public Access | Access Sacramento Channel 17    [BAD: unverified]
     Streaming-TV | Government & Public Access | Access Sacramento Channel 18    [BAD: unverified]
     Streaming-TV | Government & Public Access | AccessVision Channel 17    [OK]
@@ -3513,7 +3521,6 @@ Streaming-TV | Government & Public Access    (97 channels, 33 playing)
     Streaming-TV | Government & Public Access | Cruz TV    [BAD: dead]
     Streaming-TV | Government & Public Access | Cupertino City Channel (720p)    [BAD: dead]
     Streaming-TV | Government & Public Access | Denver 8 TV (Denver CO) (720p)    [OK]
-    Streaming-TV | Government & Public Access | DerryTV 17    [OK: last check frozen]
     Streaming-TV | Government & Public Access | Escambia County TV ECTV (Escambia County FL) (720p)    [BAD: dead]
     Streaming-TV | Government & Public Access | Fairfield Government Access Channel 26 (Fairfield CA) (720p) [Geo-blocked]    [BAD: unverified]
     Streaming-TV | Government & Public Access | Fort Lauderdale FLTV (Fort Lauderdale FL) (720p)    [OK]
@@ -3566,7 +3573,7 @@ Streaming-TV | Government & Public Access    (97 channels, 33 playing)
     Streaming-TV | Government & Public Access | Rancho Cucamonga RCTV3 (Rancho Cucamonga CA) (480p)    [BAD: dead]
     Streaming-TV | Government & Public Access | Royal Time Television (1080p)    [BAD: dead]
     Streaming-TV | Government & Public Access | SC Currents    [BAD: dead]
-    Streaming-TV | Government & Public Access | SF Commons Channel 76 (San Francisco CA) (480p)    [BAD: dead]
+    Streaming-TV | Government & Public Access | SF Commons Channel 76 (San Francisco CA) (480p)    [BAD: unverified]
     Streaming-TV | Government & Public Access | Sound View Community Media Government (480p)    [OK]
     Streaming-TV | Government & Public Access | Sound View Community Media Public (480p)    [OK]
     Streaming-TV | Government & Public Access | St. Pete TV (SPTV) (St Petersburg FL) (360p)    [OK]
@@ -3576,7 +3583,7 @@ Streaming-TV | Government & Public Access    (97 channels, 33 playing)
     Streaming-TV | Government & Public Access | Tampa Bay Communnity Network TBCN (Tampa Bay FL) (480p)    [BAD: unverified]
     Streaming-TV | Government & Public Access | Temecula TV (Temecula CA) (1080p)    [BAD: unverified]
     Streaming-TV | Government & Public Access | The Florida Channel (480p)    [BAD: dead]
-    Streaming-TV | Government & Public Access | The Library Channel TV18 (360p)    [BAD: dead]
+    Streaming-TV | Government & Public Access | The Library Channel TV18 (360p)    [BAD: unverified]
     Streaming-TV | Government & Public Access | Thornton Government Access Channel 17 (Thornton CO) (1080p)    [BAD: unverified]
     Streaming-TV | Government & Public Access | Torrance CitiCABLE (Torrance CA) (360p)    [BAD: dead]
     Streaming-TV | Government & Public Access | Trinity Channel    [BAD: unverified]
@@ -4352,7 +4359,7 @@ Streaming-TV | Spanish    (72 channels, 44 playing)
     Streaming-TV | Spanish | EstrellaTV    [OK]
     Streaming-TV | Spanish | EWTN el Canal Católico (720p) [Not 24/7]    [OK]
     Streaming-TV | Spanish | Fox Sports en Espanol (720p)    [BAD: dead]
-    Streaming-TV | Spanish | France 24 Espanol (720p)    [OK: last check frozen]
+    Streaming-TV | Spanish | France 24 Espanol (720p)    [OK]
     Streaming-TV | Spanish | Hallmark en español    [OK]
     Streaming-TV | Spanish | Hell's Kitchen en español    [OK]
     Streaming-TV | Spanish | ITV Deportes    [BAD: unverified]
@@ -4373,7 +4380,7 @@ Streaming-TV | Spanish    (72 channels, 44 playing)
     Streaming-TV | Spanish | Sony Canal Competencias    [BAD: dead]
     Streaming-TV | Spanish | Sony Canal Escape Perfecto    [OK]
     Streaming-TV | Spanish | Sony Canal Novelas    [BAD: unverified]
-    Streaming-TV | Spanish | SUMtv Latino (1080p)    [OK]
+    Streaming-TV | Spanish | SUMtv Latino (1080p)    [OK: last check frozen]
     Streaming-TV | Spanish | Telemundo Corpus Christi    [OK]
     Streaming-TV | Spanish | Telemundo Noticias California    [BAD: dead]
     Streaming-TV | Spanish | Telemundo Noticias Florida    [BAD: unverified]
@@ -4456,7 +4463,7 @@ Streaming-TV | Sports    (79 channels, 38 playing)
     Streaming-TV | Sports | Top Rank Classics (1080p)    [BAD: dead]
     Streaming-TV | Sports | Trace Sports Stars (1080p)    [OK]
     Streaming-TV | Sports | Triton Poker    [OK]
-    Streaming-TV | Sports | TVS Bowling Network (720p)    [OK]
+    Streaming-TV | Sports | TVS Bowling Network (720p)    [OK: last check frozen]
     Streaming-TV | Sports | TVS Boxing (360p)    [OK]
     Streaming-TV | Sports | TVS Sports (720p) [Not 24/7]    [OK]
     Streaming-TV | Sports | TVS Sports Bureau (720p)    [OK]
@@ -4631,7 +4638,7 @@ Streaming-TV | Other    (204 channels, 106 playing)
     Streaming-TV | Other | Crave 4    [BAD: dead]
     Streaming-TV | Other | CSat TV (1080p) [Not 24/7]    [OK]
     Streaming-TV | Other | CSat TV (1080p) [Not 24/7]    [OK]
-    Streaming-TV | Other | CT-N Live Stream 2 (360p) [Not 24/7]    [OK: last check frozen]
+    Streaming-TV | Other | CT-N Live Stream 2 (360p) [Not 24/7]    [OK]
     Streaming-TV | Other | CT-N TV Conneticut (720p) [Not 24/7]    [OK]
     Streaming-TV | Other | DeFiance Media (1080p)    [OK]
     Streaming-TV | Other | Disney XD West (720p)    [BAD: dead]
@@ -4644,7 +4651,7 @@ Streaming-TV | Other    (204 channels, 106 playing)
     Streaming-TV | Other | Electric Now (1080p)    [BAD: dead]
     Streaming-TV | Other | Electric Now (1080p) [Not 24/7]    [BAD: dead]
     Streaming-TV | Other | Encore+    [OK]
-    Streaming-TV | Other | English TV    [OK: last check frozen]
+    Streaming-TV | Other | English TV    [OK]
     Streaming-TV | Other | Escape TV    [OK]
     Streaming-TV | Other | Everyday Refresh    [OK]
     Streaming-TV | Other | Fido TV (1080p)    [BAD: unverified]
@@ -4784,7 +4791,7 @@ Streaming-TV | Other    (204 channels, 106 playing)
     Streaming-TV | Other | UALR TV    [BAD: dead]
     Streaming-TV | Other | UN Web TV (540p)    [OK]
     Streaming-TV | Other | Unbeaten (1080p)    [OK]
-    Streaming-TV | Other | Unchained TV    [OK: last check slow]
+    Streaming-TV | Other | Unchained TV    [OK]
     Streaming-TV | Other | Up TV (1080p)    [BAD: dead]
     Streaming-TV | Other | W14DK-D 14.2 NEWSNET    [OK]
     Streaming-TV | Other | W14DK-D 14.3 RetroTV    [BAD: dead]
@@ -4794,29 +4801,41 @@ Streaming-TV | Other    (204 channels, 106 playing)
     Streaming-TV | Other | Youtoo America (1080p)    [BAD: dead]
     Streaming-TV | Other | Три Ангела    [OK]
 
-Streaming-TV | Not Working    (7 channels, 0 playing)
-    Streaming-TV | Not Working | Fernandina Beach City Meeting (Fernandina Beach FL) (720p) [Not 24/7]    [LISTED: not working (unverified), kept for recordings until Thu 3:06 PM CT]
-    Streaming-TV | Not Working | Gospel Broadcasting Network (GBN) (1080p)    [LISTED: not working (slow), kept for recordings until Thu 3:06 PM CT]
-    Streaming-TV | Not Working | KRCA-TV Estrella Los Angeles (720p)    [LISTED: not working (unverified), kept for recordings until Thu 3:06 PM CT]
-    Streaming-TV | Not Working | Midpen Media Center Government etc Channel 29 (720p)    [LISTED: not working (unverified), kept for recordings until Thu 4:02 PM CT]
+Streaming-TV | Not Working    (8 channels, 0 playing)
+    Streaming-TV | Not Working | DerryTV 17    [LISTED: not working (frozen), kept for recordings until Thu 4:02 PM CT]
+    Streaming-TV | Not Working | Fernandina Beach City Meeting (Fernandina Beach FL) (720p) [Not 24/7]    [LISTED: not working (unverified), kept for recordings until Thu 5:02 PM CT]
+    Streaming-TV | Not Working | Gospel Broadcasting Network (GBN) (1080p)    [LISTED: not working (slow), kept for recordings until Thu 5:02 PM CT]
+    Streaming-TV | Not Working | KRCA-TV Estrella Los Angeles (720p)    [LISTED: not working (unverified), kept for recordings until Thu 5:02 PM CT]
+    Streaming-TV | Not Working | Midpen Media Center Government etc Channel 29 (720p)    [LISTED: not working (unverified), kept for recordings until Thu 5:02 PM CT]
     Streaming-TV | Not Working | SCVTV (Santa Clarita CA) (1080p)    [LISTED: not working (unverified), kept for recordings until Thu 3:32 PM CT]
     Streaming-TV | Not Working | The Country Network (720p)    [LISTED: not working (unverified), kept for recordings until Thu 2:49 PM CT]
     Streaming-TV | Not Working | Traverse Area Community Media CommunityTV Channel 189 (Traverse City MI) (1080p) [Geo-blocked]    [LISTED: not working (unverified), kept for recordings until Thu 2:59 PM CT]
 
-The TV App | Entertainment    (4 channels, 1 playing)
-    The TV App | Entertainment | [HD] Florida Gators vs Miami Florida Hurricanes — 5:00 PM ET Dec 2 (Source 1)    [OK]
-    The TV App | Entertainment | [HD] Florida Gators vs Miami Florida Hurricanes — 5:00 PM ET Dec 2 (Source 2)    [BAD: dead]
-    The TV App | Entertainment | [HD] New Hampshire Wildcats vs Harvard Crimson — 6:00 PM ET Dec 2 (Source 1)    [BAD: dead]
+The TV App | Entertainment    (7 channels, 0 playing)
+    The TV App | Entertainment | [HD] Eastern Michigan Eagles vs Massachusetts Minutemen — 6:30 PM ET Dec 2 (Source 1)    [BAD: dead]
+    The TV App | Entertainment | [HD] Eastern Michigan Eagles vs Massachusetts Minutemen — 6:30 PM ET Dec 2 (Source 2)    [BAD: dead]
+    The TV App | Entertainment | [HD] Georgetown Hoyas vs UMass Lowell River Hawks — 6:30 PM ET Dec 2 (Source 1)    [BAD: dead]
+    The TV App | Entertainment | [HD] Georgetown Hoyas vs UMass Lowell River Hawks — 6:30 PM ET Dec 2 (Source 2)    [BAD: dead]
     The TV App | Entertainment | [HD] New Hampshire Wildcats vs Harvard Crimson — 6:00 PM ET Dec 2 (Source 2)    [BAD: dead]
+    The TV App | Entertainment | [HD] NJIT Highlanders vs Navy Midshipmen — 7:00 PM ET Dec 2 (Source 1)    [BAD: dead]
+    The TV App | Entertainment | [HD] NJIT Highlanders vs Navy Midshipmen — 7:00 PM ET Dec 2 (Source 2)    [BAD: dead]
 
-The TV App | Other    (10 channels, 5 playing)
-    The TV App | Other | [HD] Aston Villa vs Everton — In Progress (Source 1)    [OK: last check dead]
-    The TV App | Other | [HD] Aston Villa vs Everton — In Progress (Source 2)    [BAD: dead]
-    The TV App | Other | [HD] Bournemouth vs Brighton & Hove Albion — In Progress (Source 1)    [OK: last check dead]
-    The TV App | Other | [HD] Bournemouth vs Brighton & Hove Albion — In Progress (Source 2)    [BAD: dead]
-    The TV App | Other | [HD] Brentford vs Arsenal — In Progress (Source 1)    [OK: last check dead]
-    The TV App | Other | [HD] Brentford vs Arsenal — In Progress (Source 2)    [BAD: dead]
-    The TV App | Other | [HD] FC Barcelona vs Atlético Madrid — In Progress (Source 1)    [OK]
-    The TV App | Other | [HD] FC Barcelona vs Atlético Madrid — In Progress (Source 2)    [BAD: dead]
-    The TV App | Other | [HD] Newcastle United vs Manchester United — In Progress (Source 1)    [OK: last check dead]
-    The TV App | Other | [HD] Newcastle United vs Manchester United — In Progress (Source 2)    [BAD: dead]
+The TV App | Live: Basketball - College Basketball    (2 channels, 1 playing)
+    The TV App | Live: Basketball - College Basketball | [HD] Michigan State Spartans vs Minnesota Golden Gophers — 6:30 PM ET Dec 2 (Source 1)    [OK]
+    The TV App | Live: Basketball - College Basketball | [HD] Michigan State Spartans vs Minnesota Golden Gophers — 6:30 PM ET Dec 2 (Source 2)    [OK: live event, starts 5:30 PM CT]
+
+The TV App | Live: Basketball - NBA    (2 channels, 0 playing)
+    The TV App | Live: Basketball - NBA | [HD] Detroit Pistons vs Memphis Grizzlies — 7:00 PM ET Dec 2 (Source 1)    [OK: live event, starts 6:00 PM CT]
+    The TV App | Live: Basketball - NBA | [HD] Detroit Pistons vs Memphis Grizzlies — 7:00 PM ET Dec 2 (Source 2)    [OK: live event, starts 6:00 PM CT]
+
+The TV App | Live: Basketball - Women's College Basketball    (4 channels, 1 playing)
+    The TV App | Live: Basketball - Women's College Basketball | [HD] Connecticut Huskies vs UNLV Rebels — 6:30 PM ET Dec 2 (Source 1)    [OK]
+    The TV App | Live: Basketball - Women's College Basketball | [HD] Connecticut Huskies vs UNLV Rebels — 6:30 PM ET Dec 2 (Source 2)    [OK: live event, starts 5:30 PM CT]
+    The TV App | Live: Basketball - Women's College Basketball | [HD] Ohio State Buckeyes vs Akron Zips — 6:30 PM ET Dec 2 (Source 1)    [OK: live event, starts 5:30 PM CT]
+    The TV App | Live: Basketball - Women's College Basketball | [HD] Ohio State Buckeyes vs Akron Zips — 6:30 PM ET Dec 2 (Source 2)    [OK: live event, starts 5:30 PM CT]
+
+The TV App | Other    (1 channel, 0 playing)
+    The TV App | Other | [HD] Florida Gators vs Miami Florida Hurricanes — In Progress (Source 2)    [BAD: dead]
+
+The TV App | Not Working    (1 channel, 0 playing)
+    The TV App | Not Working | [HD] New Hampshire Wildcats vs Harvard Crimson — 6:00 PM ET Dec 2 (Source 1)    [LISTED: not working (dead), kept for recordings until Thu 5:02 PM CT]

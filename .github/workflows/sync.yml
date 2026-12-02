@@ -4,7 +4,7 @@ name: sync
 #   - an outside timer (cron-job.org) that starts this workflow with
 #     trigger=timer, and
 #   - GitHub's own schedule (:07 and :37), which GitHub runs best-effort.
-# A timed start is skipped if a run finished under 20 minutes ago, so the
+# A timed start is skipped if a run finished under 10 minutes ago, so the
 # two timers never double up. Pushes and manual runs always go through.
 on:
   schedule:
@@ -79,7 +79,7 @@ jobs:
         run: |
           last=$(cat .schedule/last-run 2>/dev/null || echo 0)
           age=$(( $(date +%s) - last ))
-          if { [ "$EVENT" = "schedule" ] || [ "$TRIGGER" = "timer" ]; } && [ "$age" -lt 1200 ]; then
+          if { [ "$EVENT" = "schedule" ] || [ "$TRIGGER" = "timer" ]; } && [ "$age" -lt 600 ]; then
             echo "Last run finished $(( age / 60 )) minutes ago; skipping this timed run."
             echo "proceed=false" >> "$GITHUB_OUTPUT"
           else

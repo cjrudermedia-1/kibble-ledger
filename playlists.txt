@@ -1,0 +1,19 @@
+# Playlists to merge into merged.m3u
+#
+# One playlist per line:   Group Title | Playlist URL
+#
+# - Every channel from that playlist goes into the group on the left.
+# - To swap a playlist, change the URL. To rename a group, change the title.
+# - To remove one, delete the line or put # in front of it.
+# - Lines are merged in this order. If a stream is in two playlists,
+#   it stays only in the first group.
+#
+# Other US states: replace the two letters in us-xx.m3u
+# (full list: https://github.com/iptv-org/iptv/tree/gh-pages/subdivisions)
+
+California | https://iptv-org.github.io/iptv/subdivisions/us-ca.m3u
+Florida    | https://iptv-org.github.io/iptv/subdivisions/us-fl.m3u
+Texas      | https://iptv-org.github.io/iptv/subdivisions/us-tx.m3u
+Massachusetts | https://iptv-org.github.io/iptv/subdivisions/us-ma.m3u
+New York   | https://iptv-org.github.io/iptv/subdivisions/us-ny.m3u
+Georgia    | https://iptv-org.github.io/iptv/subdivisions/us-ga.m3u

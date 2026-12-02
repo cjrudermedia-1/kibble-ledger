@@ -1,0 +1,76 @@
+name: Merge playlists
+
+# GitHub cron cannot run at random intervals. This workflow wakes every
+# 5 minutes and checks .schedule/next-run. It only does the work when that
+# time has passed, then sets the next run 10 to 20 minutes ahead at random.
+# The early-exit runs finish in a few seconds.
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: merge-playlists
+  cancel-in-progress: false
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OUTPUT: "merged.m3u"
+      CHECK_LINKS: "0"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Check if a run is due
+        id: gate
+        run: |
+          now=$(date +%s)
+          next=$(cat .schedule/next-run 2>/dev/null || echo 0)
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$now" -ge "$next" ]; then
+            echo "due=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "due=false" >> "$GITHUB_OUTPUT"
+            echo "Not due. Next run after $(date -u -d @"$next")."
+          fi
+
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.due == 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Merge playlists
+        if: steps.gate.outputs.due == 'true'
+        run: python scripts/merge_playlists.py
+
+      - name: Schedule next run (10 to 20 minutes)
+        if: always() && steps.gate.outputs.due == 'true'
+        run: |
+          mkdir -p .schedule
+          delay=$(( 600 + RANDOM % 601 ))
+          echo $(( $(date +%s) + delay )) > .schedule/next-run
+          echo "Next run in $(( delay / 60 )) minutes."
+
+      - name: Commit and push
+        if: always() && steps.gate.outputs.due == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A merged.m3u cache .schedule 2>/dev/null || git add -A .schedule
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+            exit 0
+          fi
+          git commit -q -m "Update merged playlist $(date -u +'%Y-%m-%d %H:%M UTC')"
+          for i in 1 2 3; do
+            git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q && exit 0
+            sleep $(( i * 5 ))
+          done
+          echo "Push failed after 3 attempts." >&2
+          exit 1

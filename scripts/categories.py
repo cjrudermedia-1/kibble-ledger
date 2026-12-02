@@ -51,7 +51,7 @@ RULES: list[tuple[str, str]] = [
                    r"match game|\bbuzzr\b|who wants to be|\bpress your luck\b|\bweakest link\b|\bgame show\b"),
     ("Gaming & Esports", r"\bteam liquid\b|\bgaming\b|\besports?\b|\bgamer\b|\bvideo ?games?\b|\btwitch\b|\bfortnite\b|"
                          r"\bminecraft\b|\bmachinima\b|\bign\b"),
-    ("Sports", r"\bsportszone\b|\bpfl\b|\brugby\w*|\bpickleball\w*|\bracer\b|\bpac[ -]?12\b|\bteam usa\b|\bninja warrior\b|\bvictory\+|\bsports\w*|\bespn\w*|\bfifa\w*|\baccdn\b|\bbig 12\b|\bhard knocks\b|\bthe ocho\b|\bsports?\b|\btennis\w*|\bpga\b|\bpokergo\b|\bvsin\b|\bespn\b|\bnfl\b|\bnba\b|\bmlb\b|\bnhl\b|\bmls\b|\bgolf\b|\btennis\b|\bsoccer\b|"
+    ("Sports", r"\buefa\b|champions league|\bmonster jam\b|\bmonster trucks?\b|\btop rank\b|\bbellator\b|\bpbr\b|\bsportszone\b|\bpfl\b|\brugby\w*|\bpickleball\w*|\bracer\b|\bpac[ -]?12\b|\bteam usa\b|\bninja warrior\b|\bvictory\+|\bsports\w*|\bespn\w*|\bfifa\w*|\baccdn\b|\bbig 12\b|\bhard knocks\b|\bthe ocho\b|\bsports?\b|\btennis\w*|\bpga\b|\bpokergo\b|\bvsin\b|\bespn\b|\bnfl\b|\bnba\b|\bmlb\b|\bnhl\b|\bmls\b|\bgolf\b|\btennis\b|\bsoccer\b|"
                r"\bfootball\b|\bbaseball\b|\bbasketball\b|\bhockey\b|\bracing\b|\bnascar\b|\bf1\b|\bformula\b|"
                r"\bmotorsport|\bboxing\b|\bufc\b|\bmma\b|\bwwe\b|\bwrestl|\bfight|\bpoker\b|\bolympic|"
                r"\bfanduel\b|\bdraftkings\b|\bgolf\w*|\bgolazo\b|\bdazn\b|\bsportsgrid\b|\bawsn\b|\bhorse\w*|\bbetting\b|\bstadium\b|\bpickleball\b|\bbowling\b|"

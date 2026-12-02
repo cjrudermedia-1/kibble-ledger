@@ -1126,7 +1126,7 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
         good = key in keep_keys
         prev = old_state.get(key)
         ev = events.find_event(e.name, listings.get(key), sched, now)
-        include = False
+        include = ended = False
         if ev:
             start = events.parse_iso(ev["start"]) or now
             if start > now:
@@ -1134,10 +1134,14 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
             elif good or passed or (now - start) < grace or (prev and not failed):
                 include = True
         elif prev:
-            # Event-only feeds stay until their stream fails; always-on channels
-            # leave once the guide shows no live event.
-            if (prev.get("feed") or events.is_event_feed(e.name)) and not failed:
+            # Event-only feeds stay until their stream fails or KEEP_DAYS after
+            # the event, whichever comes first; always-on channels leave once
+            # the guide shows no live event.
+            end = events.parse_iso(prev.get("stop", "")) or events.parse_iso(prev.get("start", "")) or now
+            recent = now - end < dt_minutes(events.KEEP_DAYS * 24 * 60)
+            if (prev.get("feed") or events.is_event_feed(e.name)) and not failed and recent:
                 include, ev = True, prev
+                ended = end <= now and bool(prev.get("stop"))
         if not include:
             # Not live: label a past game or event airing now as a replay.
             title = events.replay_now(e.name, listings.get(key), sched, now)
@@ -1149,7 +1153,7 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
         when = events.time_tag(ev["start"])
         title = ev.get("title") or ""
         started = (events.parse_iso(ev["start"]) or now) <= now
-        head = "LIVE NOW" if started else when
+        head = "ENDED" if ended else "LIVE NOW" if started else when
         tag = f"{head}: {title}" if title else head
         base = prev.get("base") if prev and prev.get("base") else e.name
         info = {"label": ev["label"], "start": ev["start"], "stop": ev.get("stop", ""), "title": title,

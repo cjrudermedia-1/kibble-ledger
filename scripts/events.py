@@ -9,12 +9,14 @@ Evidence, all free and keyless:
   - The channel name ("NBA: Lakers vs Celtics 7:30 PM").
 
 Rules (chosen by the user, 2026-12-02):
-  - A channel with a live event starting within LEAD_HOURS is added early, even
+  - A channel with a live event starting within LEAD_HOURS (12) is added early, even
     if its feed is not up yet, named "<channel> | <time> CT <event>".
   - While live it appears only in its Live category.
   - Event-only feeds ("[Not 24/7]" or added early) stay until their stream
     fails a check after the event started (plus START_GRACE_MIN for late
-    starts). Always-on channels leave when the guide shows no live event.
+    starts) or KEEP_DAYS after the event ended, whichever comes first; after
+    the end they are named "<channel> | ENDED: <event>". Always-on channels
+    leave when the guide shows no live event.
 Network failures never stop a sync: the last saved schedule is used.
 Standard library only.
 """
@@ -29,7 +31,8 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-LEAD_HOURS = float(os.getenv("LIVE_LEAD_HOURS", "4"))
+LEAD_HOURS = float(os.getenv("LIVE_LEAD_HOURS", "12"))
+KEEP_DAYS = float(os.getenv("LIVE_KEEP_DAYS", "3"))
 START_GRACE_MIN = float(os.getenv("LIVE_START_GRACE_MIN", "45"))
 MAX_EVENT_HOURS = float(os.getenv("LIVE_MAX_EVENT_HOURS", "8"))  # safety cap without an end time
 ESPN_FILE = Path(os.getenv("ESPN_FILE", ".schedule/espn.json"))

@@ -312,8 +312,8 @@ def test_live_events() -> None:
     lst = [[iso(2), iso(4.5), "Pacers at Cavaliers", ["Sports event", "Basketball"], True]]
     got = ev.find_event("Some Sports Channel", lst, sched, now)
     check("guide listing -> NBA", got and got["label"] == "Live: Basketball - NBA", str(got))
-    far = [[iso(6), iso(8), "Pacers at Cavaliers", ["Basketball"], True]]
-    check("over 4 hours away: not yet", ev.find_event("X", far, sched, now) is None)
+    far = [[iso(13), iso(15), "Pacers at Cavaliers", ["Basketball"], True]]
+    check("over 12 hours away: not yet", ev.find_event("X", far, sched, now) is None)
     replay = [[iso(-0.5), iso(1), "Pacers at Cavaliers (Replay)", ["Basketball"], False]]
     check("replay ignored", ev.find_event("X", replay, sched, now) is None)
     studio = [[iso(-0.5), iso(1), "NBA Today", ["Sports talk"], False]]
@@ -369,6 +369,18 @@ def test_live_events() -> None:
             merged = []
             live = run.live_pass(prep, merged, {b: ["dead", "HTTP 404"]})
             check("event feed leaves when broken", b not in live and not merged, str(live))
+            # Finished event: an event feed stays (ENDED) while it plays, up to KEEP_DAYS.
+            ev.STATE_FILE.write_text(json.dumps({b: {"label": "Live: Basketball - NBA", "start": iso(-3),
+                "stop": iso(-1), "title": "Pacers at Cavaliers", "base": "Big 12 Studios", "feed": True}}), encoding="utf-8")
+            merged = [(0, run.Entry(extinf=prep["entries"][1][1], url=b))]
+            live = run.live_pass(prep, merged, {b: ["alive", ""]})
+            check("recently ended feed stays, tagged", b in live and "ENDED: Pacers at Cavaliers" in live[b]["name"],
+                  str(live))
+            ev.STATE_FILE.write_text(json.dumps({b: {"label": "Live: Basketball - NBA", "start": iso(-80),
+                "stop": iso(-75), "title": "Pacers at Cavaliers", "base": "Big 12 Studios", "feed": True}}), encoding="utf-8")
+            merged = [(0, run.Entry(extinf=prep["entries"][1][1], url=b))]
+            live = run.live_pass(prep, merged, {b: ["alive", ""]})
+            check("ended over 3 days ago leaves", b not in live, str(live))
         finally:
             ev.STATE_FILE, ev.GUIDE_EVENTS_FILE, ev.refresh_espn = saved
 

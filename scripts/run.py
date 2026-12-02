@@ -411,6 +411,8 @@ def check_decode(entry: Entry) -> tuple[str, str]:
         return UNKNOWN, "decode timed out"
     frames = max((int(n) for n in FRAME_RE.findall(proc.stdout)), default=0)
     decoded_us = max((int(n) for n in OUT_RE.findall(proc.stdout)), default=0)
+    if decoded_us <= 0 and "does not contain any stream" in proc.stderr:
+        return UNKNOWN, "no audio or video track found"
     if decoded_us <= 0:
         tail = " ".join(proc.stderr.split())[-140:] or "nothing decoded"
         return BROKEN, f"could not decode: {tail}"

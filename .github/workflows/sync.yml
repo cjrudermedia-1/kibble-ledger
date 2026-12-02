@@ -193,6 +193,8 @@ jobs:
     if: needs.fetch.result == 'success' && needs.fetch.outputs.proceed == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    outputs:
+      built: ${{ steps.build.outputs.built }}
     steps:
       - uses: actions/checkout@v6
         with:
@@ -239,8 +241,9 @@ jobs:
           path: work
           merge-multiple: true
 
+      # Only when this run actually rebuilt the guide (every 6 hours or on change).
       - uses: actions/download-artifact@v8
-        if: needs.guide.result == 'success'
+        if: needs.guide.result == 'success' && needs.guide.outputs.built == 'true'
         continue-on-error: true
         with:
           name: guide

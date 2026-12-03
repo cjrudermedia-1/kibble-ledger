@@ -2,14 +2,14 @@
 # source: Buddy | 138 channels | https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/Buddy.m3u
 # source: BuddyChewChew | 0 channels | https://raw.githubusercontent.com/BuddyChewChew/My-Streams/refs/heads/main/tv.m3u
 # source: CeresLabX US TV | 699 channels | https://raw.githubusercontent.com/CeresLabX/us-tv/refs/heads/main/playlist.m3u
-# source: Doms9 | 166 channels | https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/TV.m3u8
+# source: Doms9 | 135 channels | https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/TV.m3u8
 # source: FawaNews | 1 channels | https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/fawanews.m3u
 # source: Personal Free TV Kingdavid3g | 924 channels | https://raw.githubusercontent.com/Kingdavid3g/personal-free-tv/refs/heads/main/playlist.m3u
 # source: Roxiestreams | 30 channels | https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/roxiestreams.m3u
-# source: Streameast | 1 channels | https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/streameast.m3u
+# source: Streameast | 0 channels | https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/streameast.m3u
 # source: Streaming-TV | 746 channels | https://raw.githubusercontent.com/arfan-ivan/streaming-tv/refs/heads/main/streams/us_active.m3u
-# source: The TV App | 11 channels | https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/thetvapp.m3u
-# source: VT IP 392 | 7 channels | https://vt-ip.vodep39240327.workers.dev/playlist.m3u8
+# source: The TV App | 2 channels | https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/thetvapp.m3u
+# source: VT IP 392 | 9 channels | https://vt-ip.vodep39240327.workers.dev/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/68487fb3f212bedacf5a53e3/colorLogoPNG_1749846553889.png" tvg-id="ch.e9d095eaed04" group-title="Action & Adventure" source="Personal Free TV Kingdavid3g",50 Cent Action (720p)
 https://jmp2.uk/plu-68487fb3f212bedacf5a53e3.m3u8
 #EXTINF:-1 group-title="Action & Adventure" tvg-id="ch.88f816d3bedf" source="Streaming-TV",Best Action TV
@@ -204,6 +204,9 @@ https://df1zke3zj042m.cloudfront.net/playlist.m3u8
 https://amc-allblk-gems-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6793ea255225b515b4ba91a7/colorLogoPNG.png" tvg-id="ch.aa2c2025e9cd" group-title="Black Entertainment" source="Personal Free TV Kingdavid3g",ALLBLK Gems (Personal Free TV Kingdavid3g)
 https://jmp2.uk/plu-6793ea255225b515b4ba91a7.m3u8
+#EXTINF:-1 tvg-chno="18" tvg-id="ch.8226c7ea5841" tvg-name="BET" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10051_dark_360w_270h.png" group-title="Black Entertainment" source="Doms9",BET (Doms9)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cdd7/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZGQ3OjE3OTYyODQ4MDM4NTI6Y2RubGl2ZXR2LnR2OjRlNWJhYjJmZTFmZDlmNjIuZDlhODZjZGIwZGNmZWY1ODBhY2VlNmU0YWM3NTg5ODQ2MTNiNWQxMGVhNzlhMDk3YTQ1ZDNiNTIxMTk2NzRjMQ
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/58af4c093a41ca9d4ecabe96/colorLogoPNG_1759338280891.png" tvg-id="ch.cc4d731d24dd" group-title="Black Entertainment" source="Personal Free TV Kingdavid3g",BET Cinema
 https://jmp2.uk/plu-58af4c093a41ca9d4ecabe96.m3u8
 #EXTINF:-1 group-title="Black Entertainment" tvg-id="ch.e792e2d643fb" source="Streaming-TV",BET Her
@@ -262,9 +265,6 @@ https://amg01131-tracetv-traceurban-glewed-g705j.amagi.tv/playlist.m3u8
 https://amg01131-tracetv-traceurban-klowdtv-utiqd.amagi.tv/playlist/amg01131-tracetv-traceurban-klowdtv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/d6fba6a2-2650-487f-ab1b-1eb034bd11c7/trace_urban_light_-_Nathan_BECKER.png" tvg-id="ch.9295c3060813" group-title="Black Entertainment" source="Personal Free TV Kingdavid3g",TRACE Urban (1080p)
 https://amg01131-tracetv-amg01131c1-stirr-us-4393.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-chno="175" tvg-id="ch.cdc80bc7951b" tvg-name="TV ONE" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s35513_dark_360w_270h.png" group-title="Black Entertainment" source="Doms9",TV ONE (Doms9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d032/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMDMyOjE3OTYyNzU4MDkwMjM6Y2RubGl2ZXR2LnR2OjA3MmEyYjExZDc2MzczMWUuMGFjNzdiMTg4YzUzMmE1OTIyZTkwMTNhZjMxZjI0Y2ZmYmRkNTYwY2YzMzRlMWIxMDQ1NWM1YzA4OWVjN2Q2Yg
 #EXTINF:-1 group-title="Black Entertainment" tvg-id="ch.e3c9df107462" source="Streaming-TV",Urban Action TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/7ad8ce96-5a3f-413e-ae15-7c2cef7bc8f8/manifest.m3u8
 #EXTINF:-1 tvg-id="ch.6cad776faab2" tvg-logo="https://i.imgur.com/CKCtZo7.png" group-title="Business & Finance" source="CeresLabX US TV",30A Investment Pitch (CeresLabX US TV)
@@ -413,10 +413,8 @@ https://jmp2.uk/plu-623b92a2ccefed0007b1db48.m3u8
 https://pb-wgi5ljoabjgdm.akamaized.net/XITE_Countrys_Finest.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD330000948_20240716T002648SQUARE.png" tvg-id="ch.46942aca861e" group-title="Classic TV" source="Personal Free TV Kingdavid3g",XITE R&B Classic Jams (1080p) [Geo-blocked]
 https://pb-bakywpoa0kn1n.akamaized.net/XITE_RnB_Classic_Jams.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/62ba60f059624e000781c436/colorLogoPNG.png" tvg-id="ch.81694ead1774" group-title="Comedy" source="Personal Free TV Kingdavid3g",00s Replay (Personal Free TV Kingdavid3g)
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/62ba60f059624e000781c436/colorLogoPNG.png" tvg-id="ch.81694ead1774" group-title="Comedy" source="Personal Free TV Kingdavid3g",00s Replay
 https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/62ba60f059624e000781c436/colorLogoPNG.png" group-title="Comedy" tvg-id="ch.cc27c89c5314" source="Streaming-TV",00s Replay (Streaming-TV)
-http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/62ba60f059624e000781c436/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c25e430-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=1b7de8e4-d114-4438-b098-6f7aee77b4be
 #EXTINF:-1 tvg-id="ch.c4d40ca03972" tvg-logo="https://30a.media/wp-content/uploads/2023/08/pzaz-30atv-2-230x366-ridiculous.jpg" group-title="Comedy" source="CeresLabX US TV",30A Ridiculous TV
 https://30a-tv.com/feeds/720p/63.m3u8
 #EXTINF:-1 tvg-id="ch.0bbd66b5f44b" tvg-logo="https://i.imgur.com/TOB9vmW.png" group-title="Comedy" source="CeresLabX US TV",AFV
@@ -687,9 +685,6 @@ https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
 https://pb-162j8hrspp1iq.akamaized.net/History_365.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1200009JI_20250401T004831SQUARE.png" tvg-id="ch.d96ee468fdf7" group-title="Documentary & History" source="Personal Free TV Kingdavid3g",History & Warfare Now (1080p)
 https://d1nzda2a2b3swt.cloudfront.net/History_Warfare_Now.m3u8
-#EXTINF:-1 tvg-chno="84" tvg-id="ch.2b4bd3a677bd" tvg-name="History Channel (Alt)" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s87679_dark_360w_270h.png" group-title="Documentary & History" source="Doms9",History Channel (Alt) (Doms9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cfc6/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmM2OjE3OTYyNzU4MDQ4MzA6Y2RubGl2ZXR2LnR2Ojk5ZWU5NGZkYjc5NjVjMGQuN2NiYjQ0YjVlMDBmZGI3YzcwODhkYjVmOGIyNDY3MGMwMWYxOTkyMmU2MjZmY2U1OGQ1ZTg1Y2NlMTgwZTczYQ
 #EXTINF:-1 tvg-id="ch.86af5bbcf9dd" tvg-logo="https://i.imgur.com/ulHoqlP.png" group-title="Documentary & History" source="CeresLabX US TV",History Hit
 https://lds-timeline-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/122cb7c8-2f6f-429a-8299-e89d9e632925/HistoryHit_Rectangle_colour_1500x1000_logo.png" tvg-id="ch.3226105e8565" group-title="Documentary & History" source="Personal Free TV Kingdavid3g",History Hit (1080p)
@@ -1148,26 +1143,10 @@ https://djoigjo2g1xzo.cloudfront.net/Wipeout_Xtra.m3u8
 https://d3qzt5cx2j8lfl.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.a078b9e61571" tvg-logo="https://i.imgur.com/kQ1x2yK.png" group-title="Government & Public Access" source="CeresLabX US TV",3TV
 https://amg00312-amg00312c59-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c59-amgplt0022/playlist.m3u8
-#EXTINF:-1 tvg-chno="426" tvg-id="ch.0e23e2c6a0cf" tvg-name="[MLS] St.Louis City vs Los Angeles FC (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/19.png" group-title="Government & Public Access" source="Doms9",[MLS] St.Louis City vs Los Angeles FC (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61721?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/61721/load-playlist-multi
-#EXTINF:-1 tvg-chno="440" tvg-id="ch.0c597af98f90" tvg-name="[NBA Basketball] Oklahoma City Thunder vs Brooklyn Nets 1 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Government & Public Access" source="Doms9",[NBA Basketball] Oklahoma City Thunder vs Brooklyn Nets 1 (FAWA)
+#EXTINF:-1 tvg-chno="407" tvg-id="ch.b5e05e80178a" tvg-name="[MLS League] St Louis City vs Los Angeles FC (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/19.png" group-title="Government & Public Access" source="Doms9",[MLS League] St Louis City vs Los Angeles FC (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.55/hls/GIIIIQ.m3u8
-#EXTINF:-1 tvg-chno="441" tvg-id="ch.b2ce9717acf3" tvg-name="[NBA Basketball] Oklahoma City Thunder vs Brooklyn Nets 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Government & Public Access" source="Doms9",[NBA Basketball] Oklahoma City Thunder vs Brooklyn Nets 2 (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://live01-cn-ali.kdptepw.cn/live/26911896_tsc.m3u8
-#EXTINF:-1 tvg-chno="458" tvg-id="ch.030a7ef88346" tvg-name="[NBA] Brooklyn Nets vs Oklahoma City Thunder (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Government & Public Access" source="Doms9",[NBA] Brooklyn Nets vs Oklahoma City Thunder (MP66)
-#EXTVLCOPT:http-referrer=https://nba24all.ir
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://node-d1d6a0d2.mlb9.com/6b112f97.8b9cccd7i5c3b601d.1c00b.02f649b3/free.live.nba/master.m3u8
-#EXTINF:-1 tvg-chno="521" tvg-id="ch.5f587c91db9d" tvg-name="[NBA] Oklahoma City Thunder vs Brooklyn Nets (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Government & Public Access" source="Doms9",[NBA] Oklahoma City Thunder vs Brooklyn Nets (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61698?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/61698/load-playlist
+http://193.47.62.41/hls/RIIIAA.m3u8
 #EXTINF:-1 tvg-id="ch.d6348324f9ec" tvg-logo="https://i.imgur.com/iv9Vfcb.png" group-title="Government & Public Access" source="CeresLabX US TV",Access Nashua
 https://livestream.telvue.com/nashuanh1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.3456226a7da5" tvg-logo="https://i.imgur.com/vi4TCdb.png" group-title="Government & Public Access" source="CeresLabX US TV",AccessVision Channel 16
@@ -1762,82 +1741,24 @@ https://jmp2.uk/plu-674f735a2fb8a100087bf253.m3u8
 https://linear-43.frequency.stream/dist/galxy/43/hls/master/playlist.m3u8
 #EXTINF:-1 group-title="LGBTQ+" tvg-id="ch.65470c6fea45" source="Streaming-TV",Revry Queer (720p) (Streaming-TV)
 https://linear-43.frequency.stream/mt/galxy/43/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="ch.106d09f50d46" group-title="Live: Basketball - College Basketball" source="The TV App",[HD] USC Trojans vs Washington Huskies — In Progress (Source 1)
-https://chatgpt.hereisman.net/playlist/61722/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="ch.fe898d573cdf" group-title="Live: Basketball - College Basketball" source="The TV App",[HD] USC Trojans vs Washington Huskies — In Progress (Source 2)
-https://pl.playlist6.space/playlist/61722/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="211" tvg-id="ch.a490396f6a94" tvg-name="[Basketball] Minnesota Timberwolves vs. LA Clippers 1 (SPRTSBITE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live: Basketball - NBA" source="Doms9",[Basketball] Minnesota Timberwolves vs. LA Clippers 1 (SPRTSBITE)
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-297eaf30f1623231e3b3.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="212" tvg-id="ch.5cfa08826570" tvg-name="[Basketball] Minnesota Timberwolves vs. LA Clippers 2 (SPRTSBITE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live: Basketball - NBA" source="Doms9",[Basketball] Minnesota Timberwolves vs. LA Clippers 2 (SPRTSBITE)
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-68f71b54b0c7d4bd0dd2.m3u8?cdn=1
-#EXTINF:-1 tvg-chno="213" tvg-id="ch.85d96d58f7cb" tvg-name="[Basketball] Minnesota Timberwolves vs. LA Clippers 3 (SPRTSBITE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live: Basketball - NBA" source="Doms9",[Basketball] Minnesota Timberwolves vs. LA Clippers 3 (SPRTSBITE)
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://sportsbite.org/selfhost/cdn/s-d7675d5e3d18855fa08d.m3u8?cdn=1
-#EXTINF:-1 tvg-id="ch.127a3afa9fdc" group-title="Live: Basketball - NBA" source="The TV App",[HD] Los Angeles Clippers vs Minnesota Timberwolves — In Progress (Source 1)
-https://chatgpt.hereisman.net/playlist/61723/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="ch.08cf84b92bc5" group-title="Live: Basketball - NBA" source="The TV App",[HD] Los Angeles Clippers vs Minnesota Timberwolves — In Progress (Source 2)
-https://pl.playlist6.space/playlist/61723/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="434" tvg-id="ch.f00bdfd559a7" tvg-name="[NBA Basketball] Los Angeles Clippers vs Minnesota Timberwolves 1 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live: Basketball - NBA" source="Doms9",[NBA Basketball] Los Angeles Clippers vs Minnesota Timberwolves 1 (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.50/hls/YMMMAAAAAQQQ.m3u8
-#EXTINF:-1 tvg-chno="435" tvg-id="ch.f9ff2f3102c5" tvg-name="[NBA Basketball] Los Angeles Clippers vs Minnesota Timberwolves 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live: Basketball - NBA" source="Doms9",[NBA Basketball] Los Angeles Clippers vs Minnesota Timberwolves 2 (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/5edda1ab-c340-4101-b761-c89f2d08bc75/master.m3u8
-#EXTINF:-1 tvg-chno="443" tvg-id="ch.ce1fefaf80d0" tvg-name="[NBA Basketball] Phoenix Suns vs Sacramento Kings 1 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live: Basketball - NBA" source="Doms9",[NBA Basketball] Phoenix Suns vs Sacramento Kings 1 (FAWA)
+#EXTINF:-1 tvg-chno="442" tvg-id="ch.ce1fefaf80d0" tvg-name="[NBA Basketball] Phoenix Suns vs Sacramento Kings 1 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live: Basketball - NBA" source="Doms9",[NBA Basketball] Phoenix Suns vs Sacramento Kings 1 (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.59/hls/YMMMAAAAA.m3u8
-#EXTINF:-1 tvg-chno="445" tvg-id="ch.96f6b4f96b79" tvg-name="[NBA Basketball] San Antonio Spurs vs Toronto Raptors 1 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live: Basketball - NBA" source="Doms9",[NBA Basketball] San Antonio Spurs vs Toronto Raptors 1 (FAWA)
+#EXTINF:-1 tvg-chno="444" tvg-id="ch.96f6b4f96b79" tvg-name="[NBA Basketball] San Antonio Spurs vs Toronto Raptors 1 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live: Basketball - NBA" source="Doms9",[NBA Basketball] San Antonio Spurs vs Toronto Raptors 1 (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/YMMMAA.m3u8
-#EXTINF:-1 tvg-chno="489" tvg-id="ch.08bbabc0d6a8" tvg-name="[NBA] LA Clippers vs Minnesota Timberwolves 1 (STP)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Live: Basketball - NBA" source="Doms9",[NBA] LA Clippers vs Minnesota Timberwolves 1 (STP)
-#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/jwplayer1.php?stream=nba11
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://93.domhsd.com:443/nba11/mono.m3u8?token=49d927c3579d40f1d6044f699749108a69b102b7-8-1796271310-1796253310
-#EXTINF:-1 tvg-chno="490" tvg-id="ch.cc979a4aefae" tvg-name="[NBA] LA Clippers vs Minnesota Timberwolves | Español 1 (LA18)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Live: Basketball - NBA" source="Doms9",[NBA] LA Clippers vs Minnesota Timberwolves | Español 1 (LA18)
-#EXTVLCOPT:http-referrer=https://la18hd.su/vivo/canales.php?stream=nba11
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://ewvz.fubo18.com:443/nba11/mono.m3u8?token=50c7a95f082e6e2b24263fe1584382c71979be7c-45-1796273112-1796255112
-#EXTINF:-1 tvg-chno="492" tvg-id="ch.f1ae30d13f86" tvg-name="[NBA] Los Angeles Clippers vs Minnesota Timberwolves | NBA (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live: Basketball - NBA" source="Doms9",[NBA] Los Angeles Clippers vs Minnesota Timberwolves | NBA (TVF90)
-#EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=nba11
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://1.ftlly.com:443/nba11/mono.m3u8?token=d0e38ebc62284db271d65e42e78ac5281a5f4517-e2-1796273112-1796255112
-#EXTINF:-1 tvg-chno="493" tvg-id="ch.640e50cf85e0" tvg-name="[NBA] Los Angeles Clippers vs Minnesota Timberwolves | NBA League Pass 11 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live: Basketball - NBA" source="Doms9",[NBA] Los Angeles Clippers vs Minnesota Timberwolves | NBA League Pass 11 (STRMXHD)
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba11
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://khala.futvivosk.com/global/nba11/index.m3u8?token=6f326da5cd6fc38193dbf2cd67c98d11aefb38d0-23-1796301012-1796247012
-#EXTINF:-1 tvg-chno="508" tvg-id="ch.f85c80c45433" tvg-name="[NBA] Minnesota Timberwolves at LA Clippers (SPRTSPASS)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live: Basketball - NBA" source="Doms9",[NBA] Minnesota Timberwolves at LA Clippers (SPRTSPASS)
-#EXTVLCOPT:http-referrer=https://streamseast.dad
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://stonenode.s3.eu-north-1.amazonaws.com/wolves.m3u8
-#EXTINF:-1 tvg-chno="509" tvg-id="ch.539c6dc99863" tvg-name="[NBA] Minnesota Timberwolves vs LA Clippers | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live: Basketball - NBA" source="Doms9",[NBA] Minnesota Timberwolves vs LA Clippers | English (STRMGATE)
-#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910084
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401910084/index.m3u8?st=hvW7NWyEhEk9wH4sF4pKnw&e=1796277614
-#EXTINF:-1 tvg-chno="510" tvg-id="ch.e67b88a62891" tvg-name="[NBA] Minnesota Timberwolves vs Los Angeles Clippers (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live: Basketball - NBA" source="Doms9",[NBA] Minnesota Timberwolves vs Los Angeles Clippers (MP66)
-#EXTVLCOPT:http-referrer=https://nba24all.ir
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://node-c899cd92.mlb9.com/6b1152bf.4e6ad94ei5c3b601d.1c02c.8b1cb2a6/free.live.nba/master.m3u8
-#EXTINF:-1 tvg-chno="550" tvg-id="ch.40112bdb03a4" tvg-name="[NBA] Timberwolves vs Clippers | Main Feed (FUTBOLX)" tvg-logo="https://i.ibb.co/6Jf1fpcB/1796254349747.jpg" group-title="Live: Basketball - NBA" source="Doms9",[NBA] Timberwolves vs Clippers | Main Feed (FUTBOLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://tf.futbol-tv.online/timb/index.m3u8?token=bab193e02a9e9bce633e988cc87cae56c67fb200-f5a2e428b747f166ac82b713aafab900-1796281207-1796266507&remote=no_check_ip
 #EXTINF:-1 tvg-id="ch.23b596a2b7c8" tvg-name="Brooklyn Nets vs Oklahoma City Thunder" tvg-url="https://roxiestreams.info/nba-streams-7" group-title="Live: Basketball - NBA" source="Roxiestreams",Brooklyn Nets vs Oklahoma City Thunder - Dec 02 (8:00 PM EST) EST
 https://admin2.formaturamaxi.com.br/nba7.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="ch.1a8fcc232db2" tvg-name="Denver Nuggets vs Philadelphia 76ers" tvg-url="https://roxiestreams.info/nba-streams-2" group-title="Live: Basketball - NBA" source="Roxiestreams",Denver Nuggets vs Philadelphia 76ers - Dec 02 (7:00 PM EST) EST
 https://admin2.formaturamaxi.com.br/nba2.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="ch.e609b35ca8c8" tvg-name="Indiana Pacers vs Atlanta Hawks" tvg-url="https://roxiestreams.info/nba-streams-8" group-title="Live: Basketball - NBA" source="Roxiestreams",Indiana Pacers vs Atlanta Hawks - Dec 02 (8:00 PM EST) EST
 https://admin2.formaturamaxi.com.br/nba8.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
-#EXTINF:-1 tvg-id="ch.cd3a7732d719" group-title="Live: Basketball - NBA" source="Streameast",Los Angeles Clippers vs Minnesota Timberwolves
-https:\/\/chatgpt.hereisman.net\/playlist\/61723\/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="ch.c780de38dc52" tvg-name="Memphis Grizzlies vs Detroit Pistons" tvg-url="https://roxiestreams.info/nba-streams-1" group-title="Live: Basketball - NBA" source="Roxiestreams",Memphis Grizzlies vs Detroit Pistons - Dec 02 (7:00 PM EST) EST
 https://tedesco.formaturamaxi.com.br/nba.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="ch.ce9909d006d4" tvg-logo="" group-title="Live: Basketball - NBA" source="VT IP 392",NBA: MINNESOTA TIMBERWOLVES 4K
@@ -1850,8 +1771,6 @@ https://admin2.formaturamaxi.com.br/nba4.m3u8|referer=https://roxiestreams.info/
 https://admin2.formaturamaxi.com.br/nba10.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="ch.aedb39b390c4" tvg-name="Toronto Raptors vs San Antonio Spurs" tvg-url="https://roxiestreams.info/nba-streams-9" group-title="Live: Basketball - NBA" source="Roxiestreams",Toronto Raptors vs San Antonio Spurs - Dec 02 (8:00 PM EST) EST
 https://admin2.formaturamaxi.com.br/nba9.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
-#EXTINF:-1 tvg-id="ch.4972420a51e5" tvg-name="Tampa Bay Lightning vs Montreal Canadiens" tvg-url="https://roxiestreams.info/nhl-streams-1" group-title="Live: Hockey - NHL" source="Roxiestreams",Tampa Bay Lightning vs Montreal Canadiens - Dec 02 (7:30 PM EST) EST (Stream 2)
-https://tedesco.formaturamaxi.com.br/nhl.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="427" tvg-id="ch.738fa3e250ab" tvg-name="[Mexico Liga MX] Toluca vs Cruz Azul (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/22.png" group-title="Live: Soccer - Liga MX" source="Doms9",[Mexico Liga MX] Toluca vs Cruz Azul (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -1874,6 +1793,8 @@ https://d4bq78o8d5tf5.cloudfront.net/ABC_2020.m3u8
 https://aegis-cloudfront-1.tubi.video/69c4e4f9-84fa-43eb-b38e-6d1f9464ca73/playlist.m3u8
 #EXTINF:-1 group-title="Local Stations" tvg-id="ch.0c8884fb417b" source="Streaming-TV",ABC 25 News Central Texas
 https://content.uplynk.com/channel/9d4e02c9c3544c269d32e6b316792c8f.m3u8
+#EXTINF:-1 tvg-chno="1" tvg-id="ch.0ee732ab9675" tvg-name="ABC" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10003_dark_360w_270h.png" group-title="Local Stations" source="Buddy",ABC (Buddy)
+https://cache0.wonvt.st/live/178232v17z1k5v1nckt35/master.m3u8|referer=https://tvnow.st/|user-agent=http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="ch.e45e176f8231" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="Local Stations" source="CeresLabX US TV",ABC KAAL
 https://amg01942-amg01942c6-stirr-us-10178.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.8c1af48df13c" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="Local Stations" source="CeresLabX US TV",ABC KATC
@@ -1928,9 +1849,9 @@ https://uni01rtmp.tulix.tv/watc57/watc57/playlist.m3u8
 https://content.uplynk.com/channel/328d1434fb51476cb6567c74d5b2cc70.m3u8
 #EXTINF:-1 group-title="Local Stations" tvg-id="ch.cdc23522ec55" source="Streaming-TV",CBS 11 Houston TX (KHOU) (1080p) (Streaming-TV)
 https://livevideo.tegnadigital.com/khou/v1/master/f9c1bf9ffd6ac86b6173a7c169ff6e3f4efbd693/KHOU/elvs/live.m3u8
-#EXTINF:-1 tvg-chno="27" tvg-id="ch.752b363bed09" tvg-name="CBS" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10098_dark_360w_270h.png" group-title="Local Stations" source="Doms9",CBS (Doms9)
+#EXTINF:-1 tvg-chno="27" tvg-id="ch.5d88ea0bda99" tvg-name="CBS" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10098_dark_360w_270h.png" group-title="Local Stations" source="Doms9",CBS (Doms9)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf91/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjkxOjE3OTYyNzU4MDM4MTM6Y2RubGl2ZXR2LnR2Ojc4ZDNlMWFhODY0NWRjYzMuMGE4YTg5ZGZhNmQyN2QxYTViMGU5ZThlZmU5N2VmNTA4MDMxYTNkZDY1MzE5OWMxNzIxODAzMzNhZjZjMWM1ZQ
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf91/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjkxOjE3OTYyODQ4MDQwNjU6Y2RubGl2ZXR2LnR2OjZkZWJjMGE2NDliY2U2MTkuYzc1MzNiN2Q5YjVmNzI3MTg1ODAwM2NmZDQwYjFkMDdmYzhmNzI5ZGUyZmU3ZGIwZGZkMGRkYWYyYjFkNmQ1Yw
 #EXTINF:-1 tvg-id="ch.528f5cfcb511" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/71/KBZK_7_logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" group-title="Local Stations" source="CeresLabX US TV",CBS KBZK
 https://amg01438-amg01438c32-vizio-us-10898.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.ad4cbed2a9b8" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png" group-title="Local Stations" source="CeresLabX US TV",CBS KIRO-TV
@@ -1981,9 +1902,6 @@ https://livevideo01.fox61.com/hls/live/2011658/elvs/live.m3u8
 https://livevideo.tegnadigital.com/wtic/v1/master/f9c1bf9ffd6ac86b6173a7c169ff6e3f4efbd693/WTIC/elvs/live.m3u8
 #EXTINF:-1 tvg-chno="62" tvg-id="ch.a42438178ce4" tvg-name="Fox" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s28719_dark_360w_270h.png" group-title="Local Stations" source="Buddy",Fox (Buddy)
 https://tvsen6.aynaott.com/fox5/index.m3u8
-#EXTINF:-1 tvg-chno="63" tvg-id="ch.626ffc945a5a" tvg-name="Fox" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s28719_dark_360w_270h.png" group-title="Local Stations" source="Doms9",Fox (Doms9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cfae/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmFlOjE3OTYyNzU4MDQ0MTY6Y2RubGl2ZXR2LnR2OjY1ZTBjODkxYzU5OGUyNzkuOTRmZGZhMzU1NDQyMWE4MzczNzQyZjZlNTQ0MmIxNmQ4YjE1NjU1YzY3MjI0NTRhZWMzZGVjMTk3YTQxYzcxZg
 #EXTINF:-1 tvg-id="ch.7ecbf130c526" tvg-logo="https://static.wikia.nocookie.net/tvstations/images/8/8e/KBSIO6.png" group-title="Local Stations" source="CeresLabX US TV",Fox (United States) KBSI
 https://live.field59.com/kbsi/kbsi1/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.efb05b6f1750" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="Local Stations" source="CeresLabX US TV",Fox (United States) KCPQ
@@ -2130,6 +2048,9 @@ https://livevideo.tegnadigital.com/wxia/v1/master/f9c1bf9ffd6ac86b6173a7c169ff6e
 https://content.uplynk.com/channel/1fbfb28ae5044f619f75ae0adb011989.m3u8
 #EXTINF:-1 group-title="Local Stations" tvg-id="ch.c28bad6f537b" source="Streaming-TV",NBC 36 Charlotte NC (WCNC-DT1) (1080p)
 https://livevideo.tegnadigital.com/wcnc/v1/master/f9c1bf9ffd6ac86b6173a7c169ff6e3f4efbd693/WCNC/elvs/live.m3u8
+#EXTINF:-1 tvg-chno="104" tvg-id="ch.c83b901adb52" tvg-name="NBC" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10991_dark_360w_270h.png" group-title="Local Stations" source="Doms9",NBC (Doms9)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cff6/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmY2OjE3OTYyODQ4MDU0OTY6Y2RubGl2ZXR2LnR2OjUxOTNmYjI5NmFlYTA3NzcuYTA2Njc0M2RhZmE5ZDMwZjMwY2MyNjhhMjE2Y2IxZWI0YWU2ZDNiZWE1ZjQ1ZTk4M2M2OGUxYjAxNThjZGRjOQ
 #EXTINF:-1 tvg-id="ch.3171b3f22850" tvg-logo="https://i.imgur.com/nxY84W5.png" group-title="Local Stations" source="CeresLabX US TV",NBC KJRH-TV
 https://amg01438-amg01438c8-vizio-us-10941.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.b37116bd3eeb" tvg-logo="https://i.imgur.com/nxY84W5.png" group-title="Local Stations" source="CeresLabX US TV",NBC KOAA-TV
@@ -2320,6 +2241,8 @@ https://tv2.fastcast4u.com:3943/stream/play.m3u8
 https://livevideo01.11alive.com/hls/live/2015499/elvs/live.m3u8
 #EXTINF:-1 group-title="Local Stations" tvg-id="ch.bacdf12e1a8d" source="Streaming-TV",WZZM-DT1 (1080p)
 https://livevideo01.wzzm13.com/hls/live/2016280/elvs/live.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/62ba60f059624e000781c436/colorLogoPNG.png" group-title="Movies" tvg-id="ch.cc27c89c5314" source="Streaming-TV",00s Replay
+http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/62ba60f059624e000781c436/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c25e430-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=1b7de8e4-d114-4438-b098-6f7aee77b4be
 #EXTINF:-1 tvg-id="ch.0b722ba10448" tvg-logo="https://i.imgur.com/iSVnzR1.png" group-title="Movies" source="CeresLabX US TV",24 Hour Free Movies
 https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f4d878d3d19b30007d2e782/colorLogoPNG.png" tvg-id="ch.8b3f6593a161" group-title="Movies" source="Personal Free TV Kingdavid3g",70s Cinema (Personal Free TV Kingdavid3g)
@@ -2390,6 +2313,8 @@ http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5f
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/60fb2f47c133270007327375/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a9f24-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=8f7b47b7-a2d8-4c61-847a-02818046001b
 #EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/dda0e6ca-d061-486f-a36e-ac6221a079a4/Perform_by_Lifetime_COLOR_Logo_RDX.png" group-title="Movies" tvg-id="ch.94388ff7f6bf" source="Streaming-TV",Perform by Lifetime
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/656538bb635c3c0008695660/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a9f25-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=45e6a446-ffdc-462d-8390-f228e5abc25c
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/617b37b361e0fd0008cfd8c5/colorLogoPNG_1731837948814.png" group-title="Movies" tvg-id="ch.8916828d5af4" source="Streaming-TV",Pluto TV Reaction
+http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/617b37b361e0fd0008cfd8c5/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2b1457-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=32aea123-3ab5-4713-944a-87ebeb334781
 #EXTINF:-1 tvg-id="ch.a4ecb5039d47" tvg-logo="https://www.tablotv.com/wp-content/uploads/2025/05/PureFlixTV_black.png" group-title="Movies" source="CeresLabX US TV",Pure Flix TV
 https://amg01884-gac-amg01884c1-vizio-us-5495.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.46572daa10e2" tvg-logo="https://www.bgr.com/bgr/entertainment/freevee-added-5-spooky-new-live-channels-just-in-time-for-halloween/Scares-by-Shudder.jpg" group-title="Movies" source="CeresLabX US TV",Scares by Shudder
@@ -2424,14 +2349,10 @@ https://30a-tv.com/feeds/ceftech/30atvmusic.m3u8
 https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f4d86f519358a00072b978e/colorLogoPNG.png" group-title="Music" tvg-id="ch.68bab15c3b11" source="Streaming-TV",90s Throwback (Streaming-TV)
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5f4d86f519358a00072b978e/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c265961-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=71f86833-3dd6-41ac-a9b8-4a4ec8873306
-#EXTINF:-1 tvg-chno="592" tvg-id="ch.a47ca29215d7" tvg-name="[NHL] Pittsburgh Penguins vs St. Louis Blues | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Music" source="Doms9",[NHL] Pittsburgh Penguins vs St. Louis Blues | English (STRMGATE)
+#EXTINF:-1 tvg-chno="580" tvg-id="ch.a47ca29215d7" tvg-name="[NHL] Pittsburgh Penguins vs St. Louis Blues | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Music" source="Doms9",[NHL] Pittsburgh Penguins vs St. Louis Blues | English (STRMGATE)
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401892841
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://edge3.candyshop.st/live3/tv401892841/index.m3u8?st=p5xbjbB1Yxa4qTxqjRwnYQ&e=1796279407
-#EXTINF:-1 tvg-chno="593" tvg-id="ch.1a016ccaa523" tvg-name="[NHL] St. Louis Blues vs Pittsburgh Penguins (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Music" source="Doms9",[NHL] St. Louis Blues vs Pittsburgh Penguins (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61694?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/61694/load-playlist
 #EXTINF:-1 tvg-id="ch.770d0d0f67b6" tvg-logo="https://i.imgur.com/3I1n7fO.png" group-title="Music" source="CeresLabX US TV",Avang TV
 https://hls.avang.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ch.125fa2550120" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/AXS_TV_logo.svg/960px-AXS_TV_logo.svg.png" group-title="Music" source="CeresLabX US TV",AXS TV
@@ -3092,8 +3013,6 @@ https://d1p1siomv3cm7b.cloudfront.net/playlist.m3u8
 https://jmp2.uk/plu-5c393cad2de254456f7ef8c2.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5c393cad2de254456f7ef8c2/colorLogoPNG.png" group-title="Outdoors" tvg-id="ch.420b84781476" source="Streaming-TV",Spike Outdoors (Streaming-TV)
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5c393cad2de254456f7ef8c2/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2bb097-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=ba96820a-ef7c-474b-9484-5944ae6322c0
-#EXTINF:-1 tvg-id="ch.92ab126ff030" tvg-logo="https://i.imgur.com/nrLcuzs.png" group-title="Outdoors" source="CeresLabX US TV",Swamiji TV American
-https://stream.swamiji.tv/YogaIPTV/smil:YogaStreamUS.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f7794a788d29000079d2f07/colorLogoPNG_1731835231895.png" tvg-id="ch.671fbef800a6" group-title="Outdoors" source="Personal Free TV Kingdavid3g",The Love Boat (Personal Free TV Kingdavid3g)
 https://jmp2.uk/plu-5f7794a788d29000079d2f07.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f7794a788d29000079d2f07/colorLogoPNG_1731835231895.png" group-title="Outdoors" tvg-id="ch.8a046157c76d" source="Streaming-TV",The Love Boat (Streaming-TV)
@@ -3248,10 +3167,8 @@ http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/65
 https://jmp2.uk/plu-603fde9026ecbf0007752c2c.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/603fde9026ecbf0007752c2c/colorLogoPNG.png" group-title="Reality" tvg-id="ch.2a27682f2c7b" source="Streaming-TV",Pluto TV Competition (Streaming-TV)
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/603fde9026ecbf0007752c2c/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2ac63a-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=923c4de4-0770-4604-a91e-69c5fa7a3b2d
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5d8beeb39b5d5d5f8c672530/colorLogoPNG.png" tvg-id="ch.f2099afee19c" group-title="Reality" source="Personal Free TV Kingdavid3g",Pluto TV Lives (Personal Free TV Kingdavid3g)
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5d8beeb39b5d5d5f8c672530/colorLogoPNG.png" tvg-id="ch.f2099afee19c" group-title="Reality" source="Personal Free TV Kingdavid3g",Pluto TV Lives
 https://jmp2.uk/plu-5d8beeb39b5d5d5f8c672530.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5d8beeb39b5d5d5f8c672530/colorLogoPNG.png" group-title="Reality" tvg-id="ch.70759587bbb4" source="Streaming-TV",Pluto TV Lives (Streaming-TV)
-http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d8beeb39b5d5d5f8c672530/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2b1452-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=bffb5ed7-ddb0-4c7b-9457-e8614af008a2
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5d8bf0b06d2d855ee15115e3/colorLogoPNG.png" tvg-id="ch.92ab2d43f990" group-title="Reality" source="Personal Free TV Kingdavid3g",Pluto TV Reality (Personal Free TV Kingdavid3g)
 https://jmp2.uk/plu-5d8bf0b06d2d855ee15115e3.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5d8bf0b06d2d855ee15115e3/colorLogoPNG.png" group-title="Reality" tvg-id="ch.c5eafbb0ae94" source="Streaming-TV",Pluto TV Reality (Streaming-TV)
@@ -3410,6 +3327,8 @@ https://cdn3.wowza.com/1/QmVNUVhTNTZSS3Uz/YWQ0aHpi/hls/live/playlist.m3u8
 https://cdn3.wowza.com/1/T2NXeHF6UGlGbHY3/WFluRldQ/hls/live/playlist.m3u8
 #EXTINF:-1 group-title="Religious" tvg-id="ch.43dc711c1d9f" source="Streaming-TV",God's Learning Channel (480p)
 https://2-fss-1.streamhoster.com/pl_122/200562-1176456-1/playlist.m3u8
+#EXTINF:-1 group-title="Religious" tvg-id="ch.b1a022b52cc2" source="Streaming-TV",Gospel Broadcasting Network (GBN) (1080p)
+https://cdn3.wowza.com/5/Ny9jK1A1Q3h4N1VZ/live/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.0b3cab0a2ecf" tvg-logo="https://i.imgur.com/LI52X2q.png" group-title="Religious" source="CeresLabX US TV",Gospel Truth TV
 https://na.linear.zype.com/bf94f9f4-383c-40e0-9d49-279a4f33ab8d/f29b8836-d990-4c8d-b421-192a8f43edc4-zype/manifest.m3u8
 #EXTINF:-1 tvg-id="ch.5a2196fa774c" tvg-logo="" group-title="Religious" source="CeresLabX US TV",Harvest USA
@@ -3572,8 +3491,6 @@ https://jmp2.uk/plu-656538f8954b020008d389db.m3u8
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/656538f8954b020008d389db/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2cc204-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=13e8f8b3-086c-4316-bc80-5d9ac1d1a45d
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US200111SU_20260421T141942SQUARE.png" tvg-id="ch.4d5edf4a54e5" group-title="Sci-Fi & Fantasy" source="Personal Free TV Kingdavid3g",Van Helsing (1080p)
 https://dfis0p7athkt.cloudfront.net/Van_Helsing.m3u8
-#EXTINF:-1 tvg-id="ch.6ea9d9e92b2c" group-title="Science & Tech" source="The TV App",[HD] Mississippi State Bulldogs vs Georgia Tech Yellow Jackets — In Progress (Source 1)
-https://chatgpt.hereisman.net/playlist/61714/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/667f3852efa2a10008e1e514/colorLogoPNG.png" tvg-id="ch.2092419f1bd9" group-title="Science & Tech" source="Personal Free TV Kingdavid3g",Go Go Gadget!
 https://jmp2.uk/plu-667f3852efa2a10008e1e514.m3u8
 #EXTINF:-1 tvg-id="ch.0b0caa1c6fc4" tvg-logo="https://i.imgur.com/8KWjY4o.png" group-title="Science & Tech" source="CeresLabX US TV",Mystery Science Theater 3000
@@ -3588,10 +3505,8 @@ https://amg00353-amg00353c17-xumo-us-2554.playouts.now.amagi.tv/lionsgate-otspr-
 https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/66c638726838ee00085ac20d/colorLogoPNG_1772843691075.png" tvg-id="ch.82792995dfff" group-title="Science & Tech" source="Personal Free TV Kingdavid3g",OuterSphere (Personal Free TV Kingdavid3g)
 https://jmp2.uk/plu-66c638726838ee00085ac20d.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/617b37b361e0fd0008cfd8c5/colorLogoPNG_1731837948814.png" tvg-id="ch.62a987986660" group-title="Science & Tech" source="Personal Free TV Kingdavid3g",Pluto TV Reaction (Personal Free TV Kingdavid3g)
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/617b37b361e0fd0008cfd8c5/colorLogoPNG_1731837948814.png" tvg-id="ch.62a987986660" group-title="Science & Tech" source="Personal Free TV Kingdavid3g",Pluto TV Reaction
 https://jmp2.uk/plu-617b37b361e0fd0008cfd8c5.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/617b37b361e0fd0008cfd8c5/colorLogoPNG_1731837948814.png" group-title="Science & Tech" tvg-id="ch.8916828d5af4" source="Streaming-TV",Pluto TV Reaction (Streaming-TV)
-http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/617b37b361e0fd0008cfd8c5/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2b1457-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=32aea123-3ab5-4713-944a-87ebeb334781
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/563a970aa1a1f7fe7c9daad7/colorLogoPNG.png" tvg-id="ch.15841f4c45c6" group-title="Science & Tech" source="Personal Free TV Kingdavid3g",Pluto TV Science (Personal Free TV Kingdavid3g)
 https://jmp2.uk/plu-563a970aa1a1f7fe7c9daad7.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/563a970aa1a1f7fe7c9daad7/colorLogoPNG.png" group-title="Science & Tech" tvg-id="ch.c5782214b344" source="Streaming-TV",Pluto TV Science (Streaming-TV)
@@ -3642,9 +3557,6 @@ http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/62
 https://jmp2.uk/plu-6267352efcf21c0007c76642.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US7000229B_20250826T234540SQUARE.png" tvg-id="ch.65a054c0aa06" group-title="Shopping" source="Personal Free TV Kingdavid3g",Let's Make A Deal Classic (1080p)
 https://d35koolwpjpqaf.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-chno="98" tvg-id="ch.c7938aaafbfa" tvg-name="MSG" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10979_dark_360w_270h.png" group-title="Shopping" source="Doms9",MSG (Doms9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf32/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjMyOjE3OTYyNzU4MDUwMzM6Y2RubGl2ZXR2LnR2OmVhNzA0YjA4YjE3MzVhYjQuN2QyNmQ5MDQ3MWVmZTE5NmU5ZDhjZTY5ZmEyNjBmNmI4OWY1OTdhYmUxMWI3ZTYwOWRlZjkzOWUzNzRhODRkNg
 #EXTINF:-1 group-title="Shopping" tvg-id="ch.abdb6c4b04d8" source="Streaming-TV",QVC 2
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc2us/master.m3u8
 #EXTINF:-1 group-title="Shopping" tvg-id="ch.756298670eb1" source="Streaming-TV",QVC 3 (1080p)
@@ -3713,8 +3625,6 @@ https://jmp2.uk/plu-5cf968040ab7d8f181e6a68b.m3u8
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5cf968040ab7d8f181e6a68b/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c27e000-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=a7f04239-fee6-40d2-9e5e-6893a6d330ec
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3800001E0_20250325T020215SQUARE.png" tvg-id="ch.0b6f5bf5fe6c" group-title="Spanish" source="Personal Free TV Kingdavid3g",Cine Romantico (720p)
 https://d1si3n1st4nkgb.cloudfront.net/10502/88886011/hls/master.m3u8?ads.xumo_channelId=88886011
-#EXTINF:-1 tvg-id="ch.6bb93017c4f6" tvg-logo="https://i.imgur.com/bZWoDTg.png" group-title="Spanish" source="CeresLabX US TV",Cine Sony
-http://186.148.196.82:8001/play/a0a4
 #EXTINF:-1 group-title="Spanish" tvg-id="ch.d95b57ce7622" source="Streaming-TV",Cine Sony (720p)
 https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5d8d180092e97a5e107638d3/colorLogoPNG.png" tvg-id="ch.7581ef51ead8" group-title="Spanish" source="Personal Free TV Kingdavid3g",Cine terror (Personal Free TV Kingdavid3g)
@@ -3921,8 +3831,8 @@ https://30a-tv.com/feeds/vidaa/golf.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.41/hls/afffa.m3u8
-#EXTINF:-1 tvg-id="ch.b618225a1440" group-title="Sports" source="The TV App",[HD] St.Louis City vs Los Angeles FC — In Progress (Source 1)
-https://chatgpt.hereisman.net/playlist/61721/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="ch.16afcfb95459" group-title="Sports" source="The TV App",[HD] San Jose Earthquakes vs Houston Dynamo — In Progress (Source 1)
+https://chatgpt.hereisman.net/playlist/61724/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD25000161U_20250304T041450SQUARE.png" tvg-id="ch.d73978003b63" group-title="Sports" source="Personal Free TV Kingdavid3g",ACC Digital Network (1080p)
 https://d53csymoczzde.cloudfront.net/ACC_Digital_Network.m3u8
 #EXTINF:-1 tvg-chno="3" tvg-id="ch.423dd93cda3b" tvg-name="ACC Digital Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s124806_dark_360w_270h.png" group-title="Sports" source="Buddy",ACC Digital Network (Buddy)
@@ -3933,9 +3843,6 @@ https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
 https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
 #EXTINF:-1 tvg-id="ch.c8c0bffaff99" tvg-name="AEW" tvg-url="https://roxiestreams.info/aew" group-title="Sports" source="Roxiestreams",AEW - Dec 02 (8:00 PM EST) EST
 https://admin2.formaturamaxi.com.br/aew.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
-#EXTINF:-1 tvg-chno="8" tvg-id="ch.273bb6df9e07" tvg-name="Altitude Sports" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s44263_dark_360w_270h.png" group-title="Sports" source="Doms9",Altitude Sports (Doms9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ced8/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWQ4OjE3OTYyNzU4MDM0MDM6Y2RubGl2ZXR2LnR2Ojg0ZTNjMzAxYTEyNWY0MWUuZmNhYzZiNmJhZjY0M2M5NjkxYTI1NzRmOGVmNDRhZjQ3Y2QzOTNiYWVjZTExMGQ4OTRmMDdjOTgyMjQxZTM2MQ
 #EXTINF:-1 tvg-id="ch.6e96dafc4ed2" tvg-logo="https://raw.githubusercontent.com/RoqueDJ/iptv-svg/main/1792421696158.png" group-title="Sports" source="CeresLabX US TV",American Ninja Warrior
 https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior
 #EXTINF:-1 tvg-id="ch.8f3c511518e1" group-title="Sports" source="Personal Free TV Kingdavid3g",American Ninja Warrior (1080p)
@@ -3976,14 +3883,10 @@ http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5e
 https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
 #EXTINF:-1 tvg-id="ch.4dc56b5486d5" group-title="Sports" source="Personal Free TV Kingdavid3g",Channel Fight (1080p)
 https://d15wqvt0xm15k4.cloudfront.net/scheduler/scheduleMaster/266.m3u8
-#EXTINF:-1 tvg-id="ch.19065fa83d60" tvg-name="Charlotte Hornets vs Boston Celtics" tvg-url="https://roxiestreams.info/nba-streams-3" group-title="Sports" source="Roxiestreams",Charlotte Hornets vs Boston Celtics - Dec 02 (7:30 PM EST) EST
-https://tedesco.formaturamaxi.com.br/nba3.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="ch.0d75fc2583b3" tvg-name="Charlotte Hornets vs Boston Celtics" tvg-url="https://roxiestreams.info/nba-streams-3" group-title="Sports" source="Roxiestreams",Charlotte Hornets vs Boston Celtics - Dec 02 (7:30 PM EST) EST (Stream 2)
 https://admin2.formaturamaxi.com.br/nba3.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/d041b4b4-65f0-4862-8d26-a0be4c984e2e/Cricket_Gold_Logo_1-1RDX.png" tvg-id="ch.f81a7c1c2e1c" group-title="Sports" source="Personal Free TV Kingdavid3g",Cricket Gold (1080p)
 https://d382r3rgbxdixq.cloudfront.net/scheduler/scheduleMaster/418.m3u8
-#EXTINF:-1 tvg-id="ch.6ce5381c66c2" tvg-name="Cruzeiro vs Internacional" tvg-url="https://roxiestreams.info/soccer-streams-17" group-title="Sports" source="Roxiestreams",Cruzeiro vs Internacional - Dec 02 (7:30 PM EST) EST
-https://admin.formaturamaxi.com.br/fana4.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/649b6898f2ec0000081a9460/colorLogoPNG.png" tvg-id="ch.0ad76ac58c58" group-title="Sports" source="Personal Free TV Kingdavid3g",DAZN Ringside (Personal Free TV Kingdavid3g)
 https://jmp2.uk/plu-649b6898f2ec0000081a9460.m3u8
 #EXTINF:-1 tvg-id="ch.8f094488c869" tvg-logo="https://i.imgur.com/SFYhgrt.png" group-title="Sports" source="CeresLabX US TV",DraftKings Network
@@ -3996,9 +3899,6 @@ http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US34000040T_20251021T192153SQUARE.png" tvg-id="ch.40b9eb7f5c30" group-title="Sports" source="Personal Free TV Kingdavid3g",ESPN8 The Ocho (1080p)
 https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
-#EXTINF:-1 tvg-chno="58" tvg-id="ch.9baa899fc5b4" tvg-name="ESPNEWS" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s16485_dark_360w_270h.png" group-title="Sports" source="Doms9",ESPNEWS (Doms9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cefd/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWZkOjE3OTYyNzU4MDQyMDc6Y2RubGl2ZXR2LnR2OmYxODE0ZGVlYmE4YTU2YjUuYTc2Mzc0MmEwZTZjNzUyZTM1OTQxOGFkZjJmMzgyYjAwZjdhYzMwMDQwNWNjMjcyMzIyZTcxYTFhODgxZDE0NQ
 #EXTINF:-1 tvg-chno="57" tvg-id="ch.d537eead011d" tvg-name="ESPNU" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s45654_dark_360w_270h.png" group-title="Sports" source="Buddy",ESPNU
 http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
 #EXTINF:-1 tvg-id="ch.d924eb8a2282" tvg-logo="https://i.imgur.com/cjXzWsI.png" group-title="Sports" source="CeresLabX US TV",F1 Channel
@@ -4019,9 +3919,6 @@ http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/65
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5a74b8e1e22a61737979c6bf/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c28f173-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=46a3b8ff-5a4a-4952-bb4d-9461224acd54
 #EXTINF:-1 tvg-chno="66" tvg-id="ch.d6d4817aa30a" tvg-name="Fox Sports 1" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s82541_dark_360w_270h.png" group-title="Sports" source="Buddy",Fox Sports 1 (Buddy)
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
-#EXTINF:-1 tvg-chno="67" tvg-id="ch.f4c4019404da" tvg-name="Fox Sports 2" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s33178_dark_360w_270h.png" group-title="Sports" source="Doms9",Fox Sports 2 (Doms9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf26/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjI2OjE3OTYyNzU4MDQ2MjE6Y2RubGl2ZXR2LnR2Ojk3ZDIzN2Q1N2Q5MThjY2MuNjI3MDhmNTNhZjJjOWY3YjM3ZGM1ZTk1MGRlNjAyNmNjZTRjMjU0ZGYzZWIyYWUyNzcwNWI4Njk2YzVmZGIyYw
 #EXTINF:-1 tvg-logo="https://canvas-lb.tubitv.com/opts/50bQ3M9R_pEUzg==/69e052e9-4264-45cf-93f6-6218f998abc4/CHgQeDoFMS4xLjlAAQ==" tvg-id="ch.eee73ea2e712" group-title="Sports" source="Personal Free TV Kingdavid3g",Fox Sports (720p) (Personal Free TV Kingdavid3g)
 https://live-manifest.production-public.tubi.io/live/6035c7fd-efff-4ec7-93dc-aa0c7a58ba47/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2700001QY_20260421T143236SQUARE.png" tvg-id="ch.36a277f84193" group-title="Sports" source="Personal Free TV Kingdavid3g",FOX Sports (1080p)
@@ -4050,8 +3947,6 @@ https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
 https://a-cdn.klowdtv.com/live2/horsetv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.c8a7057788d2" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m_xSJFydxZ9QBU-85OuchjmzS0Bo0_Tukmk7to8hBfyl8=s512-c-k-c0x00ffffff-no-rj" group-title="Sports" source="CeresLabX US TV",Lacrosse TV
 https://a-cdn.klowdtv.com/live2/lsn_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="ch.a97d9ef5b0be" tvg-name="Los Angeles Lakers vs New Orleans Pelicans" tvg-url="https://roxiestreams.info/nba-streams-6" group-title="Sports" source="Roxiestreams",Los Angeles Lakers vs New Orleans Pelicans - Dec 02 (8:00 PM EST) EST
-https://admin2.formaturamaxi.com.br/nba6.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="ch.29df061e8990" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Marquee_Sports_Network_Logo.svg/960px-Marquee_Sports_Network_Logo.svg.png" group-title="Sports" source="CeresLabX US TV",Marquee Sports Network
 https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5e66968a70f34c0007d050be/colorLogoPNG.png" group-title="Sports" tvg-id="ch.a49e129d865f" source="Streaming-TV",MLB
@@ -4138,33 +4033,37 @@ http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5f
 https://d85qrcmltdfp8.cloudfront.net/MAVTV_Select.m3u8
 #EXTINF:-1 tvg-id="ch.2ef27616d7f2" tvg-logo="https://i.postimg.cc/WtLq2C7c/logo-Rally-Tv1.png" group-title="Sports" source="CeresLabX US TV",Rally TV
 https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8
-#EXTINF:-1 tvg-id="ch.dcb67b97d618" tvg-name="Remo vs Corinthians" tvg-url="https://roxiestreams.info/soccer-streams-22" group-title="Sports" source="Roxiestreams",Remo vs Corinthians - Dec 02 (7:30 PM EST) EST
-https://admin.formaturamaxi.com.br/fana9.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4500005Z1_20260811T043555SQUARE.png" tvg-id="ch.9e357c479ea0" group-title="Sports" source="Personal Free TV Kingdavid3g",Roku Sports Channel (1080p)
 https://d3ialx0k0mla2a.cloudfront.net/Roku_Sports_Channel.m3u8
 #EXTINF:-1 tvg-id="ch.9101db26e428" group-title="Sports" source="Personal Free TV Kingdavid3g",Shooting Sports Life (1080p)
 https://linear-1312.frequency.stream/dist/stirr/1312/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-chno="130" tvg-id="ch.c9183f7d92a8" tvg-name="Showtime Extreme" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s18086_dark_360w_270h.png" group-title="Sports" source="Doms9",Showtime Extreme (Doms9)
+#EXTINF:-1 tvg-chno="130" tvg-id="ch.464ba20fcc6c" tvg-name="Showtime Extreme" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s18086_dark_360w_270h.png" group-title="Sports" source="Doms9",Showtime Extreme (Doms9)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d28c/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMjhjOjE3OTYyNzU4MDU2NDc6Y2RubGl2ZXR2LnR2OmM3ZmJjYTI2ZGRhNGU3ZGUuYzcwYzEwYzAzMWI0YmIxZmFjMTdjYjk3YmZlY2QwNDI1OGU0ODk5NzlmM2I4ZjRlOTY3MjgxY2JmZDM4ZmQ1Yg
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d28c/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMjhjOjE3OTYyODQ4MDYwMTI6Y2RubGl2ZXR2LnR2OjNiOTY5OGQ5ZjcwNDQ0OTAuNDU2NzgwMTllMzZiMDQ2MzI2OGViYmQyOWVmMzAwYzUyNDdhNWZhNjRjNDg4NDlhNzZiMjRiMWI1NThmYTIwMQ
 #EXTINF:-1 tvg-chno="127" tvg-id="ch.6a848d5a02a6" tvg-name="Sky Sports Action" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-action-icon-uk.png" group-title="Sports" source="Buddy",Sky Sports Action
 http://stream.bottledesk.net/p/AQNASgYGemc/index.m3u8
-#EXTINF:-1 tvg-chno="134" tvg-id="ch.22e992140538" tvg-name="Sky Sports Cricket" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-cricket-icon-uk.png" group-title="Sports" source="Doms9",Sky Sports Cricket (Doms9)
+#EXTINF:-1 tvg-chno="134" tvg-id="ch.8de01afe5366" tvg-name="Sky Sports Cricket" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-cricket-icon-uk.png" group-title="Sports" source="Doms9",Sky Sports Cricket (Doms9)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c860/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODYwOjE3OTYyNzU4MDU4NDI6Y2RubGl2ZXR2LnR2OmMyMTMyYTYxZjIzMjFmM2MuZDMzY2UxOThhNzhjZDIwN2QxYWE5ZmZiZmE0N2Q0ZjhkY2FlNWI3ZjE0ODFkNGFkMGE0YTEyNzhjMjk2NGJkZQ
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c860/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODYwOjE3OTYyODQ4MDYyMDM6Y2RubGl2ZXR2LnR2OjgwOTEyMTdkZTVlNDkxNWQuMzM5Y2FiMDNhNDc2MGFmNzk5YmY3NmE1YTVkNTQwYTA5YTNmODdkMjYwMTkwYjhiODkwOGQ3YWY2MGVmZmY0MA
 #EXTINF:-1 tvg-chno="129" tvg-id="ch.ecb68bf86674" tvg-name="Sky Sports F1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-f1-icon-uk.png" group-title="Sports" source="Buddy",Sky Sports F1
 http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8
-#EXTINF:-1 tvg-chno="136" tvg-id="ch.40324ec8a926" tvg-name="Sky Sports Football" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-football-icon-uk.png" group-title="Sports" source="Doms9",Sky Sports Football (Doms9)
+#EXTINF:-1 tvg-chno="136" tvg-id="ch.7480eb1d6114" tvg-name="Sky Sports Football" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-football-icon-uk.png" group-title="Sports" source="Doms9",Sky Sports Football (Doms9)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88c/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODhjOjE3OTYyNzU4MDYwNjE6Y2RubGl2ZXR2LnR2OmY4MDkzOTcyMjY0MzM2MTguYmFkMjBjZjFlNDE3MTQ2OTViOWQzMzFiZjBkNzdlNWFlZWY3ZDAzMWU1MTljN2FmMmY2ZjI2NjU0ZWY4MWRjMA
-#EXTINF:-1 tvg-chno="137" tvg-id="ch.2e24a43b4932" tvg-name="Sky Sports Golf" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-golf-icon-uk.png" group-title="Sports" source="Doms9",Sky Sports Golf (Doms9)
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88c/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODhjOjE3OTYyODQ4MDY0NDg6Y2RubGl2ZXR2LnR2OmRmMjgwYmUxZDY0NWE2MDUuZTJjMzI3YzUyZWYxYzQwZjZiOWE4NWM4NTk5MTYxOGVmMGQ0ZGY1ZjU1NDE2NzhkMzUwODZmYzJkN2RkNWFmYw
+#EXTINF:-1 tvg-chno="137" tvg-id="ch.721e06d16e25" tvg-name="Sky Sports Golf" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-golf-icon-uk.png" group-title="Sports" source="Doms9",Sky Sports Golf (Doms9)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c864/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODY0OjE3OTYyNzU4MDYyNTA6Y2RubGl2ZXR2LnR2Ojk3ODNiOWNiMzcwZjkwZGUuOGM2M2YyYTcyZmRkZjcxYTA2YzMwOWExOWVmMmE2YmNjNjM0MmNkNGVkZTcwMTkxNmVjYjg5Zjk3N2M2MWZmZA
-#EXTINF:-1 tvg-chno="138" tvg-id="ch.8b9ac45adf1f" tvg-name="Sky Sports Main Event" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-main-event-icon-uk.png" group-title="Sports" source="Doms9",Sky Sports Main Event (Doms9)
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c864/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODY0OjE3OTYyODQ4MDY2MTY6Y2RubGl2ZXR2LnR2OjU3ZGU4MGYyNTAzZmRiZDYuYzUzNzhhZjI0ODYzNTUxZGVmZWM0M2MzM2IxNjEwNjMxMDFlNzdlMDAxNWRlNTViNmY5MWNhN2E5NDcyYmFmMA
+#EXTINF:-1 tvg-chno="138" tvg-id="ch.4a2195a1ea31" tvg-name="Sky Sports Main Event" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-main-event-icon-uk.png" group-title="Sports" source="Doms9",Sky Sports Main Event (Doms9)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c855/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODU1OjE3OTYyNzU4MDYzODE6Y2RubGl2ZXR2LnR2OmEzYjlhODlmMGQzNDMyZDAuNDAxOGZhNWM3ZmQyNzZiODYzOWEyZjZmZTFkNDc3ODYyYzE5NGMwOTM0NDUyMDcxZWYwMTRhNTg0OGRjYTIyZQ
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c855/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODU1OjE3OTYyODQ4MDY3NTE6Y2RubGl2ZXR2LnR2OmJkMDFhYmM1ODc4ZWQ5MmIuZWI1YTMxYjFiOTY4ZTY1Y2FkZGEyZTA5MTU3NTgzNWZjMzVlMzljZjA1ZWJjZGI2YTAyNjY2YmZjY2RhZWY4MA
+#EXTINF:-1 tvg-chno="139" tvg-id="ch.a04b51754eea" tvg-name="Sky Sports Mix" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-mix-icon-uk.png" group-title="Sports" source="Doms9",Sky Sports Mix (Doms9)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c873/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODczOjE3OTYyODQ4MDY5MjI6Y2RubGl2ZXR2LnR2OjQ5ODUzOGNiYTZkMGM5OTUuN2MxYWMwYjQ0YjFkZWMxZGFjYzkxM2MzNDNkOGVlN2Y3YTc0OWIyM2I1MDIxN2IzZGU5M2IxNDUxYzE0N2QzNg
 #EXTINF:-1 tvg-chno="134" tvg-id="ch.c8223ec18855" tvg-name="Sky Sports Premier League" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-premier-league-icon-uk.png" group-title="Sports" source="Buddy",Sky Sports Premier League
 http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8
+#EXTINF:-1 tvg-chno="141" tvg-id="ch.fde83abaff6f" tvg-name="Sky Sports Racing" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-racing-icon-uk.png" group-title="Sports" source="Doms9",Sky Sports Racing (Doms9)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c87b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODdiOjE3OTYyODQ4MDcxMjc6Y2RubGl2ZXR2LnR2OjYyMThiODM4MTg5YmU2ZDMuMDBkMjMxNWIyMTA4ZGUwNDEyMzA4ODMzMjZlZDc2OWVjYTQ3Yjc3MTExYjAyZjZlZWEyYjFhMzUwNDZkODY3NA
 #EXTINF:-1 tvg-id="ch.e9961e3adeb2" tvg-logo="https://i.imgur.com/8bzAfgK.png" group-title="Sports" source="CeresLabX US TV",Slopes TV
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2241
 #EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/3897a520-f7e3-44f0-a18c-11687795059f/SPEED_SPORT_1_1500X1000_COLOR_LOGO_FOR_DARK_BACKGROUND.png" tvg-id="ch.965ab0f6c7fa" group-title="Sports" source="Personal Free TV Kingdavid3g",Speed Sport 1 (1080p)
@@ -4185,9 +4084,6 @@ https://sportsgrid-samsungus.amagi.tv/playlist.m3u8
 https://sportsgrid-tribal.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Sports" tvg-id="ch.dffa48480855" source="Streaming-TV",SportsGrid (Streaming-TV)
 https://amg00315-sportsgrid-firetv.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-chno="145" tvg-id="ch.c54443088c00" tvg-name="SportsNet New York" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s50038_dark_360w_270h.png" group-title="Sports" source="Doms9",SportsNet New York (Doms9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d4b3/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkNGIzOjE3OTYyNzU4MDczODQ6Y2RubGl2ZXR2LnR2OjRmZmVjOTdlZjVlMWY2OTQuYmFkNzM2OTRjYTVlNDczMmQ5MDU5OTE2YjdkY2VlM2E1MmJmMzY0ZDA3OTM3ZThjYTkzYjljZWEwNjI3NDg3NQ
 #EXTINF:-1 tvg-id="ch.ae1f3807f06e" tvg-name="St. Louis City vs Los Angeles FC" tvg-url="https://roxiestreams.info/soccer-streams-25" group-title="Sports" source="Roxiestreams",St. Louis City vs Los Angeles FC - Dec 02 (8:30 PM EST) EST
 https://admin2.formaturamaxi.com.br/mls.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="ch.1715b2c01ed1" tvg-logo="https://i.imgur.com/SnZOiER.png" group-title="Sports" source="CeresLabX US TV",Stadium
@@ -4208,6 +4104,8 @@ https://a-cdn.klowdtv.com/live3/swervewomenssports_720p/playlist.m3u8
 https://jmp2.uk/plu-683df56f5195c2a60a3f5559.m3u8
 #EXTINF:-1 tvg-id="ch.5465d41f4e92" tvg-name="Tampa Bay Lightning vs Montreal Canadiens" tvg-url="https://roxiestreams.info/nhl-streams-1" group-title="Sports" source="Roxiestreams",Tampa Bay Lightning vs Montreal Canadiens - Dec 02 (7:30 PM EST) EST
 https://admin2.formaturamaxi.com.br/nhl.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-id="ch.4972420a51e5" tvg-name="Tampa Bay Lightning vs Montreal Canadiens" tvg-url="https://roxiestreams.info/nhl-streams-1" group-title="Sports" source="Roxiestreams",Tampa Bay Lightning vs Montreal Canadiens - Dec 02 (7:30 PM EST) EST (Stream 2)
+https://tedesco.formaturamaxi.com.br/nhl.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3900007ZW_20260421T143018SQUARE.png" tvg-id="ch.8bd00faf676b" group-title="Sports" source="Personal Free TV Kingdavid3g",Team USA TV (1080p)
 https://d8b6mh9us4zvx.cloudfront.net/TEAM_USA_TV.m3u8
 #EXTINF:-1 tvg-logo="https://image.xumo.com/v1/channels/channel/99951389/500x500.webp?type=color_onBlack" tvg-id="ch.79857f835204" group-title="Sports" source="Personal Free TV Kingdavid3g",Tennis Channel 2 (1080p) [Geo-blocked]
@@ -4226,9 +4124,9 @@ http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/59
 https://jmp2.uk/plu-59b722526996084038c01e1b.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB1000001XP_20250428T223407SQUARE.png" tvg-id="ch.20d0ff898dcf" group-title="Sports" source="Personal Free TV Kingdavid3g",TNA Wrestling (1080p) (Personal Free TV Kingdavid3g)
 https://dpltey7dr5q2g.cloudfront.net/TNA_Wrestling.m3u8
-#EXTINF:-1 tvg-chno="161" tvg-id="ch.c78945b6e3c4" tvg-name="TNT Sports 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/tnt-sports-1-uk.png" group-title="Sports" source="Doms9",TNT Sports 1 (Doms9)
+#EXTINF:-1 tvg-chno="164" tvg-id="ch.5843c4b514cf" tvg-name="TNT Sports 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/tnt-sports-4-uk.png" group-title="Sports" source="Doms9",TNT Sports 4 (Doms9)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88f/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODhmOjE3OTYyNzU4MDc1ODY6Y2RubGl2ZXR2LnR2OmE3N2U2YjM3Nzg0MGEzNzguYWY1Yjk3NWRjNWUxODM2OTRlYTFjNmY1N2JlOWY1ZjkyNjJmODU0YzUwYTAxYWRjYjJmYTFmZmU1MzQ2MWNmMw
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c89b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODliOjE3OTYyODQ4MDg1NjY6Y2RubGl2ZXR2LnR2OjNiY2VlM2ZjNjMwNmI4YzkuODBlMWY0YTExNzlkYTM4ZGU2NTFlMGEzZjhiMzU3ZTJjMGFlNTQxNWI2YTRkYTRjOWJmYWZlOWMyMTZiN2I4Yg
 #EXTINF:-1 tvg-id="ch.19ad135c8bb1" tvg-name="Toluca vs Cruz Azul" tvg-url="https://roxiestreams.info/soccer-streams-26" group-title="Sports" source="Roxiestreams",Toluca vs Cruz Azul - Dec 02 (9:00 PM EST) EST
 https://admin2.formaturamaxi.com.br/aztecadeportesmx.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/64d160f53c785e0008df525e/colorLogoPNG.png" tvg-id="ch.0e9407bc08a9" group-title="Sports" source="Personal Free TV Kingdavid3g",Top Rank Classics (Personal Free TV Kingdavid3g)
@@ -4247,9 +4145,6 @@ https://tvsen5.aynaott.com/tsn1/index.m3u8
 https://tvsen5.aynaott.com/tsn2/index.m3u8
 #EXTINF:-1 tvg-chno="162" tvg-id="ch.464f7001bdca" tvg-name="TSN 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/tsn-3-ca.png" group-title="Sports" source="Buddy",TSN 3
 https://tvsen5.aynaott.com/tsn3/index.m3u8
-#EXTINF:-1 tvg-chno="171" tvg-id="ch.d12fd33afd84" tvg-name="TSN 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/tsn-4-ca.png" group-title="Sports" source="Doms9",TSN 4 (Doms9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed3f/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDNmOjE3OTYyNzU4MDg2MjU6Y2RubGl2ZXR2LnR2OmFmMWZjMzk1N2VjNTA2ZjkuNWZjMzg4ODE4OGUzYjM4MTk3N2QxMmJkY2YyNWQ1ODk0ZWUzZmVlMTU0NDA4MDU2NDJjYmNjYzYzZjM0MjQzNw
 #EXTINF:-1 group-title="Sports" tvg-id="ch.042cebc4b348" source="Streaming-TV",TVS Bowling Network (720p)
 https://bozztv.com/gusa/gusa-tvsbowling/index.m3u8
 #EXTINF:-1 group-title="Sports" tvg-id="ch.3f6936d8003d" source="Streaming-TV",TVS Boxing (360p)
@@ -4302,6 +4197,8 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2247
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3200012O8_20260421T143258SQUARE.png" tvg-id="ch.ea2c99363ad9" group-title="Sports" source="Personal Free TV Kingdavid3g",Yahoo! Sports Network (1080p)
 https://d7vulbd7rxo7j.cloudfront.net/Yahoo_Sports_Network.m3u8
+#EXTINF:-1 tvg-chno="176" tvg-id="ch.54f606a19bd1" tvg-name="YES Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s30017_dark_360w_270h.png" group-title="Sports" source="Buddy",YES Network (Buddy)
+http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="ch.34af7af2e857" tvg-logo="https://i.imgur.com/Jj0wTFQ.png" group-title="Talk & Variety" source="CeresLabX US TV",Best of Dr Phil
 https://44afb29d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRHJQaGlsX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/60f760bbdf090700075d7bfe/colorLogoPNG_1789593965816.png" tvg-id="ch.dad2f55ade58" group-title="Talk & Variety" source="Personal Free TV Kingdavid3g",Best of Dr. Phil (Personal Free TV Kingdavid3g)
@@ -4368,9 +4265,6 @@ https://pb-cy00m4ei0fe6a.akamaized.net/v1/aenetworks_roadrenegades_1/samsunghead
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/634dacf51d90320007fcd5fa/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2bd7a4-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=234402c1-3013-44bc-8b1d-c32ced363ff7
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/634dacf51d90320007fcd5fa/colorLogoPNG_1758310287876.png" tvg-id="ch.13f798a28a32" group-title="Travel" source="Personal Free TV Kingdavid3g",Star Trek: Voyager
 https://jmp2.uk/plu-634dacf51d90320007fcd5fa.m3u8
-#EXTINF:-1 tvg-chno="158" tvg-id="ch.4907de5e16bf" tvg-name="The Travel Channel" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11180_dark_360w_270h.png" group-title="Travel" source="Doms9",The Travel Channel (Doms9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d154/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMTU0OjE3OTYyNzU4MDg0MTQ6Y2RubGl2ZXR2LnR2OjljZWFiMzAzMzkxOTMwNzIuNjI1NDk4MTkxYzgzN2YyNGJhZjkxNzRiYzIzZTk0NThmZGQyNGNhZGQyZWY5OThjZDMwODAyYWFhYWQ0YmIzOA
 #EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/2e3834bc-2b60-4394-b403-57b82868af86/travel_escapes_WHITE_Bryan_Mcdaid.png" tvg-id="ch.12a8225588ca" group-title="Travel" source="Personal Free TV Kingdavid3g",Travel Escapes (1080p)
 https://videoelephantlimited-travelescapes-1-us.ohlscdn.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Travel" tvg-id="ch.cee208b7994b" source="Streaming-TV",TVS Travel Network (720p) [Not 24/7]
@@ -4574,6 +4468,8 @@ https://p2.usnlive.com/stream/msnbc.m3u8
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e3189902-0967-48a7-9d32-9401e34471c6/manifest.m3u8
 #EXTINF:-1 tvg-id="ch.b08cbede3e6d" tvg-logo="https://i.imgur.com/OAThfQx.png" group-title="TV Series" source="CeresLabX US TV",On Patrol: Live
 https://linear-1287.frequency.stream/mt/vizio/1287/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5d8beeb39b5d5d5f8c672530/colorLogoPNG.png" group-title="TV Series" tvg-id="ch.70759587bbb4" source="Streaming-TV",Pluto TV Lives
+http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d8beeb39b5d5d5f8c672530/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2b1452-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=bffb5ed7-ddb0-4c7b-9457-e8614af008a2
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/67817323dd7846fe546940dd/colorLogoPNG.png" tvg-id="ch.8c7a860f0354" group-title="TV Series" source="Personal Free TV Kingdavid3g",QVC2
 https://jmp2.uk/plu-67817323dd7846fe546940dd.m3u8
 #EXTINF:-1 tvg-chno="122" tvg-id="ch.97502c586d45" tvg-name="ROAR TV" tvg-logo="https://dtil.tmsimg.com/assets/s102116_ll_h15_ac.png?w=360&h=270" group-title="TV Series" source="Buddy",ROAR TV
@@ -4656,8 +4552,6 @@ http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/61
 https://d12gab6t5iutxf.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3400014LK_20240520T214723SQUARE.png" group-title="Weather" tvg-id="ch.6be2c6b9e8e3" source="Streaming-TV",WeatherSpy (720p) (Streaming-TV)
 https://beaece44.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1dlYXRoZXJTcHlfSExT/playlist.m3u8
-#EXTINF:-1 tvg-id="ch.d90b8727607d" group-title="Westerns" source="The TV App",[HD] Wyoming Cowboys vs Austin Peay State — In Progress (Source 1)
-https://chatgpt.hereisman.net/playlist/61708/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/68e9913c4a666b9054849832/colorLogoPNG_1762379692322.png" tvg-id="ch.b3871f9975b4" group-title="Westerns" source="Personal Free TV Kingdavid3g",Bonanza
 https://jmp2.uk/plu-68e9913c4a666b9054849832.m3u8
 #EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/7ef5e16ef5d95718b8e14b7bd657fa81/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1676573111716_cinevault_western_logo.png" tvg-id="ch.bd4c135c6d5e" group-title="Westerns" source="Personal Free TV Kingdavid3g",Cinevault Westerns (540p) [Geo-blocked]
@@ -4728,175 +4622,127 @@ http://193.47.62.41/hls/DKKK.m3u8
 https://chatgpt.hereisman.net/playlist/61707/load-playlist
 #EXTINF:-1 tvg-id="ch.6f782c98e1a7" group-title="Other" source="The TV App",[HD] Texas A&M Aggies vs Stanford Cardinal — In Progress (Source 1)
 https://chatgpt.hereisman.net/playlist/61715/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="429" tvg-id="ch.5a56634d84cc" tvg-name="[NBA Basketball] Atlanta Hawks vs Indiana Pacers (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA Basketball] Atlanta Hawks vs Indiana Pacers (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.55/hls/GIIII.m3u8
-#EXTINF:-1 tvg-chno="431" tvg-id="ch.1e045048dce8" tvg-name="[NBA Basketball] Dallas Mavericks vs Orlando Magic 1 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA Basketball] Dallas Mavericks vs Orlando Magic 1 (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.44/hls/YMMMA.m3u8
-#EXTINF:-1 tvg-chno="432" tvg-id="ch.7582fa3f7cb0" tvg-name="[NBA Basketball] Dallas Mavericks vs Orlando Magic 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA Basketball] Dallas Mavericks vs Orlando Magic 2 (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://live01-cn-ali.kdptepw.cn/live/41433024_tsc.m3u8
-#EXTINF:-1 tvg-chno="436" tvg-id="ch.9a978b710f91" tvg-name="[NBA Basketball] Milwaukee Bucks vs New York Knicks 1 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA Basketball] Milwaukee Bucks vs New York Knicks 1 (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.59/hls/YMMMAAAA.m3u8
-#EXTINF:-1 tvg-chno="439" tvg-id="ch.610cd89ebad4" tvg-name="[NBA Basketball] New Orleans Pelicans vs Los Angeles Lakers 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA Basketball] New Orleans Pelicans vs Los Angeles Lakers 2 (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://live01-cn-ali.kdptepw.cn/live/66236751_tsc.m3u8
-#EXTINF:-1 tvg-chno="444" tvg-id="ch.81a9aa4c9e44" tvg-name="[NBA Basketball] Phoenix Suns vs Sacramento Kings 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA Basketball] Phoenix Suns vs Sacramento Kings 2 (FAWA)
+#EXTINF:-1 tvg-chno="443" tvg-id="ch.81a9aa4c9e44" tvg-name="[NBA Basketball] Phoenix Suns vs Sacramento Kings 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA Basketball] Phoenix Suns vs Sacramento Kings 2 (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://live01-cn-ali.kdptepw.cn/live/19652808_tsc.m3u8
-#EXTINF:-1 tvg-chno="446" tvg-id="ch.ff3cdc5632f6" tvg-name="[NBA Basketball] San Antonio Spurs vs Toronto Raptors 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA Basketball] San Antonio Spurs vs Toronto Raptors 2 (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://live01-cn-ali.kdptepw.cn/live/90730257_tsc.m3u8
-#EXTINF:-1 tvg-chno="447" tvg-id="ch.04a20bc9efcb" tvg-name="[NBA] Atlanta Hawks vs Indiana Pacers (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Atlanta Hawks vs Indiana Pacers (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61696?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/61696/load-playlist
-#EXTINF:-1 tvg-chno="462" tvg-id="ch.688d058160f5" tvg-name="[NBA] Charlotte Hornets vs Boston Celtics | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Charlotte Hornets vs Boston Celtics | English (STRMGATE)
+#EXTINF:-1 tvg-chno="461" tvg-id="ch.688d058160f5" tvg-name="[NBA] Charlotte Hornets vs Boston Celtics | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Charlotte Hornets vs Boston Celtics | English (STRMGATE)
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910078
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://edge3.candyshop.st/live3/tv401910078/index.m3u8?st=KhwlN3tvKFDghboM3xrGOw&e=1796277614
-#EXTINF:-1 tvg-chno="464" tvg-id="ch.e376b643fe45" tvg-name="[NBA] Dallas Mavericks vs Orlando Magic (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Dallas Mavericks vs Orlando Magic (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61700?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/61700/load-playlist
-#EXTINF:-1 tvg-chno="471" tvg-id="ch.3ac05d37e510" tvg-name="[NBA] Denver Nuggets vs Philadelphia 76ers | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Denver Nuggets vs Philadelphia 76ers | English (STRMGATE)
+#EXTINF:-1 tvg-chno="468" tvg-id="ch.3ac05d37e510" tvg-name="[NBA] Denver Nuggets vs Philadelphia 76ers | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Denver Nuggets vs Philadelphia 76ers | English (STRMGATE)
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910077
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://edge3.candyshop.st/live3/tv401910077/index.m3u8?st=EeLPOjm1QGHoghHttw-8Vg&e=1796275808
-#EXTINF:-1 tvg-chno="482" tvg-id="ch.70c147ff7c14" tvg-name="[NBA] Grizzlies vs Pistons | Main Feed (FUTBOLX)" tvg-logo="https://i.ibb.co/WN6c7Wdc/1796254366969.jpg" group-title="Other" source="Doms9",[NBA] Grizzlies vs Pistons | Main Feed (FUTBOLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://tf.futbol-tv.online/griz/index.m3u8?token=c6c91af29a53acde146a6693ff0d9441cd2e8ec3-34e73c34fb74ee6d8f9c81bce4636ca1-1796270407-1796255707&remote=no_check_ip
-#EXTINF:-1 tvg-chno="483" tvg-id="ch.4ce1d211e7e7" tvg-name="[NBA] Hornets vs Celtics | Main Feed (FUTBOLX)" tvg-logo="https://i.ibb.co/4Ry0HLZV/1796254308912.jpg" group-title="Other" source="Doms9",[NBA] Hornets vs Celtics | Main Feed (FUTBOLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://tf.futbol-tv.online/horn/index.m3u8?token=c3f45b480aa5a5c4de4a8e4d2c5123a1983cedd9-acc943501b078307889f624732a2315c-1796270407-1796255707&remote=no_check_ip
-#EXTINF:-1 tvg-chno="485" tvg-id="ch.2e866361b0ec" tvg-name="[NBA] Indiana Pacers vs Atlanta Hawks (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Indiana Pacers vs Atlanta Hawks (MP66)
-#EXTVLCOPT:http-referrer=https://nba24all.ir
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://node-c899cd92.mlb9.com/6b112f98.564b7522i5c3b601d.1c394.4745a362/free.live.nba/master.m3u8
-#EXTINF:-1 tvg-chno="486" tvg-id="ch.aca59cae3fba" tvg-name="[NBA] Indiana Pacers vs Atlanta Hawks | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Indiana Pacers vs Atlanta Hawks | English (STRMGATE)
-#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910085
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://edge3.candyshop.st/live3/tv401910085/index.m3u8?st=ATImx_aN7cBYtYy7DjsCCA&e=1796279411
-#EXTINF:-1 tvg-chno="487" tvg-id="ch.199c4879dc8a" tvg-name="[NBA] Kings vs Suns | Main Feed (FUTBOLX)" tvg-logo="https://i.ibb.co/My9ygB4B/1796254344942.jpg" group-title="Other" source="Doms9",[NBA] Kings vs Suns | Main Feed (FUTBOLX)
+#EXTINF:-1 tvg-chno="482" tvg-id="ch.199c4879dc8a" tvg-name="[NBA] Kings vs Suns | Main Feed (FUTBOLX)" tvg-logo="https://i.ibb.co/My9ygB4B/1796254344942.jpg" group-title="Other" source="Doms9",[NBA] Kings vs Suns | Main Feed (FUTBOLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://tf.futbol-tv.online/kings/index.m3u8?token=d2fa89a87d768dcfd427f7ca2250cc642d63e9e0-ff3c6ad75238406d697b90c209eab056-1796275812-1796261112&remote=no_check_ip
-#EXTINF:-1 tvg-chno="488" tvg-id="ch.29e6f54faafd" tvg-name="[NBA] Knicks vs Bucks | Main Feed (FUTBOLX)" tvg-logo="https://i.ibb.co/bg687PyD/1796254329837.jpg" group-title="Other" source="Doms9",[NBA] Knicks vs Bucks | Main Feed (FUTBOLX)
+#EXTINF:-1 tvg-chno="483" tvg-id="ch.29e6f54faafd" tvg-name="[NBA] Knicks vs Bucks | Main Feed (FUTBOLX)" tvg-logo="https://i.ibb.co/bg687PyD/1796254329837.jpg" group-title="Other" source="Doms9",[NBA] Knicks vs Bucks | Main Feed (FUTBOLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://tf.futbol-tv.online/knic/index.m3u8?token=d72429ccd36a33a3321f762ae15d18c06bdcc96e-8d73285ebf811544cd2a7da1af6c0eda-1796272208-1796257508&remote=no_check_ip
-#EXTINF:-1 tvg-chno="491" tvg-id="ch.2c6b7ada58fe" tvg-name="[NBA] Lakers vs Pelicans | Main Feed (FUTBOLX)" tvg-logo="https://i.ibb.co/wrW6CZ54/1796254323739.jpg" group-title="Other" source="Doms9",[NBA] Lakers vs Pelicans | Main Feed (FUTBOLX)
+#EXTINF:-1 tvg-chno="486" tvg-id="ch.2c6b7ada58fe" tvg-name="[NBA] Lakers vs Pelicans | Main Feed (FUTBOLX)" tvg-logo="https://i.ibb.co/wrW6CZ54/1796254323739.jpg" group-title="Other" source="Doms9",[NBA] Lakers vs Pelicans | Main Feed (FUTBOLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://tf.futbol-tv.online/lak/index.m3u8?token=0051247342ed74e27b657258d0df4aba3328a683-754b26feea8364c5f60e9da59d894142-1796272208-1796257508&remote=no_check_ip
-#EXTINF:-1 tvg-chno="495" tvg-id="ch.4fb643b3b03c" tvg-name="[NBA] Los Angeles Lakers vs New Orleans Pelicans (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Los Angeles Lakers vs New Orleans Pelicans (MP66)
+#EXTINF:-1 tvg-chno="487" tvg-id="ch.127a3afa9fdc" tvg-name="[NBA] Los Angeles Clippers vs Minnesota Timberwolves (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Los Angeles Clippers vs Minnesota Timberwolves (iSTRMEAST)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61723?ad=111
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/61723/load-playlist
+#EXTINF:-1 tvg-chno="491" tvg-id="ch.4fb643b3b03c" tvg-name="[NBA] Los Angeles Lakers vs New Orleans Pelicans (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Los Angeles Lakers vs New Orleans Pelicans (MP66)
 #EXTVLCOPT:http-referrer=https://nba24all.ir
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://node-8bba18be.mlb9.com/6b112f98.24a4b2abi5c3b601d.1bffa.92b01b93/free.live.nba/master.m3u8
-#EXTINF:-1 tvg-chno="496" tvg-id="ch.04bb5d4a659f" tvg-name="[NBA] Los Angeles Lakers vs New Orleans Pelicans | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Los Angeles Lakers vs New Orleans Pelicans | English (STRMGATE)
+#EXTINF:-1 tvg-chno="492" tvg-id="ch.04bb5d4a659f" tvg-name="[NBA] Los Angeles Lakers vs New Orleans Pelicans | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Los Angeles Lakers vs New Orleans Pelicans | English (STRMGATE)
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910081
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://edge2.candyshop.st/live3/tv401910081/index.m3u8?st=76vuhZym1szqz70MZvoCeA&e=1796279410
-#EXTINF:-1 tvg-chno="497" tvg-id="ch.aca9dbed4767" tvg-name="[NBA] Magic vs Mavericks | Main Feed (FUTBOLX)" tvg-logo="https://i.ibb.co/zVJKnMLt/1796254334931.jpg" group-title="Other" source="Doms9",[NBA] Magic vs Mavericks | Main Feed (FUTBOLX)
+#EXTINF:-1 tvg-chno="493" tvg-id="ch.aca9dbed4767" tvg-name="[NBA] Magic vs Mavericks | Main Feed (FUTBOLX)" tvg-logo="https://i.ibb.co/zVJKnMLt/1796254334931.jpg" group-title="Other" source="Doms9",[NBA] Magic vs Mavericks | Main Feed (FUTBOLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://tf.futbol-tv.online/magic/index.m3u8?token=2ba1e8ef99cf4a2cf088fe877f6d8d5d51cbcb91-cbd60191c85d1d35de4535bc82404b3b-1796272208-1796257508&remote=no_check_ip
-#EXTINF:-1 tvg-chno="500" tvg-id="ch.dd39bc4bd5e3" tvg-name="[NBA] Memphis Grizzlies vs Detroit Pistons | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Memphis Grizzlies vs Detroit Pistons | English (STRMGATE)
+#EXTINF:-1 tvg-chno="494" tvg-id="ch.dd39bc4bd5e3" tvg-name="[NBA] Memphis Grizzlies vs Detroit Pistons | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Memphis Grizzlies vs Detroit Pistons | English (STRMGATE)
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910076
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://edge2.candyshop.st/live3/tv401910076/index.m3u8?st=HP8VpKCVXXfCZ9aLT9w5ag&e=1796275808
-#EXTINF:-1 tvg-chno="503" tvg-id="ch.3e31bca2856b" tvg-name="[NBA] Milwaukee Bucks vs New York Knicks (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Milwaukee Bucks vs New York Knicks (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61703?ad=111
+#EXTINF:-1 tvg-chno="503" tvg-id="ch.539c6dc99863" tvg-name="[NBA] Minnesota Timberwolves vs LA Clippers | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Minnesota Timberwolves vs LA Clippers | English (STRMGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910084
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/61703/load-playlist
-#EXTINF:-1 tvg-chno="511" tvg-id="ch.aa3117fb9cb1" tvg-name="[NBA] Nets vs Thunder | Main Feed (FUTBOLX)" tvg-logo="https://i.ibb.co/cS3zc7jW/1796254313544.jpg" group-title="Other" source="Doms9",[NBA] Nets vs Thunder | Main Feed (FUTBOLX)
+https://edge3.candyshop.st/live3/tv401910084/index.m3u8?st=hvW7NWyEhEk9wH4sF4pKnw&e=1796277614
+#EXTINF:-1 tvg-chno="504" tvg-id="ch.e67b88a62891" tvg-name="[NBA] Minnesota Timberwolves vs Los Angeles Clippers (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Minnesota Timberwolves vs Los Angeles Clippers (MP66)
+#EXTVLCOPT:http-referrer=https://nba24all.ir
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://node-c899cd92.mlb9.com/6b1152bf.4e6ad94ei5c3b601d.1c02c.8b1cb2a6/free.live.nba/master.m3u8
+#EXTINF:-1 tvg-chno="505" tvg-id="ch.aa3117fb9cb1" tvg-name="[NBA] Nets vs Thunder | Main Feed (FUTBOLX)" tvg-logo="https://i.ibb.co/cS3zc7jW/1796254313544.jpg" group-title="Other" source="Doms9",[NBA] Nets vs Thunder | Main Feed (FUTBOLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://tf.futbol-tv.online/nets/index.m3u8?token=0ac002079db469a1d25d672abc1009fb2251ce2b-41e11c4e1d8e3fe36d888113d6907667-1796272207-1796257507&remote=no_check_ip
-#EXTINF:-1 tvg-chno="512" tvg-id="ch.2585e39df59c" tvg-name="[NBA] New Orleans Pelicans vs Los Angeles Lakers (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] New Orleans Pelicans vs Los Angeles Lakers (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61702?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/61702/load-playlist
-#EXTINF:-1 tvg-chno="519" tvg-id="ch.3f40777d7e32" tvg-name="[NBA] New York Knicks vs Milwaukee Bucks | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] New York Knicks vs Milwaukee Bucks | English (STRMGATE)
+#EXTINF:-1 tvg-chno="513" tvg-id="ch.3f40777d7e32" tvg-name="[NBA] New York Knicks vs Milwaukee Bucks | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] New York Knicks vs Milwaukee Bucks | English (STRMGATE)
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910080
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://edge3.candyshop.st/live3/tv401910080/index.m3u8?st=G6K40bKbag8r_XWkPaYsyw&e=1796279410
-#EXTINF:-1 tvg-chno="520" tvg-id="ch.d4256f583b7e" tvg-name="[NBA] Nuggets vs 76ers | Main Feed (FUTBOLX)" tvg-logo="https://i.ibb.co/MkdFG592/1796254360231.jpg" group-title="Other" source="Doms9",[NBA] Nuggets vs 76ers | Main Feed (FUTBOLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://tf.futbol-tv.online/nugg/index.m3u8?token=18f05d23e1c7eeda70ae39724e611764481f0970-c93af9af8ccc22eece5fef521fbca380-1796270407-1796255707&remote=no_check_ip
-#EXTINF:-1 tvg-chno="527" tvg-id="ch.c7d4f29809a9" tvg-name="[NBA] Orlando Magic vs Dallas Mavericks (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Orlando Magic vs Dallas Mavericks (MP66)
+#EXTINF:-1 tvg-chno="520" tvg-id="ch.c7d4f29809a9" tvg-name="[NBA] Orlando Magic vs Dallas Mavericks (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Orlando Magic vs Dallas Mavericks (MP66)
 #EXTVLCOPT:http-referrer=https://nba24all.ir
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://node-b351e589.4587.website/6b112f97.5c3a78b5i5c3b601d.1bfe8.67266492/free.live.nba/master.m3u8
-#EXTINF:-1 tvg-chno="528" tvg-id="ch.01631b148e27" tvg-name="[NBA] Orlando Magic vs Dallas Mavericks | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Orlando Magic vs Dallas Mavericks | English (STRMGATE)
+#EXTINF:-1 tvg-chno="521" tvg-id="ch.01631b148e27" tvg-name="[NBA] Orlando Magic vs Dallas Mavericks | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Orlando Magic vs Dallas Mavericks | English (STRMGATE)
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910079
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://edge3.candyshop.st/live3/tv401910079/index.m3u8?st=yw8uUkWwavEpKbcQsd2X3w&e=1796279409
-#EXTINF:-1 tvg-chno="529" tvg-id="ch.6886d9e2e83a" tvg-name="[NBA] Pacers vs Hawks | Main Feed (FUTBOLX)" tvg-logo="https://i.ibb.co/nqjNmWzG/1796254318951.jpg" group-title="Other" source="Doms9",[NBA] Pacers vs Hawks | Main Feed (FUTBOLX)
+#EXTINF:-1 tvg-chno="522" tvg-id="ch.6886d9e2e83a" tvg-name="[NBA] Pacers vs Hawks | Main Feed (FUTBOLX)" tvg-logo="https://i.ibb.co/nqjNmWzG/1796254318951.jpg" group-title="Other" source="Doms9",[NBA] Pacers vs Hawks | Main Feed (FUTBOLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://tf.futbol-tv.online/pac/index.m3u8?token=90168821d4b2acd4359bcafadab0cd9ab3b20a29-7217e880c8b88247479093bfd45f68d5-1796272207-1796257507&remote=no_check_ip
-#EXTINF:-1 tvg-chno="535" tvg-id="ch.9e44b8978397" tvg-name="[NBA] Phoenix Suns vs Sacramento Kings (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Phoenix Suns vs Sacramento Kings (iSTRMEAST)
+#EXTINF:-1 tvg-chno="528" tvg-id="ch.9e44b8978397" tvg-name="[NBA] Phoenix Suns vs Sacramento Kings (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Phoenix Suns vs Sacramento Kings (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61710?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/61710/load-playlist
-#EXTINF:-1 tvg-chno="541" tvg-id="ch.78acc2a64089" tvg-name="[NBA] Raptors vs Spurs | Main Feed (FUTBOLX)" tvg-logo="https://i.ibb.co/N6pgX3v6/1796254340136.jpg" group-title="Other" source="Doms9",[NBA] Raptors vs Spurs | Main Feed (FUTBOLX)
+#EXTINF:-1 tvg-chno="534" tvg-id="ch.78acc2a64089" tvg-name="[NBA] Raptors vs Spurs | Main Feed (FUTBOLX)" tvg-logo="https://i.ibb.co/N6pgX3v6/1796254340136.jpg" group-title="Other" source="Doms9",[NBA] Raptors vs Spurs | Main Feed (FUTBOLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://tf.futbol-tv.online/rapt/index.m3u8?token=f06b27385d40b3d6f67f50d825fc36ef9c505499-2a4debc55809ec0e4914a8002bb05618-1796272208-1796257508&remote=no_check_ip
-#EXTINF:-1 tvg-chno="543" tvg-id="ch.a53db5373934" tvg-name="[NBA] Sacramento Kings vs Phoenix Suns (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Sacramento Kings vs Phoenix Suns (MP66)
+#EXTINF:-1 tvg-chno="536" tvg-id="ch.a53db5373934" tvg-name="[NBA] Sacramento Kings vs Phoenix Suns (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Sacramento Kings vs Phoenix Suns (MP66)
 #EXTVLCOPT:http-referrer=https://nba24all.ir
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://node-d1d6a0d2.mlb9.com/6b113da9.471cea1bi5c3b601d.1c014.98d2cb73/free.live.nba/master.m3u8
-#EXTINF:-1 tvg-chno="544" tvg-id="ch.73b2d406161c" tvg-name="[NBA] Sacramento Kings vs Phoenix Suns | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Sacramento Kings vs Phoenix Suns | English (STRMGATE)
+#EXTINF:-1 tvg-chno="537" tvg-id="ch.73b2d406161c" tvg-name="[NBA] Sacramento Kings vs Phoenix Suns | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Sacramento Kings vs Phoenix Suns | English (STRMGATE)
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910083
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://edge3.candyshop.st/live3/tv401910083/index.m3u8?st=I6khbhsLyc15F0Hg3ixq4g&e=1796272213
-#EXTINF:-1 tvg-chno="545" tvg-id="ch.1eccf6cbf42c" tvg-name="[NBA] San Antonio Spurs vs Toronto Raptors (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] San Antonio Spurs vs Toronto Raptors (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61699?ad=111
+#EXTINF:-1 tvg-chno="543" tvg-id="ch.40112bdb03a4" tvg-name="[NBA] Timberwolves vs Clippers | Main Feed (FUTBOLX)" tvg-logo="https://i.ibb.co/6Jf1fpcB/1796254349747.jpg" group-title="Other" source="Doms9",[NBA] Timberwolves vs Clippers | Main Feed (FUTBOLX)
+#EXTVLCOPT:http-referrer=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/61699/load-playlist
-#EXTINF:-1 tvg-chno="552" tvg-id="ch.beaea87e0790" tvg-name="[NBA] Toronto Raptors vs San Antonio Spurs | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Toronto Raptors vs San Antonio Spurs | English (STRMGATE)
+https://tf.futbol-tv.online/timb/index.m3u8?token=bab193e02a9e9bce633e988cc87cae56c67fb200-f5a2e428b747f166ac82b713aafab900-1796281207-1796266507&remote=no_check_ip
+#EXTINF:-1 tvg-chno="545" tvg-id="ch.beaea87e0790" tvg-name="[NBA] Toronto Raptors vs San Antonio Spurs | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Other" source="Doms9",[NBA] Toronto Raptors vs San Antonio Spurs | English (STRMGATE)
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910088
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://edge3.candyshop.st/live3/tv401910088/index.m3u8?st=aAU1C5tCWpngDsXUlq2TCw&e=1796279412
-#EXTINF:-1 tvg-chno="557" tvg-id="ch.a60bce6e69ae" tvg-name="[NCAA Men] Miami vs Alabama (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Other" source="Doms9",[NCAA Men] Miami vs Alabama (iSTRMEAST)
+#EXTINF:-1 tvg-chno="547" tvg-id="ch.a60bce6e69ae" tvg-name="[NCAA Men] Miami vs Alabama (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Other" source="Doms9",[NCAA Men] Miami vs Alabama (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61716?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/61716/load-playlist
-#EXTINF:-1 tvg-chno="572" tvg-id="ch.dcb9bf739176" tvg-name="[NCAA Women] Southern Methodist Mustangs vs Georgia Bulldogs (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Other" source="Doms9",[NCAA Women] Southern Methodist Mustangs vs Georgia Bulldogs (iSTRMEAST)
+#EXTINF:-1 tvg-chno="552" tvg-id="ch.106d09f50d46" tvg-name="[NCAA Men] USC vs Washington (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Other" source="Doms9",[NCAA Men] USC vs Washington (iSTRMEAST)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61722?ad=111
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/61722/load-playlist
+#EXTINF:-1 tvg-chno="560" tvg-id="ch.dcb9bf739176" tvg-name="[NCAA Women] Southern Methodist Mustangs vs Georgia Bulldogs (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Other" source="Doms9",[NCAA Women] Southern Methodist Mustangs vs Georgia Bulldogs (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61713?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/61713/load-playlist
-#EXTINF:-1 tvg-chno="573" tvg-id="ch.3602d54f295b" tvg-name="[NCAA Women] Texas Longhorns vs Louisville Cardinals (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Other" source="Doms9",[NCAA Women] Texas Longhorns vs Louisville Cardinals (iSTRMEAST)
+#EXTINF:-1 tvg-chno="561" tvg-id="ch.3602d54f295b" tvg-name="[NCAA Women] Texas Longhorns vs Louisville Cardinals (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Other" source="Doms9",[NCAA Women] Texas Longhorns vs Louisville Cardinals (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61717?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/61717/load-playlist
-#EXTINF:-1 tvg-chno="589" tvg-id="ch.4fbf88f4c578" tvg-name="[NHL] Montréal Canadiens vs Tampa Bay Lightning (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Other" source="Doms9",[NHL] Montréal Canadiens vs Tampa Bay Lightning (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61691?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/61691/load-playlist
-#EXTINF:-1 tvg-chno="597" tvg-id="ch.ce726884e79d" tvg-name="[NHL] Tampa Bay Lightning vs Montreal Canadiens | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Other" source="Doms9",[NHL] Tampa Bay Lightning vs Montreal Canadiens | English (STRMGATE)
+#EXTINF:-1 tvg-chno="585" tvg-id="ch.ce726884e79d" tvg-name="[NHL] Tampa Bay Lightning vs Montreal Canadiens | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Other" source="Doms9",[NHL] Tampa Bay Lightning vs Montreal Canadiens | English (STRMGATE)
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401892840
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://edge2.candyshop.st/live3/tv401892840/index.m3u8?st=S2HR6C-YK1mm0CtyJYwTKA&e=1796277607
-#EXTINF:-1 tvg-chno="598" tvg-id="ch.0eaa3516837b" tvg-name="[NHL] Utah Mammoth vs Winnipeg Jets (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Other" source="Doms9",[NHL] Utah Mammoth vs Winnipeg Jets (iSTRMEAST)
+#EXTINF:-1 tvg-chno="586" tvg-id="ch.0eaa3516837b" tvg-name="[NHL] Utah Mammoth vs Winnipeg Jets (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Other" source="Doms9",[NHL] Utah Mammoth vs Winnipeg Jets (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61718?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/61718/load-playlist
-#EXTINF:-1 tvg-chno="602" tvg-id="ch.8d57dd8ef2f3" tvg-name="[NHL] Winnipeg Jets vs Utah Mammoth | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Other" source="Doms9",[NHL] Winnipeg Jets vs Utah Mammoth | English (STRMGATE)
+#EXTINF:-1 tvg-chno="590" tvg-id="ch.8d57dd8ef2f3" tvg-name="[NHL] Winnipeg Jets vs Utah Mammoth | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Other" source="Doms9",[NHL] Winnipeg Jets vs Utah Mammoth | English (STRMGATE)
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401892842
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://edge2.candyshop.st/live3/tv401892842/index.m3u8?st=1mgDCG6kJq1UWWz4p5ymzw&e=1796274007
@@ -5114,6 +4960,9 @@ https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2f
 https://streams2.sofast.tv/sofastplayout/b7867c83-0c17-4de2-a74b-beb972c4f342_1000015693_HLS/master.m3u8
 #EXTINF:-1 tvg-id="ch.d8dd0c692eed" group-title="Other" source="Personal Free TV Kingdavid3g",Motorvision (1080p)
 https://mvg-mv-xumo.otteravision.com/mvg/mv/mv.m3u8
+#EXTINF:-1 tvg-chno="98" tvg-id="ch.f77a6e29d83a" tvg-name="MSG" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10979_dark_360w_270h.png" group-title="Other" source="Doms9",MSG (Doms9)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf32/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjMyOjE3OTYyODQ4MDUyODg6Y2RubGl2ZXR2LnR2OmFjNDg4OGU1Y2Y1YWRmNDYuOGNhZmIzZTM0ZWEwMzdlOGI5NjUxYzJiZDRlMGJiY2JlZmMyZDRiYjJjNjZhMmUzZjhmYTEyYzc4MzYwMzAwMg
 #EXTINF:-1 tvg-id="ch.ee9c53e1e1c8" tvg-logo="https://i.imgur.com/JxoAR4j.png" group-title="Other" source="CeresLabX US TV",MTC
 https://mtchls.wns.live/hls/stream.m3u8
 #EXTINF:-1 group-title="Other" tvg-id="ch.c305c4d706bf" source="Streaming-TV",Mundo Geek
@@ -5284,24 +5133,34 @@ http://193.47.62.41/hls/RIIIA.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.41/hls/afff.m3u8
-#EXTINF:-1 tvg-id="ch.3bdf034a4745" group-title="Not Working" source="The TV App",[HD] New Orleans Pelicans vs Los Angeles Lakers — In Progress (Source 1)
-https://chatgpt.hereisman.net/playlist/61701/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="ch.cf4fb03535e5" group-title="Not Working" source="The TV App",[HD] San Antonio Spurs vs Toronto Raptors — In Progress (Source 1)
-https://chatgpt.hereisman.net/playlist/61705/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="ch.0933ae47deb4" group-title="Not Working" source="The TV App",[HD] Utah Utes vs California Golden Bears — In Progress (Source 1)
-https://chatgpt.hereisman.net/playlist/61709/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="407" tvg-id="ch.b5e05e80178a" tvg-name="[MLS League] St Louis City vs Los Angeles FC (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/19.png" group-title="Not Working" source="Doms9",[MLS League] St Louis City vs Los Angeles FC (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.41/hls/RIIIAA.m3u8
 #EXTINF:-1 tvg-chno="413" tvg-id="ch.18da85e69bea" tvg-name="[MLS] New England Revolution vs Philadelphia Union (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/19.png" group-title="Not Working" source="Doms9",[MLS] New England Revolution vs Philadelphia Union (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61711?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/61711/load-playlist-multi
+#EXTINF:-1 tvg-chno="426" tvg-id="ch.0e23e2c6a0cf" tvg-name="[MLS] St.Louis City vs Los Angeles FC (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/19.png" group-title="Not Working" source="Doms9",[MLS] St.Louis City vs Los Angeles FC (iSTRMEAST)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61721?ad=111
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/61721/load-playlist-multi
+#EXTINF:-1 tvg-chno="429" tvg-id="ch.5a56634d84cc" tvg-name="[NBA Basketball] Atlanta Hawks vs Indiana Pacers (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA Basketball] Atlanta Hawks vs Indiana Pacers (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.55/hls/GIIII.m3u8
 #EXTINF:-1 tvg-chno="430" tvg-id="ch.6f8d888ddd2a" tvg-name="[NBA Basketball] Boston Celtics vs Charlotte Hornets 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA Basketball] Boston Celtics vs Charlotte Hornets 2 (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://live01-cn-ali.kdptepw.cn/live/28466045_tsc.m3u8
+#EXTINF:-1 tvg-chno="431" tvg-id="ch.1e045048dce8" tvg-name="[NBA Basketball] Dallas Mavericks vs Orlando Magic 1 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA Basketball] Dallas Mavericks vs Orlando Magic 1 (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.44/hls/YMMMA.m3u8
+#EXTINF:-1 tvg-chno="432" tvg-id="ch.7582fa3f7cb0" tvg-name="[NBA Basketball] Dallas Mavericks vs Orlando Magic 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA Basketball] Dallas Mavericks vs Orlando Magic 2 (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://live01-cn-ali.kdptepw.cn/live/41433024_tsc.m3u8
+#EXTINF:-1 tvg-chno="436" tvg-id="ch.9a978b710f91" tvg-name="[NBA Basketball] Milwaukee Bucks vs New York Knicks 1 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA Basketball] Milwaukee Bucks vs New York Knicks 1 (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.59/hls/YMMMAAAA.m3u8
 #EXTINF:-1 tvg-chno="437" tvg-id="ch.e160717854ce" tvg-name="[NBA Basketball] Milwaukee Bucks vs New York Knicks 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA Basketball] Milwaukee Bucks vs New York Knicks 2 (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -5310,143 +5169,175 @@ https://live01-cn-ali.kdptepw.cn/live/09436024_tsc.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.50/hls/YMMMAAAAAQQ.m3u8
-#EXTINF:-1 tvg-chno="442" tvg-id="ch.b532696d7ffa" tvg-name="[NBA Basketball] Philadelphia 76ers vs Denver Nuggets 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA Basketball] Philadelphia 76ers vs Denver Nuggets 2 (FAWA)
+#EXTINF:-1 tvg-chno="439" tvg-id="ch.610cd89ebad4" tvg-name="[NBA Basketball] New Orleans Pelicans vs Los Angeles Lakers 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA Basketball] New Orleans Pelicans vs Los Angeles Lakers 2 (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://live01-cn-ali.kdptepw.cn/live/21587563_tsc.m3u8
-#EXTINF:-1 tvg-chno="452" tvg-id="ch.0865e98d0a24" tvg-name="[NBA] Boston Celtics vs Charlotte Hornets (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] Boston Celtics vs Charlotte Hornets (iSTRMEAST)
+https://live01-cn-ali.kdptepw.cn/live/66236751_tsc.m3u8
+#EXTINF:-1 tvg-chno="440" tvg-id="ch.0c597af98f90" tvg-name="[NBA Basketball] Oklahoma City Thunder vs Brooklyn Nets 1 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA Basketball] Oklahoma City Thunder vs Brooklyn Nets 1 (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.55/hls/GIIIIQ.m3u8
+#EXTINF:-1 tvg-chno="441" tvg-id="ch.b2ce9717acf3" tvg-name="[NBA Basketball] Oklahoma City Thunder vs Brooklyn Nets 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA Basketball] Oklahoma City Thunder vs Brooklyn Nets 2 (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://live01-cn-ali.kdptepw.cn/live/26911896_tsc.m3u8
+#EXTINF:-1 tvg-chno="445" tvg-id="ch.ff3cdc5632f6" tvg-name="[NBA Basketball] San Antonio Spurs vs Toronto Raptors 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA Basketball] San Antonio Spurs vs Toronto Raptors 2 (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://live01-cn-ali.kdptepw.cn/live/90730257_tsc.m3u8
+#EXTINF:-1 tvg-chno="446" tvg-id="ch.04a20bc9efcb" tvg-name="[NBA] Atlanta Hawks vs Indiana Pacers (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] Atlanta Hawks vs Indiana Pacers (iSTRMEAST)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61696?ad=111
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/61696/load-playlist
+#EXTINF:-1 tvg-chno="451" tvg-id="ch.0865e98d0a24" tvg-name="[NBA] Boston Celtics vs Charlotte Hornets (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] Boston Celtics vs Charlotte Hornets (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61692?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/61692/load-playlist
-#EXTINF:-1 tvg-chno="460" tvg-id="ch.0046fe89fc7b" tvg-name="[NBA] Charlotte Hornets at Boston Celtics (SPRTSPASS)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] Charlotte Hornets at Boston Celtics (SPRTSPASS)
+#EXTINF:-1 tvg-chno="457" tvg-id="ch.030a7ef88346" tvg-name="[NBA] Brooklyn Nets vs Oklahoma City Thunder (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] Brooklyn Nets vs Oklahoma City Thunder (MP66)
+#EXTVLCOPT:http-referrer=https://nba24all.ir
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://node-d1d6a0d2.mlb9.com/6b112f97.8b9cccd7i5c3b601d.1c00b.02f649b3/free.live.nba/master.m3u8
+#EXTINF:-1 tvg-chno="459" tvg-id="ch.0046fe89fc7b" tvg-name="[NBA] Charlotte Hornets at Boston Celtics (SPRTSPASS)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] Charlotte Hornets at Boston Celtics (SPRTSPASS)
 #EXTVLCOPT:http-referrer=https://streamseast.dad
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://barksignal.s3.eu-north-1.amazonaws.com/celtics.m3u8
-#EXTINF:-1 tvg-chno="461" tvg-id="ch.7a321a6df4fa" tvg-name="[NBA] Charlotte Hornets vs Boston Celtics (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] Charlotte Hornets vs Boston Celtics (MP66)
+#EXTINF:-1 tvg-chno="460" tvg-id="ch.7a321a6df4fa" tvg-name="[NBA] Charlotte Hornets vs Boston Celtics (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] Charlotte Hornets vs Boston Celtics (MP66)
 #EXTVLCOPT:http-referrer=https://nba24all.ir
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://node-cff538bd.mlb9.com/6b11288f.50407081i5c3b601d.1bfcf.341776cb/free.live.nba/master.m3u8
-#EXTINF:-1 tvg-chno="470" tvg-id="ch.225ee70e6c11" tvg-name="[NBA] Denver Nuggets vs Philadelphia 76ers (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] Denver Nuggets vs Philadelphia 76ers (MP66)
-#EXTVLCOPT:http-referrer=https://nba24all.ir
+#EXTINF:-1 tvg-chno="463" tvg-id="ch.e376b643fe45" tvg-name="[NBA] Dallas Mavericks vs Orlando Magic (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] Dallas Mavericks vs Orlando Magic (iSTRMEAST)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61700?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://node-3cc54a6d.4587.website/6b112187.1db1abb2i5c3b601d.1bfbe.ae8c64b1/free.live.nba/master.m3u8
-#EXTINF:-1 tvg-chno="472" tvg-id="ch.af5fab354900" tvg-name="[NBA] Detroit Pistons vs Memphis Grizzlies (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] Detroit Pistons vs Memphis Grizzlies (iSTRMEAST)
+https://chatgpt.hereisman.net/playlist/61700/load-playlist
+#EXTINF:-1 tvg-chno="469" tvg-id="ch.af5fab354900" tvg-name="[NBA] Detroit Pistons vs Memphis Grizzlies (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] Detroit Pistons vs Memphis Grizzlies (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61679?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/61679/load-playlist
-#EXTINF:-1 tvg-chno="494" tvg-id="ch.b5161bd47e2a" tvg-name="[NBA] Los Angeles Lakers at New Orleans Pelicans (SPRTSPASS)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] Los Angeles Lakers at New Orleans Pelicans (SPRTSPASS)
+#EXTINF:-1 tvg-chno="480" tvg-id="ch.2e866361b0ec" tvg-name="[NBA] Indiana Pacers vs Atlanta Hawks (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] Indiana Pacers vs Atlanta Hawks (MP66)
+#EXTVLCOPT:http-referrer=https://nba24all.ir
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://node-c899cd92.mlb9.com/6b112f98.564b7522i5c3b601d.1c394.4745a362/free.live.nba/master.m3u8
+#EXTINF:-1 tvg-chno="481" tvg-id="ch.aca59cae3fba" tvg-name="[NBA] Indiana Pacers vs Atlanta Hawks | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] Indiana Pacers vs Atlanta Hawks | English (STRMGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910085
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://edge3.candyshop.st/live3/tv401910085/index.m3u8?st=ATImx_aN7cBYtYy7DjsCCA&e=1796279411
+#EXTINF:-1 tvg-chno="490" tvg-id="ch.b5161bd47e2a" tvg-name="[NBA] Los Angeles Lakers at New Orleans Pelicans (SPRTSPASS)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] Los Angeles Lakers at New Orleans Pelicans (SPRTSPASS)
 #EXTVLCOPT:http-referrer=https://streamseast.dad
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://barksignal.s3.eu-north-1.amazonaws.com/lakers.m3u8
-#EXTINF:-1 tvg-chno="499" tvg-id="ch.9d9993cf19c8" tvg-name="[NBA] Memphis Grizzlies vs Detroit Pistons (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] Memphis Grizzlies vs Detroit Pistons (MP66)
-#EXTVLCOPT:http-referrer=https://nba24all.ir
+#EXTINF:-1 tvg-chno="497" tvg-id="ch.3e31bca2856b" tvg-name="[NBA] Milwaukee Bucks vs New York Knicks (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] Milwaukee Bucks vs New York Knicks (iSTRMEAST)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61703?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://node-3cc54a6d.4587.website/6b112187.fc71b938i5c3b601d.1bfbc.d771ce39/free.live.nba/master.m3u8
-#EXTINF:-1 tvg-chno="517" tvg-id="ch.014a3bd72aa0" tvg-name="[NBA] New York Knicks at Milwaukee Bucks (SPRTSPASS)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] New York Knicks at Milwaukee Bucks (SPRTSPASS)
+https://chatgpt.hereisman.net/playlist/61703/load-playlist
+#EXTINF:-1 tvg-chno="502" tvg-id="ch.f85c80c45433" tvg-name="[NBA] Minnesota Timberwolves at LA Clippers (SPRTSPASS)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] Minnesota Timberwolves at LA Clippers (SPRTSPASS)
+#EXTVLCOPT:http-referrer=https://streamseast.dad
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://stonenode.s3.eu-north-1.amazonaws.com/wolves.m3u8
+#EXTINF:-1 tvg-chno="506" tvg-id="ch.2585e39df59c" tvg-name="[NBA] New Orleans Pelicans vs Los Angeles Lakers (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] New Orleans Pelicans vs Los Angeles Lakers (iSTRMEAST)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61702?ad=111
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/61702/load-playlist
+#EXTINF:-1 tvg-chno="511" tvg-id="ch.014a3bd72aa0" tvg-name="[NBA] New York Knicks at Milwaukee Bucks (SPRTSPASS)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] New York Knicks at Milwaukee Bucks (SPRTSPASS)
 #EXTVLCOPT:http-referrer=https://streamseast.dad
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://barksignal.s3.eu-north-1.amazonaws.com/knicks.m3u8
-#EXTINF:-1 tvg-chno="518" tvg-id="ch.b8f88305bf04" tvg-name="[NBA] New York Knicks vs Milwaukee Bucks (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] New York Knicks vs Milwaukee Bucks (MP66)
+#EXTINF:-1 tvg-chno="512" tvg-id="ch.b8f88305bf04" tvg-name="[NBA] New York Knicks vs Milwaukee Bucks (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] New York Knicks vs Milwaukee Bucks (MP66)
 #EXTVLCOPT:http-referrer=https://nba24all.ir
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://node-f6ba8d9f.4587.website/6b112f97.9824357ei5c3b601d.1cc81.e8e4ccbf/free.live.sportsnet/master.m3u8
-#EXTINF:-1 tvg-chno="530" tvg-id="ch.11fbd7443373" tvg-name="[NBA] Philadelphia 76ers vs Denver Nuggets (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] Philadelphia 76ers vs Denver Nuggets (iSTRMEAST)
+#EXTINF:-1 tvg-chno="514" tvg-id="ch.5f587c91db9d" tvg-name="[NBA] Oklahoma City Thunder vs Brooklyn Nets (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] Oklahoma City Thunder vs Brooklyn Nets (iSTRMEAST)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61698?ad=111
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/61698/load-playlist
+#EXTINF:-1 tvg-chno="523" tvg-id="ch.11fbd7443373" tvg-name="[NBA] Philadelphia 76ers vs Denver Nuggets (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] Philadelphia 76ers vs Denver Nuggets (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61681?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/61681/load-playlist
-#EXTINF:-1 tvg-chno="551" tvg-id="ch.491fb6d9f414" tvg-name="[NBA] Toronto Raptors vs San Antonio Spurs (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] Toronto Raptors vs San Antonio Spurs (MP66)
+#EXTINF:-1 tvg-chno="538" tvg-id="ch.1eccf6cbf42c" tvg-name="[NBA] San Antonio Spurs vs Toronto Raptors (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] San Antonio Spurs vs Toronto Raptors (iSTRMEAST)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61699?ad=111
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/61699/load-playlist
+#EXTINF:-1 tvg-chno="544" tvg-id="ch.491fb6d9f414" tvg-name="[NBA] Toronto Raptors vs San Antonio Spurs (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Not Working" source="Doms9",[NBA] Toronto Raptors vs San Antonio Spurs (MP66)
 #EXTVLCOPT:http-referrer=https://nba24all.ir
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://node-8bba18be.mlb9.com/6b112f98.259f0e59i5c3b601d.1c39a.b8ce8dbc/free.live.nba/master.m3u8
-#EXTINF:-1 tvg-chno="553" tvg-id="ch.a71b250117f6" tvg-name="[NCAA Men] Eastern Michigan vs UMass (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Men] Eastern Michigan vs UMass (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61677?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/61677/load-playlist
-#EXTINF:-1 tvg-chno="554" tvg-id="ch.d80df2d5afb2" tvg-name="[NCAA Men] Georgetown vs UMass Lowell (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Men] Georgetown vs UMass Lowell (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61676?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/61676/load-playlist
-#EXTINF:-1 tvg-chno="555" tvg-id="ch.0d56521c93a4" tvg-name="[NCAA Men] IUPUI vs Colonials (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Men] IUPUI vs Colonials (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61689?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/61689/load-playlist
-#EXTINF:-1 tvg-chno="556" tvg-id="ch.41d5d75d347e" tvg-name="[NCAA Men] Maryland vs American Univ. (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Men] Maryland vs American Univ. (iSTRMEAST)
+#EXTINF:-1 tvg-chno="546" tvg-id="ch.41d5d75d347e" tvg-name="[NCAA Men] Maryland vs American Univ. (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Men] Maryland vs American Univ. (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61680?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/61680/load-playlist
-#EXTINF:-1 tvg-chno="558" tvg-id="ch.4d056a4d1aee" tvg-name="[NCAA Men] Michigan State vs Minnesota (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Men] Michigan State vs Minnesota (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61675?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/61675/load-playlist
-#EXTINF:-1 tvg-chno="560" tvg-id="ch.c8a764bec0bd" tvg-name="[NCAA Men] Nebraska vs Ohio State (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Men] Nebraska vs Ohio State (iSTRMEAST)
+#EXTINF:-1 tvg-chno="549" tvg-id="ch.c8a764bec0bd" tvg-name="[NCAA Men] Nebraska vs Ohio State (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Men] Nebraska vs Ohio State (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61706?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/61706/load-playlist
-#EXTINF:-1 tvg-chno="561" tvg-id="ch.169d9c4e313d" tvg-name="[NCAA Men] Nevada vs Pacific (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Men] Nevada vs Pacific (iSTRMEAST)
+#EXTINF:-1 tvg-chno="550" tvg-id="ch.169d9c4e313d" tvg-name="[NCAA Men] Nevada vs Pacific (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Men] Nevada vs Pacific (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61720?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/61720/load-playlist
-#EXTINF:-1 tvg-chno="559" tvg-id="ch.ad368ffd1804" tvg-name="[NCAA Men] NJIT vs Navy (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Men] NJIT vs Navy (iSTRMEAST)
+#EXTINF:-1 tvg-chno="548" tvg-id="ch.ad368ffd1804" tvg-name="[NCAA Men] NJIT vs Navy (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Men] NJIT vs Navy (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61678?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/61678/load-playlist
-#EXTINF:-1 tvg-chno="562" tvg-id="ch.13801ca92153" tvg-name="[NCAA Men] Notre Dame vs Vanderbilt (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Men] Notre Dame vs Vanderbilt (iSTRMEAST)
+#EXTINF:-1 tvg-chno="551" tvg-id="ch.13801ca92153" tvg-name="[NCAA Men] Notre Dame vs Vanderbilt (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Men] Notre Dame vs Vanderbilt (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61686?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/61686/load-playlist
-#EXTINF:-1 tvg-chno="563" tvg-id="ch.01216f4b9ba6" tvg-name="[NCAA Men] Virginia vs Kentucky (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Men] Virginia vs Kentucky (iSTRMEAST)
+#EXTINF:-1 tvg-chno="553" tvg-id="ch.01216f4b9ba6" tvg-name="[NCAA Men] Virginia vs Kentucky (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Men] Virginia vs Kentucky (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61688?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/61688/load-playlist
-#EXTINF:-1 tvg-chno="564" tvg-id="ch.6e931e5b2459" tvg-name="[NCAA Women] Auburn Tigers vs Stanford Cardinal (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Women] Auburn Tigers vs Stanford Cardinal (iSTRMEAST)
+#EXTINF:-1 tvg-chno="554" tvg-id="ch.6e931e5b2459" tvg-name="[NCAA Women] Auburn Tigers vs Stanford Cardinal (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Women] Auburn Tigers vs Stanford Cardinal (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61685?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/61685/load-playlist
-#EXTINF:-1 tvg-chno="565" tvg-id="ch.78d5a061c323" tvg-name="[NCAA Women] Connecticut Huskies vs UNLV Rebels (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Women] Connecticut Huskies vs UNLV Rebels (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61674?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/61674/load-playlist
-#EXTINF:-1 tvg-chno="566" tvg-id="ch.9c7607157f32" tvg-name="[NCAA Women] Indiana Hoosiers vs Boston College Eagles (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Women] Indiana Hoosiers vs Boston College Eagles (iSTRMEAST)
+#EXTINF:-1 tvg-chno="555" tvg-id="ch.9c7607157f32" tvg-name="[NCAA Women] Indiana Hoosiers vs Boston College Eagles (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Women] Indiana Hoosiers vs Boston College Eagles (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61682?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/61682/load-playlist
-#EXTINF:-1 tvg-chno="567" tvg-id="ch.1c1531fe07ab" tvg-name="[NCAA Women] Minnesota Golden Gophers vs Saint Thomas Tommies (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Women] Minnesota Golden Gophers vs Saint Thomas Tommies (iSTRMEAST)
+#EXTINF:-1 tvg-chno="556" tvg-id="ch.1c1531fe07ab" tvg-name="[NCAA Women] Minnesota Golden Gophers vs Saint Thomas Tommies (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Women] Minnesota Golden Gophers vs Saint Thomas Tommies (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61697?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/61697/load-playlist
-#EXTINF:-1 tvg-chno="568" tvg-id="ch.2b0ef3e201f9" tvg-name="[NCAA Women] North Carolina Tar Heels vs LSU Tigers (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Women] North Carolina Tar Heels vs LSU Tigers (iSTRMEAST)
+#EXTINF:-1 tvg-chno="557" tvg-id="ch.2b0ef3e201f9" tvg-name="[NCAA Women] North Carolina Tar Heels vs LSU Tigers (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Women] North Carolina Tar Heels vs LSU Tigers (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61684?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/61684/load-playlist
-#EXTINF:-1 tvg-chno="569" tvg-id="ch.95b0233ae9f1" tvg-name="[NCAA Women] Ohio State Buckeyes vs Akron Zips (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Women] Ohio State Buckeyes vs Akron Zips (iSTRMEAST)
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61673?ad=111
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://chatgpt.hereisman.net/playlist/61673/load-playlist
-#EXTINF:-1 tvg-chno="570" tvg-id="ch.300582ad5296" tvg-name="[NCAA Women] Ole Miss Rebels vs North Carolina State Wolfpack (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Women] Ole Miss Rebels vs North Carolina State Wolfpack (iSTRMEAST)
+#EXTINF:-1 tvg-chno="558" tvg-id="ch.300582ad5296" tvg-name="[NCAA Women] Ole Miss Rebels vs North Carolina State Wolfpack (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Women] Ole Miss Rebels vs North Carolina State Wolfpack (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61687?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/61687/load-playlist
-#EXTINF:-1 tvg-chno="571" tvg-id="ch.457eaae67117" tvg-name="[NCAA Women] Oregon Ducks vs Southern University Jaguars (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Women] Oregon Ducks vs Southern University Jaguars (iSTRMEAST)
+#EXTINF:-1 tvg-chno="559" tvg-id="ch.457eaae67117" tvg-name="[NCAA Women] Oregon Ducks vs Southern University Jaguars (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Women] Oregon Ducks vs Southern University Jaguars (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61719?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/61719/load-playlist
-#EXTINF:-1 tvg-chno="574" tvg-id="ch.cb3c1764fe7d" tvg-name="[NCAA Women] Wisconsin Badgers vs Western Michigan Broncos (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Women] Wisconsin Badgers vs Western Michigan Broncos (iSTRMEAST)
+#EXTINF:-1 tvg-chno="562" tvg-id="ch.cb3c1764fe7d" tvg-name="[NCAA Women] Wisconsin Badgers vs Western Michigan Broncos (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Women] Wisconsin Badgers vs Western Michigan Broncos (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61690?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/61690/load-playlist
-#EXTINF:-1 tvg-chno="576" tvg-id="ch.c0d16e046f0d" tvg-name="[NHL Hockey] Montreal Canadiens vs Tampa Bay Lightning (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Not Working" source="Doms9",[NHL Hockey] Montreal Canadiens vs Tampa Bay Lightning (FAWA)
+#EXTINF:-1 tvg-chno="564" tvg-id="ch.c0d16e046f0d" tvg-name="[NHL Hockey] Montreal Canadiens vs Tampa Bay Lightning (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Not Working" source="Doms9",[NHL Hockey] Montreal Canadiens vs Tampa Bay Lightning (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/04cc28cf-f2e3-4a82-9543-1a35309f8859/master.m3u8
-#EXTINF:-1 tvg-chno="577" tvg-id="ch.2cd0ebee2ea7" tvg-name="[NHL Hockey] St Louis Blues vs Pittsburgh Penguins (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Not Working" source="Doms9",[NHL Hockey] St Louis Blues vs Pittsburgh Penguins (FAWA)
+#EXTINF:-1 tvg-chno="565" tvg-id="ch.2cd0ebee2ea7" tvg-name="[NHL Hockey] St Louis Blues vs Pittsburgh Penguins (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Not Working" source="Doms9",[NHL Hockey] St Louis Blues vs Pittsburgh Penguins (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/e9776153-8646-4ca0-a1ec-4b333ab0b390/master.m3u8
-#EXTINF:-1 tvg-chno="591" tvg-id="ch.af4a54019be2" tvg-name="[NHL] Pittsburgh Penguins vs St. Louis Blues (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Not Working" source="Doms9",[NHL] Pittsburgh Penguins vs St. Louis Blues (MP66)
+#EXTINF:-1 tvg-chno="566" tvg-id="ch.ca49217a2b0a" tvg-name="[NHL Hockey] Utah Mammoth vs Winnipeg Jets (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Not Working" source="Doms9",[NHL Hockey] Utah Mammoth vs Winnipeg Jets (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/d262119d-58ec-4f4c-8a6f-2d74627d3839/master.m3u8
+#EXTINF:-1 tvg-chno="577" tvg-id="ch.4fbf88f4c578" tvg-name="[NHL] Montréal Canadiens vs Tampa Bay Lightning (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Not Working" source="Doms9",[NHL] Montréal Canadiens vs Tampa Bay Lightning (iSTRMEAST)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61691?ad=111
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/61691/load-playlist
+#EXTINF:-1 tvg-chno="579" tvg-id="ch.af4a54019be2" tvg-name="[NHL] Pittsburgh Penguins vs St. Louis Blues (MP66)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Not Working" source="Doms9",[NHL] Pittsburgh Penguins vs St. Louis Blues (MP66)
 #EXTVLCOPT:http-referrer=https://nhl24all.ir
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://node-9b5feb01.mlb9.com/6b1136a4.8049db70i5c3b601d.1cc7d.8cca3860/free.live.sportsnet/master.m3u8
-#EXTINF:-1 tvg-chno="603" tvg-id="ch.8b4a702d279d" tvg-name="[Paraguay Copa] Recoleta vs Sp Luqueno (FAWA)" tvg-logo="https://files.tips.gg/static/image/tournaments/football-copa-paraguay-2026.png" group-title="Not Working" source="Doms9",[Paraguay Copa] Recoleta vs Sp Luqueno (FAWA)
+#EXTINF:-1 tvg-chno="581" tvg-id="ch.1a016ccaa523" tvg-name="[NHL] St. Louis Blues vs Pittsburgh Penguins (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Not Working" source="Doms9",[NHL] St. Louis Blues vs Pittsburgh Penguins (iSTRMEAST)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61694?ad=111
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/61694/load-playlist
+#EXTINF:-1 tvg-chno="591" tvg-id="ch.8b4a702d279d" tvg-name="[Paraguay Copa] Recoleta vs Sp Luqueno (FAWA)" tvg-logo="https://files.tips.gg/static/image/tournaments/football-copa-paraguay-2026.png" group-title="Not Working" source="Doms9",[Paraguay Copa] Recoleta vs Sp Luqueno (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.41/hls/GYYY.m3u8
@@ -5456,11 +5347,6 @@ http://193.47.62.41/hls/KUUU.m3u8|referer=http://www.fawanews.sc/|user-agent=htt
 http://193.47.62.41/hls/SASASAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="397" tvg-id="ch.e78c046f2ce7" tvg-name="[Snooker] Snooker UK Championshipe 2 (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Not Working" source="Buddy",[Snooker] Snooker UK Championshipe 2 (FAWA)
 http://193.47.62.41/hls/SASASAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="1" tvg-id="ch.0ee732ab9675" tvg-name="ABC" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10003_dark_360w_270h.png" group-title="Not Working" source="Buddy",ABC (Buddy)
-https://cache0.wonvt.st/live/178232v17z1k5v1nckt35/master.m3u8|referer=https://tvnow.st/|user-agent=http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="1" tvg-id="ch.dedb20537ff6" tvg-name="ABC" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10003_dark_360w_270h.png" group-title="Not Working" source="Doms9",ABC (Doms9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf6a/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjZhOjE3OTYyNzU4MDMxODM6Y2RubGl2ZXR2LnR2OmFkZDI3YWQ1MjY3OWFkMzEuNjI3YWFjMjI0NGUyNDQ1NmVjMDgzNGM0M2UyNzRkNjI0MTU1OTJjOTcxMDc0NjBhOTBjZGExM2EwZDdkOTQ1Ng
 #EXTINF:-1 tvg-chno="4" tvg-id="ch.dfcfe1132c98" tvg-name="ACC Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s111871_dark_360w_270h.png" group-title="Not Working" source="Buddy",ACC Network
 http://23.237.104.106:8080/USA_ACCN/index.m3u8
 #EXTINF:-1 tvg-id="ch.aa8a2e0dc93a" tvg-logo="https://i.imgur.com/h5EWT2n.png" group-title="Not Working" source="CeresLabX US TV",Aliento Vision
@@ -5497,9 +5383,10 @@ https://video1.getstreamhosting.com:1936/8212/8212/playlist.m3u8
 https://buenapark.cablecast.tv/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="ch.759315174861" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/12/0mk7F5ao.png/revision/latest/scale-to-width-down/512" group-title="Not Working" source="CeresLabX US TV",Buzzr (CeresLabX US TV)
 http://23.237.104.106:8080/USA_BUZZR/index.m3u8
-#EXTINF:-1 tvg-chno="32" tvg-id="ch.e91a564283d7" tvg-name="Chicago Sports Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s166708_dark_360w_270h.png" group-title="Not Working" source="Doms9",Chicago Sports Network (Doms9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d280/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMjgwOjE3OTYyNzU4MDQwMDU6Y2RubGl2ZXR2LnR2OmY1ZTRlM2YwNDQxYWZiMTguOTBmYmI0OGIwYTlhMWY3NGU1OTNlZjI4MmUyNjQxMTgyYTVjYmQ5MmI1YWIyOGI4ZmQ5ZGQ3Yzg3ZGJjY2YyMA
+#EXTINF:-1 tvg-id="ch.19065fa83d60" tvg-name="Charlotte Hornets vs Boston Celtics" tvg-url="https://roxiestreams.info/nba-streams-3" group-title="Not Working" source="Roxiestreams",Charlotte Hornets vs Boston Celtics - Dec 02 (7:30 PM EST) EST
+https://tedesco.formaturamaxi.com.br/nba3.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-id="ch.6bb93017c4f6" tvg-logo="https://i.imgur.com/bZWoDTg.png" group-title="Not Working" source="CeresLabX US TV",Cine Sony
+http://186.148.196.82:8001/play/a0a4
 #EXTINF:-1 tvg-chno="32" tvg-id="ch.08046da24205" tvg-name="Cinemax Classics" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cinemax-classics-us.png" group-title="Not Working" source="Buddy",Cinemax Classics
 http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
 #EXTINF:-1 tvg-chno="33" tvg-id="ch.a5deb5477ea5" tvg-name="Cinemax Hits" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cinemax-hits-us.png" group-title="Not Working" source="Buddy",Cinemax Hits
@@ -5514,6 +5401,8 @@ http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8
 http://23.237.104.106:8080/USA_COOKING/index.m3u8
 #EXTINF:-1 tvg-chno="45" tvg-id="ch.fa2ee6bef420" tvg-name="Crime & Investigation Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s61469_dark_360w_270h.png" group-title="Not Working" source="Buddy",Crime & Investigation Network
 http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/index.m3u8
+#EXTINF:-1 tvg-id="ch.6ce5381c66c2" tvg-name="Cruzeiro vs Internacional" tvg-url="https://roxiestreams.info/soccer-streams-17" group-title="Not Working" source="Roxiestreams",Cruzeiro vs Internacional - Dec 02 (7:30 PM EST) EST
+https://admin.formaturamaxi.com.br/fana4.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="46" tvg-id="ch.d480ecde1499" tvg-name="CW" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s53098_dark_360w_270h.png" group-title="Not Working" source="Buddy",CW
 http://23.237.104.106:8080/USA_WGN/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/649b6898f2ec0000081a9460/colorLogoPNG.png" group-title="Not Working" tvg-id="ch.e0b1c125074a" source="Streaming-TV",DAZN Ringside (Streaming-TV)
@@ -5524,6 +5413,8 @@ http://138.121.15.230:9002/DEPELICULA/index.m3u8
 https://livestream.telvue.com/derrynh2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-chno="47" tvg-id="ch.c372527d545c" tvg-name="Destination America" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s16617_dark_360w_270h.png" group-title="Not Working" source="Buddy",Destination America
 http://23.237.104.106:8080/USA_DESTINATION_AMERICA/index.m3u8
+#EXTINF:-1 tvg-id="ch.0b655e9c53d2" tvg-logo="" group-title="Not Working" source="VT IP 392",DETROIT SPORTSNET 4K
+https://vt-ip.vodep39240327.workers.dev/6671.ts
 #EXTINF:-1 tvg-chno="49" tvg-id="ch.2b752d8ded7f" tvg-name="Disney Channel" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10171_dark_360w_270h.png" group-title="Not Working" source="Buddy",Disney Channel
 http://212.5.144.156:8080/disney/index.m3u8
 #EXTINF:-1 tvg-id="ch.77764b4f957a" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png" group-title="Not Working" source="CeresLabX US TV",Disney Channel (United States)
@@ -5556,8 +5447,6 @@ http://23.237.104.27:8080/USA_FXX/index.m3u8
 http://liveen24-manminglobal3.ktcdn.co.kr/liveen24/gcnus_1300k.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.9b7c76ee4d27" tvg-logo="" group-title="Not Working" source="VT IP 392",GH | ROK TV
 https://vt-ip.vodep39240327.workers.dev/5183.ts
-#EXTINF:-1 group-title="Not Working" tvg-id="ch.b1a022b52cc2" source="Streaming-TV",Gospel Broadcasting Network (GBN) (1080p)
-https://cdn3.wowza.com/5/Ny9jK1A1Q3h4N1VZ/live/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.26425d7d41e3" tvg-name="GrÃªmio vs Mirassol" tvg-url="https://roxiestreams.info/soccer-streams-19" group-title="Not Working" source="Roxiestreams",GrÃªmio vs Mirassol - Dec 02 (7:30 PM EST) EST
 https://admin.formaturamaxi.com.br/fana6.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="ch.f83139fe924e" tvg-name="GrÃªmio vs Mirassol" tvg-url="https://roxiestreams.info/soccer-streams-19" group-title="Not Working" source="Roxiestreams",GrÃªmio vs Mirassol - Dec 02 (7:30 PM EST) EST (Stream 2)
@@ -5581,6 +5470,8 @@ https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/394.ts
 https://ats-edge-iqui-1.live.clarovtrcdn.vtrplay.com/kninohdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
 #EXTINF:-1 tvg-chno="93" tvg-id="ch.78462a5faba5" tvg-name="Lifetime Movie Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s18480_dark_360w_270h.png" group-title="Not Working" source="Doms9",Lifetime Movie Network
 http://23.237.104.27:8080/USA_LMN/index.m3u8
+#EXTINF:-1 tvg-id="ch.a97d9ef5b0be" tvg-name="Los Angeles Lakers vs New Orleans Pelicans" tvg-url="https://roxiestreams.info/nba-streams-6" group-title="Not Working" source="Roxiestreams",Los Angeles Lakers vs New Orleans Pelicans - Dec 02 (8:00 PM EST) EST
+https://admin2.formaturamaxi.com.br/nba6.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="97" tvg-id="ch.2c1eb69ac615" tvg-name="MTV" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10986_dark_360w_270h.png" group-title="Not Working" source="Buddy",MTV
 http://23.237.104.106:8080/USA_MTV/index.m3u8
 #EXTINF:-1 tvg-chno="98" tvg-id="ch.8695cdce8f70" tvg-name="MTV Live" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s74635_dark_360w_270h.png" group-title="Not Working" source="Buddy",MTV Live (Buddy)
@@ -5591,9 +5482,6 @@ http://212.5.144.156:8080/natgeo/index.m3u8
 http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
 #EXTINF:-1 tvg-chno="101" tvg-id="ch.0a32a9f951dc" tvg-name="NBA TV" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s32281_dark_360w_270h.png" group-title="Not Working" source="Buddy",NBA TV (Buddy)
 http://23.237.104.106:8080/USA_NBA/index.m3u8
-#EXTINF:-1 tvg-chno="104" tvg-id="ch.dc662bf7df62" tvg-name="NBC" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10991_dark_360w_270h.png" group-title="Not Working" source="Doms9",NBC (Doms9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cff6/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmY2OjE3OTYyNzU4MDUyMzU6Y2RubGl2ZXR2LnR2OjRhZGJhMTZhOWU2YWFmMmEuMWRmZDUwNTcwNzQ1MDk2NzAxMzk0YzFmN2M3ZWMwYzk2NmJhMTkyMTBlMjczNmM4NDU0MTkwY2Y3NTUyMTJjZQ
 #EXTINF:-1 tvg-id="ch.9524109cb304" tvg-logo="https://i.imgur.com/nxY84W5.png" group-title="Not Working" source="CeresLabX US TV",NBC WTVJ
 https://nbculocallive.akamaized.net/hls/live/2037498/miami/stream1/master.m3u8
 #EXTINF:-1 tvg-id="ch.d4a16fdca1de" tvg-logo="https://i.imgur.com/d6xQiaf.png" group-title="Not Working" source="CeresLabX US TV",News12 Bronx
@@ -5636,6 +5524,8 @@ https://admin.formaturamaxi.com.br/fana8.m3u8|referer=https://roxiestreams.info/
 http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="ch.b4a4a87f562e" tvg-name="RB Bragantino vs Fluminense" tvg-url="https://roxiestreams.info/soccer-streams-20" group-title="Not Working" source="Roxiestreams",RB Bragantino vs Fluminense - Dec 02 (7:30 PM EST) EST
 https://admin.formaturamaxi.com.br/fana7.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-id="ch.dcb67b97d618" tvg-name="Remo vs Corinthians" tvg-url="https://roxiestreams.info/soccer-streams-22" group-title="Not Working" source="Roxiestreams",Remo vs Corinthians - Dec 02 (7:30 PM EST) EST
+https://admin.formaturamaxi.com.br/fana9.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-id="ch.360e3be0f7d9" tvg-name="Remo vs Corinthians" tvg-url="https://roxiestreams.info/soccer-streams-22" group-title="Not Working" source="Roxiestreams",Remo vs Corinthians - Dec 02 (7:30 PM EST) EST (Stream 2)
 https://admin.formaturamaxi.com.br/l1max.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 tvg-chno="121" tvg-id="ch.2657a40550d8" tvg-name="Revolt" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s83097_dark_360w_270h.png" group-title="Not Working" source="Buddy",Revolt (Buddy)
@@ -5652,15 +5542,8 @@ http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
 http://168.196.127.137:6001/play/a04y/index.m3u8
 #EXTINF:-1 tvg-chno="125" tvg-id="ch.41fc42a58c88" tvg-name="Showtime FamilyZone" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s25274_dark_360w_270h.png" group-title="Not Working" source="Buddy",Showtime FamilyZone
 http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
-#EXTINF:-1 tvg-chno="139" tvg-id="ch.684778110306" tvg-name="Sky Sports Mix" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-mix-icon-uk.png" group-title="Not Working" source="Doms9",Sky Sports Mix (Doms9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c873/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODczOjE3OTYyNzU4MDY1NjU6Y2RubGl2ZXR2LnR2OjczMDM1ZDQxOTcwMzhhYjAuOGViNTYxZGE4NGQ0MmU0MGViZWJhNmU0MzM1NDJiMzQxZTM1ODNlNzNlYTA3YjhkYWVhMjExNmY0NmE0ZDhiYw
-#EXTINF:-1 tvg-chno="141" tvg-id="ch.6f866ce7a237" tvg-name="Sky Sports Racing" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-racing-icon-uk.png" group-title="Not Working" source="Doms9",Sky Sports Racing (Doms9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c87b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODdiOjE3OTYyNzU4MDY3NDc6Y2RubGl2ZXR2LnR2OmEzMzQxM2JhNWUyNzUyZWUuMjViMmE0NzRkZjlkNDI2MDhjNDNmYmZiNDY2YTlmZjMwZDA4NjY5YTFlMDYwN2ZkNzZkMzllNmU1MjdhMTgwOQ
-#EXTINF:-1 tvg-chno="143" tvg-id="ch.6d3719b67d67" tvg-name="Space City Home Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s77744_dark_360w_270h.png" group-title="Not Working" source="Doms9",Space City Home Network (Doms9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d4b1/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkNGIxOjE3OTYyNzU4MDcxOTE6Y2RubGl2ZXR2LnR2OmI2OGM4MWFiZGU5ODdhYzEuMDUxZWYwYjE2MTc5MDQwOGFhMTYxOTVmMmIxZTk1Y2M3OWMyYTRhYjM4NGU0YmJhNzNhY2U5Y2QxZGRlMjE3Yw
+#EXTINF:-1 tvg-id="ch.7da3e4ceedf8" tvg-logo="" group-title="Not Working" source="VT IP 392",SKY SPORTS+ UK 2 4K
+https://vt-ip.vodep39240327.workers.dev/4325.ts
 #EXTINF:-1 tvg-id="ch.b0a15c51eff2" tvg-logo="" group-title="Not Working" source="VT IP 392",SPORTSNET+ 10 4K
 https://vt-ip.vodep39240327.workers.dev/4293.ts
 #EXTINF:-1 tvg-chno="146" tvg-id="ch.8d834bc9a9d2" tvg-name="Starz" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s12719_dark_360w_270h.png" group-title="Not Working" source="Doms9",Starz
@@ -5671,6 +5554,8 @@ http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
 http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8
 #EXTINF:-1 tvg-id="ch.4579d55dd40e" tvg-logo="https://i.imgur.com/N7oSm4d.png" group-title="Not Working" source="CeresLabX US TV",Starz West (CeresLabX US TV)
 http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
+#EXTINF:-1 tvg-id="ch.92ab126ff030" tvg-logo="https://i.imgur.com/nrLcuzs.png" group-title="Not Working" source="CeresLabX US TV",Swamiji TV American
+https://stream.swamiji.tv/YogaIPTV/smil:YogaStreamUS.smil/playlist.m3u8
 #EXTINF:-1 tvg-chno="142" tvg-id="ch.4e1d603477a1" tvg-name="Syfy" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11097_dark_360w_270h.png" group-title="Not Working" source="Buddy",Syfy
 http://23.237.104.106:8080/USA_SYFY/index.m3u8
 #EXTINF:-1 tvg-id="ch.7b312fa3fde6" tvg-logo="https://i.imgur.com/PhbrGyM.png" group-title="Not Working" source="CeresLabX US TV",TBN Ukraine
@@ -5685,19 +5570,10 @@ http://23.237.104.106:8080/USA_TENNIS/index.m3u8
 https://a-cdn.klowdtv.com/live2/countrytv_720p/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA2300001S8_20260414T005632SQUARE.png" tvg-id="ch.b951a72cd33f" group-title="Not Working" source="Personal Free TV Kingdavid3g",The LEGO Channel (1080p)
 https://dh18i7whff86v.cloudfront.net/index.m3u8
-#EXTINF:-1 tvg-chno="163" tvg-id="ch.73ddb707fa75" tvg-name="TNT Sports 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/tnt-sports-3-uk.png" group-title="Not Working" source="Doms9",TNT Sports 3 (Doms9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c897/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODk3OjE3OTYyNzU4MDc5OTc6Y2RubGl2ZXR2LnR2OjBjNGYxMjc2NTMxYjhhN2QuZGViMTQxZmE2MzVlNmI4NTNjMzUwYmI2MDcwM2IwODllZWNjN2FiNGM4Nzk5MGYxOTM5NzA2M2RkZGJmNGUxYw
-#EXTINF:-1 tvg-chno="164" tvg-id="ch.715f5c896eec" tvg-name="TNT Sports 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/tnt-sports-4-uk.png" group-title="Not Working" source="Doms9",TNT Sports 4 (Doms9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c89b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODliOjE3OTYyNzU4MDgyMDM6Y2RubGl2ZXR2LnR2OmZmNmE2MzRhZDllM2FjOTUuYWE1ZTgzM2M5M2M0ZmIzMTQ4MjIzMWQzMmQzM2RhMDIwYWQ4ODhlYjU1YjdlMzRjMWEyN2RiMTlhODhhNGI1NQ
 #EXTINF:-1 group-title="Not Working" tvg-id="ch.d3ac785fd998" source="Streaming-TV",Toonami Aftermath Radio (480p)
 http://api.toonamiaftermath.com:3000/radio/playlist.m3u8
 #EXTINF:-1 group-title="Not Working" tvg-id="ch.daad12512a18" source="Streaming-TV",Traverse Area Community Media CommunityTV Channel 189 (Traverse City MI) (1080p) [Geo-blocked]
 https://reflect-tacm.cablecast.tv/live-3/live/live.m3u8
-#EXTINF:-1 tvg-chno="172" tvg-id="ch.ae4e545f8a2d" tvg-name="TSN 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/tsn-5-ca.png" group-title="Not Working" source="Doms9",TSN 5 (Doms9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed42/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDQyOjE3OTYyNzU4MDg4MjY6Y2RubGl2ZXR2LnR2OmJlOWQwNDkzOWU4NTE4N2EuYjJiMjFlNmM5MzljZmY1YzQ5ZWQ3MGU3ZWRjM2IwMDczMjlmYzg5NDUyMjg1YmE5NTNhZGZmNjIxNWNjYzE4NA
 #EXTINF:-1 group-title="Not Working" tvg-id="ch.bf401e69088d" source="Streaming-TV",TVS Nostalgia Movies (480p)
 https://bozztv.com/gusa/gusa-tvsNostalgiaMovies/index.m3u8
 #EXTINF:-1 tvg-id="ch.2cab4e275ed7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Not Working" source="CeresLabX US TV",TyC Sports USA
@@ -5714,5 +5590,3 @@ http://23.237.104.106:8080/USA_VH1/index.m3u8
 http://23.237.104.106:8080/USA_VICETV/index.m3u8
 #EXTINF:-1 tvg-chno="172" tvg-id="ch.d14c3444f84c" tvg-name="WE tv" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s59296_dark_360w_270h.png" group-title="Not Working" source="Buddy",WE tv
 http://23.237.104.106:8080/USA_WE_TV/index.m3u8
-#EXTINF:-1 tvg-chno="176" tvg-id="ch.54f606a19bd1" tvg-name="YES Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s30017_dark_360w_270h.png" group-title="Not Working" source="Buddy",YES Network (Buddy)
-http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8

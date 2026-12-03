@@ -2,14 +2,14 @@
 # source: Buddy | 141 channels | https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/Buddy.m3u
 # source: BuddyChewChew | 0 channels | https://raw.githubusercontent.com/BuddyChewChew/My-Streams/refs/heads/main/tv.m3u
 # source: CeresLabX US TV | 705 channels | https://raw.githubusercontent.com/CeresLabX/us-tv/refs/heads/main/playlist.m3u
-# source: Doms9 | 64 channels | https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/TV.m3u8
-# source: FawaNews | 1 channels | https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/fawanews.m3u
+# source: Doms9 | 65 channels | https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/TV.m3u8
+# source: FawaNews | 10 channels | https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/fawanews.m3u
 # source: Personal Free TV Kingdavid3g | 924 channels | https://raw.githubusercontent.com/Kingdavid3g/personal-free-tv/refs/heads/main/playlist.m3u
 # source: Roxiestreams | 0 channels | https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/roxiestreams.m3u
 # source: Streameast | 0 channels | https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/streameast.m3u
 # source: Streaming-TV | 746 channels | https://raw.githubusercontent.com/arfan-ivan/streaming-tv/refs/heads/main/streams/us_active.m3u
 # source: The TV App | 2 channels | https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/thetvapp.m3u
-# source: VT IP 392 | 36 channels | https://vt-ip.vodep39240327.workers.dev/playlist.m3u8
+# source: VT IP 392 | 38 channels | https://vt-ip.vodep39240327.workers.dev/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/68487fb3f212bedacf5a53e3/colorLogoPNG_1749846553889.png" tvg-id="ch.e9d095eaed04" group-title="Action & Adventure" source="Personal Free TV Kingdavid3g",50 Cent Action (720p)
 https://jmp2.uk/plu-68487fb3f212bedacf5a53e3.m3u8
 #EXTINF:-1 tvg-chno="10" tvg-id="ch.d37c6ecc66e9" tvg-name="American Heroes Channel" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s18284_white_360w_270h.png" group-title="Action & Adventure" source="Buddy",American Heroes Channel
@@ -898,6 +898,8 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2230
 https://media.streambrothers.com:1936/8052/8052/playlist.m3u8
 #EXTINF:-1 tvg-chno="77" tvg-id="ch.9a9e750a8808" tvg-name="Great Entertainment Television" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002QQ7SV.png?w=360&h=270" group-title="Entertainment" source="Buddy",Great Entertainment Television
 https://a-cdn.klowdtv.com/live2/greattv_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="ch.65de149277b9" tvg-logo="https://i.imgur.com/dRsacao.png" group-title="Entertainment" source="CeresLabX US TV",Hmong Star TV
+https://livefta.malimarcdn.com/ftaedge00/hmongstartv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC2400015DO_20240520T214806SQUARE.png" tvg-id="ch.699d1ecf3a1e" group-title="Entertainment" source="Personal Free TV Kingdavid3g",Hollywire (720p) (Personal Free TV Kingdavid3g)
 https://di1slo8304ver.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC2400015DO_20240520T214806SQUARE.png" group-title="Entertainment" tvg-id="ch.ceb48c169d92" source="Streaming-TV",HollyWire (720p) (Streaming-TV)
@@ -910,8 +912,6 @@ https://a-cdn.klowdtv.com/live2/insp_720p/playlist.m3u8
 http://88.24.158.226:4028/bysid/1004
 #EXTINF:-1 tvg-id="ch.4150c35025ff" tvg-logo="https://i.imgur.com/lRy231d.png" group-title="Entertainment" source="CeresLabX US TV",K-Content by CJ ENM
 https://d2q0mzb9bm4w5z.cloudfront.net/68fee8e1_605a_437b_b968_244c3c0d5f24/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="ch.104001349648" tvg-logo="https://ipuntotv.com/IMAGES/Knino-logo.png" group-title="Entertainment" source="CeresLabX US TV",KNino
-https://ats-edge-iqui-1.live.clarovtrcdn.vtrplay.com/kninohdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
 #EXTINF:-1 tvg-id="ch.b9ec0e9dc3aa" tvg-logo="https://i.imgur.com/Vr9LLc5.png" group-title="Entertainment" source="CeresLabX US TV",LATV
 https://amg00779-latv-amg00779c1-cineverse-us-1746.playouts.now.amagi.tv/playlist/amg00779-latvnetworkllc-latv-cineverseus/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5ce5a8954311f992edbe1da2/colorLogoPNG_1731836723261.png" tvg-id="ch.500b7049e28d" group-title="Entertainment" source="Personal Free TV Kingdavid3g",Logo Pluto TV (Personal Free TV Kingdavid3g)
@@ -1532,10 +1532,6 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2246
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/vvvvAA.m3u8
-#EXTINF:-1 tvg-chno="389" tvg-id="ch.f65a870b642c" tvg-name="[Qatar QSL] Shamal vs Al Arabi (FAWA)" tvg-logo="https://www.qsl.qa/sites/default/files/2021-09/QSL_Logo_Port_CMYK3.png" group-title="International" source="Doms9",[Qatar QSL] Shamal vs Al Arabi (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.41/hls/FIIIA.m3u8
 #EXTINF:-1 tvg-chno="397" tvg-id="ch.f475b3dd9f75" tvg-name="[World Cup U17] Brazil U17 vs Morocco U17 (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="International" source="Doms9",[World Cup U17] Brazil U17 vs Morocco U17 (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -1798,6 +1794,8 @@ https://vt-ip.vodep39240327.workers.dev/5057.ts
 https://vt-ip.vodep39240327.workers.dev/5058.ts
 #EXTINF:-1 tvg-id="ch.c9fed25a00e6" tvg-logo="" group-title="Live: Basketball - NBA" source="VT IP 392",NBA: MIAMI HEAT 4K
 https://vt-ip.vodep39240327.workers.dev/5068.ts
+#EXTINF:-1 tvg-id="ch.c123f2535baf" tvg-logo="" group-title="Live: Basketball - NBA" source="VT IP 392",NBA: PORTLAND TRAIL BLAZERS 4K
+https://vt-ip.vodep39240327.workers.dev/5077.ts
 #EXTINF:-1 tvg-id="ch.37af7714987b" tvg-logo="" group-title="Live: Basketball - NBA" source="VT IP 392",NBA: UTAH JAZZ 4K
 https://vt-ip.vodep39240327.workers.dev/5081.ts
 #EXTINF:-1 tvg-id="ch.7cb9ac7652e6" tvg-logo="" group-title="Live: Basketball - NBA" source="VT IP 392",NBA: WASHINGTON WIZARDS 4K
@@ -1806,6 +1804,8 @@ https://vt-ip.vodep39240327.workers.dev/5082.ts
 https://vt-ip.vodep39240327.workers.dev/5036.ts
 #EXTINF:-1 tvg-id="ch.0bcf5953afd2" tvg-logo="" group-title="Live: Football - NFL" source="VT IP 392",NFL: LOS ANGELES RAMS 4K
 https://vt-ip.vodep39240327.workers.dev/5039.ts
+#EXTINF:-1 tvg-id="ch.48278a527176" tvg-logo="" group-title="Live: Hockey - NHL" source="VT IP 392",NFL: DALLAS COWBOYS 4K
+https://vt-ip.vodep39240327.workers.dev/5029.ts
 #EXTINF:-1 tvg-id="ch.97d2e9d9bfe0" tvg-logo="" group-title="Live: Hockey - NHL" source="VT IP 392",NFL: SEATTLE SEAHAWKS 4K
 https://vt-ip.vodep39240327.workers.dev/5049.ts
 #EXTINF:-1 tvg-id="ch.f4b2f862b8aa" tvg-logo="" group-title="Live: Hockey - NHL" source="VT IP 392",NHL: BUFFALO SABRES 4K
@@ -1848,6 +1848,8 @@ https://vt-ip.vodep39240327.workers.dev/5016.ts
 https://vt-ip.vodep39240327.workers.dev/5018.ts
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/677d9adfa9a51b0008497fa0/colorLogoPNG.png" tvg-id="ch.64db04b4b59c" group-title="Live: MMA - UFC" source="Personal Free TV Kingdavid3g",UFC
 https://jmp2.uk/plu-677d9adfa9a51b0008497fa0.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/683df56f5195c2a60a3f5559/colorLogoPNG_1775667541424.png" tvg-id="ch.c49827116c4a" group-title="Live: Soccer - EFL Championship" source="Personal Free TV Kingdavid3g",Swerve Sports (720p)
+https://jmp2.uk/plu-683df56f5195c2a60a3f5559.m3u8
 #EXTINF:-1 tvg-chno="132" tvg-id="ch.f908a3e41d1a" tvg-name="Sky Sports Main Event" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-main-event-icon-uk.png" group-title="Live: Soccer - Premier League" source="Buddy",Sky Sports Main Event (Buddy)
 https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c855/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODU1OjE3OTYwODY4MDY5MTc6Y2RubGl2ZXR2LnR2OjdmMWVlYjNiYjUwYTE2ZjYuMmY3MTU5MTEyZDBjMjRmMzlkZDI1OTY5ZjZmOTczMWMyMGRiOGQ5YmNiMGEwY2Q4NDU4ZDU1MzhmNzg2MGRlOQ|user-agent=http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="138" tvg-id="ch.d8fba08a3743" tvg-name="Sky Sports Main Event" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-main-event-icon-uk.png" group-title="Live: Soccer - Premier League" source="Doms9",Sky Sports Main Event (Doms9)
@@ -1855,8 +1857,6 @@ https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c855/playlist.m3u8?token=
 https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c855/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODU1OjE3OTYzMjA4MDc1MTk6Y2RubGl2ZXR2LnR2OmE0NjI4ODM0ZWZkN2NjZTYuOWRiMGQxYmQ1NGNjMDE2MDhlODQ0ZWY2ZTc1NzAyOTRkMTk0YTcwYmFjNjQ2OGZhMzVjZDVmMDU4MmM2NWZkOA
 #EXTINF:-1 tvg-chno="134" tvg-id="ch.c8223ec18855" tvg-name="Sky Sports Premier League" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-premier-league-icon-uk.png" group-title="Live: Soccer - Premier League" source="Buddy",Sky Sports Premier League
 http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/683df56f5195c2a60a3f5559/colorLogoPNG_1775667541424.png" tvg-id="ch.c49827116c4a" group-title="Live: Softball" source="Personal Free TV Kingdavid3g",Swerve Sports (720p)
-https://jmp2.uk/plu-683df56f5195c2a60a3f5559.m3u8
 #EXTINF:-1 group-title="Local Stations" tvg-id="ch.52aba8079f83" source="Streaming-TV",23 ABC Bakersfield CA (KERO) (720p)
 https://content.uplynk.com/channel/ff809e6d9ec34109abfb333f0d4444b5.m3u8
 #EXTINF:-1 group-title="Local Stations" tvg-id="ch.10a54e4b4f83" source="Streaming-TV",ABC 8 Dallas TX (WFAA) (1080p)
@@ -2928,8 +2928,6 @@ http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d
 https://cda7bae2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTmV3czEyTmV3WW9ya19ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.0de57be41319" tvg-logo="https://i.ibb.co/p6FPNcCk/news12plus-LI.jpg" group-title="News" source="CeresLabX US TV",News12+ Long Island
 https://mdc4.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12LH_WEST_A1/index_new.m3u8
-#EXTINF:-1 tvg-chno="108" tvg-id="ch.daee0c9ac194" tvg-name="News24" tvg-logo="https://images.open-epg.com/x1900.png" group-title="News" source="Doms9",News24
-https://skynewsau-live-premium.akamaized.net/hls/live/2105299/skynews/live.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5fff49cfb5cd4f0007c2b0dc/colorLogoPNG.png" group-title="News" tvg-id="ch.0f992f2021b6" source="Streaming-TV",News 12 New York
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5fff49cfb5cd4f0007c2b0dc/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a5103-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=c438c5e4-4d4e-4037-8b44-c6782c44b796
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5fff49cfb5cd4f0007c2b0dc/colorLogoPNG.png" tvg-id="ch.bf0f512a691a" group-title="News" source="Personal Free TV Kingdavid3g",News 12 New York (720p)
@@ -3116,8 +3114,6 @@ https://d1p1siomv3cm7b.cloudfront.net/playlist.m3u8
 https://jmp2.uk/plu-5c393cad2de254456f7ef8c2.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5c393cad2de254456f7ef8c2/colorLogoPNG.png" group-title="Outdoors" tvg-id="ch.420b84781476" source="Streaming-TV",Spike Outdoors (Streaming-TV)
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5c393cad2de254456f7ef8c2/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2bb097-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=ba96820a-ef7c-474b-9484-5944ae6322c0
-#EXTINF:-1 tvg-id="ch.92ab126ff030" tvg-logo="https://i.imgur.com/nrLcuzs.png" group-title="Outdoors" source="CeresLabX US TV",Swamiji TV American
-https://stream.swamiji.tv/YogaIPTV/smil:YogaStreamUS.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f7794a788d29000079d2f07/colorLogoPNG_1731835231895.png" tvg-id="ch.671fbef800a6" group-title="Outdoors" source="Personal Free TV Kingdavid3g",The Love Boat (Personal Free TV Kingdavid3g)
 https://jmp2.uk/plu-5f7794a788d29000079d2f07.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f7794a788d29000079d2f07/colorLogoPNG_1731835231895.png" group-title="Outdoors" tvg-id="ch.8a046157c76d" source="Streaming-TV",The Love Boat (Streaming-TV)
@@ -3946,8 +3942,6 @@ https://d53csymoczzde.cloudfront.net/ACC_Digital_Network.m3u8
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/37d38805-03d5-45f5-b40d-4ec9524040e5/4.m3u8
 #EXTINF:-1 tvg-id="ch.168659cfe26f" tvg-logo="https://i.imgur.com/V6Kaqha.png" group-title="Sports" source="CeresLabX US TV",ACC Digital Network (CeresLabX US TV)
 https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-chno="4" tvg-id="ch.dfcfe1132c98" tvg-name="ACC Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s111871_dark_360w_270h.png" group-title="Sports" source="Buddy",ACC Network
-http://23.237.104.106:8080/USA_ACCN/index.m3u8
 #EXTINF:-1 tvg-id="ch.65002a711822" tvg-logo="https://i.imgur.com/lBIq2ZD.png" group-title="Sports" source="CeresLabX US TV",ACL Cornhole TV
 https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
 #EXTINF:-1 tvg-id="ch.6e96dafc4ed2" tvg-logo="https://raw.githubusercontent.com/RoqueDJ/iptv-svg/main/1792421696158.png" group-title="Sports" source="CeresLabX US TV",American Ninja Warrior
@@ -4152,6 +4146,8 @@ https://linear-1312.frequency.stream/dist/stirr/1312/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-chno="130" tvg-id="ch.546b5258dcc9" tvg-name="Showtime Extreme" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s18086_dark_360w_270h.png" group-title="Sports" source="Doms9",Showtime Extreme (Doms9)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d28c/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMjhjOjE3OTYzMjA4MDY3MDk6Y2RubGl2ZXR2LnR2OjQ3NDUwMjQ4MTg4OTczNGMuMWY4MDc5ODk1NjI5ZWNmZWY5OGM1NzFmYmU2NjRmN2JmNmYzODM5NWE3ZjkyNjkyZGViMDgxNmNmNzQxN2QyYQ
+#EXTINF:-1 tvg-chno="127" tvg-id="ch.6a848d5a02a6" tvg-name="Sky Sports Action" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-action-icon-uk.png" group-title="Sports" source="Buddy",Sky Sports Action
+http://stream.bottledesk.net/p/AQNASgYGemc/index.m3u8
 #EXTINF:-1 tvg-chno="134" tvg-id="ch.fb0b58c04cf0" tvg-name="Sky Sports Cricket" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-cricket-icon-uk.png" group-title="Sports" source="Doms9",Sky Sports Cricket (Doms9)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c860/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODYwOjE3OTYzMjA4MDY5MDU6Y2RubGl2ZXR2LnR2OmM5ZjU3N2EyNzU3ZjczNzQuMDFhYjgwYTRmNjdmNTllZjI0ZDQwYjI3ODQ0NjU3YmFmYzMyMDU3YmNmMjBjN2JkMmFhNmRjNzEwYzk3OGE5NA
@@ -4741,8 +4737,12 @@ https://mediaserver.abnvideos.com/streams/i_am_.m3u8
 https://castus-vod-dev.s3.amazonaws.com/vod_clients/athens/live/ch2/video.m3u8
 #EXTINF:-1 group-title="Other" tvg-id="ch.98c1f6cb1742" source="Streaming-TV",AKC TV
 https://install.akctvcontrol.com/speed/broadcast/138/desktop-playlist.m3u8
+#EXTINF:-1 tvg-id="ch.5a1c43ff38f1" tvg-name="Al Ahli Doha vs Al Sadd" tvg-logo="https://pbs.twimg.com/profile_images/2080991487475527680/01VevBEC_400x400.jpg" group-title="Other" source="FawaNews",Al Ahli Doha vs Al Sadd [11:30 AM ET]
+http://193.47.62.44/hls/jttta.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 group-title="Other" tvg-id="ch.5e4d43c9e326" source="Streaming-TV",Al Horreya TV (720p)
 http://media.smc-host.com:1935/alhorreya.tv/alhorreya.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ch.a587aa12c5c5" tvg-name="Al Jazira vs Al Ain" tvg-logo="https://pbs.twimg.com/profile_images/1954213261898895361/3rhnnXke_400x400.jpg" group-title="Other" source="FawaNews",Al Jazira vs Al Ain [11:25 AM ET]
+http://193.47.62.44/hls/jttt.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 group-title="Other" tvg-id="ch.c863809bf960" source="Streaming-TV",Alkarma TV Australia (1080p) [Not 24/7]
 https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmaau.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.ea09a8a96e44" group-title="Other" source="Personal Free TV Kingdavid3g",American Stories (1080p)
@@ -4753,6 +4753,8 @@ https://2-fss-2.streamhoster.com/pl_138/201660-1270634-1/playlist.m3u8
 https://streamer1.connectto.com/AMGA_WEB_1202/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.53bd9efd629c" tvg-logo="https://i.imgur.com/3ZhrthD.png" group-title="Other" source="CeresLabX US TV",AMP 1
 https://dlttx48mxf9m3.cloudfront.net/vod_clients/amp/live/ch1/video.m3u8
+#EXTINF:-1 tvg-id="ch.6b2685e9fe3a" tvg-name="Aris vs Omonia 29th May" tvg-logo="https://pbs.twimg.com/profile_images/1978338933776826368/DTET5XRH_400x400.jpg" group-title="Other" source="FawaNews",Aris vs Omonia 29th May [12:00 PM ET]
+http://193.47.62.59/hls/KKKK.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="ch.79b33c47469a" tvg-logo="https://i.imgur.com/tSMtDlz.png" group-title="Other" source="CeresLabX US TV",ATXN2
 https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(f97b5ddc-b7e4-dff8-9f10-8c16d0833639)/index.m3u8
 #EXTINF:-1 tvg-id="ch.60e8ebcc9ebd" tvg-logo="https://i.imgur.com/OjpCtGj.png" group-title="Other" source="CeresLabX US TV",AWE
@@ -4917,6 +4919,8 @@ https://d3s3a5c7f101eb.cloudfront.net/playlist.m3u8
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c7e85b21-ea01-42b4-85db-15dcfec98942/manifest.m3u8
 #EXTINF:-1 group-title="Other" tvg-id="ch.c3a3f847738b" source="Streaming-TV",K-Content by CJ ENM
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/6176ff3ba00900000763710f/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2966a4-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=783bd025-4cbc-40c4-a742-b70d428fd035
+#EXTINF:-1 tvg-id="ch.af118567605a" tvg-name="Krasava vs Nea Salamis" tvg-logo="https://pbs.twimg.com/profile_images/1978338933776826368/DTET5XRH_400x400.jpg" group-title="Other" source="FawaNews",Krasava vs Nea Salamis [1:00 PM ET]
+http://193.47.62.59/hls/KKKKA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 group-title="Other" tvg-id="ch.55be465a5390" source="Streaming-TV",Lacrosse TV (720p)
 https://1840769862.rsc.cdn77.org/FTF/LSN_SCTE.m3u8
 #EXTINF:-1 group-title="Other" tvg-id="ch.9f49b16cf7c1" source="Streaming-TV",Lao-Thai TV (720p)
@@ -4925,6 +4929,8 @@ https://livefta.malimarcdn.com/ftaedge00/laothaius.sdp/playlist.m3u8
 https://xumo-xumoent-ch833-p47sj.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 group-title="Other" tvg-id="ch.d41521061160" source="Streaming-TV",Latin Zone TV (720p)
 https://cdn.streamingcpanel.com:3784/live/latinzonetvlive.m3u8
+#EXTINF:-1 tvg-id="ch.10930da3098e" tvg-name="Levski Sofia vs Ludogorets" tvg-logo="https://pbs.twimg.com/profile_images/1804462637155016704/wTbeoAGR_400x400.jpg" group-title="Other" source="FawaNews",Levski Sofia vs Ludogorets [12:30 PM ET]
+http://193.47.62.44/hls/jtttaaaq.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 group-title="Other" tvg-id="ch.73ca7a54dfb8" source="Streaming-TV",LHCAZTV
 https://cdn3.wowza.com/5/cHYzekYzM2kvTVFH/lakehavasucity/G0643_003/playlist.m3u8
 #EXTINF:-1 group-title="Other" tvg-id="ch.cdb2d535e644" source="Streaming-TV",LIFE! End Times TV (360p)
@@ -4963,6 +4969,8 @@ http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d
 http://media4.tripsmarter.com:1935/LiveTV/NOTVHD/playlist.m3u8
 #EXTINF:-1 group-title="Other" tvg-id="ch.869682c6e093" source="Streaming-TV",NRB TV (480p)
 https://uni6rtmp.tulix.tv/nrbnetwork/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="ch.89fbc7b16ef4" tvg-name="Omonia vs Pafos" tvg-logo="https://pbs.twimg.com/profile_images/1978338933776826368/DTET5XRH_400x400.jpg" group-title="Other" source="FawaNews",Omonia vs Pafos [1:00 PM ET]
+http://193.47.62.59/hls/KKKKAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="ch.b26223810ef9" group-title="Other" source="Personal Free TV Kingdavid3g",Omstars (1080p)
 https://d1too6m5v9oyet.cloudfront.net/scheduler/scheduleMaster/281.m3u8
 #EXTINF:-1 tvg-id="ch.44fdf6a0eb10" group-title="Other" source="Personal Free TV Kingdavid3g",OnTV4U (1080p) [Geo-blocked]
@@ -5001,6 +5009,8 @@ https://d3czphc6lk67kh.cloudfront.net/RIG_TV.m3u8
 https://buzzr-rigtv-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.571350e4d655" group-title="Other" source="Personal Free TV Kingdavid3g",RightNow TV (720p)
 https://2-fss-1.streamhoster.com/pl_154/amlst:205448-2145652/rightnowtv.m3u8
+#EXTINF:-1 tvg-id="ch.5a99d76e82f5" tvg-name="Rijeka vs Dinamo Zagreb" tvg-logo="https://pbs.twimg.com/profile_images/1673315739833364480/Pv1mGpOB_400x400.jpg" group-title="Other" source="FawaNews",Rijeka vs Dinamo Zagreb [1:00 PM ET]
+http://193.47.62.44/hls/jtttaaaqqqq.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 group-title="Other" tvg-id="ch.dbfe179dc61a" source="Streaming-TV",RJTV (720p)
 https://rjtvhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ch.c9b488e29454" tvg-logo="https://i.imgur.com/pBBb0wx.png" group-title="Other" source="CeresLabX US TV",RVTV
@@ -5015,6 +5025,8 @@ https://amc-scaresbyshudder-1-us.xumo.wurl.tv/playlist.m3u8
 https://stream6.scientology.org/master.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700001B4_20260421T143048SQUARE.png" tvg-id="ch.45158b499f1b" group-title="Other" source="Personal Free TV Kingdavid3g",SLVR (1080p)
 https://dnwqx9ivbd7ay.cloudfront.net/bbb/samshow/samshow.m3u8
+#EXTINF:-1 tvg-id="ch.cf02fb9cd331" tvg-name="Spain U17 vs Ireland U17" tvg-logo="https://pbs.twimg.com/profile_images/1969536164278226944/e28p665b.jpg" group-title="Other" source="FawaNews",Spain U17 vs Ireland U17 [12:00 PM ET]
+http://193.47.62.44/hls/jtttaaa.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/eb1dbd690001553eacdf32d7b155b933/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1659742235158_Whitt_Hansen_-_SparkTVLogo_HUD_2_v2.png" tvg-id="ch.f6bb0fb848bc" group-title="Other" source="Personal Free TV Kingdavid3g",Spark TV (1080p)
 https://candlelightmedia-sparklightlove-4-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.6071fef57277" tvg-logo="https://i.imgur.com/gDwP0b8.png" group-title="Other" source="CeresLabX US TV",Spark TV Light & Love
@@ -5035,6 +5047,8 @@ https://mblenmain01.telesur.ultrabase.net/mblivev3/480p/playlist.m3u8
 https://cdn3.wowza.com/5/cFh0V0QwUVc4SDl2/tempe/G0355_003/chunklist.m3u8
 #EXTINF:-1 group-title="Other" tvg-id="ch.c049e00b7357" source="Streaming-TV",Tensions TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9db01cea-0af6-4382-b2c6-e23525f6640d/manifest.m3u8
+#EXTINF:-1 tvg-id="ch.452157cd16fc" tvg-name="Termalica B-B vs Jagiellonia" tvg-logo="https://pbs.twimg.com/profile_images/2072189899344613376/DeGLZ4Il_400x400.jpg" group-title="Other" source="FawaNews",Termalica B-B vs Jagiellonia [12:00 PM ET]
+http://193.47.62.44/hls/jtttaa.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 group-title="Other" tvg-id="ch.b0e44cb5bc28" source="Streaming-TV",The Explorers
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
 #EXTINF:-1 tvg-id="ch.ab624b181576" group-title="Other" source="Personal Free TV Kingdavid3g",The Grappling Network (1080p)
@@ -5123,6 +5137,10 @@ https://chatgpt.hereisman.net/playlist/61723/load-playlist|referer=https://gooz.
 http://193.47.62.41/hls/TTTTAAAAAqQQq.m3u8
 #EXTINF:-1 tvg-chno="333" tvg-id="ch.84dc75187fa5" tvg-name="[Pool] Pool Mosconi Cup 2026 (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Not Working" source="Buddy",[Pool] Pool Mosconi Cup 2026 (FAWA)
 http://193.47.62.41/hls/KUUU.m3u8|referer=http://www.fawanews.sc/|user-agent=http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="389" tvg-id="ch.f65a870b642c" tvg-name="[Qatar QSL] Shamal vs Al Arabi (FAWA)" tvg-logo="https://www.qsl.qa/sites/default/files/2021-09/QSL_Logo_Port_CMYK3.png" group-title="Not Working" source="Doms9",[Qatar QSL] Shamal vs Al Arabi (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.41/hls/FIIIA.m3u8
 #EXTINF:-1 tvg-chno="395" tvg-id="ch.cd819c9c9671" tvg-name="[Turkey Cup] Eyupspor vs Musspor (FAWA)" tvg-logo="https://assets.football-logos.cc/logos/turkey/1500x1500/turkish-cup.42a3a6ff.png" group-title="Not Working" source="Doms9",[Turkey Cup] Eyupspor vs Musspor (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -5136,6 +5154,8 @@ https://cache0.wonvt.st/live/178232v17z1k5v1nckt35/master.m3u8|referer=https://t
 #EXTINF:-1 tvg-chno="1" tvg-id="ch.71807c9d1605" tvg-name="ABC" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10003_dark_360w_270h.png" group-title="Not Working" source="Doms9",ABC (Doms9)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf6a/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjZhOjE3OTYzMjA4MDQxNTM6Y2RubGl2ZXR2LnR2OmZkMGI4Yzg3NjQyOTVlNGEuZDEzOGRmMDExMDQ3OGZmNjY0M2U5MDYwMWZmMTk1ZjU2Mjk3MjliNGVmNWEzMWYxMjJiOWViZTA2ZDk3M2M1Mg
+#EXTINF:-1 tvg-chno="4" tvg-id="ch.dfcfe1132c98" tvg-name="ACC Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s111871_dark_360w_270h.png" group-title="Not Working" source="Buddy",ACC Network
+http://23.237.104.106:8080/USA_ACCN/index.m3u8
 #EXTINF:-1 tvg-id="ch.aa8a2e0dc93a" tvg-logo="https://i.imgur.com/h5EWT2n.png" group-title="Not Working" source="CeresLabX US TV",Aliento Vision
 https://627bb251f23c7.streamlock.net:444/Alientoenvivo/Alientoenvivo/playlist.m3u8
 #EXTINF:-1 tvg-chno="8" tvg-id="ch.39aa70be466a" tvg-name="Altitude Sports" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s44263_dark_360w_270h.png" group-title="Not Working" source="Doms9",Altitude Sports (Doms9)
@@ -5214,10 +5234,10 @@ https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19
 https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/199.ts
 #EXTINF:-1 tvg-chno="82" tvg-id="ch.50de7398da58" tvg-name="History Channel" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s87679_dark_360w_270h.png" group-title="Not Working" source="Buddy",History Channel
 http://212.5.144.156:8080/history/index.m3u8
-#EXTINF:-1 tvg-id="ch.65de149277b9" tvg-logo="https://i.imgur.com/dRsacao.png" group-title="Not Working" source="CeresLabX US TV",Hmong Star TV
-https://livefta.malimarcdn.com/ftaedge00/hmongstartv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-chno="87" tvg-id="ch.a95e4e28bdeb" tvg-name="INSP" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11066_dark_360w_270h.png" group-title="Not Working" source="Doms9",INSP (Doms9)
 https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/394.ts
+#EXTINF:-1 tvg-id="ch.104001349648" tvg-logo="https://ipuntotv.com/IMAGES/Knino-logo.png" group-title="Not Working" source="CeresLabX US TV",KNino
+https://ats-edge-iqui-1.live.clarovtrcdn.vtrplay.com/kninohdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
 #EXTINF:-1 tvg-id="ch.8fe8952b2d9a" tvg-logo="https://i.imgur.com/6C71KwP.png" group-title="Not Working" source="CeresLabX US TV",KOCT Channel 19
 https://securestream10.champds.com/LIVE/KOCTCALIVE2/KOCTCALIVE2.m3u8
 #EXTINF:-1 tvg-id="ch.a1e64600ef80" tvg-logo="https://i.imgur.com/Hb38BNo.png" group-title="Not Working" source="CeresLabX US TV",Mission TV
@@ -5246,6 +5266,8 @@ https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_WC_A
 https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NJ_A1/index_new.m3u8
 #EXTINF:-1 tvg-id="ch.2ee0cebfe967" tvg-logo="https://i.ibb.co/tThKYM09/news12plus-NYC.jpg" group-title="Not Working" source="CeresLabX US TV",News12+ New York
 https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NYC_A1/index_new.m3u8
+#EXTINF:-1 tvg-chno="108" tvg-id="ch.daee0c9ac194" tvg-name="News24" tvg-logo="https://images.open-epg.com/x1900.png" group-title="Not Working" source="Doms9",News24
+https://skynewsau-live-premium.akamaized.net/hls/live/2105299/skynews/live.m3u8
 #EXTINF:-1 tvg-chno="109" tvg-id="ch.b5ba457da6d3" tvg-name="News24 Weather" tvg-logo="https://images.open-epg.com/x1899.png" group-title="Not Working" source="Doms9",News24 Weather
 https://skynewsau-live-premium.akamaized.net/hls/live/2105305/skynewsweather/live_540p.m3u8
 #EXTINF:-1 tvg-chno="110" tvg-id="ch.8b3a3b3a0984" tvg-name="News24 World" tvg-logo="https://images.open-epg.com/x1901.png" group-title="Not Working" source="Doms9",News24 World
@@ -5266,8 +5288,6 @@ https://reflect-scvtv.cablecast.tv/live-2/live/live.m3u8
 http://168.196.127.137:6001/play/a04y/index.m3u8
 #EXTINF:-1 tvg-logo="https://canvas-lb.tubitv.com/opts/dt0VWOtvi4zTRw==/2601f920-7f1b-4a8f-a583-00b77ede189e/CHgQeDoFMS4xLjlAAQ==" tvg-id="ch.fb4237ff0983" group-title="Not Working" source="Personal Free TV Kingdavid3g",Silent Witness and New Tricks (720p)
 https://aegis-cloudfront-1.tubi.video/d37465d7-dfbc-45cd-98a2-8d47968b5fb5/playlist.m3u8
-#EXTINF:-1 tvg-chno="127" tvg-id="ch.6a848d5a02a6" tvg-name="Sky Sports Action" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-action-icon-uk.png" group-title="Not Working" source="Buddy",Sky Sports Action
-http://stream.bottledesk.net/p/AQNASgYGemc/index.m3u8
 #EXTINF:-1 tvg-id="ch.7da3e4ceedf8" tvg-logo="" group-title="Not Working" source="VT IP 392",SKY SPORTS+ UK 2 4K
 https://vt-ip.vodep39240327.workers.dev/4325.ts
 #EXTINF:-1 tvg-chno="145" tvg-id="ch.3620b43aebef" tvg-name="SportsNet New York" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s50038_dark_360w_270h.png" group-title="Not Working" source="Doms9",SportsNet New York (Doms9)
@@ -5275,6 +5295,8 @@ https://vt-ip.vodep39240327.workers.dev/4325.ts
 https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d4b3/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkNGIzOjE3OTYzMjA4MDg1NDc6Y2RubGl2ZXR2LnR2OjA4NjY4NDA0YjNlMDJhYjYuNWQ3ODFmNDNjZjg1NWRhZmFlNmU0YmQwNDkzNWFlZjY2MjZiOGFjNzY2ODAzZTVmM2ViOGJlZjczZDg1ZGU4ZA
 #EXTINF:-1 tvg-id="ch.b0a15c51eff2" tvg-logo="" group-title="Not Working" source="VT IP 392",SPORTSNET+ 10 4K
 https://vt-ip.vodep39240327.workers.dev/4293.ts
+#EXTINF:-1 tvg-id="ch.92ab126ff030" tvg-logo="https://i.imgur.com/nrLcuzs.png" group-title="Not Working" source="CeresLabX US TV",Swamiji TV American
+https://stream.swamiji.tv/YogaIPTV/smil:YogaStreamUS.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.7b312fa3fde6" tvg-logo="https://i.imgur.com/PhbrGyM.png" group-title="Not Working" source="CeresLabX US TV",TBN Ukraine
 https://5d23269b3ec0c.streamlock.net/WEB_Ukraine24/ngrp:Ukraine24.stream-adaptive/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.4b38082e5ed6" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Not Working" source="VT IP 392",TENNIS 24 4K
@@ -5300,6 +5322,9 @@ https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c89b/playlist.m3u8?token=
 https://aegis-cloudfront-1.tubi.video/33ccaca5-a666-4b28-8578-55a9ab9f06d5/playlist.m3u8
 #EXTINF:-1 group-title="Not Working" tvg-id="ch.daad12512a18" source="Streaming-TV",Traverse Area Community Media CommunityTV Channel 189 (Traverse City MI) (1080p) [Geo-blocked]
 https://reflect-tacm.cablecast.tv/live-3/live/live.m3u8
+#EXTINF:-1 tvg-chno="171" tvg-id="ch.e9d216c89e37" tvg-name="TSN 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/tsn-4-ca.png" group-title="Not Working" source="Doms9",TSN 4 (Doms9)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed3f/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDNmOjE3OTYzMjA4MDk2ODg6Y2RubGl2ZXR2LnR2OjU2M2MwODdkZDNjMWJlZjQuYjEyMGZjYTBjOThkZTk5MzU3OTNlZmM2NjY3NTQ0MDJhMDZkNDA5YjQyNTY3MTQzZjMzY2Q5NGU2MTNhMzVlNQ
 #EXTINF:-1 tvg-id="ch.4646771454b2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png" group-title="Not Working" source="CeresLabX US TV",UniMas Mountain
 http://168.228.44.241:9997/play/a09e/index.m3u8
 #EXTINF:-1 tvg-chno="168" tvg-id="ch.3e273599e338" tvg-name="Univision Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11118_dark_360w_270h.png" group-title="Not Working" source="Buddy",Univision Network

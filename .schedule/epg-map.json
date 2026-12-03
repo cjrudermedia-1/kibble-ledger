@@ -311,8 +311,8 @@
 },
 "http://23.237.104.106:8080/USA_ACCN/index.m3u8": {
 "genres": [
-"Football",
 "Basketball",
+"Football",
 "Sports"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s111871_dark_360w_270h.png"
@@ -748,9 +748,16 @@
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s64835_dark_360w_270h.png"
 },
 "http://45.70.201.81:8000/play/a010/index.m3u8": {},
-"http://45.70.201.81:8000/play/a014/index.m3u8": {},
+"http://45.70.201.81:8000/play/a014/index.m3u8": {
+"logo": "https://provider-static.plex.tv/epg/cms/production/fd19e64d-ee51-48c3-952d-150a57059957/comercioLight_Logo__1__BLUE.png"
+},
 "http://65.36.6.216:1935/live/kcwx.smil/playlist.m3u8": {},
-"http://66.242.170.53/hls/live/temp/index.m3u8": {},
+"http://66.242.170.53/hls/live/temp/index.m3u8": {
+"genres": [
+"Politics"
+],
+"logo": "http://dtil.tmsimg.com/sources/generic/generic_sources_h3.png"
+},
 "http://72.46.118.193/Laff/index.m3u8": {
 "genres": [
 "Series",
@@ -763,8 +770,8 @@
 "http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8": {},
 "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8": {
 "genres": [
-"Football",
 "Sports talk",
+"Football",
 "Series"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s12444_dark_360w_270h.png"
@@ -788,8 +795,8 @@
 "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8": {
 "genres": [
 "Series",
-"Sports talk",
-"Football"
+"Football",
+"Sports talk"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s82541_dark_360w_270h.png"
 },
@@ -901,7 +908,9 @@
 ],
 "logo": "https://images.pluto.tv/channels/51c75f7bb6f26ba1cd00002f/colorLogoPNG.png"
 },
-"http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5417a212ff9fba68282fbf5e/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c28f178-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=df3ca9c7-d700-4719-be3f-74dd169206f8": {},
+"http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5417a212ff9fba68282fbf5e/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c28f178-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=df3ca9c7-d700-4719-be3f-74dd169206f8": {
+"logo": "https://provider-static.plex.tv/epg/cms/production/24dfa4e0-5cba-4f17-afce-f325404ba01a/GLORY_Logo_Light_Nicholas_Olsen.png"
+},
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/545943f1c9f133a519bbac92/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a02e6-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=08f3602c-a3d5-4a4d-91f2-ec37a24d31a5": {
 "genres": [
 "Comedy",
@@ -912,16 +921,16 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5459795fc9f133a519bc0bef/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2b8986-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=20db7334-405e-4c4e-abea-fa620b2d19fb": {
 "genres": [
-"Series",
 "News",
+"Series",
 "News &amp; Information"
 ],
 "logo": "https://images.pluto.tv/channels/5459795fc9f133a519bc0bef/colorLogoPNG.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/54ff7ba69222cb1c2624c584/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2743c4-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=90859fb4-eb20-4022-bd6d-3413a8bf59c2": {
 "genres": [
-"Series",
 "News",
+"Series",
 "News &amp; Information"
 ],
 "logo": "https://images.pluto.tv/channels/54ff7ba69222cb1c2624c584/colorLogoPNG_1756948295813.png"
@@ -929,23 +938,23 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/554158e864526b29254ff105/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c28a358-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=c35f867b-7463-4560-8d61-09b18127126b": {
 "genres": [
 "Series",
-"Comedy",
-"Fails &amp; Pranks"
+"Fails &amp; Pranks",
+"Comedy"
 ],
 "logo": "https://images.pluto.tv/channels/554158e864526b29254ff105/colorLogoPNG.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/55b179af994403942f3061d6/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a5104-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=1b86b942-5804-4df4-a9a2-24f45aaeb974": {
 "genres": [
-"Series",
 "News",
+"Series",
 "News &amp; Information"
 ],
 "logo": "https://images.pluto.tv/channels/55b179af994403942f3061d6/colorLogoPNG.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/55b285cd2665de274553d66f/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2bb092-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=7161f04a-ca8e-48a5-ba86-50e1f09b73b7": {
 "genres": [
-"Series",
 "News",
+"Series",
 "News &amp; Information"
 ],
 "logo": "https://images.pluto.tv/channels/55b285cd2665de274553d66f/colorLogoPNG.png"
@@ -987,7 +996,7 @@
 "genres": [
 "Series",
 "Documentary",
-"Educational"
+"Science"
 ],
 "logo": "https://images.pluto.tv/channels/563a970aa1a1f7fe7c9daad7/colorLogoPNG.png"
 },
@@ -1025,9 +1034,9 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5812b7d3249444e05d09cc49/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c26a781-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=6903cfae-183e-4d3b-a482-b7acf38ce356": {
 "genres": [
-"Anime",
 "Series",
-"Anime Comedy"
+"Anime",
+"Anime Action &amp; Adventure"
 ],
 "logo": "https://images.pluto.tv/channels/5812b7d3249444e05d09cc49/colorLogoPNG_1748797351518.png"
 },
@@ -1065,7 +1074,7 @@
 "genres": [
 "Movie",
 "Documentary",
-"Music"
+"Series"
 ],
 "logo": "https://images.pluto.tv/channels/5873fc21cad696fb37aa9054/colorLogoPNG.png"
 },
@@ -1099,7 +1108,7 @@
 "genres": [
 "Movie",
 "Action",
-"Adventure"
+"Thriller"
 ],
 "logo": "https://images.pluto.tv/channels/58e55b14ad8e9c364d55f717/colorLogoPNG.png"
 },
@@ -1115,8 +1124,7 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5a4d35dfa5c02e717a234f86/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2aed48-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=6b0c9a3d-9786-4dee-8eea-1dfcbea2ee1b": {
 "genres": [
 "Series",
-"Documentary",
-"Drama"
+"Documentary"
 ],
 "logo": "https://images.pluto.tv/channels/5a4d35dfa5c02e717a234f86/colorLogoPNG.png"
 },
@@ -1138,8 +1146,8 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5a6b92f6e22a617379789618/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c276ad5-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=36903a12-54e9-4279-a247-c026f64396a8": {
 "genres": [
-"Series",
 "News",
+"Series",
 "News &amp; Information"
 ],
 "logo": "https://images.pluto.tv/channels/5a6b92f6e22a617379789618/colorLogoPNG.png"
@@ -1155,7 +1163,7 @@
 "genres": [
 "Reality",
 "Series",
-"Science fiction"
+"Paranormal"
 ],
 "logo": "https://images.pluto.tv/channels/5adf96e3e738977e2c31cb04/colorLogoPNG.png"
 },
@@ -1180,7 +1188,7 @@
 "genres": [
 "Movie",
 "Action",
-"Thriller"
+"Military &amp; War Action"
 ],
 "logo": "https://images.pluto.tv/channels/5b4e69e08291147bd04a9fd7/colorLogoPNG.png"
 },
@@ -1188,7 +1196,7 @@
 "genres": [
 "Movie",
 "Drama",
-"Romance"
+"Action"
 ],
 "logo": "https://images.pluto.tv/channels/5b4e92e4694c027be6ecece1/colorLogoPNG.png"
 },
@@ -1196,7 +1204,7 @@
 "genres": [
 "Movie",
 "Western",
-"Action"
+"Drama"
 ],
 "logo": "https://images.pluto.tv/channels/5b4e94282d4ec87bdcbb87cd/colorLogoPNG.png"
 },
@@ -1209,16 +1217,16 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5b4e99f4423e067bd6df6903/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c291882-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=c7ee55eb-3425-4f5e-a567-3a1ed6ca44ec": {
 "genres": [
-"Documentary",
-"Series"
+"Series",
+"Documentary"
 ],
 "logo": "https://images.pluto.tv/channels/5b4e99f4423e067bd6df6903/colorLogoPNG.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5b4fc274694c027be6ed3eea/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2b3b60-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=ed62db1c-5556-4fa7-b231-9514fcc69832": {
 "genres": [
 "Series",
-"Science fiction",
-"Thriller"
+"Thriller",
+"Science fiction"
 ],
 "logo": "https://images.pluto.tv/channels/5b4fc274694c027be6ed3eea/colorLogoPNG.png"
 },
@@ -1234,8 +1242,8 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5ba3fb9c4b078e0f37ad34e8/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2b3b64-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=a26dc013-1780-409c-9a56-09ae4538fe40": {
 "genres": [
 "Movie",
-"Science fiction",
-"Action"
+"Action",
+"Science fiction"
 ],
 "logo": "https://images.pluto.tv/channels/5ba3fb9c4b078e0f37ad34e8/colorLogoPNG.png"
 },
@@ -1248,22 +1256,23 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5bb1af6a268cae539bcedb0a/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c28ca68-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=859d292d-044e-4dc8-b889-003fa718d02e": {
 "genres": [
-"Documentary",
-"Series"
+"Series",
+"Documentary"
 ],
 "logo": "https://images.pluto.tv/channels/5bb1af6a268cae539bcedb0a/colorLogoPNG.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5bb3fea0f711fd76340eebff/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2b1453-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=50b48d94-a9db-4b6e-9b51-1dab5c53dc35": {
 "genres": [
 "Documentary",
-"Series"
+"Series",
+"Movie"
 ],
 "logo": "https://images.pluto.tv/channels/5bb3fea0f711fd76340eebff/colorLogoPNG.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5bdcdf1e851dd5632e2c11d1/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2b6276-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=f8b01914-939e-4170-9b97-5fc12ccb960d": {
 "genres": [
-"Home &amp; Lifestyle",
-"Series"
+"Series",
+"Home &amp; Lifestyle"
 ],
 "logo": "https://images.pluto.tv/channels/5bdcdf1e851dd5632e2c11d1/colorLogoPNG.png"
 },
@@ -1341,8 +1350,8 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5ca670f6593a5d78f0e85aed/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c271cb2-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=9e4dfe90-0228-4bbb-b7cd-1e422a0e7cbb": {
 "genres": [
 "Series",
-"Comedy",
-"Drama"
+"Drama",
+"Movie"
 ],
 "logo": "https://images.pluto.tv/channels/5ca670f6593a5d78f0e85aed/colorLogoPNG.png"
 },
@@ -1388,37 +1397,37 @@
 "genres": [
 "Movie",
 "Science fiction",
-"Supernatural Horror"
+"Action"
 ],
 "logo": "https://images.pluto.tv/channels/5cb0cae7a461406ffe3f5213/colorLogoPNG.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5cbf6a868a1bce4a3d52a5e9/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c29b4c7-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=f546308b-41b9-4d0b-92c6-9551f10e8b37": {
 "genres": [
-"Thriller",
-"Series"
+"Series",
+"Thriller"
 ],
 "logo": "https://images.pluto.tv/channels/5cbf6a868a1bce4a3d52a5e9/colorLogoPNG.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5ce4475cd43850831ca91ce7/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c287c46-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=2bae93de-a4f6-4506-b033-58665f52d2fd": {
 "genres": [
-"Science fiction",
 "Series",
+"Science fiction",
 "Adventure"
 ],
 "logo": "https://images.pluto.tv/channels/5ce4475cd43850831ca91ce7/colorLogoPNG.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5ce44810b421747ae467b7cd/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c26ce91-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=fd6309c0-a880-4cee-b80b-1c3f4c578b9e": {
 "genres": [
-"Home &amp; Lifestyle",
-"Series"
+"Series",
+"Home &amp; Lifestyle"
 ],
 "logo": "https://images.pluto.tv/channels/5ce44810b421747ae467b7cd/colorLogoPNG_1782832480489.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5ce5a8954311f992edbe1da2/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c298db6-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=df156d8e-abc9-4542-8940-17058c09347c": {
 "genres": [
 "Reality",
-"Series",
-"Competition Reality"
+"Competition Reality",
+"Series"
 ],
 "logo": "https://images.pluto.tv/channels/5ce5a8954311f992edbe1da2/colorLogoPNG_1731836723261.png"
 },
@@ -1455,8 +1464,8 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5cf96b8f4f1ca3f0629f4bf1/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c293f99-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=28f850bd-0f1c-4ede-b97c-ebd1d9a28126": {
 "genres": [
 "Series",
-"Drama",
-"Reality"
+"Reality",
+"Human Interest"
 ],
 "logo": "https://images.pluto.tv/channels/5cf96b8f4f1ca3f0629f4bf1/colorLogoPNG.png"
 },
@@ -1464,7 +1473,7 @@
 "genres": [
 "Series",
 "Romance",
-"Foreign Romance"
+"Drama"
 ],
 "logo": "https://images.pluto.tv/channels/5cf96cc422df39f1a338d165/colorLogoPNG.png"
 },
@@ -1480,7 +1489,7 @@
 "genres": [
 "Series",
 "Comedy",
-"Foreign Comedies"
+"Variety"
 ],
 "logo": "https://images.pluto.tv/channels/5cf96dad1652631e36d43320/colorLogoPNG_1731837238379.png"
 },
@@ -1494,16 +1503,16 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d14fb6c84dd37df3b4290c5/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c287c49-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=58d418cb-223d-4b93-bc8e-5666e9995949": {
 "genres": [
+"Animated",
 "Series",
-"Children",
-"Animated"
+"Children"
 ],
 "logo": "https://images.pluto.tv/channels/5d14fb6c84dd37df3b4290c5/colorLogoPNG_1730733871298.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d14fc31252d35decbc4080b/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2d3737-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=32448355-0e6b-41d6-91ca-4bad8ef8310d": {
 "genres": [
-"Hip-Hop/Rap",
 "Series",
+"Hip-Hop/Rap",
 "Music"
 ],
 "logo": "https://images.pluto.tv/channels/5d14fc31252d35decbc4080b/colorLogoPNG.png"
@@ -1511,16 +1520,16 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d14fd1a252d35decbc4080c/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a02e7-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=db3aa987-9f35-4664-b523-5fe34623b36c": {
 "genres": [
 "Series",
-"Pop",
-"Music"
+"Music",
+"Pop"
 ],
 "logo": "https://images.pluto.tv/channels/5d14fd1a252d35decbc4080c/colorLogoPNG_1758324914960.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d14fdb8ca91eedee1633117/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a29f3-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=f1066e5a-9a82-4a1b-a025-868c083394e4": {
 "genres": [
 "Series",
-"Pop",
-"Music"
+"Music",
+"Pop"
 ],
 "logo": "https://images.pluto.tv/channels/5d14fdb8ca91eedee1633117/colorLogoPNG.png"
 },
@@ -1529,8 +1538,8 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d3609cd6a6c78d7672f2a81/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a29f0-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=85a85ad1-7bde-49e4-8ce9-39bcfed2588f": {
 "genres": [
-"Latino",
 "Series",
+"Latino",
 "Music"
 ],
 "logo": "https://images.pluto.tv/channels/5d3609cd6a6c78d7672f2a81/colorLogoPNG_1731834717093.png"
@@ -1538,8 +1547,8 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d40855b3fb0855028c99b6f/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c287c40-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=92a113fc-f35c-4160-9c63-27cd8537a39f": {
 "genres": [
 "Series",
-"Reality",
-"Documentary"
+"Documentary",
+"Reality"
 ],
 "logo": "https://images.pluto.tv/channels/5d40855b3fb0855028c99b6f/colorLogoPNG.png"
 },
@@ -1567,8 +1576,8 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d486acc34ceb37d3c458a64/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2c25c3-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=31789b15-8a7d-4ee8-8696-355fb8b5a8ee": {
 "genres": [
-"Series",
 "News",
+"Series",
 "News &amp; Information"
 ],
 "logo": "https://images.pluto.tv/channels/5d486acc34ceb37d3c458a64/colorLogoPNG.png"
@@ -1584,31 +1593,31 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d51ddf0369acdb278dfb05e/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c298db8-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=e11538a9-9480-4566-aae4-83bfe5898920": {
 "genres": [
 "Reality",
-"Series"
+"Series",
+"Human Interest"
 ],
 "logo": "https://images.pluto.tv/channels/5d51ddf0369acdb278dfb05e/colorLogoPNG.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d51e2bceca5b4b2c0e06c50/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c271cb7-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=7e1b1a9a-b2d0-478b-bbba-1d01b5d4cf5c": {
 "genres": [
 "Reality",
-"Series",
-"Competition Reality"
+"Series"
 ],
 "logo": "https://images.pluto.tv/channels/5d51e2bceca5b4b2c0e06c50/colorLogoPNG_1731835399139.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d51e6949ab8e2b35bdcaa9f/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c271cb1-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=11b0b672-bcc1-4276-a5bb-e260ed6b89f4": {},
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d51e791b7dba3b2ae990ab2/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2c4cd7-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=9483c3b5-d057-42f4-8da0-57c5bf2344ab": {
 "genres": [
-"Educational",
+"Home Improvement",
 "Series",
-"Home Improvement"
+"Educational"
 ],
 "logo": "https://images.pluto.tv/channels/5d51e791b7dba3b2ae990ab2/colorLogoPNG.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d695f7db53adf96b78e7ce3/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2c73e2-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=4b9a9385-79d0-48ba-8524-7334c82add93": {
 "genres": [
-"Series",
 "News",
+"Series",
 "News &amp; Information"
 ],
 "logo": "https://images.pluto.tv/channels/5d695f7db53adf96b78e7ce3/colorLogoPNG.png"
@@ -1618,9 +1627,9 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d81607ab737153ea3c1c80e/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2bfeb6-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=9decccae-21fa-404d-9d81-56fffb2cc206": {
 "genres": [
-"Dark Humor &amp; Black Comedies",
 "Series",
-"Comedy"
+"Comedy",
+"Dark Humor &amp; Black Comedies"
 ],
 "logo": "https://images.pluto.tv/channels/5d81607ab737153ea3c1c80e/colorLogoPNG.png"
 },
@@ -1669,15 +1678,15 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d93b635b43dd1a399b39eee/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2ce912-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=48fd2d58-c66f-492e-90a6-986e95bbc2e9": {
 "genres": [
 "Series",
-"Pop",
-"Music"
+"Music",
+"Pop"
 ],
 "logo": "https://images.pluto.tv/channels/5d93b635b43dd1a399b39eee/colorLogoPNG.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5da0c85bd2c9c10009370984/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a29f8-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=bbd39836-427d-4099-82bb-28b34f88aa35": {
 "genres": [
-"Anime",
 "Series",
+"Anime",
 "Anime Series"
 ],
 "logo": "https://images.pluto.tv/channels/5da0c85bd2c9c10009370984/colorLogoPNG.png"
@@ -1686,15 +1695,15 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5da0d75e84830900098a1ea0/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2cc209-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=0e6e85b0-154a-4a57-b91f-09965c300dbe": {
 "genres": [
 "Series",
-"Country",
-"Music"
+"Music",
+"Country"
 ],
 "logo": "https://images.pluto.tv/channels/5da0d75e84830900098a1ea0/colorLogoPNG.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5da0d83f66c9700009b96d0e/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2ce913-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=b9489829-fa99-492b-9890-e85a4a467854": {
 "genres": [
-"R&amp;B/Soul",
 "Series",
+"R&amp;B/Soul",
 "Music"
 ],
 "logo": "https://images.pluto.tv/channels/5da0d83f66c9700009b96d0e/colorLogoPNG.png"
@@ -1702,8 +1711,8 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5dae084727c8af0009fe40a4/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2c73e7-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=4c99b6b0-1ffa-4d78-9eeb-4c68d2978b86": {
 "genres": [
 "Series",
-"Comedy",
-"Late Night Comedies"
+"Late Night Comedies",
+"Comedy"
 ],
 "logo": "https://images.pluto.tv/channels/5dae084727c8af0009fe40a4/colorLogoPNG_1731837283801.png"
 },
@@ -1717,9 +1726,9 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5db0ad56edc89300090d2ebb/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2966a7-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=3a7777f6-4245-4af6-b0b4-ee772b6bbeac": {
 "genres": [
+"Comedy",
 "Children",
-"Movie",
-"Comedy"
+"Movie"
 ],
 "logo": "https://images.pluto.tv/channels/5db0ad56edc89300090d2ebb/colorLogoPNG.png"
 },
@@ -1733,8 +1742,8 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5dc1cb279c91420009db261d/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c293f93-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=5d04cbed-3ba0-4e3b-9baf-dc4eb838fa1c": {
 "genres": [
-"Home &amp; Lifestyle",
-"Series"
+"Series",
+"Home &amp; Lifestyle"
 ],
 "logo": "https://images.pluto.tv/channels/5dc1cb279c91420009db261d/colorLogoPNG.png"
 },
@@ -1754,16 +1763,16 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5dc9b8223687ff000936ed79/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2791e9-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=c8f1fbb0-e9de-4ec2-b727-78b57832f3ae": {
 "genres": [
-"Series",
 "News",
+"Series",
 "News &amp; Information"
 ],
 "logo": "https://images.pluto.tv/channels/5dc9b8223687ff000936ed79/colorLogoPNG.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5dc9b875e280c80009a8a44a/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2791e5-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=a612bd7b-6a41-4c05-aebf-59ac30d6018b": {
 "genres": [
-"Series",
 "News",
+"Series",
 "News &amp; Information"
 ],
 "logo": "https://images.pluto.tv/channels/5dc9b875e280c80009a8a44a/colorLogoPNG.png"
@@ -1783,16 +1792,16 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5df97894467dfa00091c873c/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a5101-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=f97284ae-c6d0-447a-b3ee-5be284830e0b": {
 "genres": [
-"Series",
 "News",
+"Series",
 "News &amp; Information"
 ],
 "logo": "https://images.pluto.tv/channels/5df97894467dfa00091c873c/colorLogoPNG.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5e1f7da4bc7d740009831259/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c268075-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=7c9b5079-e879-44e3-aa61-766a233fb604": {
 "genres": [
-"Series",
 "News",
+"Series",
 "News &amp; Information"
 ],
 "logo": "https://images.pluto.tv/channels/5e1f7da4bc7d740009831259/colorLogoPNG.png"
@@ -1807,8 +1816,8 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5e46fba0c43b0d00096e5ac1/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2743c3-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=70bd007d-e40d-4b1d-9a2b-bdc5dfd3741f": {
 "genres": [
-"Series",
 "News",
+"Series",
 "News &amp; Information"
 ],
 "logo": "https://images.pluto.tv/channels/5e46fba0c43b0d00096e5ac1/colorLogoPNG.png"
@@ -1829,8 +1838,8 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5e7cf6c7b156d500078c5f44/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a7815-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=90d7ae21-b8ff-4bf0-a4e4-79081c9d1445": {
 "genres": [
-"Series",
 "News",
+"Series",
 "News &amp; Information"
 ],
 "logo": "https://images.pluto.tv/channels/5e7cf6c7b156d500078c5f44/colorLogoPNG.png"
@@ -1846,8 +1855,8 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5e825550e758c700077b0aef/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2c4cd2-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=a0e1d4cf-0753-4230-a880-33a0b95d08bf": {
 "genres": [
 "Series",
-"Drama",
-"Western"
+"Western",
+"Drama"
 ],
 "logo": "https://images.pluto.tv/channels/5e825550e758c700077b0aef/colorLogoPNG.png"
 },
@@ -1871,8 +1880,8 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5e8df4bc16e34700077e77d3/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2d102a-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=b2ed67fd-7088-4b5b-bf24-daa30ff6efdc": {
 "genres": [
 "Series",
-"Drama",
-"Western"
+"Western",
+"Drama"
 ],
 "logo": "https://images.pluto.tv/channels/5e8df4bc16e34700077e77d3/colorLogoPNG.png"
 },
@@ -1985,8 +1994,8 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5efbd39f8c4ce900075d7698/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2bd7a1-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=d71afd5b-b301-46b0-bf30-b8f1833c66d5": {
 "genres": [
-"Science fiction",
 "Series",
+"Science fiction",
 "Classic Sci-Fi &amp; Fantasy"
 ],
 "logo": "https://images.pluto.tv/channels/5efbd39f8c4ce900075d7698/colorLogoPNG.png"
@@ -2010,32 +2019,32 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5f21e7b24744c60007c1f6fc/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2bfeb0-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=d8ecd073-183e-48e4-a98b-a1be120de05a": {
 "genres": [
 "Reality",
-"Series",
-"Competition Reality"
+"Competition Reality",
+"Series"
 ],
 "logo": "https://images.pluto.tv/channels/5f21e7b24744c60007c1f6fc/colorLogoPNG.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5f21e8a6e2f12b000755afdb/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2bfeb7-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=1cb89093-75df-464f-ac48-c72627cb5c40": {
 "genres": [
-"Series",
 "Reality",
-"Competition Reality"
+"Competition Reality",
+"Series"
 ],
 "logo": "https://images.pluto.tv/channels/5f21e8a6e2f12b000755afdb/colorLogoPNG.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5f21ea08007a49000762d349/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2bb094-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=984e1d1d-6d7f-4f0b-98a5-825ccb67a891": {
 "genres": [
 "Series",
-"Educational",
-"History"
+"History",
+"Educational"
 ],
 "logo": "https://images.pluto.tv/channels/5f21ea08007a49000762d349/colorLogoPNG.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5f24662bebe0f0000767de32/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2bd7a9-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=933590b4-25e8-478c-814f-49d93fd452c3": {
 "genres": [
 "Series",
-"Crime",
-"Drama"
+"Science fiction",
+"Crime"
 ],
 "logo": "https://images.pluto.tv/channels/5f24662bebe0f0000767de32/colorLogoPNG.png"
 },
@@ -2050,16 +2059,16 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5f32f26bcd8aea00071240e5/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2cc205-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=65607a14-91b8-4a2f-acee-142424cbaf0b": {
 "genres": [
 "Series",
-"Pop",
-"Music"
+"Music",
+"Pop"
 ],
 "logo": "https://images.pluto.tv/channels/5f32f26bcd8aea00071240e5/colorLogoPNG.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5f36d726234ce10007784f2a/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2c25c1-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=67b3f09b-b46d-493c-a79b-5e9dd0300954": {
 "genres": [
-"Educational",
+"Series",
 "Arts",
-"Series"
+"Educational"
 ],
 "logo": "https://images.pluto.tv/channels/5f36d726234ce10007784f2a/colorLogoPNG.png"
 },
@@ -2082,8 +2091,8 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5f4d863b98b41000076cd061/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2b3b65-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=c2fde2b7-d78e-4906-abf2-3c433f73ec5b": {
 "genres": [
 "Movie",
-"War",
-"Action"
+"Action",
+"Drama"
 ],
 "logo": "https://images.pluto.tv/channels/5f4d863b98b41000076cd061/colorLogoPNG.png"
 },
@@ -2106,14 +2115,15 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5f4d882d5233170007ee880e/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c29dbd2-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=bde7044b-90d4-4e57-bcb7-61c20fa767bb": {
 "genres": [
 "Series",
-"Drama"
+"Drama",
+"Documentary"
 ],
 "logo": "https://images.pluto.tv/channels/5f4d882d5233170007ee880e/colorLogoPNG.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5f4ec10ed9636f00089b8c89/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2d3738-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=31531314-3e7f-4788-8c4f-f153a43ee0a0": {
 "genres": [
-"Anime",
 "Series",
+"Anime",
 "Anime Series"
 ],
 "logo": "https://images.pluto.tv/channels/5f4ec10ed9636f00089b8c89/colorLogoPNG.png"
@@ -2122,7 +2132,7 @@
 "genres": [
 "Movie",
 "Action",
-"Foreign Action &amp; Adventure"
+"Comedy"
 ],
 "logo": "https://images.pluto.tv/channels/5f513564e4622a0007c578c0/colorLogoPNG_1757954361053.png"
 },
@@ -2137,8 +2147,8 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5f68f53eb1e5800007390bf8/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c280712-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=bd328c28-b23b-4f85-9b18-9d73786f7109": {
 "genres": [
 "Series",
-"Country",
-"Music"
+"Music",
+"Country"
 ],
 "logo": "https://images.pluto.tv/channels/5f68f53eb1e5800007390bf8/colorLogoPNG.png"
 },
@@ -2146,8 +2156,8 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5f77879983bec60007e2a196/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2bd7a2-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=ffc48245-dd1f-42c0-a844-75a8a43e52b0": {},
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5f7790b3ed0c88000720b241/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a7816-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=4b38ba42-6f97-4a17-b657-1277978d366c": {
 "genres": [
-"Anime",
 "Series",
+"Anime",
 "Anime Series"
 ],
 "logo": "https://images.pluto.tv/channels/5f7790b3ed0c88000720b241/colorLogoPNG_1731837233662.png"
@@ -2175,8 +2185,8 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5f7794a788d29000079d2f07/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2c25c8-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=23e2e261-aa2f-48b7-9173-37050c4f457b": {
 "genres": [
-"Series",
-"Romance"
+"Romance",
+"Series"
 ],
 "logo": "https://images.pluto.tv/channels/5f7794a788d29000079d2f07/colorLogoPNG_1731835231895.png"
 },
@@ -2204,8 +2214,8 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5f8a02476b72230007e62b7d/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c293f95-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=fffd7f41-1254-485e-bf92-aa41b4b34c06": {
 "genres": [
-"Home &amp; Lifestyle",
-"Series"
+"Series",
+"Home &amp; Lifestyle"
 ],
 "logo": "https://images.pluto.tv/channels/5f8a02476b72230007e62b7d/colorLogoPNG_1779087603120.png"
 },
@@ -2232,24 +2242,24 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5fd7b8bf927e090007685853/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2cc206-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=e72e853c-9c99-4dda-b7b5-22baedf34c42": {
 "genres": [
 "Series",
-"Pop",
-"Music"
+"Music",
+"Pop"
 ],
 "logo": "https://images.pluto.tv/channels/5fd7b8bf927e090007685853/colorLogoPNG.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5fd7bb1f86d94a000796e2c2/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2cc207-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=0728470d-6a7e-40da-b12d-986993b83ec1": {
 "genres": [
 "Series",
-"Pop",
-"Music"
+"Music",
+"Pop"
 ],
 "logo": "https://images.pluto.tv/channels/5fd7bb1f86d94a000796e2c2/colorLogoPNG.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5fd7bca3e0a4ee0007a38e8c/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2cc208-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=9c78a281-5d61-4850-8b62-74632f015343": {
 "genres": [
 "Series",
-"Pop",
-"Music"
+"Music",
+"Pop"
 ],
 "logo": "https://images.pluto.tv/channels/5fd7bca3e0a4ee0007a38e8c/colorLogoPNG.png"
 },
@@ -2280,7 +2290,7 @@
 "genres": [
 "Reality",
 "Series",
-"Human Interest"
+"Documentary"
 ],
 "logo": "https://images.pluto.tv/channels/6000a6f4c3f8550008fc9b91/colorLogoPNG_1767745185882.png"
 },
@@ -2311,9 +2321,9 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/603fde9026ecbf0007752c2c/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2ac63a-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=923c4de4-0770-4604-a91e-69c5fa7a3b2d": {
 "genres": [
-"Reality",
 "Series",
-"Human Interest"
+"Reality",
+"Game show"
 ],
 "logo": "https://images.pluto.tv/channels/603fde9026ecbf0007752c2c/colorLogoPNG.png"
 },
@@ -2376,8 +2386,8 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/60c25ec6da6d6600074233a8/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c265963-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=3501e14d-3aa6-47f7-ad8a-0ab55cff76eb": {
 "genres": [
-"Documentary",
-"Series"
+"Series",
+"Documentary"
 ],
 "logo": "https://images.pluto.tv/channels/64dab1f835425100080e1e7b/colorLogoPNG_1751300628513.png"
 },
@@ -2422,16 +2432,16 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/60f754f98185580007eb0754/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c29b4c4-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=d5919973-30db-4595-8199-595f82332246": {
 "genres": [
 "Series",
-"Drama",
-"Courtroom Drama"
+"Courtroom Drama",
+"Drama"
 ],
 "logo": "https://images.pluto.tv/channels/60f754f98185580007eb0754/colorLogoPNG_1731836706925.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/60f75771dfc72a00071fd0e0/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c291884-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=2ba666b9-016a-4bca-b848-90fb25f5d54e": {
 "genres": [
 "Series",
-"Drama",
-"Western"
+"Western",
+"Drama"
 ],
 "logo": "https://images.pluto.tv/channels/60f75771dfc72a00071fd0e0/colorLogoPNG.png"
 },
@@ -2462,9 +2472,9 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/60f9ebb06f0b3d000746fbdb/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2bfeb2-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=2b8fbc7f-29d9-4732-92d1-24f50c0be761": {},
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/60faf9ddfcc1f200070a5932/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c28f176-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=68c3c9ce-0e68-43fa-ade2-43491d9d88e2": {
 "genres": [
+"Animated",
 "Series",
-"Children",
-"Animated"
+"Children"
 ],
 "logo": "https://images.pluto.tv/channels/60faf9ddfcc1f200070a5932/colorLogoPNG.png"
 },
@@ -2479,18 +2489,18 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/60fb01a24795a6000762fe83/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2966a8-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=65f7a3a9-1736-46bc-aaa5-7e4778774536": {
 "genres": [
+"Animated",
 "Series",
-"Children",
-"Animated"
+"Children"
 ],
 "logo": "https://images.pluto.tv/channels/60fb01a24795a6000762fe83/colorLogoPNG.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/60fb028c2e6a0c00075275a5/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2b6277-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=76f1eaf6-33c5-447a-87c9-414df640b519": {},
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/60fb040d4795a6000762fe8f/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2966a5-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=41487abb-ffc4-4eb8-b9af-df4b55bbeeae": {
 "genres": [
+"Animated",
 "Series",
-"Children",
-"Animated"
+"Children"
 ],
 "logo": "https://images.pluto.tv/channels/60fb040d4795a6000762fe8f/colorLogoPNG.png"
 },
@@ -2508,7 +2518,7 @@
 "genres": [
 "Movie",
 "Action",
-"Foreign Action &amp; Adventure"
+"Adventure"
 ],
 "logo": "https://images.pluto.tv/channels/60fb2f47c133270007327375/colorLogoPNG_1757954279063.png"
 },
@@ -2549,7 +2559,7 @@
 "genres": [
 "Series",
 "Drama",
-"Crime"
+"Independent Drama"
 ],
 "logo": "https://images.pluto.tv/channels/613260e4bdb71c00070d63fa/colorLogoPNG.png"
 },
@@ -2557,7 +2567,7 @@
 "genres": [
 "Series",
 "Comedy",
-"Romantic comedy"
+"Screwball"
 ],
 "logo": "https://images.pluto.tv/channels/6132619f9ddaa50007e7dd86/colorLogoPNG.png"
 },
@@ -2603,8 +2613,8 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/6197086891ddd4000739941a/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a9f26-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=ca24aed8-2923-4a88-ade9-1f918964f008": {
 "genres": [
 "Series",
-"Drama",
-"Courtroom Drama"
+"Courtroom Drama",
+"Drama"
 ],
 "logo": "https://images.pluto.tv/channels/6197086891ddd4000739941a/colorLogoPNG_1731835750293.png"
 },
@@ -2627,8 +2637,8 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/61d4c2817a823d00070ba53e/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2ce918-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=90c1dbc6-366d-4ba4-913a-7ff94babe33e": {
 "genres": [
-"Hip-Hop/Rap",
 "Series",
+"Hip-Hop/Rap",
 "Music"
 ],
 "logo": "https://images.pluto.tv/channels/61d4c2817a823d00070ba53e/colorLogoPNG.png"
@@ -2643,9 +2653,9 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/620bfa7df72827000703ddb1/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2bd7a5-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=5881254c-5290-452b-a946-d919b7bb1297": {
 "genres": [
-"Science fiction",
 "Series",
-"Action"
+"Action",
+"Science fiction"
 ],
 "logo": "https://images.pluto.tv/channels/620bfa7df72827000703ddb1/colorLogoPNG.png"
 },
@@ -2660,15 +2670,15 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/623b92a2ccefed0007b1db48/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2d3732-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=9a2470b0-2c67-4210-9c3e-4f3cfd8315af": {
 "genres": [
 "Series",
-"Country",
-"Music"
+"Music",
+"Country"
 ],
 "logo": "https://images.pluto.tv/channels/623b92a2ccefed0007b1db48/colorLogoPNG.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/623b93628e6ded0007337d4d/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2d3733-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=d4552432-fb18-4599-b869-34839da45a05": {
 "genres": [
-"Christian &amp; Gospel",
 "Series",
+"Christian &amp; Gospel",
 "Music"
 ],
 "logo": "https://images.pluto.tv/channels/623b93628e6ded0007337d4d/colorLogoPNG.png"
@@ -2720,8 +2730,8 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/62f54c6439183b000769fb8f/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c285535-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=e57915ed-fd29-4d46-adb2-72d5623daaa5": {
 "genres": [
-"Thriller",
-"Series"
+"Series",
+"Thriller"
 ],
 "logo": "https://images.pluto.tv/channels/62f54c6439183b000769fb8f/colorLogoPNG_1731837277521.png"
 },
@@ -2769,7 +2779,7 @@
 "genres": [
 "Movie",
 "Drama",
-"Children"
+"Independent Drama"
 ],
 "logo": "https://images.pluto.tv/channels/63335df531a7590007c226b9/colorLogoPNG_1796144908420.png"
 },
@@ -2782,8 +2792,8 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/634dacf51d90320007fcd5fa/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2bd7a4-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=234402c1-3013-44bc-8b1d-c32ced363ff7": {
 "genres": [
-"Science fiction",
 "Series",
+"Science fiction",
 "Classic Sci-Fi &amp; Fantasy"
 ],
 "logo": "https://images.pluto.tv/channels/634dacf51d90320007fcd5fa/colorLogoPNG_1758310287876.png"
@@ -2791,8 +2801,8 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/634ee8f95aa9870007248333/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c282e21-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=208899ab-374b-4527-88b2-3b59abb6d4d4": {
 "genres": [
 "Series",
-"Talk",
-"Reality"
+"Reality",
+"Talk"
 ],
 "logo": "https://images.pluto.tv/channels/634ee8f95aa9870007248333/colorLogoPNG.png"
 },
@@ -2814,16 +2824,16 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/634f307c7a068e00072c9982/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2b6278-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=d9433765-7aeb-4cd3-9244-281a4bcdc393": {
 "genres": [
 "Series",
-"Drama",
-"Western"
+"Western",
+"Drama"
 ],
 "logo": "https://images.pluto.tv/channels/634f307c7a068e00072c9982/colorLogoPNG_1731835685335.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/636adc255bcf470007d6e0e2/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2c73e5-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=53184ebc-5f69-44c0-bf0c-94707d648913": {
 "genres": [
 "Reality",
-"Series",
-"Entertainment"
+"Entertainment",
+"Series"
 ],
 "logo": "https://images.pluto.tv/channels/636adc255bcf470007d6e0e2/colorLogoPNG.png"
 },
@@ -2844,8 +2854,8 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/637e55347427a40007fac703/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2b8985-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=15c87267-b209-43f7-bd4a-3b14d32e2246": {
 "genres": [
-"Anime",
 "Series",
+"Anime",
 "Anime Series"
 ],
 "logo": "https://images.pluto.tv/channels/637e55347427a40007fac703/colorLogoPNG.png"
@@ -2860,8 +2870,8 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/63b48016d9dd51000828fa37/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2b6275-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=534f5abf-183b-4b07-88d8-ba60af3de510": {
 "genres": [
 "Reality",
-"Series",
-"Sports"
+"Sports",
+"Series"
 ],
 "logo": "https://images.pluto.tv/channels/63b48016d9dd51000828fa37/colorLogoPNG.png"
 },
@@ -2874,9 +2884,9 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/640a64bd73e013000893d4e0/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a9f23-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=c1a2f62c-0e00-4ba7-b555-34d14d59fee4": {
 "genres": [
-"Educational",
 "Series",
-"Science"
+"Science",
+"Educational"
 ],
 "logo": "https://images.pluto.tv/channels/640a64bd73e013000893d4e0/colorLogoPNG.png"
 },
@@ -2907,7 +2917,7 @@
 "genres": [
 "Series",
 "Children",
-"Comedy"
+"Animated"
 ],
 "logo": "https://images.pluto.tv/channels/6452c77ed3fdde00080eb3a8/colorLogoPNG.png"
 },
@@ -2944,7 +2954,7 @@
 "genres": [
 "Movie",
 "Comedy",
-"Dark Humor &amp; Black Comedies"
+"Musical"
 ],
 "logo": "https://images.pluto.tv/channels/64b585f84ea480000838e446/colorLogoPNG_1785343035531.png"
 },
@@ -2965,8 +2975,8 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/64d161c93c785e0008df575e/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2ce910-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=79a35639-aaba-46f2-bc03-c95f92f52181": {
 "genres": [
-"Latino",
 "Series",
+"Latino",
 "Music"
 ],
 "logo": "https://images.pluto.tv/channels/64d161c93c785e0008df575e/colorLogoPNG.png"
@@ -2981,8 +2991,8 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/64dab5fe35425100080e2991/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2ce916-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=a80400b9-d4b6-4bbf-812e-2c1959206e6b": {
 "genres": [
-"Latino",
 "Series",
+"Latino",
 "Music"
 ],
 "logo": "https://images.pluto.tv/channels/64dab5fe35425100080e2991/colorLogoPNG.png"
@@ -3005,8 +3015,8 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/65033c4b98020f0008547124/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c268070-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=79db896c-18f3-4db6-a8b5-0d5adf6e884f": {},
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/6508be683a0d700008c534e4/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c265962-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=99b21a01-5948-4846-8087-2fee1b5f0a3d": {
 "genres": [
-"Series",
 "News",
+"Series",
 "News &amp; Information"
 ],
 "logo": "https://images.pluto.tv/channels/6508be683a0d700008c534e4/colorLogoPNG.png"
@@ -3137,8 +3147,8 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/654933ac986ad20008a1f406/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c298db2-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=3163d9be-0827-492a-aab2-e9016a5ffbf4": {
 "genres": [
 "Series",
-"Drama",
-"Western"
+"Western",
+"Drama"
 ],
 "logo": "https://images.pluto.tv/channels/654933ac986ad20008a1f406/colorLogoPNG.png"
 },
@@ -3158,16 +3168,16 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/65652f7fc0fc88000883537a/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c282e28-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=95ddabd5-09c0-4680-9412-eea43c47a4da": {
 "genres": [
-"Anime",
 "Series",
+"Anime",
 "Anime Series"
 ],
 "logo": "https://images.pluto.tv/channels/65652f7fc0fc88000883537a/colorLogoPNG.png"
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/656535fc2c46f30008870fae/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c26ce98-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=73fe2b3e-3885-4bd2-874c-cc5f2153e555": {
 "genres": [
-"Documentary",
-"Series"
+"Series",
+"Documentary"
 ],
 "logo": "https://images.pluto.tv/channels/656535fc2c46f30008870fae/colorLogoPNG.png"
 },
@@ -3179,7 +3189,9 @@
 ],
 "logo": "https://images.pluto.tv/channels/65653817c917a5000844bc30/colorLogoPNG.png"
 },
-"http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/656538bb635c3c0008695660/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a9f25-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=45e6a446-ffdc-462d-8390-f228e5abc25c": {},
+"http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/656538bb635c3c0008695660/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a9f25-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=45e6a446-ffdc-462d-8390-f228e5abc25c": {
+"logo": "https://provider-static.plex.tv/epg/cms/production/dda0e6ca-d061-486f-a36e-ac6221a079a4/Perform_by_Lifetime_COLOR_Logo_RDX.png"
+},
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/656538f8954b020008d389db/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2cc204-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=13e8f8b3-086c-4316-bc80-5d9ac1d1a45d": {
 "genres": [
 "Reality",
@@ -3200,8 +3212,8 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/656542ae4261ca00082154a8/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2c9af7-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=1a08a4dc-ccfb-49ce-83dc-ee4040567b55": {
 "genres": [
-"Home &amp; Lifestyle",
-"Series"
+"Series",
+"Home &amp; Lifestyle"
 ],
 "logo": "https://images.pluto.tv/channels/656542ae4261ca00082154a8/colorLogoPNG.png"
 },
@@ -3228,9 +3240,9 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/65775d29dfed030008cb3db2/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c29dbd4-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=1ed6ccc7-6463-4bcb-ac69-b4dfa479016d": {
 "genres": [
-"Educational",
 "Series",
-"History"
+"History",
+"Educational"
 ],
 "logo": "https://images.pluto.tv/channels/65775d29dfed030008cb3db2/colorLogoPNG.png"
 },
@@ -3244,8 +3256,8 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/65a6d8e13af63d0008278715/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2ce914-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=b303005a-9948-4dcf-9591-1e047fa47b4d": {},
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/65a6d90d3af63d0008278747/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2d3734-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=8bd874df-f3ba-42c0-9817-010f1a51da47": {
 "genres": [
-"Christian &amp; Gospel",
 "Series",
+"Christian &amp; Gospel",
 "Music"
 ],
 "logo": "https://images.pluto.tv/channels/623b93628e6ded0007337d4d/colorLogoPNG.png"
@@ -3253,8 +3265,8 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/65a6dafb7bdc8d0008473c85/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2c25c7-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=14d4cc80-1b91-4f3d-aef3-50b19094af58": {
 "genres": [
 "Series",
-"Drama",
-"Western"
+"Western",
+"Drama"
 ],
 "logo": "https://images.pluto.tv/channels/65a6dafb7bdc8d0008473c85/colorLogoPNG.png"
 },
@@ -3274,8 +3286,8 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/65c69bbfd77d450008c7ffee/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2bd7a3-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=6e3a3277-9d15-4813-a57c-5547e9d53d6e": {
 "genres": [
-"Science fiction",
 "Series",
+"Science fiction",
 "Classic Sci-Fi &amp; Fantasy"
 ],
 "logo": "https://images.pluto.tv/channels/65c69bbfd77d450008c7ffee/colorLogoPNG_1758310416057.png"
@@ -3293,8 +3305,8 @@
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/65d92a8c8b24c80008e285c0/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c26f5a2-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=9f1a48db-9022-43d1-bb25-ba665285192f": {
 "genres": [
-"Series",
 "News",
+"Series",
 "News &amp; Information"
 ],
 "logo": "https://images.pluto.tv/channels/65d92a8c8b24c80008e285c0/colorLogoPNG.png"
@@ -3340,8 +3352,8 @@
 "http://fl1.moveonjoy.com/FOX_SOUL/index.m3u8": {},
 "http://fl1.moveonjoy.com/LOVE_NATURE/index.m3u8": {
 "genres": [
-"Documentary",
-"Series"
+"Series",
+"Documentary"
 ],
 "logo": "https://images.pluto.tv/channels/66df8a29b25d2b0008fc5fe0/colorLogoPNG.png"
 },
@@ -3354,7 +3366,13 @@
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s10991_dark_360w_270h.png"
 },
-"http://fl1.moveonjoy.com/NFL_RedZone/index.m3u8": {},
+"http://fl1.moveonjoy.com/NFL_RedZone/index.m3u8": {
+"genres": [
+"Special",
+"Football"
+],
+"logo": "http://dtil.tmsimg.com/assets/s65025_ll_h9_aa.png?w=360&h=270"
+},
 "http://fl1.moveonjoy.com/NICKTOONS/index.m3u8": {
 "genres": [
 "Series",
@@ -3537,8 +3555,8 @@
 "http://fl3.moveonjoy.com/HALLMARK_MOVIES_MYSTERIES/index.m3u8": {},
 "http://fl3.moveonjoy.com/HSN/index.m3u8": {
 "genres": [
-"Home &amp; Lifestyle",
-"Series"
+"Series",
+"Home &amp; Lifestyle"
 ],
 "logo": "https://images.pluto.tv/channels/5f8a02476b72230007e62b7d/colorLogoPNG_1779087603120.png"
 },
@@ -3973,7 +3991,9 @@
 },
 "https://1621590671.rsc.cdn77.org/HLS/BILLIARDTV.m3u8": {},
 "https://164475.gvideo.io/mpegts/164475_650646/master_mpegts.m3u8": {},
-"https://1815337252.rsc.cdn77.org/HLS/CORNHOLETV.m3u8": {},
+"https://1815337252.rsc.cdn77.org/HLS/CORNHOLETV.m3u8": {
+"logo": "https://provider-static.plex.tv/epg/cms/production/d1076185-58d6-411b-ba73-1126837074dd/Plex_cornhole__1500x1000_white_-_Brendan_Canning_white_rdx.png"
+},
 "https://183.giatvcdn.com/giatvplayout7/giatv-208138/playlist.m3u8": {},
 "https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8": {},
 "https://183.giatvcdn.com/giatvplayout7/giatv-208343/playlist.m3u8": {},
@@ -4081,8 +4101,8 @@
 "https://247wlive.foxweather.com/stream/index.m3u8": {
 "genres": [
 "Bingeworthy",
-"News",
-"Weather"
+"Weather",
+"News"
 ],
 "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fox-weather-us.png"
 },
@@ -4151,8 +4171,8 @@
 "https://3abn.bozztv.com/3abncanada/3ABN/master.m3u8": {},
 "https://3cfa9d89.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTGl2ZWx5UGxhY2VfSExT/playlist.m3u8": {
 "genres": [
-"Home &amp; Lifestyle",
-"Series"
+"Series",
+"Home &amp; Lifestyle"
 ],
 "logo": "https://images.pluto.tv/channels/5dc1cb279c91420009db261d/colorLogoPNG.png"
 },
@@ -4911,8 +4931,8 @@
 "https://a-cdn.klowdtv.com/live2/horsetv_720p/playlist.m3u8": {},
 "https://a-cdn.klowdtv.com/live2/hsn_720p/playlist.m3u8": {
 "genres": [
-"Home &amp; Lifestyle",
-"Series"
+"Series",
+"Home &amp; Lifestyle"
 ],
 "logo": "https://images.pluto.tv/channels/5f8a02476b72230007e62b7d/colorLogoPNG_1779087603120.png"
 },
@@ -4971,7 +4991,7 @@
 "genres": [
 "Series",
 "News",
-"Law"
+"Variety"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s113380_dark_360w_270h.png"
 },
@@ -4994,7 +5014,7 @@
 "genres": [
 "Series",
 "News",
-"Law"
+"Variety"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s113380_dark_360w_270h.png"
 },
@@ -5004,17 +5024,24 @@
 "https://accuweather-xumo.amagi.tv/playlist.m3u8": {},
 "https://admin.formaturamaxi.com.br/chelsea.m3u8": {},
 "https://admin.formaturamaxi.com.br/fana10.m3u8": {},
+"https://admin.formaturamaxi.com.br/fana10en.m3u8": {},
 "https://admin.formaturamaxi.com.br/fana11.m3u8": {},
 "https://admin.formaturamaxi.com.br/fana2.m3u8": {},
 "https://admin.formaturamaxi.com.br/fana3.m3u8": {},
+"https://admin.formaturamaxi.com.br/fana3es.m3u8": {},
 "https://admin.formaturamaxi.com.br/fana4.m3u8": {},
+"https://admin.formaturamaxi.com.br/fana4es.m3u8": {},
 "https://admin.formaturamaxi.com.br/fana5.m3u8": {},
 "https://admin.formaturamaxi.com.br/fana6.m3u8": {},
 "https://admin.formaturamaxi.com.br/fana7.m3u8": {},
 "https://admin.formaturamaxi.com.br/fana8.m3u8": {},
+"https://admin.formaturamaxi.com.br/fana8en.m3u8": {},
 "https://admin.formaturamaxi.com.br/fana9.m3u8": {},
+"https://admin.formaturamaxi.com.br/l1.m3u8": {},
+"https://admin.formaturamaxi.com.br/l1max.m3u8": {},
 "https://admin2.formaturamaxi.com.br/aew.m3u8": {},
 "https://admin2.formaturamaxi.com.br/arsenal.m3u8": {},
+"https://admin2.formaturamaxi.com.br/aztecadeportesmx.m3u8": {},
 "https://admin2.formaturamaxi.com.br/colo.m3u8": {},
 "https://admin2.formaturamaxi.com.br/concacafw.m3u8": {},
 "https://admin2.formaturamaxi.com.br/dep.m3u8": {},
@@ -5026,6 +5053,7 @@
 "https://admin2.formaturamaxi.com.br/manunited.m3u8": {},
 "https://admin2.formaturamaxi.com.br/nba10.m3u8": {},
 "https://admin2.formaturamaxi.com.br/nba2.m3u8": {},
+"https://admin2.formaturamaxi.com.br/nba3.m3u8": {},
 "https://admin2.formaturamaxi.com.br/nba4.m3u8": {},
 "https://admin2.formaturamaxi.com.br/nba5.m3u8": {},
 "https://admin2.formaturamaxi.com.br/nba6.m3u8": {},
@@ -5034,6 +5062,8 @@
 "https://admin2.formaturamaxi.com.br/nba9.m3u8": {},
 "https://admin2.formaturamaxi.com.br/nbalt.m3u8": {},
 "https://admin2.formaturamaxi.com.br/nbcsn.m3u8": {},
+"https://admin2.formaturamaxi.com.br/nhl.m3u8": {},
+"https://admin2.formaturamaxi.com.br/nhl2.m3u8": {},
 "https://admin2.formaturamaxi.com.br/plus.m3u8": {},
 "https://admin2.formaturamaxi.com.br/ppv.m3u8": {},
 "https://admin2.formaturamaxi.com.br/prem.m3u8": {},
@@ -5157,8 +5187,8 @@
 "https://aegis-cloudfront-1.tubi.video/3600d45a-dfbf-4878-9ca1-2e2bc9077fed/index.m3u8": {},
 "https://aegis-cloudfront-1.tubi.video/36785f5f-4e63-4cca-a16a-c8b309af0287/playlist.m3u8": {
 "genres": [
-"Home &amp; Lifestyle",
-"Series"
+"Series",
+"Home &amp; Lifestyle"
 ],
 "logo": "https://images.pluto.tv/channels/66df8aa7abec540008ca8cb6/colorLogoPNG.png"
 },
@@ -5404,8 +5434,8 @@
 "https://aegis-cloudfront-1.tubi.video/d8fc1d6c-fd55-45c8-973b-b7327ee1a6e0/playlist.m3u8": {},
 "https://aegis-cloudfront-1.tubi.video/dc8bda97-ce9e-4091-b4e8-11254dea4da6/playlist.m3u8": {
 "genres": [
-"Documentary",
-"Series"
+"Series",
+"Documentary"
 ],
 "logo": "https://images.pluto.tv/channels/66df8a29b25d2b0008fc5fe0/colorLogoPNG.png"
 },
@@ -5459,9 +5489,6 @@
 "logo": "https://images.pluto.tv/channels/5bee1a7359ee03633e780238/colorLogoPNG_1767736765611.png"
 },
 "https://afghantv.app/hls2/muslimnetwork/index.m3u8": {},
-"https://afk.futbol-tv.online/avl/index.m3u8?token=ec59c03bc3c80a88bcd106ffcb79e9030da8097d-d93c700041961e680c94ef109a2aae95-1796257813-1796243113&remote=no_check_ip": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
 "https://afk.futbol-tv.online/ben/index.m3u8?token=99a6ac7ba1a80308fbe6def713a68ffbb7d54448-034cc2925ecbea712cced9b1bb947a2d-1796085007-1796070307&remote=no_check_ip": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
@@ -5478,8 +5505,8 @@
 "https://aka-live1050.delivery.roku.com/bf4fff9b-e81f-4dcb-baaf-71b75e091599/t2-origin/out/v1/live.m3u8": {},
 "https://aka-live1050.delivery.roku.com/eaf7d889-16e0-4c14-a299-a2932df9f467/t2-origin/out/v1/live.m3u8": {
 "genres": [
-"Series",
 "News",
+"Series",
 "News &amp; Information"
 ],
 "logo": "https://images.pluto.tv/channels/63d025db4e83e700086eaa96/colorLogoPNG.png"
@@ -5487,8 +5514,8 @@
 "https://all3media-gardening-with-monty-don-us.xumo.wurl.tv/playlist.m3u8": {},
 "https://all3media-midsomer-1-us.roku.wurl.tv/playlist.m3u8": {
 "genres": [
-"Thriller",
-"Series"
+"Series",
+"Thriller"
 ],
 "logo": "https://images.pluto.tv/channels/5cbf6a868a1bce4a3d52a5e9/colorLogoPNG.png"
 },
@@ -5528,8 +5555,8 @@
 "https://amc-allblk-gems-1-us.vizio.wurl.tv/playlist.m3u8": {
 "genres": [
 "Series",
-"Comedy",
-"Thriller"
+"Drama",
+"Comedy"
 ],
 "logo": "https://images.pluto.tv/channels/6793ea255225b515b4ba91a7/colorLogoPNG.png"
 },
@@ -5557,8 +5584,8 @@
 "https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8": {},
 "https://amg00090-blueantcanada-amg00090c4-samsung-au-819.playouts.now.amagi.tv/playlist/amg00090-blueantfast-homefulworldwide-samsungau/playlist.m3u8": {
 "genres": [
-"Home &amp; Lifestyle",
-"Series"
+"Series",
+"Home &amp; Lifestyle"
 ],
 "logo": "https://images.pluto.tv/channels/66df8aa7abec540008ca8cb6/colorLogoPNG.png"
 },
@@ -5653,7 +5680,7 @@
 "https://amg00375-amg00375c14-vizio-us-9816.playouts.now.amagi.tv/playlist.m3u8": {},
 "https://amg00375-fusemedia-latinovibes-xumo-qyjhw.amagi.tv/playlist.m3u8": {},
 "https://amg00376-magellan-amg00376c12-samsung-au-1725.playouts.now.amagi.tv/playlist/amg00376-magellantv-truecrimenowaunzin-samsungau/playlist.m3u8": {
-"logo": "https://images.sr.roku.com/idType/roku-trc/context/trc/id/4f4e0f3d9e1f5c8c9e627514fc5a071d/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1780319079670_Roku_TCNow_Logo_HUD_260x147.png"
+"logo": "https://provider-static.plex.tv/epg/cms/production/5dadb527-c892-41f0-a43e-dbdc3071f66d/true_crime_now_logordx_white.png"
 },
 "https://amg00376-magellan-amg00376c13-vizio-us-1392.playouts.now.amagi.tv/playlist/amg00376-magellantv-spacesciencenowmainus-vizious/playlist.m3u8": {},
 "https://amg00376-magellan-amg00376c5-samsung-au-1708.playouts.now.amagi.tv/playlist/amg00376-magellantv-magellantvnowww-samsungau/playlist.m3u8": {},
@@ -5695,8 +5722,8 @@
 "https://amg00627-amg00627c16-samsung-nz-2811.playouts.now.amagi.tv/playlist/amg00627-banijayfast-survivor-samsungnz/playlist.m3u8": {
 "genres": [
 "Reality",
-"Series",
-"Competition Reality"
+"Competition Reality",
+"Series"
 ],
 "logo": "https://images.pluto.tv/channels/5f21e7b24744c60007c1f6fc/colorLogoPNG.png"
 },
@@ -5722,7 +5749,9 @@
 "https://amg00732-amg00732c2-stirr-us-8938.playouts.now.amagi.tv/playlist.m3u8": {},
 "https://amg00732-salemmediagroup-snc-ono-ekp8j.amagi.tv/playlist/amg00732-salemmediagroup-snc-ono/playlist.m3u8": {},
 "https://amg00732-salemnewsfast-amg00732c2-xumo-us-1316.playouts.now.amagi.tv/snc-xm/playlist.m3u8": {},
-"https://amg00779-latv-amg00779c1-cineverse-us-1746.playouts.now.amagi.tv/playlist/amg00779-latvnetworkllc-latv-cineverseus/playlist.m3u8": {},
+"https://amg00779-latv-amg00779c1-cineverse-us-1746.playouts.now.amagi.tv/playlist/amg00779-latvnetworkllc-latv-cineverseus/playlist.m3u8": {
+"logo": "https://provider-static.plex.tv/epg/cms/production/b9889f36-663f-4b11-b7ee-b63e877f6f3c/Latination-Logo-Dark-Backgrounds-1500-1000.png"
+},
 "https://amg00788-cbc-amg00788c4-xumo-us-3045.playouts.now.amagi.tv/master.m3u8": {},
 "https://amg00793-amg00793c5-xumo-us-2664.playouts.now.amagi.tv/bbcstudios-bbctopgear8min-all/playlist.m3u8": {
 "genres": [
@@ -5733,8 +5762,8 @@
 },
 "https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8": {
 "genres": [
-"Documentary",
-"Series"
+"Series",
+"Documentary"
 ],
 "logo": "https://images.pluto.tv/channels/656535fc2c46f30008870fae/colorLogoPNG.png"
 },
@@ -5787,11 +5816,19 @@
 "logo": "https://provider-static.plex.tv/epg/cms/production/d6fba6a2-2650-487f-ab1b-1eb034bd11c7/trace_urban_light_-_Nathan_BECKER.png"
 },
 "https://amg01131-tracetv-amg01131c2-stirr-us-4392.playouts.now.amagi.tv/playlist.m3u8": {},
-"https://amg01131-tracetv-amg01131c3-stirr-us-4391.playouts.now.amagi.tv/playlist.m3u8": {},
-"https://amg01131-tracetv-amg01131c4-stirr-us-4390.playouts.now.amagi.tv/playlist.m3u8": {},
+"https://amg01131-tracetv-amg01131c3-stirr-us-4391.playouts.now.amagi.tv/playlist.m3u8": {
+"logo": "https://provider-static.plex.tv/epg/cms/production/04b0a12e-b393-4456-9927-a48b793b623a/trace_latina_light_-_Nathan_BECKER.png"
+},
+"https://amg01131-tracetv-amg01131c4-stirr-us-4390.playouts.now.amagi.tv/playlist.m3u8": {
+"logo": "https://provider-static.plex.tv/epg/cms/production/db23a2fc-104e-4ef8-8356-6a4d87ed1a46/trace_brazuca_dark_-_Nathan_BECKER__1_.png"
+},
 "https://amg01131-tracetv-amg01131c5-stirr-us-4389.playouts.now.amagi.tv/playlist.m3u8": {},
-"https://amg01131-tracetv-tracelatina-glewed-vtnk7.amagi.tv/playlist.m3u8": {},
-"https://amg01131-tracetv-tracelatina-klowdtv-v10em.amagi.tv/playlist/amg01131-tracetv-tracelatina-klowdtv/playlist.m3u8": {},
+"https://amg01131-tracetv-tracelatina-glewed-vtnk7.amagi.tv/playlist.m3u8": {
+"logo": "https://provider-static.plex.tv/epg/cms/production/04b0a12e-b393-4456-9927-a48b793b623a/trace_latina_light_-_Nathan_BECKER.png"
+},
+"https://amg01131-tracetv-tracelatina-klowdtv-v10em.amagi.tv/playlist/amg01131-tracetv-tracelatina-klowdtv/playlist.m3u8": {
+"logo": "https://provider-static.plex.tv/epg/cms/production/04b0a12e-b393-4456-9927-a48b793b623a/trace_latina_light_-_Nathan_BECKER.png"
+},
 "https://amg01131-tracetv-traceurban-glewed-g705j.amagi.tv/playlist.m3u8": {
 "logo": "https://provider-static.plex.tv/epg/cms/production/d6fba6a2-2650-487f-ab1b-1eb034bd11c7/trace_urban_light_-_Nathan_BECKER.png"
 },
@@ -5870,8 +5907,8 @@
 "https://amg01542-foxweatherllc-foxweather-xumo-ve91o.amagi.tv/playlist.m3u8": {
 "genres": [
 "Bingeworthy",
-"News",
-"Weather"
+"Weather",
+"News"
 ],
 "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fox-weather-us.png"
 },
@@ -5889,7 +5926,7 @@
 },
 "https://amg01655-thewashingtonpo-washingtonpost-klowdtv-fxhac.amagi.tv/playlist/amg01655-thewashingtonpo-washingtonpost-klowdtv/playlist.m3u8": {},
 "https://amg01705-amg01705c1-amgplt0095.playout.now3.amagi.tv/playlist.m3u8": {
-"logo": "https://images.sr.roku.com/idType/roku-trc/context/trc/id/15cc44e50d8453e18f21ea37713319c5/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1660071204893_1605145912343_EN_Logo_WhiteonBlack_260x147.png"
+"logo": "https://provider-static.plex.tv/epg/cms/production/7685b801-1ef6-4098-947a-4ccada912e33/Electric_Now_Logo_For_Dark_Background_EN.png"
 },
 "https://amg01717-qvc-amg01717c1-stirr-us-2651.playouts.now.amagi.tv/qvc-bigdishdelayed-switcher-localnow/playlist.m3u8": {},
 "https://amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv/playlist/amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk/playlist.m3u8": {},
@@ -5902,9 +5939,9 @@
 },
 "https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8": {
 "genres": [
-"Educational",
 "Series",
-"History"
+"History",
+"Educational"
 ],
 "logo": "https://images.pluto.tv/channels/66e0b4536ad04d0008fff4b2/colorLogoPNG_1755018282136.png"
 },
@@ -5956,8 +5993,8 @@
 "https://apollo.production-public.tubi.io/live/ac-american-pickers.m3u8": {
 "genres": [
 "Reality",
-"Series",
-"Entertainment"
+"Entertainment",
+"Series"
 ],
 "logo": "https://images.pluto.tv/channels/6408ae8f9b39550008caf94f/colorLogoPNG.png"
 },
@@ -5973,8 +6010,8 @@
 },
 "https://apollo.production-public.tubi.io/live/ac-bbc-earth2.m3u8": {
 "genres": [
-"Documentary",
-"Series"
+"Series",
+"Documentary"
 ],
 "logo": "https://images.pluto.tv/channels/656535fc2c46f30008870fae/colorLogoPNG.png"
 },
@@ -6167,8 +6204,8 @@
 },
 "https://apollo.production-public.tubi.io/live/ac-midsomer-murders.m3u8": {
 "genres": [
-"Thriller",
-"Series"
+"Series",
+"Thriller"
 ],
 "logo": "https://images.pluto.tv/channels/5cbf6a868a1bce4a3d52a5e9/colorLogoPNG.png"
 },
@@ -6191,8 +6228,8 @@
 "https://apollo.production-public.tubi.io/live/ac-pokergo.m3u8": {},
 "https://apollo.production-public.tubi.io/live/ac-property-brothers.m3u8": {
 "genres": [
-"Home &amp; Lifestyle",
-"Series"
+"Series",
+"Home &amp; Lifestyle"
 ],
 "logo": "https://images.pluto.tv/channels/698384cb7230043f21f4a3f4/colorLogoPNG_1771374915234.png"
 },
@@ -6301,8 +6338,8 @@
 "https://apollo.production-public.tubi.io/live/fox-sports.m3u8": {
 "genres": [
 "News",
-"Performing Arts",
-"Sitcom"
+"Sitcom",
+"Reality TV"
 ],
 "logo": "https://cdn.tvpassport.com/image/station/240x135/v2/s110839_h15_aa.png"
 },
@@ -6379,16 +6416,21 @@
 "https://barksignal.s3.eu-north-1.amazonaws.com/76ers.m3u8": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
+"https://barksignal.s3.eu-north-1.amazonaws.com/celtics.m3u8": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+},
 "https://barksignal.s3.eu-north-1.amazonaws.com/pistons.m3u8": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
 "https://baywatch-xumo.amagi.tv/playlist.m3u8": {},
-"https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8": {},
+"https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8": {
+"logo": "https://provider-static.plex.tv/epg/cms/production/d1076185-58d6-411b-ba73-1126837074dd/Plex_cornhole__1500x1000_white_-_Brendan_Canning_white_rdx.png"
+},
 "https://bbb-barkt-streamstak.otteravision.com/bbb/barkt/barkt.m3u8": {},
 "https://bbc-antiquesroadshowuk-1-us.roku.wurl.tv/playlist.m3u8": {
 "genres": [
-"Home &amp; Lifestyle",
-"Series"
+"Series",
+"Home &amp; Lifestyle"
 ],
 "logo": "https://images.pluto.tv/channels/5ce44810b421747ae467b7cd/colorLogoPNG_1782832480489.png"
 },
@@ -6443,8 +6485,8 @@
 "https://blacknewschannel-xumo-us.amagi.tv/playlist.m3u8": {},
 "https://bloomberg.com/media-manifest/streams/phoenix-us.m3u8": {
 "genres": [
-"Series",
 "News",
+"Series",
 "News &amp; Information"
 ],
 "logo": "https://images.pluto.tv/channels/54ff7ba69222cb1c2624c584/colorLogoPNG_1756948295813.png"
@@ -7366,18 +7408,6 @@
 "https://chatgpt.hereisman.net/playlist/61523/load-playlist": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://chatgpt.hereisman.net/playlist/61663/load-playlist-multi": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://chatgpt.hereisman.net/playlist/61664/load-playlist-multi": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://chatgpt.hereisman.net/playlist/61665/load-playlist-multi": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://chatgpt.hereisman.net/playlist/61666/load-playlist-multi": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
 "https://chatgpt.hereisman.net/playlist/61668/load-playlist-multi": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
@@ -7402,30 +7432,56 @@
 "https://chatgpt.hereisman.net/playlist/61677/load-playlist": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://chatgpt.hereisman.net/playlist/61678/load-playlist": {},
-"https://chatgpt.hereisman.net/playlist/61679/load-playlist": {},
-"https://chatgpt.hereisman.net/playlist/61680/load-playlist": {},
-"https://chatgpt.hereisman.net/playlist/61682/load-playlist": {},
+"https://chatgpt.hereisman.net/playlist/61678/load-playlist": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://chatgpt.hereisman.net/playlist/61679/load-playlist": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+},
+"https://chatgpt.hereisman.net/playlist/61680/load-playlist": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://chatgpt.hereisman.net/playlist/61681/load-playlist": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+},
+"https://chatgpt.hereisman.net/playlist/61682/load-playlist": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
 "https://chatgpt.hereisman.net/playlist/61683/load-playlist": {},
-"https://chatgpt.hereisman.net/playlist/61684/load-playlist": {},
-"https://chatgpt.hereisman.net/playlist/61685/load-playlist": {},
-"https://chatgpt.hereisman.net/playlist/61686/load-playlist": {},
-"https://chatgpt.hereisman.net/playlist/61687/load-playlist": {},
-"https://chatgpt.hereisman.net/playlist/61688/load-playlist": {},
+"https://chatgpt.hereisman.net/playlist/61684/load-playlist": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://chatgpt.hereisman.net/playlist/61685/load-playlist": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://chatgpt.hereisman.net/playlist/61686/load-playlist": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://chatgpt.hereisman.net/playlist/61687/load-playlist": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://chatgpt.hereisman.net/playlist/61688/load-playlist": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
 "https://chatgpt.hereisman.net/playlist/61689/load-playlist": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://chatgpt.hereisman.net/playlist/61690/load-playlist": {},
 "https://chatgpt.hereisman.net/playlist/61691/load-playlist": {},
 "https://chatgpt.hereisman.net/playlist/61692/load-playlist": {},
+"https://chatgpt.hereisman.net/playlist/61693/load-playlist": {},
 "https://chatgpt.hereisman.net/playlist/61694/load-playlist": {},
-"https://chatgpt.hereisman.net/playlist/61695/load-playlist": {},
 "https://chatgpt.hereisman.net/playlist/61696/load-playlist": {},
 "https://chatgpt.hereisman.net/playlist/61697/load-playlist": {},
-"https://chatgpt.hereisman.net/playlist/61698/load-playlist": {},
 "https://chatgpt.hereisman.net/playlist/61700/load-playlist": {},
 "https://chatgpt.hereisman.net/playlist/61702/load-playlist": {},
+"https://chatgpt.hereisman.net/playlist/61703/load-playlist": {},
+"https://chatgpt.hereisman.net/playlist/61704/load-playlist": {},
 "https://chatgpt.hereisman.net/playlist/61705/load-playlist": {},
+"https://chatgpt.hereisman.net/playlist/61706/load-playlist": {},
+"https://chatgpt.hereisman.net/playlist/61707/load-playlist": {},
+"https://chatgpt.hereisman.net/playlist/61708/load-playlist": {},
+"https://chatgpt.hereisman.net/playlist/61709/load-playlist": {},
 "https://cheddar-us.samsung.wurl.tv/playlist.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3504714A_20260610T182304SQUARE.png"
 },
@@ -7476,7 +7532,7 @@
 "genres": [
 "Series",
 "News",
-"Law"
+"Variety"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s113380_dark_360w_270h.png"
 },
@@ -7485,7 +7541,7 @@
 "genres": [
 "Series",
 "Crime drama",
-"Thriller"
+"Mystery"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s102148_dark_360w_270h.png"
 },
@@ -7620,8 +7676,8 @@
 },
 "https://d18dyiwu97wm6q.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/LoveNature4K2-prod/playlist.m3u8": {
 "genres": [
-"Documentary",
-"Series"
+"Series",
+"Documentary"
 ],
 "logo": "https://images.pluto.tv/channels/66df8a29b25d2b0008fc5fe0/colorLogoPNG.png"
 },
@@ -7635,7 +7691,12 @@
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US270000585_20250826T234529SQUARE.png"
 },
 "https://d198ro05q94rc4.cloudfront.net/XITE_Rock_On.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB2300004KV_20240716T002654SQUARE.png"
+"genres": [
+"Series",
+"Rock",
+"Music"
+],
+"logo": "https://images.pluto.tv/channels/623a1b5188ecdc0007c9ef5a/colorLogoPNG.png"
 },
 "https://d19h40d1rxo1la.cloudfront.net/playlist.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US700020AX_20250929T231748SQUARE.png"
@@ -7663,8 +7724,8 @@
 "https://d1daq1khzqxpku.cloudfront.net/playlist.m3u8": {
 "genres": [
 "Reality",
-"Series",
-"Entertainment"
+"Entertainment",
+"Series"
 ],
 "logo": "https://images.pluto.tv/channels/636adc255bcf470007d6e0e2/colorLogoPNG.png"
 },
@@ -7691,8 +7752,8 @@
 "https://d1g3ue0w0jg45k.cloudfront.net/POWERNATION.m3u8": {
 "genres": [
 "Reality",
-"Series",
-"Sports"
+"Sports",
+"Series"
 ],
 "logo": "https://images.pluto.tv/channels/63b48016d9dd51000828fa37/colorLogoPNG.png"
 },
@@ -7719,8 +7780,8 @@
 "https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8": {
 "genres": [
 "News",
-"Performing Arts",
-"Sitcom"
+"Sitcom",
+"Reality TV"
 ],
 "logo": "https://cdn.tvpassport.com/image/station/240x135/v2/s110839_h15_aa.png"
 },
@@ -7729,8 +7790,8 @@
 },
 "https://d1kgo9l74vimu0.cloudfront.net/v1/aenetworks_ae_1/samsungheadend_us/latest/main/hls/playlist.m3u8": {
 "genres": [
-"Home &amp; Lifestyle",
-"Series"
+"Series",
+"Home &amp; Lifestyle"
 ],
 "logo": "https://images.pluto.tv/channels/5dc1cb279c91420009db261d/colorLogoPNG.png"
 },
@@ -7845,8 +7906,8 @@
 },
 "https://d21vn5eki5qsdi.cloudfront.net/playlist.m3u8": {
 "genres": [
-"Anime",
 "Series",
+"Anime",
 "Anime Series"
 ],
 "logo": "https://images.pluto.tv/channels/5da0c85bd2c9c10009370984/colorLogoPNG.png"
@@ -7899,8 +7960,8 @@
 },
 "https://d2d98ykcmmhgd4.cloudfront.net/v1/bloomberg_bloombergtv_2/samsungheadend_us/latest/main/hls/playlist.m3u8": {
 "genres": [
-"Series",
 "News",
+"Series",
 "News &amp; Information"
 ],
 "logo": "https://images.pluto.tv/channels/54ff7ba69222cb1c2624c584/colorLogoPNG_1756948295813.png"
@@ -8095,8 +8156,8 @@
 },
 "https://d37kx062o4ii0p.cloudfront.net/master.m3u8": {
 "genres": [
-"Series",
 "News",
+"Series",
 "News &amp; Information"
 ],
 "logo": "https://images.pluto.tv/channels/5d695f7db53adf96b78e7ce3/colorLogoPNG.png"
@@ -8109,7 +8170,9 @@
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s120372_dark_360w_270h.png"
 },
-"https://d382r3rgbxdixq.cloudfront.net/scheduler/scheduleMaster/418.m3u8": {},
+"https://d382r3rgbxdixq.cloudfront.net/scheduler/scheduleMaster/418.m3u8": {
+"logo": "https://provider-static.plex.tv/epg/cms/production/d041b4b4-65f0-4862-8d26-a0be4c984e2e/Cricket_Gold_Logo_1-1RDX.png"
+},
 "https://d3868b4ny0rgdf.cloudfront.net/playlist.m3u8": {},
 "https://d38ng35fgglvfs.cloudfront.net/The_Jim_Rome_Show.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2900014UU_20260421T143243SQUARE.png"
@@ -8159,9 +8222,9 @@
 "https://d3ehq1uaxory6w.cloudfront.net/out/v1/35c05f080f4e49a4b4eb031b5a14e505/TVG2index_2.m3u8": {},
 "https://d3f088nnrrvkwf.cloudfront.net/v1/amc_anime_x_hidive_1/samsungheadend_us/latest/main/hls/playlist.m3u8": {
 "genres": [
-"Anime",
 "Series",
-"Anime Comedy"
+"Anime Comedy",
+"Anime"
 ],
 "logo": "https://images.pluto.tv/channels/6793eaa4bc03978b9bc63db1/colorLogoPNG_1746815871603.png"
 },
@@ -8203,8 +8266,8 @@
 },
 "https://d3jxyaglfha0h3.cloudfront.net/Dinos_247.m3u8": {
 "genres": [
-"Documentary",
-"Series"
+"Series",
+"Documentary"
 ],
 "logo": "https://images.pluto.tv/channels/673bf05ddaad7f0008ac7a5c/colorLogoPNG.png"
 },
@@ -8220,9 +8283,9 @@
 "https://d3l6x4fdwxv0np.cloudfront.net/In_Depth_With_Graham_Bensinger.m3u8": {},
 "https://d3mr43kyql7wgk.cloudfront.net/PBS_Nature.m3u8": {
 "genres": [
-"Educational",
 "Series",
-"Science"
+"Science",
+"Educational"
 ],
 "logo": "https://images.pluto.tv/channels/640a64bd73e013000893d4e0/colorLogoPNG.png"
 },
@@ -8408,8 +8471,8 @@
 },
 "https://dbbg0ax8bgo7d.cloudfront.net/playlist.m3u8": {
 "genres": [
-"Home &amp; Lifestyle",
-"Series"
+"Series",
+"Home &amp; Lifestyle"
 ],
 "logo": "https://images.pluto.tv/channels/5ce44810b421747ae467b7cd/colorLogoPNG_1782832480489.png"
 },
@@ -8504,8 +8567,8 @@
 "https://df1zke3zj042m.cloudfront.net/playlist.m3u8": {
 "genres": [
 "Series",
-"Comedy",
-"Thriller"
+"Drama",
+"Comedy"
 ],
 "logo": "https://images.pluto.tv/channels/6793ea255225b515b4ba91a7/colorLogoPNG.png"
 },
@@ -8597,8 +8660,8 @@
 },
 "https://dn8a6xbnfncub.cloudfront.net/Homeful_US.m3u8": {
 "genres": [
-"Home &amp; Lifestyle",
-"Series"
+"Series",
+"Home &amp; Lifestyle"
 ],
 "logo": "https://images.pluto.tv/channels/66df8aa7abec540008ca8cb6/colorLogoPNG.png"
 },
@@ -8615,8 +8678,8 @@
 },
 "https://doumbtmvnsp0z.cloudfront.net/playlist.m3u8": {
 "genres": [
-"Dramedy",
 "Series",
+"Dramedy",
 "Drama"
 ],
 "logo": "https://images.pluto.tv/channels/666b38a5efa2a10008b15b3a/colorLogoPNG_1785341580263.png"
@@ -8711,8 +8774,8 @@
 },
 "https://dwgcgcahlni2h.cloudfront.net/playlist.m3u8": {
 "genres": [
-"Anime",
 "Series",
+"Anime",
 "Anime Series"
 ],
 "logo": "https://images.pluto.tv/channels/5f4ec10ed9636f00089b8c89/colorLogoPNG.png"
@@ -8796,10 +8859,19 @@
 "https://edge2.candyshop.st/live3/tv401910076/index.m3u8?st=mkQ4uxYRIDmflCFMcLUwpQ&e=1796265007": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
+"https://edge2.candyshop.st/live3/tv401910082/index.m3u8?st=LcefRKAHeJqTgkbKhuVRhA&e=1796268613": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+},
 "https://edge2.candyshop.st/live3/tv401932277/index.m3u8?st=5QFFlFwCLTh4F6mwCyZYgQ&e=1796261407": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
+"https://edge2.candyshop.st/live3/tv401933718/index.m3u8?st=Zyvu9BvlOCCEGaqqKUdHjw&e=1796268609": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
 "https://edge2.candyshop.st/live3/tv401933720/index.m3u8?st=kRY9Ei79pI-8SyORB-HRvA&e=1796266807": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://edge2.candyshop.st/live3/tv401933736/index.m3u8?st=RqDbGX3cH65frSFP-SGUCg&e=1796268610": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://edge2.candyshop.st/live3/tv401936043/index.m3u8?st=iO2-8-GbkPtZ8unwy1jQmA&e=1796263212": {
@@ -8823,8 +8895,11 @@
 "https://edge3.candyshop.st/live3/tv401841347/index.m3u8?st=DXM-wU_od9sZRNk_-yRZrQ&e=1796266810": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://edge3.candyshop.st/live3/tv401888551/index.m3u8?st=YyuRL-HvUM6eysErGPiWmw&e=1796257808": {
+"https://edge3.candyshop.st/live3/tv401888551/index.m3u8?st=za8cQEvjs3zIy9lWguvqAQ&e=1796268608": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://edge3.candyshop.st/live3/tv401892841/index.m3u8?st=R91kFnEuBwrGEuBZvQw5LQ&e=1796268607": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
 },
 "https://edge3.candyshop.st/live3/tv401910077/index.m3u8?st=Uf9lMBTqSkFzRwAGZBqRIA&e=1796265008": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
@@ -8832,19 +8907,37 @@
 "https://edge3.candyshop.st/live3/tv401910078/index.m3u8?st=3w_PWJ5LwmLY2WlesnJkwA&e=1796266813": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
+"https://edge3.candyshop.st/live3/tv401910079/index.m3u8?st=BztSfxntF0Nb4eXCg-p7sg&e=1796268611": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+},
+"https://edge3.candyshop.st/live3/tv401910080/index.m3u8?st=UJcC2W1MDBNT7Tu0haj1qQ&e=1796268611": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+},
+"https://edge3.candyshop.st/live3/tv401910081/index.m3u8?st=IpR5gVHd0RnyLm5nnYQCeg&e=1796268612": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+},
+"https://edge3.candyshop.st/live3/tv401910085/index.m3u8?st=dodESBCw2_NbKK4uSc2c5A&e=1796268613": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+},
+"https://edge3.candyshop.st/live3/tv401910088/index.m3u8?st=JZY2DdsZaSt_EwqH1PU5Ng&e=1796268614": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+},
+"https://edge3.candyshop.st/live3/tv401933716/index.m3u8?st=D-JsDrtO34lqnYGVT-akZA&e=1796268609": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
 "https://edge3.candyshop.st/live3/tv401933719/index.m3u8?st=4Z_xIpLGGH8PyY3OKbVsoQ&e=1796265006": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://edge66.magictvbox.com/liveApple/smile_of_a_child/tracks-v1a1/mono.m3u8": {},
 "https://edge66.magictvbox.com/liveApple/trinity/tracks-v1a1/mono.m3u8": {},
 "https://elec-en-stirr.otteravision.com/elec/en/elec_en.m3u8": {
-"logo": "https://images.sr.roku.com/idType/roku-trc/context/trc/id/15cc44e50d8453e18f21ea37713319c5/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1660071204893_1605145912343_EN_Logo_WhiteonBlack_260x147.png"
+"logo": "https://provider-static.plex.tv/epg/cms/production/7685b801-1ef6-4098-947a-4ccada912e33/Electric_Now_Logo_For_Dark_Background_EN.png"
 },
 "https://elec-en-xumo.otteravision.com/elec/en/elec_en.m3u8": {
-"logo": "https://images.sr.roku.com/idType/roku-trc/context/trc/id/15cc44e50d8453e18f21ea37713319c5/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1660071204893_1605145912343_EN_Logo_WhiteonBlack_260x147.png"
+"logo": "https://provider-static.plex.tv/epg/cms/production/7685b801-1ef6-4098-947a-4ccada912e33/Electric_Now_Logo_For_Dark_Background_EN.png"
 },
 "https://elec-en.otteravision.com/elec/en/elec_en.m3u8": {
-"logo": "https://images.sr.roku.com/idType/roku-trc/context/trc/id/15cc44e50d8453e18f21ea37713319c5/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1660071204893_1605145912343_EN_Logo_WhiteonBlack_260x147.png"
+"logo": "https://provider-static.plex.tv/epg/cms/production/7685b801-1ef6-4098-947a-4ccada912e33/Electric_Now_Logo_For_Dark_Background_EN.png"
 },
 "https://enterbcef94b.airspace-cdn.cbsivideo.com/master.m3u8": {},
 "https://estrella-games-oando.amagi.tv/playlist.m3u8": {
@@ -8905,8 +8998,8 @@
 "https://failarmy-international-au.samsung.wurl.tv/playlist.m3u8": {
 "genres": [
 "Series",
-"Comedy",
-"Fails &amp; Pranks"
+"Fails &amp; Pranks",
+"Comedy"
 ],
 "logo": "https://images.pluto.tv/channels/554158e864526b29254ff105/colorLogoPNG.png"
 },
@@ -8915,7 +9008,7 @@
 "genres": [
 "Series",
 "Crime drama",
-"Thriller"
+"Mystery"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s102148_dark_360w_270h.png"
 },
@@ -9001,12 +9094,6 @@
 "https://fuel-streaming-prod01.fuelmedia.io/v1/sem/c4067ddc-0e67-4928-b7ec-624481f721a6.m3u8": {},
 "https://fuse-backstage-xumo.amagi.tv/playlist.m3u8": {},
 "https://g5nl6xx5lpq6-hls-live.5centscdn.com/live1234/2621b29e501b445fabf227b086123b70.sdp/mono.m3u8": {},
-"https://gb.futbol-tv.online/ars/index.m3u8?token=eb4ce640ba1710a43ed5b32dd1042200decef885-423985b5e8e22bafc145b351414ce630-1796257813-1796243113&remote=no_check_ip": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://gb.futbol-tv.online/mun/index.m3u8?token=0b1293211d77d2013bae10dfe046840b5ce5d1fd-7c32600f5f206e2fc1f4e439277c2e02-1796257813-1796243113&remote=no_check_ip": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
 "https://github.com/BellezaEmporium/IPTV_Exception/raw/master/channels/us/gbnus.m3u8": {},
 "https://glorystartv.live/Overcomers/index.m3u8": {},
 "https://go2thls.wns.live/hls/stream.m3u8": {},
@@ -9030,8 +9117,8 @@
 "https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8": {
 "genres": [
 "Community",
-"Documentary",
-"Entertainment"
+"Entertainment",
+"Documentary"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s109346_dark_360w_270h.png"
 },
@@ -9245,7 +9332,7 @@
 "genres": [
 "Movie",
 "Action",
-"Thriller"
+"Romance"
 ],
 "logo": "https://images.pluto.tv/channels/58af4c093a41ca9d4ecabe96/colorLogoPNG_1759338280891.png"
 },
@@ -9345,7 +9432,7 @@
 "genres": [
 "Movie",
 "Western",
-"Action"
+"Historical Drama"
 ],
 "logo": "https://images.pluto.tv/channels/5b4e94282d4ec87bdcbb87cd/colorLogoPNG.png"
 },
@@ -9601,8 +9688,7 @@
 "https://jmp2.uk/plu-5cf96c0222df39f1a338d163.m3u8": {
 "genres": [
 "Series",
-"Telenovela",
-"Romance"
+"Telenovela"
 ],
 "logo": "https://images.pluto.tv/channels/5cf96c0222df39f1a338d163/colorLogoPNG.png"
 },
@@ -10405,9 +10491,9 @@
 },
 "https://jmp2.uk/plu-6036e7c385749f00075dbd3b.m3u8": {
 "genres": [
+"Reality",
 "Series",
-"Game show",
-"Reality"
+"Game show"
 ],
 "logo": "https://images.pluto.tv/channels/6036e7c385749f00075dbd3b/colorLogoPNG.png"
 },
@@ -11028,7 +11114,7 @@
 "genres": [
 "Movie",
 "Comedy",
-"Dark Humor &amp; Black Comedies"
+"Dramedy"
 ],
 "logo": "https://images.pluto.tv/channels/64b585f84ea480000838e446/colorLogoPNG_1785343035531.png"
 },
@@ -11476,8 +11562,8 @@
 "https://jmp2.uk/plu-66a11a21a79dea0008aa90ca.m3u8": {
 "genres": [
 "Series",
-"Pop",
-"Music"
+"Music",
+"Pop"
 ],
 "logo": "https://images.pluto.tv/channels/66a11a21a79dea0008aa90ca/colorLogoPNG.png"
 },
@@ -11917,7 +12003,7 @@
 "genres": [
 "Movie",
 "Comedy",
-"Romantic comedy"
+"Action"
 ],
 "logo": "https://images.pluto.tv/channels/68c32d88f56983aba40052bd/colorLogoPNG_1759246622596.png"
 },
@@ -12047,9 +12133,9 @@
 },
 "https://jmp2.uk/plu-69d7ebb726eeec84158e28cb.m3u8": {
 "genres": [
-"Series",
 "Action",
-"Adventure"
+"Adventure",
+"Series"
 ],
 "logo": "https://images.pluto.tv/channels/69d7ebb726eeec84158e28cb/colorLogoPNG_1777587473079.png"
 },
@@ -12481,7 +12567,7 @@
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US46000120T_20260811T043638SQUARE.png"
 },
 "https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8": {
-"logo": "https://images.sr.roku.com/idType/roku-trc/context/trc/id/f450ca31c0f7dde46cfdccb15d2154cb/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1775162724998_SPEED_SPORT_1_HUD_logo_260x147.png"
+"logo": "https://provider-static.plex.tv/epg/cms/production/3897a520-f7e3-44f0-a18c-11687795059f/SPEED_SPORT_1_1500X1000_COLOR_LOGO_FOR_DARK_BACKGROUND.png"
 },
 "https://linear-600.frequency.stream/dist/xumo/600/hls/master/playlist.m3u8": {},
 "https://linear-688.frequency.stream/dist/stirr/688/hls/master/playlist.m3u8": {},
@@ -12535,7 +12621,7 @@
 "genres": [
 "Series",
 "News",
-"Law"
+"Variety"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s113380_dark_360w_270h.png"
 },
@@ -12794,7 +12880,7 @@
 "genres": [
 "Series",
 "News",
-"Law"
+"Variety"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s113380_dark_360w_270h.png"
 },
@@ -12804,8 +12890,8 @@
 },
 "https://livetv-fa.tubi.video/fox-live-now/index.m3u8": {
 "genres": [
-"Series",
 "News",
+"Series",
 "News &amp; Information"
 ],
 "logo": "https://images.pluto.tv/channels/63d025db4e83e700086eaa96/colorLogoPNG.png"
@@ -12813,8 +12899,8 @@
 "https://livetv-fa.tubi.video/fox-weather/index.m3u8": {
 "genres": [
 "Bingeworthy",
-"News",
-"Weather"
+"Weather",
+"News"
 ],
 "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fox-weather-us.png"
 },
@@ -12852,7 +12938,7 @@
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3504707A_20250325T014938SQUARE.png"
 },
 "https://livetv-fa.tubi.video/racing-america/playlist.m3u8": {
-"logo": "https://images.sr.roku.com/idType/roku-trc/context/trc/id/9ad1d026f7bf50378957bc7e9dbbae39/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1707317733525_RacingAmerica_HUD.png"
+"logo": "https://provider-static.plex.tv/epg/cms/production/58d6bf78-1acf-4d3e-8e82-fdf0f7b5137a/Plex_Logo_Light_1500x1000_-_Jillian_Schwartz.png"
 },
 "https://livetv-fa.tubi.video/revolt/playlist.m3u8": {
 "genres": [
@@ -13129,6 +13215,9 @@
 "https://node-c899cd92.mlb9.com/6b0e2a27.b0c07a57i5c3b601d.1c4e7.b95a2a82/free.live.sportsnet/master.m3u8": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
 },
+"https://node-cff538bd.mlb9.com/6b11288f.50407081i5c3b601d.1bfcf.341776cb/free.live.nba/master.m3u8": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+},
 "https://nosey-confessbynosey-1-us.xumo.wurl.tv/playlist.m3u8": {},
 "https://nosey-intl-1-samsungau.amagi.tv/playlist.m3u8": {},
 "https://ntd02.akamaized.net/HD-LA/index.m3u8": {},
@@ -13137,8 +13226,8 @@
 "https://ntd02.akamaized.net/NTDA/index.m3u8": {},
 "https://oan-plus-tcl.amagi.tv/playlist.m3u8": {
 "genres": [
-"Series",
 "News",
+"Series",
 "News &amp; Information"
 ],
 "logo": "https://images.pluto.tv/channels/5e7cf6c7b156d500078c5f44/colorLogoPNG.png"
@@ -13226,7 +13315,7 @@
 "genres": [
 "Series",
 "News",
-"Law"
+"Variety"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s113380_dark_360w_270h.png"
 },
@@ -13235,8 +13324,8 @@
 },
 "https://pb-10d2295rjh7ki.akamaized.net/playlist.m3u8": {
 "genres": [
-"Thriller",
-"Series"
+"Series",
+"Thriller"
 ],
 "logo": "https://images.pluto.tv/channels/5cbf6a868a1bce4a3d52a5e9/colorLogoPNG.png"
 },
@@ -13411,8 +13500,8 @@
 },
 "https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8": {
 "genres": [
-"Documentary",
-"Series"
+"Series",
+"Documentary"
 ],
 "logo": "https://images.pluto.tv/channels/66df8a29b25d2b0008fc5fe0/colorLogoPNG.png"
 },
@@ -13461,8 +13550,8 @@
 "https://pb-hum8cczphcrpf.akamaized.net/FOX_Weather.m3u8": {
 "genres": [
 "Bingeworthy",
-"News",
-"Weather"
+"Weather",
+"News"
 ],
 "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fox-weather-us.png"
 },
@@ -13472,8 +13561,8 @@
 "https://pb-ii1ggyq6hduy9.akamaized.net/playlist.m3u8": {},
 "https://pb-iiczlgfysam0q.akamaized.net/v1/amcnetworks_bbcnews_1/samsungheadend_us/latest/main/hls/playlist.m3u8": {
 "genres": [
-"Series",
 "News",
+"Series",
 "News &amp; Information"
 ],
 "logo": "https://images.pluto.tv/channels/65d92a8c8b24c80008e285c0/colorLogoPNG.png"
@@ -13503,7 +13592,12 @@
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US300002BE_20261103T171632SQUARE.png"
 },
 "https://pb-k5p02dtnr2162.akamaized.net/LiveNOW_from_FOX.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA300024TN_20261104T180507SQUARE.png"
+"genres": [
+"News",
+"Series",
+"News &amp; Information"
+],
+"logo": "https://images.pluto.tv/channels/63d025db4e83e700086eaa96/colorLogoPNG.png"
 },
 "https://pb-k9ikw6ov8z4qi.akamaized.net/American_Pickers_by_History.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500041ZF_20261016T224622SQUARE.png"
@@ -13555,9 +13649,9 @@
 },
 "https://pb-qmu0m4a1cb5dj.akamaized.net/This_Old_House.m3u8": {
 "genres": [
-"Educational",
+"Home Improvement",
 "Series",
-"Home Improvement"
+"Educational"
 ],
 "logo": "https://images.pluto.tv/channels/5d51e791b7dba3b2ae990ab2/colorLogoPNG.png"
 },
@@ -13617,16 +13711,16 @@
 "https://pb-w5i1ok5f9169m.akamaized.net/Project_Runway.m3u8": {
 "genres": [
 "Reality",
-"Series",
-"Competition Reality"
+"Competition Reality",
+"Series"
 ],
 "logo": "https://images.pluto.tv/channels/68757c60552299d2b080eab6/colorLogoPNG_1753221108158.png"
 },
 "https://pb-w5ixcojas1swl.akamaized.net/playlist.m3u8": {
 "genres": [
 "Series",
-"Comedy",
-"Fails &amp; Pranks"
+"Fails &amp; Pranks",
+"Comedy"
 ],
 "logo": "https://images.pluto.tv/channels/554158e864526b29254ff105/colorLogoPNG.png"
 },
@@ -13637,7 +13731,12 @@
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC21000142T_20260901T055821SQUARE.png"
 },
 "https://pb-wgi5ljoabjgdm.akamaized.net/XITE_Countrys_Finest.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300011UT_20260421T141856SQUARE.png"
+"genres": [
+"Series",
+"Music",
+"Country"
+],
+"logo": "https://images.pluto.tv/channels/623b92a2ccefed0007b1db48/colorLogoPNG.png"
 },
 "https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8": {},
 "https://pb-wmei1j77c66s0.akamaized.net/MovieSphere.m3u8": {
@@ -13666,9 +13765,9 @@
 "https://pb-xrdbj9zdgm6ez.akamaized.net/Vevo_Country.m3u8": {},
 "https://pb-xs4ais85724vy.akamaized.net/Pokeman.m3u8": {
 "genres": [
+"Animated",
 "Series",
-"Children",
-"Animated"
+"Children"
 ],
 "logo": "https://images.pluto.tv/channels/6675c7868768aa0008d7f1c7/colorLogoPNG.png"
 },
@@ -13690,9 +13789,9 @@
 },
 "https://pb-yxyesssss0re7.akamaized.net/v1/cinedigm_entertainment_corp_thebobrosschannel_1/samsungheadend_us/latest/main/hls/playlist.m3u8": {
 "genres": [
-"Educational",
+"Series",
 "Arts",
-"Series"
+"Educational"
 ],
 "logo": "https://images.pluto.tv/channels/5f36d726234ce10007784f2a/colorLogoPNG.png"
 },
@@ -13701,8 +13800,8 @@
 },
 "https://pb-zjy36qhp8e8cz.akamaized.net/BBC_Earth_US.m3u8": {
 "genres": [
-"Documentary",
-"Series"
+"Series",
+"Documentary"
 ],
 "logo": "https://images.pluto.tv/channels/656535fc2c46f30008870fae/colorLogoPNG.png"
 },
@@ -13732,7 +13831,6 @@
 "https://pl.playlist6.space/playlist/61676/simplefuturetower92/caxi": {},
 "https://pl.playlist6.space/playlist/61677/simplefuturetower92/caxi": {},
 "https://pl.playlist6.space/playlist/61678/simplefuturetower92/caxi": {},
-"https://pl.playlist6.space/playlist/61679/simplefuturetower92/caxi": {},
 "https://pl.playlist6.space/playlist/61680/simplefuturetower92/caxi": {},
 "https://pl.playlist6.space/playlist/61682/simplefuturetower92/caxi": {},
 "https://pl.playlist6.space/playlist/61683/simplefuturetower92/caxi": {},
@@ -13745,14 +13843,19 @@
 "https://pl.playlist6.space/playlist/61690/simplefuturetower92/caxi": {},
 "https://pl.playlist6.space/playlist/61691/simplefuturetower92/caxi": {},
 "https://pl.playlist6.space/playlist/61692/simplefuturetower92/caxi": {},
+"https://pl.playlist6.space/playlist/61693/simplefuturetower92/caxi": {},
 "https://pl.playlist6.space/playlist/61694/simplefuturetower92/caxi": {},
-"https://pl.playlist6.space/playlist/61695/simplefuturetower92/caxi": {},
 "https://pl.playlist6.space/playlist/61696/simplefuturetower92/caxi": {},
 "https://pl.playlist6.space/playlist/61697/simplefuturetower92/caxi": {},
-"https://pl.playlist6.space/playlist/61698/simplefuturetower92/caxi": {},
 "https://pl.playlist6.space/playlist/61700/simplefuturetower92/caxi": {},
 "https://pl.playlist6.space/playlist/61702/simplefuturetower92/caxi": {},
+"https://pl.playlist6.space/playlist/61703/simplefuturetower92/caxi": {},
+"https://pl.playlist6.space/playlist/61704/simplefuturetower92/caxi": {},
 "https://pl.playlist6.space/playlist/61705/simplefuturetower92/caxi": {},
+"https://pl.playlist6.space/playlist/61706/simplefuturetower92/caxi": {},
+"https://pl.playlist6.space/playlist/61707/simplefuturetower92/caxi": {},
+"https://pl.playlist6.space/playlist/61708/simplefuturetower92/caxi": {},
+"https://pl.playlist6.space/playlist/61709/simplefuturetower92/caxi": {},
 "https://play.aarray.cn/rrty/hd-zh-1-4558552_gqzm.m3u8?auth_key=1796248760-0-0-5b36610d559a74e20af606dd01e22c85&token=3e7a391c18c312d7&device=4&platform=rrty": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
@@ -13760,18 +13863,6 @@
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://play.aarray.cn/rrty/hd-zh-1-4558555_gqzm.m3u8?auth_key=1796248761-0-0-3091ba21d3eaf9a9c209505891e3075e&token=9190191233c2cfb4&device=4&platform=rrty": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://play.aarray.cn/rrty/hd-zh-1-4558556_gqzm.m3u8?auth_key=1796246066-0-0-a7785f189f8fefe5096c25cc606cdfc8&token=1a0ce220147732f7&device=4&platform=rrty": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://play.aarray.cn/rrty/hd-zh-1-4558563_gqzm.m3u8?auth_key=1796246067-0-0-0dbf00546e55683ec4381d6f2f2776fe&token=8778baeeb79fc3c2&device=4&platform=rrty": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://play.aarray.cn/rrty/hd-zh-1-4558566_gqzm.m3u8?auth_key=1796246067-0-0-6c3801e100c52bc787ae319d96a4122e&token=c2d1b263e4857d07&device=4&platform=rrty": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://play.aarray.cn/rrty/hd-zh-1-4558568_gqzm.m3u8?auth_key=1796246067-0-0-0d5ffc032dc44fb0a84877252a249c4e&token=a3018a39a7fdbd5e&device=4&platform=rrty": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://play.aarray.cn/rrty/hd-zh-1-4558571_gqzm.m3u8?auth_key=1796248761-0-0-b5185af8631152a8fafc6ab6442fc526&token=cb55993edcfb4dbe&device=4&platform=rrty": {
@@ -13827,8 +13918,8 @@
 "https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/playlist.m3u8": {},
 "https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1us/master.m3u8": {
 "genres": [
-"Home &amp; Lifestyle",
-"Series"
+"Series",
+"Home &amp; Lifestyle"
 ],
 "logo": "https://images.pluto.tv/channels/5f8a02476b72230007e62b7d/colorLogoPNG_1779087603120.png"
 },
@@ -13999,20 +14090,26 @@
 ],
 "logo": "https://images.open-epg.com/x1901.png"
 },
+"https://sportsbite.org/selfhost/cdn/s-003af3b3e9006daf0433.m3u8?cdn=1": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+},
 "https://sportsbite.org/selfhost/cdn/s-13905e94abf09d560fcd.m3u8?cdn=1": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://sportsbite.org/selfhost/cdn/s-14573c00205a40186417.m3u8?cdn=1": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
+"https://sportsbite.org/selfhost/cdn/s-19784e7a4f2f7799fdfe.m3u8?cdn=1": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
-"https://sportsbite.org/selfhost/cdn/s-236f00367344632015bf.m3u8?cdn=1": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
+"https://sportsbite.org/selfhost/cdn/s-2644d6feadb7337fe554.m3u8?cdn=1": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
-"https://sportsbite.org/selfhost/cdn/s-25e0603284a1a61d1ce3.m3u8?cdn=1": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
+"https://sportsbite.org/selfhost/cdn/s-2670e86ed24692a53363.m3u8?cdn=1": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
 "https://sportsbite.org/selfhost/cdn/s-2d3e3a3da008fb822506.m3u8?cdn=1": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://sportsbite.org/selfhost/cdn/s-365b5c5ce0584180c49a.m3u8?cdn=1": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
 "https://sportsbite.org/selfhost/cdn/s-3e112fbf94602c3db667.m3u8?cdn=1": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
@@ -14020,34 +14117,28 @@
 "https://sportsbite.org/selfhost/cdn/s-3fce97c0628ba62dd1f4.m3u8?cdn=1": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
 },
-"https://sportsbite.org/selfhost/cdn/s-4ae06f8eb76c337dd145.m3u8?cdn=1": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
+"https://sportsbite.org/selfhost/cdn/s-406b4e303c3d4f8cdf4a.m3u8?cdn=1": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
-"https://sportsbite.org/selfhost/cdn/s-522c814ab250fdb640f5.m3u8?cdn=1": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
+"https://sportsbite.org/selfhost/cdn/s-417f6d28b988910374ce.m3u8?cdn=1": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+},
+"https://sportsbite.org/selfhost/cdn/s-5a2d24c1e7b3def87d01.m3u8?cdn=1": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
 "https://sportsbite.org/selfhost/cdn/s-5e47f591ff7277718684.m3u8?cdn=1": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://sportsbite.org/selfhost/cdn/s-6372139c9e54bb4942f4.m3u8?cdn=1": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://sportsbite.org/selfhost/cdn/s-67f98cbef88aad7551a9.m3u8?cdn=1": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://sportsbite.org/selfhost/cdn/s-76e8152a5b1d8776d5d8.m3u8?cdn=1": {
+"https://sportsbite.org/selfhost/cdn/s-6e4313b62b4c6bfd622e.m3u8?cdn=1": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://sportsbite.org/selfhost/cdn/s-7863427266ebe3c76534.m3u8?cdn=1": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
 },
-"https://sportsbite.org/selfhost/cdn/s-7a9e6b2cd198e849b868.m3u8?cdn=1": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
+"https://sportsbite.org/selfhost/cdn/s-7a6b59ba2dd8aed439e6.m3u8?cdn=1": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
 "https://sportsbite.org/selfhost/cdn/s-7d29978e978842834cc7.m3u8?cdn=1": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://sportsbite.org/selfhost/cdn/s-7fee5f25a5520ca53a08.m3u8?cdn=1": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://sportsbite.org/selfhost/cdn/s-8744a9c734283b16918f.m3u8?cdn=1": {
@@ -14056,11 +14147,17 @@
 "https://sportsbite.org/selfhost/cdn/s-929b2507c5b81e83ba66.m3u8?cdn=1": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://sportsbite.org/selfhost/cdn/s-9ce88918a4e39a47fd14.m3u8?cdn=1": {
+"https://sportsbite.org/selfhost/cdn/s-997f6735ea6da0e91c09.m3u8?cdn=1": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://sportsbite.org/selfhost/cdn/s-afb5300be413122190d0.m3u8?cdn=1": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
+"https://sportsbite.org/selfhost/cdn/s-a9e7245e7200e617d9cf.m3u8?cdn=1": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+},
+"https://sportsbite.org/selfhost/cdn/s-ac0ca9f3e6dc98c5042c.m3u8?cdn=1": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+},
+"https://sportsbite.org/selfhost/cdn/s-c4e12316cd97ffffe411.m3u8?cdn=1": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
 "https://sportsbite.org/selfhost/cdn/s-c6a5df995f7522ac97a5.m3u8?cdn=1": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
@@ -14068,19 +14165,10 @@
 "https://sportsbite.org/selfhost/cdn/s-cec083b045b801c64c25.m3u8?cdn=1": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
-"https://sportsbite.org/selfhost/cdn/s-df938823c77784f16f3e.m3u8?cdn=1": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://sportsbite.org/selfhost/cdn/s-e0ad101d31b382acc705.m3u8?cdn=1": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
+"https://sportsbite.org/selfhost/cdn/s-e2bc9b7f4a11a7406924.m3u8?cdn=1": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
 "https://sportsbite.org/selfhost/cdn/s-ea61ee2f445f2d00f8e6.m3u8?cdn=1": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://sportsbite.org/selfhost/cdn/s-eddde1c85b052d0792bf.m3u8?cdn=1": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://sportsbite.org/selfhost/cdn/s-eed73e4b278efca8e137.m3u8?cdn=1": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://sportsgrid-klowdtv.amagi.tv/playlist.m3u8": {},
@@ -14115,9 +14203,13 @@
 "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2220": {},
 "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2223": {},
 "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2226": {},
-"https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2229": {},
+"https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2229": {
+"logo": "https://provider-static.plex.tv/epg/cms/production/889dcf7a-99ec-425f-8044-087c84e8eefc/FrightFlix_logo_dark.png"
+},
 "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2230": {},
-"https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2241": {},
+"https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2241": {
+"logo": "https://provider-static.plex.tv/epg/cms/production/a8716411-7f01-4f8b-bde3-e8390a6d14ce/SLOPES_logo_dark.png"
+},
 "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2245": {
 "genres": [
 "Series",
@@ -14126,7 +14218,9 @@
 ],
 "logo": "https://images.pluto.tv/channels/6408b41b83f58900081d91ad/colorLogoPNG.png"
 },
-"https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2246": {},
+"https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2246": {
+"logo": "https://provider-static.plex.tv/epg/cms/production/945765a1-a848-4105-bf4d-5c27192e79ed/WatchitScream_logo_dark.png"
+},
 "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2247": {},
 "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2506": {},
 "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=37": {
@@ -14147,8 +14241,12 @@
 "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2380": {
 "logo": "https://provider-static.plex.tv/epg/cms/production/c02431c6-190a-426a-a652-38502fec17d8/Novelisima_logo_lightbakg_1500x1000_-_Ali_Clausen.png"
 },
-"https://stream.ads.ottera.tv/playlist.m3u8?network_id=269": {},
-"https://stream.ads.ottera.tv/playlist.m3u8?network_id=3010": {},
+"https://stream.ads.ottera.tv/playlist.m3u8?network_id=269": {
+"logo": "https://provider-static.plex.tv/epg/images/ott_channels/logos/camp-spoopy-logo_dark.png"
+},
+"https://stream.ads.ottera.tv/playlist.m3u8?network_id=3010": {
+"logo": "https://provider-static.plex.tv/epg/cms/production/a158aa7c-26b6-4c00-af9d-6fe52cab555a/iTV_LOGO-DarkBG_-_Alejandro_N.png"
+},
 "https://stream.ads.ottera.tv/playlist.m3u8?network_id=4065": {},
 "https://stream.ads.ottera.tv/playlist.m3u8?network_id=652": {
 "logo": "https://provider-static.plex.tv/epg/cms/production/3b35a0b8-05da-4dcb-ab8d-4155a92274eb/CM-Plex-dark_logo-CanelaTV-clasicos_-_Natalia_Rodriguez.png"
@@ -14266,7 +14364,7 @@
 "genres": [
 "Movie",
 "Action",
-"Action Comedies"
+"Comic Books and Superheroes"
 ],
 "logo": "https://images.pluto.tv/channels/6728d2be529ac9000830dc15/colorLogoPNG_1732110461260.png"
 },
@@ -14347,23 +14445,31 @@
 "https://tedesco.formaturamaxi.com.br/nba.m3u8": {},
 "https://tedesco.formaturamaxi.com.br/nba3.m3u8": {},
 "https://tedesco.formaturamaxi.com.br/nhl.m3u8": {},
-"https://tedesco.formaturamaxi.com.br/nhl2.m3u8": {},
-"https://test.futbol-tv.online/bou/index.m3u8?token=311a4e043c8ff5e6231eea846bcc06e0ef8c9a7f-a5408a6079377bbf8d5f4c837245bc1a-1796257813-1796243113&remote=no_check_ip": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://tf.futbol-tv.online/bar/index.m3u8?token=90cfb60027d86448ecebb485b0fa6f4ac18b21ad-2b1f441edd073af086f40a4f3f50debf-1796257813-1796243113&remote=no_check_ip": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://tf.futbol-tv.online/como/index.m3u8?token=7be3fa2ac6a7bd1109858b932342f028ee7510a5-27e5d5e52014e2a57287e223e50a959b-1796257813-1796243113&remote=no_check_ip": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
 "https://tf.futbol-tv.online/griz/index.m3u8?token=c6c91af29a53acde146a6693ff0d9441cd2e8ec3-34e73c34fb74ee6d8f9c81bce4636ca1-1796270407-1796255707&remote=no_check_ip": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
 "https://tf.futbol-tv.online/horn/index.m3u8?token=c3f45b480aa5a5c4de4a8e4d2c5123a1983cedd9-acc943501b078307889f624732a2315c-1796270407-1796255707&remote=no_check_ip": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
+"https://tf.futbol-tv.online/knic/index.m3u8?token=d72429ccd36a33a3321f762ae15d18c06bdcc96e-8d73285ebf811544cd2a7da1af6c0eda-1796272208-1796257508&remote=no_check_ip": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+},
+"https://tf.futbol-tv.online/lak/index.m3u8?token=0051247342ed74e27b657258d0df4aba3328a683-754b26feea8364c5f60e9da59d894142-1796272208-1796257508&remote=no_check_ip": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+},
+"https://tf.futbol-tv.online/magic/index.m3u8?token=2ba1e8ef99cf4a2cf088fe877f6d8d5d51cbcb91-cbd60191c85d1d35de4535bc82404b3b-1796272208-1796257508&remote=no_check_ip": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+},
+"https://tf.futbol-tv.online/nets/index.m3u8?token=0ac002079db469a1d25d672abc1009fb2251ce2b-41e11c4e1d8e3fe36d888113d6907667-1796272207-1796257507&remote=no_check_ip": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+},
 "https://tf.futbol-tv.online/nugg/index.m3u8?token=18f05d23e1c7eeda70ae39724e611764481f0970-c93af9af8ccc22eece5fef521fbca380-1796270407-1796255707&remote=no_check_ip": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+},
+"https://tf.futbol-tv.online/pac/index.m3u8?token=90168821d4b2acd4359bcafadab0cd9ab3b20a29-7217e880c8b88247479093bfd45f68d5-1796272207-1796257507&remote=no_check_ip": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+},
+"https://tf.futbol-tv.online/rapt/index.m3u8?token=f06b27385d40b3d6f67f50d825fc36ef9c505499-2a4debc55809ec0e4914a8002bb05618-1796272208-1796257508&remote=no_check_ip": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
 "https://tfcguam-abscbn-ono.amagi.tv/index.m3u8": {},
@@ -14378,9 +14484,9 @@
 "https://thegateway.app/YouToo/YTamerica/playlist.m3u8": {},
 "https://thisoldhouse-2-us.roku.wurl.tv/playlist.m3u8": {
 "genres": [
-"Educational",
+"Home Improvement",
 "Series",
-"Home Improvement"
+"Educational"
 ],
 "logo": "https://images.pluto.tv/channels/5d51e791b7dba3b2ae990ab2/colorLogoPNG.png"
 },
@@ -15281,9 +15387,9 @@
 "https://vt-ip.vodep39240327.workers.dev/161.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/1610.ts": {
 "genres": [
+"Animated",
 "Series",
-"Children",
-"Animated"
+"Children"
 ],
 "logo": "https://images.pluto.tv/channels/5d14fb6c84dd37df3b4290c5/colorLogoPNG_1730733871298.png"
 },
@@ -15579,8 +15685,8 @@
 "https://vt-ip.vodep39240327.workers.dev/1891.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/1892.ts": {
 "genres": [
-"Documentary",
-"Series"
+"Series",
+"Documentary"
 ],
 "logo": "https://images.pluto.tv/channels/656535fc2c46f30008870fae/colorLogoPNG.png"
 },
@@ -15674,8 +15780,8 @@
 "https://vt-ip.vodep39240327.workers.dev/2030.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/2031.ts": {
 "genres": [
-"Series",
 "News",
+"Series",
 "News &amp; Information"
 ],
 "logo": "https://images.pluto.tv/channels/5a6b92f6e22a617379789618/colorLogoPNG.png"
@@ -16186,7 +16292,7 @@
 "genres": [
 "Series",
 "News",
-"Law"
+"Variety"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s113380_dark_360w_270h.png"
 },
@@ -16241,8 +16347,8 @@
 "https://vt-ip.vodep39240327.workers.dev/2547.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/255.ts": {
 "genres": [
-"Football",
 "Sports talk",
+"Football",
 "Series"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s12444_dark_360w_270h.png"
@@ -16647,7 +16753,7 @@
 "https://vt-ip.vodep39240327.workers.dev/3008.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3009.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3010.ts": {
-"logo": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg"
+"logo": "https://provider-static.plex.tv/epg/cms/production/1445e2d7-5d65-433c-8a32-c420b19be511/combat_war72b13823df22f4e6ea012a4b54cc6b02RDX.png"
 },
 "https://vt-ip.vodep39240327.workers.dev/3011.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3012.ts": {},
@@ -16704,18 +16810,18 @@
 "https://vt-ip.vodep39240327.workers.dev/3060.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3061.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3062.ts": {
-"logo": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg"
+"logo": "https://provider-static.plex.tv/epg/cms/production/1445e2d7-5d65-433c-8a32-c420b19be511/combat_war72b13823df22f4e6ea012a4b54cc6b02RDX.png"
 },
 "https://vt-ip.vodep39240327.workers.dev/3063.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3064.ts": {
-"logo": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg"
+"logo": "https://provider-static.plex.tv/epg/cms/production/1445e2d7-5d65-433c-8a32-c420b19be511/combat_war72b13823df22f4e6ea012a4b54cc6b02RDX.png"
 },
 "https://vt-ip.vodep39240327.workers.dev/3065.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3066.ts": {
-"logo": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg"
+"logo": "https://provider-static.plex.tv/epg/cms/production/1445e2d7-5d65-433c-8a32-c420b19be511/combat_war72b13823df22f4e6ea012a4b54cc6b02RDX.png"
 },
 "https://vt-ip.vodep39240327.workers.dev/3067.ts": {
-"logo": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg"
+"logo": "https://provider-static.plex.tv/epg/cms/production/1445e2d7-5d65-433c-8a32-c420b19be511/combat_war72b13823df22f4e6ea012a4b54cc6b02RDX.png"
 },
 "https://vt-ip.vodep39240327.workers.dev/3068.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3069.ts": {},
@@ -16941,8 +17047,8 @@
 "https://vt-ip.vodep39240327.workers.dev/3249.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3250.ts": {
 "genres": [
-"Comedy",
 "Series",
+"Comedy",
 "Variety"
 ],
 "logo": "https://images.pluto.tv/channels/65cba715dc10a40008034917/colorLogoPNG.png"
@@ -17133,8 +17239,8 @@
 "https://vt-ip.vodep39240327.workers.dev/3399.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/34.ts": {
 "genres": [
-"Series",
 "News",
+"Series",
 "News &amp; Information"
 ],
 "logo": "https://images.pluto.tv/channels/65d92a8c8b24c80008e285c0/colorLogoPNG.png"
@@ -17182,7 +17288,13 @@
 "https://vt-ip.vodep39240327.workers.dev/3437.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3438.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3439.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/344.ts": {},
+"https://vt-ip.vodep39240327.workers.dev/344.ts": {
+"genres": [
+"Special",
+"Football"
+],
+"logo": "http://dtil.tmsimg.com/assets/s65025_ll_h9_aa.png?w=360&h=270"
+},
 "https://vt-ip.vodep39240327.workers.dev/3440.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3441.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3442.ts": {},
@@ -17205,11 +17317,11 @@
 "https://vt-ip.vodep39240327.workers.dev/3459.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3460.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3461.ts": {
-"logo": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg"
+"logo": "https://provider-static.plex.tv/epg/cms/production/1445e2d7-5d65-433c-8a32-c420b19be511/combat_war72b13823df22f4e6ea012a4b54cc6b02RDX.png"
 },
 "https://vt-ip.vodep39240327.workers.dev/3462.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3463.ts": {
-"logo": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg"
+"logo": "https://provider-static.plex.tv/epg/cms/production/1445e2d7-5d65-433c-8a32-c420b19be511/combat_war72b13823df22f4e6ea012a4b54cc6b02RDX.png"
 },
 "https://vt-ip.vodep39240327.workers.dev/3464.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3465.ts": {},
@@ -17222,7 +17334,7 @@
 "https://vt-ip.vodep39240327.workers.dev/3472.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3473.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3474.ts": {
-"logo": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg"
+"logo": "https://provider-static.plex.tv/epg/cms/production/1445e2d7-5d65-433c-8a32-c420b19be511/combat_war72b13823df22f4e6ea012a4b54cc6b02RDX.png"
 },
 "https://vt-ip.vodep39240327.workers.dev/3475.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3476.ts": {},
@@ -17233,13 +17345,13 @@
 "https://vt-ip.vodep39240327.workers.dev/3481.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3482.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3483.ts": {
-"logo": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg"
+"logo": "https://provider-static.plex.tv/epg/cms/production/1445e2d7-5d65-433c-8a32-c420b19be511/combat_war72b13823df22f4e6ea012a4b54cc6b02RDX.png"
 },
 "https://vt-ip.vodep39240327.workers.dev/3484.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3485.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3486.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3487.ts": {
-"logo": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/f2cd9e72-274e-4ba5-b26d-01136e7d1c5a.jpeg"
+"logo": "https://provider-static.plex.tv/epg/cms/production/1445e2d7-5d65-433c-8a32-c420b19be511/combat_war72b13823df22f4e6ea012a4b54cc6b02RDX.png"
 },
 "https://vt-ip.vodep39240327.workers.dev/3488.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3489.ts": {},
@@ -17629,7 +17741,9 @@
 "https://vt-ip.vodep39240327.workers.dev/3931.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3932.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3933.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/3934.ts": {},
+"https://vt-ip.vodep39240327.workers.dev/3934.ts": {
+"logo": "https://provider-static.plex.tv/epg/cms/production/21cb88d9-8ca5-4a3c-b8dc-ca5b42ed351d/13212_SM_Plex_Logos_Hot-Country_1500x1000_V01-white_-_Olivia_bronfman.png"
+},
 "https://vt-ip.vodep39240327.workers.dev/3935.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3936.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3937.ts": {},
@@ -17647,7 +17761,9 @@
 "https://vt-ip.vodep39240327.workers.dev/3946.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3947.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3948.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/3949.ts": {},
+"https://vt-ip.vodep39240327.workers.dev/3949.ts": {
+"logo": "https://provider-static.plex.tv/epg/cms/production/21cb88d9-8ca5-4a3c-b8dc-ca5b42ed351d/13212_SM_Plex_Logos_Hot-Country_1500x1000_V01-white_-_Olivia_bronfman.png"
+},
 "https://vt-ip.vodep39240327.workers.dev/395.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3950.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/3951.ts": {},
@@ -17674,8 +17790,8 @@
 },
 "https://vt-ip.vodep39240327.workers.dev/3966.ts": {
 "genres": [
-"Football",
 "Basketball",
+"Football",
 "Sports"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s111871_dark_360w_270h.png"
@@ -18698,16 +18814,46 @@
 "https://vt-ip.vodep39240327.workers.dev/499.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/4990.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/4991.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/4992.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/4993.ts": {},
+"https://vt-ip.vodep39240327.workers.dev/4992.ts": {
+"genres": [
+"Sports",
+"NHL"
+],
+"logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/cgy.png"
+},
+"https://vt-ip.vodep39240327.workers.dev/4993.ts": {
+"genres": [
+"Sports",
+"NHL"
+],
+"logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/car.png"
+},
 "https://vt-ip.vodep39240327.workers.dev/4994.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/4995.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/4996.ts": {},
+"https://vt-ip.vodep39240327.workers.dev/4996.ts": {
+"genres": [
+"Sports",
+"NHL"
+],
+"logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/cbj.png"
+},
 "https://vt-ip.vodep39240327.workers.dev/4997.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/4998.ts": {},
+"https://vt-ip.vodep39240327.workers.dev/4998.ts": {
+"genres": [
+"Sports",
+"NHL"
+],
+"logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/det.png"
+},
 "https://vt-ip.vodep39240327.workers.dev/4999.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/500.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/5000.ts": {},
+"https://vt-ip.vodep39240327.workers.dev/5000.ts": {
+"genres": [
+"Sports",
+"NHL"
+],
+"logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/fla.png"
+},
 "https://vt-ip.vodep39240327.workers.dev/5001.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/5002.ts": {
 "genres": [
@@ -18718,23 +18864,71 @@
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s86880_dark_360w_270h.png"
 },
 "https://vt-ip.vodep39240327.workers.dev/5003.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/5004.ts": {},
+"https://vt-ip.vodep39240327.workers.dev/5004.ts": {
+"genres": [
+"Sports",
+"NHL"
+],
+"logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/nsh.png"
+},
 "https://vt-ip.vodep39240327.workers.dev/5005.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/5006.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/5007.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/5008.ts": {},
+"https://vt-ip.vodep39240327.workers.dev/5006.ts": {
+"genres": [
+"Sports",
+"NHL"
+],
+"logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/nyi.png"
+},
+"https://vt-ip.vodep39240327.workers.dev/5007.ts": {
+"genres": [
+"Sports",
+"NHL"
+],
+"logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/nyr.png"
+},
+"https://vt-ip.vodep39240327.workers.dev/5008.ts": {
+"genres": [
+"Sports",
+"NHL"
+],
+"logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/ott.png"
+},
 "https://vt-ip.vodep39240327.workers.dev/5009.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/501.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/5010.ts": {},
+"https://vt-ip.vodep39240327.workers.dev/5010.ts": {
+"genres": [
+"Sports",
+"NHL"
+],
+"logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/pit.png"
+},
 "https://vt-ip.vodep39240327.workers.dev/5011.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/5012.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/5013.ts": {},
+"https://vt-ip.vodep39240327.workers.dev/5013.ts": {
+"genres": [
+"Sports",
+"NHL"
+],
+"logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/stl.png"
+},
 "https://vt-ip.vodep39240327.workers.dev/5014.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/5015.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/5016.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/5017.ts": {},
+"https://vt-ip.vodep39240327.workers.dev/5017.ts": {
+"genres": [
+"Sports",
+"NHL"
+],
+"logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/van.png"
+},
 "https://vt-ip.vodep39240327.workers.dev/5018.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/5019.ts": {},
+"https://vt-ip.vodep39240327.workers.dev/5019.ts": {
+"genres": [
+"Sports",
+"NHL"
+],
+"logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/wsh.png"
+},
 "https://vt-ip.vodep39240327.workers.dev/502.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/5020.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/5021.ts": {},
@@ -18792,7 +18986,13 @@
 "https://vt-ip.vodep39240327.workers.dev/5071.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/5072.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/5073.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/5074.ts": {},
+"https://vt-ip.vodep39240327.workers.dev/5074.ts": {
+"genres": [
+"Sports",
+"NBA"
+],
+"logo": "https://a.espncdn.com/i/teamlogos/nba/500-dark/orl.png"
+},
 "https://vt-ip.vodep39240327.workers.dev/5075.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/5076.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/5077.ts": {},
@@ -19827,8 +20027,8 @@
 "https://vt-ip.vodep39240327.workers.dev/6199.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/62.ts": {
 "genres": [
-"Documentary",
-"Series"
+"Series",
+"Documentary"
 ],
 "logo": "https://images.pluto.tv/channels/66df8a29b25d2b0008fc5fe0/colorLogoPNG.png"
 },
@@ -20866,8 +21066,8 @@
 "https://vt-ip.vodep39240327.workers.dev/962.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/963.ts": {
 "genres": [
-"Series",
 "News",
+"Series",
 "News &amp; Information"
 ],
 "logo": "https://images.pluto.tv/channels/65d92a8c8b24c80008e285c0/colorLogoPNG.png"
@@ -20986,15 +21186,17 @@
 "https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadium_gracenote/vizio_us/latest/main/hls/playlist.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3504705A_20260421T142959SQUARE.png"
 },
-"https://wurlcandlelight.global.transmit.live/hls/68714af3296cf9171b9d7de5/playlist.m3u8": {},
+"https://wurlcandlelight.global.transmit.live/hls/68714af3296cf9171b9d7de5/playlist.m3u8": {
+"logo": "https://provider-static.plex.tv/epg/cms/production/fa25b8fc-3d7e-428e-af71-6369dd1596a7/SparkTV_logo_darkWHTLETTERS.png"
+},
 "https://wurlcheddar.global.transmit.live/hls/689ceac9301c34d3919676f3/v1/Cheddar/samsung_us/latest/main/hls/playlist.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3504714A_20260610T182304SQUARE.png"
 },
 "https://wurlcineverse.global.transmit.live/hls/678863ef58870f59fceabf94/v1/cinedigm_entertainment_corp_thebobrosschannel_1/vizio_us/latest/main/hls/playlist.m3u8": {
 "genres": [
-"Educational",
+"Series",
 "Arts",
-"Series"
+"Educational"
 ],
 "logo": "https://images.pluto.tv/channels/5f36d726234ce10007784f2a/colorLogoPNG.png"
 },
@@ -21041,7 +21243,9 @@
 "https://www.rtmpcdn.com/live/2373ab05-7bf9-49a6-afd8-30703ea887cd.m3u8": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://www.rtmpcdn.com/live/2500975a-23bb-44d5-942f-96aea89e4621.m3u8": {},
+"https://www.rtmpcdn.com/live/2500975a-23bb-44d5-942f-96aea89e4621.m3u8": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+},
 "https://www.rtmpcdn.com/live/3a19343e-700c-40c0-b698-b2cff363839e.m3u8": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
@@ -21209,8 +21413,8 @@
 "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61677\\/load-playlist": {},
 "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61678\\/load-playlist": {},
 "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61680\\/load-playlist": {},
+"https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61681\\/load-playlist": {},
 "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61682\\/load-playlist": {},
-"https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61683\\/load-playlist": {},
 "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61684\\/load-playlist": {},
 "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61685\\/load-playlist": {},
 "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61686\\/load-playlist": {},
@@ -21221,9 +21425,13 @@
 "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61691\\/load-playlist": {},
 "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61692\\/load-playlist": {},
 "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61693\\/load-playlist": {},
+"https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61694\\/load-playlist": {},
 "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61696\\/load-playlist": {},
-"https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61698\\/load-playlist": {},
+"https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61697\\/load-playlist": {},
 "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61699\\/load-playlist": {},
-"https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61702\\/load-playlist": {},
-"https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61703\\/load-playlist": {}
+"https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61700\\/load-playlist": {},
+"https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61701\\/load-playlist": {},
+"https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61703\\/load-playlist": {},
+"https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61704\\/load-playlist": {},
+"https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61706\\/load-playlist": {}
 }

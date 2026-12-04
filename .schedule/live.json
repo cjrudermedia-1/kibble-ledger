@@ -47,14 +47,6 @@
 "stop": "",
 "title": "WHU @ SHU"
 },
-"http://193.47.62.59/hls/GUUUAAAAAQQQQQ.m3u8": {
-"base": "[Dutch Eredivisie] Telstar vs FC Groningen (FAWA)",
-"feed": false,
-"label": "Live: Soccer - Eredivisie",
-"start": "2026-12-04T19:00:00+00:00",
-"stop": "",
-"title": "GRO @ TEL"
-},
 "https://11.ftlly.com:443/espn/mono.m3u8?token=2899e3cfabfd8ccb99176ce3eefb3f13ae0e72ca-52-1796413525-1796395525": {
 "base": "[Bundesliga] Bayern M\u00fcnchen vs Paderborn | ESPN AR\u2503OP3 (TVF90)",
 "feed": true,
@@ -319,14 +311,6 @@
 "stop": "",
 "title": "ESP @ ALA"
 },
-"https://admin2.formaturamaxi.com.br/ply.m3u8": {
-"base": "Sheffield United vs West Ham United - Dec 04 (3:00 PM EST) EST",
-"feed": true,
-"label": "Live: Soccer - EFL Championship",
-"start": "2026-12-04T20:00:00+00:00",
-"stop": "",
-"title": "WHU @ SHU"
-},
 "https://admin2.formaturamaxi.com.br/tnt.m3u8": {
 "base": "Wimborne Town vs Bradford City - Dec 04 (2:30 PM EST) EST",
 "feed": false,
@@ -334,6 +318,14 @@
 "start": "2026-12-04T19:30:00+00:00",
 "stop": "",
 "title": "BRD @ WIM"
+},
+"https://afk.futbol-tv.online/bay/index.m3u8?token=e15d19149c02e8475274a81103f6b59a00df9cee-3bbfecb720eeb307a7ff2a5206e3f8de-1796427009-1796412309&remote=no_check_ip": {
+"base": "[Bundesliga] FC Bayern vs Paderborn | Main Feed (FUTBOLX)",
+"feed": false,
+"label": "Live: Soccer - Bundesliga",
+"start": "2026-12-04T19:30:00+00:00",
+"stop": "",
+"title": "SCP @ MUN"
 },
 "https://bgvnzw5k.fubo18.com:443/foxsports2/mono.m3u8?token=12ce761b782158a0d12729793424e16cf404bd6f-91-1796413518-1796395518": {
 "base": "[Championship] Sheffield Utd vs West Ham | Espa\u00f1ol 1 (LA18)",
@@ -367,6 +359,14 @@
 "stop": "",
 "title": "SCP @ MUN"
 },
+"https://chatgpt.hereisman.net/playlist/61793/load-playlist-multi": {
+"base": "[Bundesliga] FC Bayern M\u00fcnchen vs SC Paderborn 07 (iSTRMEAST)",
+"feed": false,
+"label": "Live: Soccer - Bundesliga",
+"start": "2026-12-04T19:30:00+00:00",
+"stop": "",
+"title": "SCP @ MUN"
+},
 "https://chatgpt.hereisman.net/playlist/61794/load-playlist": {
 "base": "[HD] Bologna vs AS Roma \u2014 2:45 PM ET Dec 4 (Source 1)",
 "feed": true,
@@ -385,6 +385,14 @@
 },
 "https://chatgpt.hereisman.net/playlist/61796/load-playlist": {
 "base": "[HD] Wimborne Town vs Bradford City \u2014 2:30 PM ET Dec 4 (Source 1)",
+"feed": false,
+"label": "Live: Soccer - FA Cup",
+"start": "2026-12-04T19:30:00+00:00",
+"stop": "",
+"title": "BRD @ WIM"
+},
+"https://chatgpt.hereisman.net/playlist/61796/load-playlist-multi": {
+"base": "[FA Cup] Wimborne Town vs Bradford City (iSTRMEAST)",
 "feed": false,
 "label": "Live: Soccer - FA Cup",
 "start": "2026-12-04T19:30:00+00:00",
@@ -439,13 +447,21 @@
 "stop": "",
 "title": "SCP @ MUN"
 },
-"https://edge2.candyshop.st/live3/tv401875522/index.m3u8?st=iyYTSYXvMRxvx2R36lZXjg&e=1796419813": {
-"base": "[NED 1] FC Groningen vs Telstar | English (STRMGATE)",
-"feed": true,
-"label": "Live: Soccer - Eredivisie",
-"start": "2026-12-04T19:00:00+00:00",
+"https://edge2.candyshop.st/live3/tv401874984/index.m3u8?st=vzQyVbbJOafa7bRMJ1saHA&e=1796423408": {
+"base": "[Serie A] AS Roma vs Bologna | English (STRMGATE)",
+"feed": false,
+"label": "Live: Soccer - Serie A",
+"start": "2026-12-04T19:45:00+00:00",
 "stop": "",
-"title": "GRO @ TEL"
+"title": "ROMA @ BOL"
+},
+"https://edge2.candyshop.st/live3/tv401880116/index.m3u8?st=fP-IAdkIrYBMC5zMXmaScw&e=1796423413": {
+"base": "[ENG 2] West Ham United vs Sheffield United | English (STRMGATE)",
+"feed": true,
+"label": "Live: Soccer - EFL Championship",
+"start": "2026-12-04T20:00:00+00:00",
+"stop": "",
+"title": "WHU @ SHU"
 },
 "https://edge2.candyshop.st/live3/tv401933793/index.m3u8?st=vA13ziLhHn3jWFooFY_q4g&e=1796421608": {
 "base": "[ENG FA] Bradford City vs Wimborne Town | English (STRMGATE)",
@@ -455,6 +471,22 @@
 "stop": "",
 "title": "BRD @ WIM"
 },
+"https://edge3.candyshop.st/live3/tv401876378/index.m3u8?st=-a-0QfDZ05XoTOl7HsMhIQ&e=1796423410": {
+"base": "[Ligue 1] Paris Saint-Germain vs Toulouse | English (STRMGATE)",
+"feed": false,
+"label": "Live: Soccer - Ligue 1",
+"start": "2026-12-04T19:45:00+00:00",
+"stop": "",
+"title": "PSG @ TOU"
+},
+"https://edge3.candyshop.st/live3/tv401882786/index.m3u8?st=3YCVwp-L_Fz3NasKh7zySw&e=1796423412": {
+"base": "[La Liga] Espanyol vs Alav\u00e9s | English (STRMGATE)",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"start": "2026-12-04T20:00:00+00:00",
+"stop": "",
+"title": "ESP @ ALA"
+},
 "https://edge3.candyshop.st/live3/tv401884718/index.m3u8?st=VxaH16ovlA_xAS1nmvlR9w&e=1796421607": {
 "base": "[Bundesliga] SC Paderborn 07 vs Bayern Munich | English (STRMGATE)",
 "feed": false,
@@ -462,6 +494,14 @@
 "start": "2026-12-04T19:30:00+00:00",
 "stop": "",
 "title": "SCP @ MUN"
+},
+"https://edge3.candyshop.st/live3/tv401933818/index.m3u8?st=Ghr_KfFJsR5dNMtwLsziKg&e=1796423410": {
+"base": "[ENG FA] Milton Keynes Dons vs Wycombe Wanderers | English (STRMGATE)",
+"feed": true,
+"label": "Live: Soccer - FA Cup",
+"start": "2026-12-04T19:45:00+00:00",
+"stop": "",
+"title": "MKD @ WYC"
 },
 "https://ewvz.fubo18.com:443/disney6/mono.m3u8?token=6ce242a46dbd5b8c385b128f735362b7f120f1d7-89-1796413517-1796395517": {
 "base": "[Bundesliga] Bayern M\u00fanich vs SC Paderborn 07 | Espa\u00f1ol 2 (LA18)",
@@ -585,6 +625,54 @@
 },
 "https://pl.playlist6.space/playlist/61798/simplefuturetower92/caxi": {
 "base": "[HD] Deportivo Alav\u00e9s vs Espanyol \u2014 3:00 PM ET Dec 4 (Source 2)",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"start": "2026-12-04T20:00:00+00:00",
+"stop": "",
+"title": "ESP @ ALA"
+},
+"https://sportsbite.org/selfhost/cdn/s-353e4c6130753e89d80f.m3u8?cdn=1": {
+"base": "[Football] Bologna vs. AS Roma 1 (SPRTSBITE)",
+"feed": true,
+"label": "Live: Soccer - Serie A",
+"start": "2026-12-04T19:45:00+00:00",
+"stop": "",
+"title": "ROMA @ BOL"
+},
+"https://sportsbite.org/selfhost/cdn/s-569c78df0cd1402a2140.m3u8?cdn=1": {
+"base": "[Football] Alav\u00e9s vs. Espanyol 1 (SPRTSBITE)",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"start": "2026-12-04T20:00:00+00:00",
+"stop": "",
+"title": "ESP @ ALA"
+},
+"https://sportsbite.org/selfhost/cdn/s-9268eeeccfa30f27e22b.m3u8?cdn=1": {
+"base": "[Football] Toulouse vs. Paris Saint-Germain 2 (SPRTSBITE)",
+"feed": true,
+"label": "Live: Soccer - Ligue 1",
+"start": "2026-12-04T19:45:00+00:00",
+"stop": "",
+"title": "PSG @ TOU"
+},
+"https://sportsbite.org/selfhost/cdn/s-b05ad3996740f03d3bb0.m3u8?cdn=1": {
+"base": "[Football] Bologna vs. AS Roma 2 (SPRTSBITE)",
+"feed": true,
+"label": "Live: Soccer - Serie A",
+"start": "2026-12-04T19:45:00+00:00",
+"stop": "",
+"title": "ROMA @ BOL"
+},
+"https://sportsbite.org/selfhost/cdn/s-e65cf35a1e30d44b67b7.m3u8?cdn=1": {
+"base": "[Football] Toulouse vs. Paris Saint-Germain 1 (SPRTSBITE)",
+"feed": true,
+"label": "Live: Soccer - Ligue 1",
+"start": "2026-12-04T19:45:00+00:00",
+"stop": "",
+"title": "PSG @ TOU"
+},
+"https://sportsbite.org/selfhost/cdn/s-ea65735c64b465c5c636.m3u8?cdn=1": {
+"base": "[Football] Alav\u00e9s vs. Espanyol 2 (SPRTSBITE)",
 "feed": true,
 "label": "Live: Soccer - LaLiga",
 "start": "2026-12-04T20:00:00+00:00",

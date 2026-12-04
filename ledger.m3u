@@ -2,11 +2,11 @@
 # source: Buddy | 139 channels | https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/Buddy.m3u
 # source: BuddyChewChew | 0 channels | https://raw.githubusercontent.com/BuddyChewChew/My-Streams/refs/heads/main/tv.m3u
 # source: CeresLabX US TV | 701 channels | https://raw.githubusercontent.com/CeresLabX/us-tv/refs/heads/main/playlist.m3u
-# source: Doms9 | 185 channels | https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/TV.m3u8
-# source: FawaNews | 5 channels | https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/fawanews.m3u
+# source: Doms9 | 170 channels | https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/TV.m3u8
+# source: FawaNews | 18 channels | https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/fawanews.m3u
 # source: Personal Free TV Kingdavid3g | 918 channels | https://raw.githubusercontent.com/Kingdavid3g/personal-free-tv/refs/heads/main/playlist.m3u
-# source: Roxiestreams | 8 channels | https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/roxiestreams.m3u
-# source: Streameast | 0 channels | https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/streameast.m3u
+# source: Roxiestreams | 9 channels | https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/roxiestreams.m3u
+# source: Streameast | 6 channels | https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/streameast.m3u
 # source: Streaming-TV | 746 channels | https://raw.githubusercontent.com/arfan-ivan/streaming-tv/refs/heads/main/streams/us_active.m3u
 # source: The TV App | 16 channels | https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/thetvapp.m3u
 # source: VT IP 392 | 17 channels | https://vt-ip.vodep39240327.workers.dev/playlist.m3u8
@@ -737,6 +737,10 @@ https://d3ify425qsio2d.cloudfront.net/playlist.m3u8
 https://lds-wonder-plex.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f4d83e0a382c00007bc02e7/colorLogoPNG.png" group-title="Drama" tvg-id="ch.82cace5772b6" source="Streaming-TV",90210
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5f4d83e0a382c00007bc02e7/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c265960-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=3b3051db-b19e-4913-a7e9-fddc37302264
+#EXTINF:-1 tvg-chno="6" tvg-id="ch.8b2b706641b2" tvg-name="ACE TV" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s137151_dark_360w_270h.png" group-title="Drama" source="Buddy",ACE TV (Buddy)
+https://2-fss-1.streamhoster.com/pl_154/amlst:205432-2055980/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s137151_dark_360w_270h.png" group-title="Drama" tvg-id="ch.428f8814c730" source="Streaming-TV",Ace TV (Streaming-TV)
+https://streams2.sofast.tv/WiseM3U8_30/sofast/cleanhls/master.m3u8
 #EXTINF:-1 group-title="Drama" tvg-id="ch.533a4cdbd5cf" source="Streaming-TV",Action Drama
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/65033c4b98020f0008547124/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c268070-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=79db896c-18f3-4db6-a8b5-0d5adf6e884f
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA2000001BR_20260811T043347SQUARE.png" group-title="Drama" tvg-id="ch.2579ec45f81b" source="Streaming-TV",Baywatch
@@ -963,8 +967,6 @@ https://tulixcdn.akamaized.net/tintv6/tintv/tintv/playlist.m3u8
 https://pb-ryciga1q62u8o.akamaized.net/TMZ.m3u8
 #EXTINF:-1 tvg-id="ch.4890a3bdd3b3" tvg-logo="https://gia.tv/streams/pptv/208343.jpg" group-title="Entertainment" source="CeresLabX US TV",Turismo HD
 https://183.giatvcdn.com/giatvplayout7/giatv-208343/playlist.m3u8
-#EXTINF:-1 tvg-id="ch.f149fc2d9c3d" tvg-logo="https://i.imgur.com/G7lONcu.png" group-title="Entertainment" source="CeresLabX US TV",Vegas Life TV
-https://cdn.vegasplus.us/vegas/vltv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB1900006NY_20240520T214721SQUARE.png" tvg-id="ch.d4bf37697a29" group-title="Entertainment" source="Personal Free TV Kingdavid3g",VICE (1080p)
 https://d1ocru52bkg5e9.cloudfront.net/VICE.m3u8
 #EXTINF:-1 tvg-chno="171" tvg-id="ch.4e70526eaeaa" tvg-name="VICE TV" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s18822_dark_360w_270h.png" group-title="Entertainment" source="Buddy",VICE TV
@@ -1163,10 +1165,6 @@ https://djoigjo2g1xzo.cloudfront.net/Wipeout_Xtra.m3u8
 https://d3qzt5cx2j8lfl.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.a078b9e61571" tvg-logo="https://i.imgur.com/kQ1x2yK.png" group-title="Government & Public Access" source="CeresLabX US TV",3TV
 https://amg00312-amg00312c59-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c59-amgplt0022/playlist.m3u8
-#EXTINF:-1 tvg-chno="228" tvg-id="ch.7d01dc482296" tvg-name="[CAF Confederation Cup] Durban City vs Azam (FAWA)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/97/CAFCCOr.png/revision/latest" group-title="Government & Public Access" source="Doms9",[CAF Confederation Cup] Durban City vs Azam (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.59/hls/gtgtgtAAAAAQQ.m3u8
 #EXTINF:-1 tvg-id="ch.d6348324f9ec" tvg-logo="https://i.imgur.com/iv9Vfcb.png" group-title="Government & Public Access" source="CeresLabX US TV",Access Nashua
 https://livestream.telvue.com/nashuanh1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.3456226a7da5" tvg-logo="https://i.imgur.com/vi4TCdb.png" group-title="Government & Public Access" source="CeresLabX US TV",AccessVision Channel 16
@@ -1505,7 +1503,7 @@ https://jmp2.uk/plu-5c6dc88fcd232425a6e0f06e.m3u8
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5c6dc88fcd232425a6e0f06e/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2b3b67-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=bbd5d7ff-a6cc-4ad9-bb5f-d0f36c75fc29
 #EXTINF:-1 tvg-id="ch.82fbc40eaa76" tvg-logo="https://i.imgur.com/bz3Caum.png" group-title="Horror" source="CeresLabX US TV",Watch it Scream!
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2246
-#EXTINF:-1 tvg-chno="255" tvg-id="ch.e3af3a3c3d64" tvg-name="[Cricket] South Africa vs Bangladesh (FAWA)" tvg-logo="https://files.catbox.moe/rwd8mv.png" group-title="International" source="Doms9",[Cricket] South Africa vs Bangladesh (FAWA)
+#EXTINF:-1 tvg-chno="263" tvg-id="ch.e3af3a3c3d64" tvg-name="[Cricket] South Africa vs Bangladesh (FAWA)" tvg-logo="https://files.catbox.moe/rwd8mv.png" group-title="International" source="Doms9",[Cricket] South Africa vs Bangladesh (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/JJ777AAAaa.m3u8
@@ -1579,6 +1577,8 @@ https://stream.smotrim.ru/hls/planeta_rtr_usa/playlist.m3u8?entity=channel&id=51
 https://amg17233-amg17233c1-wisptv-us-6409.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.e1c1fe382b0f" tvg-logo="https://i.imgur.com/XDNXJCl.png" group-title="International" source="CeresLabX US TV",The Young Turks
 https://tyt-samsungus.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ch.422826fcf8be" tvg-name="Toulouse vs PSG" tvg-logo="https://pbs.twimg.com/profile_images/2001308712338677763/0Mhm_woy_400x400.jpg" group-title="International" source="FawaNews",Toulouse vs PSG [3:45 PM ET]
+http://193.47.62.44/hls/HUUUAAAQAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 group-title="International" tvg-id="ch.5688ee9528dc" source="Streaming-TV",VOA TV Africa (1080p)
 https://voa-ingest.akamaized.net/hls/live/2033874/tvmc06/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.dfd308f81ef5" tvg-logo="https://i.imgur.com/TmqComb.png" group-title="International" source="CeresLabX US TV",VoA TV Persian
@@ -1775,127 +1775,135 @@ https://vt-ip.vodep39240327.workers.dev/5011.ts
 https://vt-ip.vodep39240327.workers.dev/5012.ts
 #EXTINF:-1 tvg-id="ch.ed5d7909bab2" tvg-logo="" group-title="Live: Hockey - NHL" source="VT IP 392",NHL: ST LOUIS BLUES 4K
 https://vt-ip.vodep39240327.workers.dev/5013.ts
-#EXTINF:-1 tvg-chno="209" tvg-id="ch.58027de24bf3" tvg-name="[Bundesliga] Bayern Munich vs Paderborn | Disney + (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern Munich vs Paderborn | Disney + (STRMXHD)
+#EXTINF:-1 tvg-chno="207" tvg-id="ch.58027de24bf3" tvg-name="[Bundesliga] Bayern Munich vs Paderborn | Disney + (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern Munich vs Paderborn | Disney + (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney10
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/disney10/index.m3u8?token=1f86213825c2a9a4e74e96cf2f7b7225a4a019cb-2c-1796441417-1796387417
-#EXTINF:-1 tvg-chno="210" tvg-id="ch.b3f8bd72687e" tvg-name="[Bundesliga] Bayern Munich vs Paderborn | ESPN (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern Munich vs Paderborn | ESPN (STRMXHD)
+#EXTINF:-1 tvg-chno="208" tvg-id="ch.b3f8bd72687e" tvg-name="[Bundesliga] Bayern Munich vs Paderborn | ESPN (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern Munich vs Paderborn | ESPN (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/espn/index.m3u8?token=7359a15d59222ff55c51fa042c8ee9d40e7d0065-59-1796441417-1796387417
-#EXTINF:-1 tvg-chno="211" tvg-id="ch.7937ff343e2b" tvg-name="[Bundesliga] Bayern Munich vs Paderborn | Universo (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern Munich vs Paderborn | Universo (STRMXHD)
+#EXTINF:-1 tvg-chno="209" tvg-id="ch.7937ff343e2b" tvg-name="[Bundesliga] Bayern Munich vs Paderborn | Universo (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern Munich vs Paderborn | Universo (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=universo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/universo/index.m3u8?token=e43b3b17efb6c3f967727ec937e956a32c53eb30-ec-1796441417-1796387417
-#EXTINF:-1 tvg-chno="212" tvg-id="ch.b4be2f32127f" tvg-name="[Bundesliga] Bayern Múnich vs SC Paderborn 07 | Español 1 (LA18)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern Múnich vs SC Paderborn 07 | Español 1 (LA18)
+#EXTINF:-1 tvg-chno="210" tvg-id="ch.b4be2f32127f" tvg-name="[Bundesliga] Bayern Múnich vs SC Paderborn 07 | Español 1 (LA18)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern Múnich vs SC Paderborn 07 | Español 1 (LA18)
 #EXTVLCOPT:http-referrer=https://la18hd.su/vivo/canales.php?stream=espn
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://a2lja3m.fubo18.com:443/espn/mono.m3u8?token=9a5d507b7baf4ce14336d03bdcaaff347f72a0ba-14-1796413517-1796395517
-#EXTINF:-1 tvg-chno="213" tvg-id="ch.20c4a303277d" tvg-name="[Bundesliga] Bayern Múnich vs SC Paderborn 07 | Español 2 (LA18)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern Múnich vs SC Paderborn 07 | Español 2 (LA18)
+#EXTINF:-1 tvg-chno="211" tvg-id="ch.20c4a303277d" tvg-name="[Bundesliga] Bayern Múnich vs SC Paderborn 07 | Español 2 (LA18)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern Múnich vs SC Paderborn 07 | Español 2 (LA18)
 #EXTVLCOPT:http-referrer=https://la18hd.su/vivo/canales.php?stream=disney6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://ewvz.fubo18.com:443/disney6/mono.m3u8?token=6ce242a46dbd5b8c385b128f735362b7f120f1d7-89-1796413517-1796395517
-#EXTINF:-1 tvg-chno="214" tvg-id="ch.3849f109d755" tvg-name="[Bundesliga] Bayern Múnich vs SC Paderborn 07 | Español 3 (LA18)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern Múnich vs SC Paderborn 07 | Español 3 (LA18)
+#EXTINF:-1 tvg-chno="212" tvg-id="ch.3849f109d755" tvg-name="[Bundesliga] Bayern Múnich vs SC Paderborn 07 | Español 3 (LA18)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern Múnich vs SC Paderborn 07 | Español 3 (LA18)
 #EXTVLCOPT:http-referrer=https://la18hd.su/vivo/canales.php?stream=universo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://bgvnzw5k.fubo18.com:443/universo/mono.m3u8?token=b763532fb46866e987eb19c2d834abd37af80856-c2-1796413517-1796395517
-#EXTINF:-1 tvg-chno="215" tvg-id="ch.4ebd28785a4b" tvg-name="[Bundesliga] Bayern Múnich vs SC Paderborn 07 | Portugués 1 (LA18)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern Múnich vs SC Paderborn 07 | Portugués 1 (LA18)
+#EXTINF:-1 tvg-chno="213" tvg-id="ch.4ebd28785a4b" tvg-name="[Bundesliga] Bayern Múnich vs SC Paderborn 07 | Portugués 1 (LA18)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern Múnich vs SC Paderborn 07 | Portugués 1 (LA18)
 #EXTVLCOPT:http-referrer=https://la18hd.su/vivo/canales.php?stream=sportv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://dw5pdgvk.fubo18.com:443/sportv/mono.m3u8?token=9d600cb0f0e677514e3361b5062c48bbed062850-f9-1796413517-1796395517
-#EXTINF:-1 tvg-chno="216" tvg-id="ch.47f0f3ae685d" tvg-name="[Bundesliga] Bayern München vs Paderborn 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern München vs Paderborn 1 (STP)
+#EXTINF:-1 tvg-chno="214" tvg-id="ch.47f0f3ae685d" tvg-name="[Bundesliga] Bayern München vs Paderborn 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern München vs Paderborn 1 (STP)
 #EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=disney4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://93.domhsd.com:443/disney4/mono.m3u8?token=9f54e9efa6ad2f39acbadb8ad31dcfd7f567c333-52-1796413516-1796395516
-#EXTINF:-1 tvg-chno="217" tvg-id="ch.2442442e9ab0" tvg-name="[Bundesliga] Bayern München vs Paderborn 1 (STRMX723)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern München vs Paderborn 1 (STRMX723)
+#EXTINF:-1 tvg-chno="215" tvg-id="ch.2442442e9ab0" tvg-name="[Bundesliga] Bayern München vs Paderborn 1 (STRMX723)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern München vs Paderborn 1 (STRMX723)
 #EXTVLCOPT:http-referrer=https://streamx723.sbs/global1.php?channel=disney4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://65.envivosenhd.beer:443/disney4/mono.m3u8?token=59da8b5531c93c15ca506dcdc992694ae96cc9cc-6b-1796413516-1796395516
-#EXTINF:-1 tvg-chno="218" tvg-id="ch.17bdbc59fe94" tvg-name="[Bundesliga] Bayern München vs Paderborn 2 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern München vs Paderborn 2 (STP)
+#EXTINF:-1 tvg-chno="216" tvg-id="ch.17bdbc59fe94" tvg-name="[Bundesliga] Bayern München vs Paderborn 2 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern München vs Paderborn 2 (STP)
 #EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=espn
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://93.domhsd.com:443/espn/mono.m3u8?token=b8d4576bd500d63a1dc7e3097563333e79f31380-1e-1796413516-1796395516
-#EXTINF:-1 tvg-chno="219" tvg-id="ch.cf9998a7539b" tvg-name="[Bundesliga] Bayern München vs Paderborn 2 (STRMX723)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern München vs Paderborn 2 (STRMX723)
+#EXTINF:-1 tvg-chno="217" tvg-id="ch.cf9998a7539b" tvg-name="[Bundesliga] Bayern München vs Paderborn 2 (STRMX723)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern München vs Paderborn 2 (STRMX723)
 #EXTVLCOPT:http-referrer=https://streamx723.sbs/global1.php?channel=foxone3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://65.envivosenhd.beer:443/foxone3/mono.m3u8?token=6a6fef34589d82f69a2c9752ae2db124b67a60ef-1f-1796413516-1796395516
-#EXTINF:-1 tvg-chno="220" tvg-id="ch.c27df0d30a94" tvg-name="[Bundesliga] Bayern München vs Paderborn 3 (STRMX723)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern München vs Paderborn 3 (STRMX723)
+#EXTINF:-1 tvg-chno="218" tvg-id="ch.c27df0d30a94" tvg-name="[Bundesliga] Bayern München vs Paderborn 3 (STRMX723)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern München vs Paderborn 3 (STRMX723)
 #EXTVLCOPT:http-referrer=https://streamx723.sbs/global1.php?channel=espn
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://65.envivosenhd.beer:443/espn/mono.m3u8?token=bf81913b7cd7b6013ad2c298375173894bac65af-86-1796413516-1796395516
-#EXTINF:-1 tvg-chno="221" tvg-id="ch.1eba15f0ab5e" tvg-name="[Bundesliga] Bayern München vs Paderborn | Disney+ (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern München vs Paderborn | Disney+ (TVF90)
+#EXTINF:-1 tvg-chno="219" tvg-id="ch.1eba15f0ab5e" tvg-name="[Bundesliga] Bayern München vs Paderborn | Disney+ (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern München vs Paderborn | Disney+ (TVF90)
 #EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=disney6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://5.ftlly.com:443/disney6/mono.m3u8?token=26c7932f5ae6ecc906b44808066740f6424491e9-d2-1796413524-1796395524
-#EXTINF:-1 tvg-chno="222" tvg-id="ch.ccb5f95a71fc" tvg-name="[Bundesliga] Bayern München vs Paderborn | ESPN (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern München vs Paderborn | ESPN (TVF90)
+#EXTINF:-1 tvg-chno="220" tvg-id="ch.ccb5f95a71fc" tvg-name="[Bundesliga] Bayern München vs Paderborn | ESPN (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern München vs Paderborn | ESPN (TVF90)
 #EXTVLCOPT:http-referrer=https://tvf90.com/canal.php?stream=espn
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://7.ftlly.com:443/espn/mono.m3u8?token=bef03a7dca282d80151e1e0e6ca1eb2ab96768c9-23-1796413524-1796395524
-#EXTINF:-1 tvg-chno="223" tvg-id="ch.953da2cc6365" tvg-name="[Bundesliga] Bayern München vs Paderborn | ESPN AR┃OP2 (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern München vs Paderborn | ESPN AR┃OP2 (TVF90)
+#EXTINF:-1 tvg-chno="221" tvg-id="ch.953da2cc6365" tvg-name="[Bundesliga] Bayern München vs Paderborn | ESPN AR┃OP2 (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern München vs Paderborn | ESPN AR┃OP2 (TVF90)
 #EXTVLCOPT:http-referrer=https://tvf90.com/2.php?stream=espn
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://5.ftlly.com:443/espn/mono.m3u8?token=baacb220d47348011914277dd43a27a51c80c8e5-73-1796413524-1796395524
-#EXTINF:-1 tvg-chno="224" tvg-id="ch.d8a7c709b026" tvg-name="[Bundesliga] Bayern München vs Paderborn | ESPN AR┃OP3 (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern München vs Paderborn | ESPN AR┃OP3 (TVF90)
+#EXTINF:-1 tvg-chno="222" tvg-id="ch.d8a7c709b026" tvg-name="[Bundesliga] Bayern München vs Paderborn | ESPN AR┃OP3 (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern München vs Paderborn | ESPN AR┃OP3 (TVF90)
 #EXTVLCOPT:http-referrer=https://tvf90.com/3.php?stream=espn
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://11.ftlly.com:443/espn/mono.m3u8?token=2899e3cfabfd8ccb99176ce3eefb3f13ae0e72ca-52-1796413525-1796395525
-#EXTINF:-1 tvg-chno="225" tvg-id="ch.6bce7ed53226" tvg-name="[Bundesliga] Bayern München vs Paderborn | Sportv BR (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern München vs Paderborn | Sportv BR (TVF90)
+#EXTINF:-1 tvg-chno="223" tvg-id="ch.6bce7ed53226" tvg-name="[Bundesliga] Bayern München vs Paderborn | Sportv BR (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern München vs Paderborn | Sportv BR (TVF90)
 #EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=sportv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://8.ftlly.com:443/sportv/mono.m3u8?token=616c1847ef5ab09fe3e92bf496d039af9be934a7-11-1796413524-1796395524
-#EXTINF:-1 tvg-chno="226" tvg-id="ch.c87234d4e7c6" tvg-name="[Bundesliga] Bayern München vs Paderborn | Sportv BR HD (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern München vs Paderborn | Sportv BR HD (TVF90)
+#EXTINF:-1 tvg-chno="224" tvg-id="ch.c87234d4e7c6" tvg-name="[Bundesliga] Bayern München vs Paderborn | Sportv BR HD (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] Bayern München vs Paderborn | Sportv BR HD (TVF90)
 #EXTVLCOPT:http-referrer=https://tvf90.com/hd.php?stream=sportv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://7.ftlly.com:443/sportv/mono.m3u8?token=9c168b5da85702c67528b4e15bdefabe3c82ed92-df-1796413525-1796395525
-#EXTINF:-1 tvg-id="ch.ccc48e612bac" group-title="Live: Soccer - Bundesliga" source="The TV App",[HD] FC Bayern München vs SC Paderborn 07 — 2:30 PM ET Dec 4 (Source 1)
+#EXTINF:-1 tvg-chno="230" tvg-id="ch.28ff26c4a721" tvg-name="[Bundesliga] SC Paderborn 07 vs Bayern Munich | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live: Soccer - Bundesliga" source="Doms9",[Bundesliga] SC Paderborn 07 vs Bayern Munich | English (STRMGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401884718
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://edge3.candyshop.st/live3/tv401884718/index.m3u8?st=VxaH16ovlA_xAS1nmvlR9w&e=1796421607
+#EXTINF:-1 tvg-id="ch.ccc48e612bac" group-title="Live: Soccer - Bundesliga" source="The TV App",[HD] FC Bayern München vs SC Paderborn 07 — In Progress (Source 1)
 https://chatgpt.hereisman.net/playlist/61793/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="ch.79c34a43c70a" group-title="Live: Soccer - Bundesliga" source="The TV App",[HD] FC Bayern München vs SC Paderborn 07 — 2:30 PM ET Dec 4 (Source 2)
+#EXTINF:-1 tvg-id="ch.79c34a43c70a" group-title="Live: Soccer - Bundesliga" source="The TV App",[HD] FC Bayern München vs SC Paderborn 07 — In Progress (Source 2)
 https://pl.playlist6.space/playlist/61793/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="229" tvg-id="ch.5c814fba4fa4" tvg-name="[Championship] Sheffield United vs West Ham United 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live: Soccer - EFL Championship" source="Doms9",[Championship] Sheffield United vs West Ham United 1 (STP)
+#EXTINF:-1 tvg-id="ch.f2bc3d0e284c" tvg-name="Bayern Munchen vs Paderborn" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="Live: Soccer - Bundesliga" source="FawaNews",Bayern Munchen vs Paderborn [3:30 PM ET]
+http://193.47.62.55/hls/HUUU.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="ch.7f176a518766" group-title="Live: Soccer - Bundesliga" source="Streameast",FC Bayern München vs SC Paderborn 07
+https:\/\/chatgpt.hereisman.net\/playlist\/61793\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="235" tvg-id="ch.5c814fba4fa4" tvg-name="[Championship] Sheffield United vs West Ham United 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live: Soccer - EFL Championship" source="Doms9",[Championship] Sheffield United vs West Ham United 1 (STP)
 #EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=disney8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://93.domhsd.com:443/disney8/mono.m3u8?token=2aaeb6b12453b287803ee200ac75d90374ae7923-f5-1796413517-1796395517
-#EXTINF:-1 tvg-chno="230" tvg-id="ch.478c57cb4cfd" tvg-name="[Championship] Sheffield United vs West Ham United 1 (STRMX723)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live: Soccer - EFL Championship" source="Doms9",[Championship] Sheffield United vs West Ham United 1 (STRMX723)
+#EXTINF:-1 tvg-chno="236" tvg-id="ch.478c57cb4cfd" tvg-name="[Championship] Sheffield United vs West Ham United 1 (STRMX723)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live: Soccer - EFL Championship" source="Doms9",[Championship] Sheffield United vs West Ham United 1 (STRMX723)
 #EXTVLCOPT:http-referrer=https://streamx723.sbs/global1.php?channel=disney8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://65.envivosenhd.beer:443/disney8/mono.m3u8?token=14530100893da67de910b4ccda02b36f88746ff7-6a-1796413517-1796395517
-#EXTINF:-1 tvg-chno="231" tvg-id="ch.8d1586c909d9" tvg-name="[Championship] Sheffield United vs West Ham United 2 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live: Soccer - EFL Championship" source="Doms9",[Championship] Sheffield United vs West Ham United 2 (STP)
+#EXTINF:-1 tvg-chno="237" tvg-id="ch.8d1586c909d9" tvg-name="[Championship] Sheffield United vs West Ham United 2 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live: Soccer - EFL Championship" source="Doms9",[Championship] Sheffield United vs West Ham United 2 (STP)
 #EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=espn7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://93.domhsd.com:443/espn7/mono.m3u8?token=1d8c19149d2f76cf2cb407545185d9b5f17a0dd4-9-1796413517-1796395517
-#EXTINF:-1 tvg-chno="232" tvg-id="ch.54d5921e2857" tvg-name="[Championship] Sheffield United vs West Ham United 2 (STRMX723)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live: Soccer - EFL Championship" source="Doms9",[Championship] Sheffield United vs West Ham United 2 (STRMX723)
+#EXTINF:-1 tvg-chno="238" tvg-id="ch.54d5921e2857" tvg-name="[Championship] Sheffield United vs West Ham United 2 (STRMX723)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live: Soccer - EFL Championship" source="Doms9",[Championship] Sheffield United vs West Ham United 2 (STRMX723)
 #EXTVLCOPT:http-referrer=https://streamx723.sbs/global1.php?channel=espn7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://65.envivosenhd.beer:443/espn7/mono.m3u8?token=7493e5ae21a277ab0793377026e1fa88770e3b81-92-1796413517-1796395517
-#EXTINF:-1 tvg-chno="233" tvg-id="ch.9bfdb0c26ed6" tvg-name="[Championship] Sheffield United vs West Ham United 3 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live: Soccer - EFL Championship" source="Doms9",[Championship] Sheffield United vs West Ham United 3 (STP)
+#EXTINF:-1 tvg-chno="239" tvg-id="ch.9bfdb0c26ed6" tvg-name="[Championship] Sheffield United vs West Ham United 3 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live: Soccer - EFL Championship" source="Doms9",[Championship] Sheffield United vs West Ham United 3 (STP)
 #EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=fox2ar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://93.domhsd.com:443/fox2ar/mono.m3u8?token=fb34acd9300d955dcd166ed770afc59b872a59fa-de-1796413517-1796395517
-#EXTINF:-1 tvg-chno="234" tvg-id="ch.6a13f8aafcd5" tvg-name="[Championship] Sheffield United vs West Ham United 3 (STRMX723)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live: Soccer - EFL Championship" source="Doms9",[Championship] Sheffield United vs West Ham United 3 (STRMX723)
+#EXTINF:-1 tvg-chno="240" tvg-id="ch.6a13f8aafcd5" tvg-name="[Championship] Sheffield United vs West Ham United 3 (STRMX723)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live: Soccer - EFL Championship" source="Doms9",[Championship] Sheffield United vs West Ham United 3 (STRMX723)
 #EXTVLCOPT:http-referrer=https://streamx723.sbs/global1.php?channel=fox2ar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://65.envivosenhd.beer:443/fox2ar/mono.m3u8?token=b97d306958081a72efa1adb2d43f6e001119baad-6e-1796413517-1796395517
-#EXTINF:-1 tvg-chno="235" tvg-id="ch.1bb96fb16443" tvg-name="[Championship] Sheffield United vs West Ham United | Fox Sports 2 (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live: Soccer - EFL Championship" source="Doms9",[Championship] Sheffield United vs West Ham United | Fox Sports 2 (TVF90)
+#EXTINF:-1 tvg-chno="241" tvg-id="ch.1bb96fb16443" tvg-name="[Championship] Sheffield United vs West Ham United | Fox Sports 2 (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live: Soccer - EFL Championship" source="Doms9",[Championship] Sheffield United vs West Ham United | Fox Sports 2 (TVF90)
 #EXTVLCOPT:http-referrer=https://tvf90.com/3.php?stream=foxsports2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://4.ftlly.com:443/foxsports2/mono.m3u8?token=8dabb99da995339fa1bebba0b2c059347d851fbe-76-1796413517-1796395517
-#EXTINF:-1 tvg-chno="236" tvg-id="ch.a3a7cc7309f2" tvg-name="[Championship] Sheffield United vs West Ham United | Fox Sports 2 | OP2 (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live: Soccer - EFL Championship" source="Doms9",[Championship] Sheffield United vs West Ham United | Fox Sports 2 | OP2 (TVF90)
+#EXTINF:-1 tvg-chno="242" tvg-id="ch.a3a7cc7309f2" tvg-name="[Championship] Sheffield United vs West Ham United | Fox Sports 2 | OP2 (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live: Soccer - EFL Championship" source="Doms9",[Championship] Sheffield United vs West Ham United | Fox Sports 2 | OP2 (TVF90)
 #EXTVLCOPT:http-referrer=https://tvf90.com/2.php?stream=foxsports2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://14.ftlly.com:443/foxsports2/mono.m3u8?token=39021db6df15cee88ed73f1592ff75f44b3ba311-3a-1796413518-1796395518
-#EXTINF:-1 tvg-chno="237" tvg-id="ch.e51a7dce516d" tvg-name="[Championship] Sheffield United vs West Ham | Disney + (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live: Soccer - EFL Championship" source="Doms9",[Championship] Sheffield United vs West Ham | Disney + (STRMXHD)
+#EXTINF:-1 tvg-chno="243" tvg-id="ch.e51a7dce516d" tvg-name="[Championship] Sheffield United vs West Ham | Disney + (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live: Soccer - EFL Championship" source="Doms9",[Championship] Sheffield United vs West Ham | Disney + (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney14
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/disney14/index.m3u8?token=116248f5881ebd3d419bbaa7ecb973ef9d05c3cd-46-1796441418-1796387418
-#EXTINF:-1 tvg-chno="238" tvg-id="ch.7e98bdf1d26e" tvg-name="[Championship] Sheffield United vs West Ham | FOX Sports 2 AR (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live: Soccer - EFL Championship" source="Doms9",[Championship] Sheffield United vs West Ham | FOX Sports 2 AR (STRMXHD)
+#EXTINF:-1 tvg-chno="244" tvg-id="ch.7e98bdf1d26e" tvg-name="[Championship] Sheffield United vs West Ham | FOX Sports 2 AR (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live: Soccer - EFL Championship" source="Doms9",[Championship] Sheffield United vs West Ham | FOX Sports 2 AR (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=fox2ar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/fox2ar/index.m3u8?token=b8d58a6727b570b1e7088886ffa8b0ce8a80e527-03-1796441418-1796387418
-#EXTINF:-1 tvg-chno="239" tvg-id="ch.09192ac67d58" tvg-name="[Championship] Sheffield Utd vs West Ham | Español 1 (LA18)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live: Soccer - EFL Championship" source="Doms9",[Championship] Sheffield Utd vs West Ham | Español 1 (LA18)
+#EXTINF:-1 tvg-chno="245" tvg-id="ch.09192ac67d58" tvg-name="[Championship] Sheffield Utd vs West Ham | Español 1 (LA18)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live: Soccer - EFL Championship" source="Doms9",[Championship] Sheffield Utd vs West Ham | Español 1 (LA18)
 #EXTVLCOPT:http-referrer=https://la18hd.su/vivo/canales.php?stream=foxsports2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://bgvnzw5k.fubo18.com:443/foxsports2/mono.m3u8?token=12ce761b782158a0d12729793424e16cf404bd6f-91-1796413518-1796395518
-#EXTINF:-1 tvg-chno="240" tvg-id="ch.8e03ed5c837d" tvg-name="[Championship] Sheffield Utd vs West Ham | Español 2 (LA18)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live: Soccer - EFL Championship" source="Doms9",[Championship] Sheffield Utd vs West Ham | Español 2 (LA18)
+#EXTINF:-1 tvg-chno="246" tvg-id="ch.8e03ed5c837d" tvg-name="[Championship] Sheffield Utd vs West Ham | Español 2 (LA18)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live: Soccer - EFL Championship" source="Doms9",[Championship] Sheffield Utd vs West Ham | Español 2 (LA18)
 #EXTVLCOPT:http-referrer=https://la18hd.su/vivo/canales.php?stream=disney10
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://y2fzdgxl.fubo18.com:443/disney10/mono.m3u8?token=0b58b09364b2c8856a693a366c911a324041d216-93-1796413519-1796395519
@@ -1903,110 +1911,142 @@ https://y2fzdgxl.fubo18.com:443/disney10/mono.m3u8?token=0b58b09364b2c8856a693a3
 https://chatgpt.hereisman.net/playlist/61797/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="ch.c700d7db0c55" group-title="Live: Soccer - EFL Championship" source="The TV App",[HD] Sheffield United vs West Ham United — 3:00 PM ET Dec 4 (Source 2)
 https://pl.playlist6.space/playlist/61797/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="ch.40cf7354b9e4" tvg-name="Sheffield United vs West Ham" tvg-logo="https://pbs.twimg.com/profile_images/2066809127096000512/o9bjAiA__400x400.png" group-title="Live: Soccer - EFL Championship" source="FawaNews",Sheffield United vs West Ham [4:00 PM ET]
+http://193.47.62.59/hls/F777AAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="ch.a0c90804c4ec" group-title="Live: Soccer - EFL Championship" source="Streameast",Sheffield United vs West Ham United
+https:\/\/chatgpt.hereisman.net\/playlist\/61797\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="ch.0c1d45a543b4" tvg-name="Sheffield United vs West Ham United" tvg-url="https://roxiestreams.info/soccer-streams-8" group-title="Live: Soccer - EFL Championship" source="Roxiestreams",Sheffield United vs West Ham United - Dec 04 (3:00 PM EST) EST
 https://admin2.formaturamaxi.com.br/ply.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
-#EXTINF:-1 tvg-chno="267" tvg-id="ch.1733e5081c17" tvg-name="[Dutch Eredivisie] Telstar vs FC Groningen (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png" group-title="Live: Soccer - Eredivisie" source="Doms9",[Dutch Eredivisie] Telstar vs FC Groningen (FAWA)
+#EXTINF:-1 tvg-chno="274" tvg-id="ch.1733e5081c17" tvg-name="[Dutch Eredivisie] Telstar vs FC Groningen (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png" group-title="Live: Soccer - Eredivisie" source="Doms9",[Dutch Eredivisie] Telstar vs FC Groningen (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.59/hls/GUUUAAAAAQQQQQ.m3u8
-#EXTINF:-1 tvg-chno="404" tvg-id="ch.00652efca8c0" tvg-name="[NED 1] FC Groningen vs Telstar | English (STRMGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live: Soccer - Eredivisie" source="Doms9",[NED 1] FC Groningen vs Telstar | English (STRMGATE)
+#EXTINF:-1 tvg-chno="459" tvg-id="ch.00652efca8c0" tvg-name="[NED 1] FC Groningen vs Telstar | English (STRMGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live: Soccer - Eredivisie" source="Doms9",[NED 1] FC Groningen vs Telstar | English (STRMGATE)
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401875522
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://edge2.candyshop.st/live3/tv401875522/index.m3u8?st=iyYTSYXvMRxvx2R36lZXjg&e=1796419813
-#EXTINF:-1 tvg-id="ch.f431fd29634d" group-title="Live: Soccer - FA Cup" source="The TV App",[HD] Wimborne Town vs Bradford City — 2:30 PM ET Dec 4 (Source 1)
+#EXTINF:-1 tvg-chno="275" tvg-id="ch.e3e2b4783edd" tvg-name="[ENG FA] Bradford City vs Wimborne Town | English (STRMGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/40.png&w=500&h=500" group-title="Live: Soccer - FA Cup" source="Doms9",[ENG FA] Bradford City vs Wimborne Town | English (STRMGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401933793
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://edge2.candyshop.st/live3/tv401933793/index.m3u8?st=vA13ziLhHn3jWFooFY_q4g&e=1796421608
+#EXTINF:-1 tvg-id="ch.f431fd29634d" group-title="Live: Soccer - FA Cup" source="The TV App",[HD] Wimborne Town vs Bradford City — In Progress (Source 1)
 https://chatgpt.hereisman.net/playlist/61796/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="ch.5656e91536a0" group-title="Live: Soccer - FA Cup" source="The TV App",[HD] Wimborne Town vs Bradford City — 2:30 PM ET Dec 4 (Source 2)
+#EXTINF:-1 tvg-id="ch.5656e91536a0" group-title="Live: Soccer - FA Cup" source="The TV App",[HD] Wimborne Town vs Bradford City — In Progress (Source 2)
 https://pl.playlist6.space/playlist/61796/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="ch.3d286d2ccd2e" group-title="Live: Soccer - FA Cup" source="Streameast",Wimborne Town vs Bradford City
+https:\/\/chatgpt.hereisman.net\/playlist\/61796\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="ch.9b6901dd3d4c" tvg-name="Wimborne Town vs Bradford City" tvg-url="https://roxiestreams.info/soccer-streams-4" group-title="Live: Soccer - FA Cup" source="Roxiestreams",Wimborne Town vs Bradford City - Dec 04 (2:30 PM EST) EST
 https://admin2.formaturamaxi.com.br/tnt.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+#EXTINF:-1 tvg-id="ch.af922537d733" tvg-name="Wimborne vs Bradford City" tvg-logo="https://pbs.twimg.com/profile_images/2120895223911927809/AnYSXCag.jpg" group-title="Live: Soccer - FA Cup" source="FawaNews",Wimborne vs Bradford City [3:30 PM ET]
+http://193.47.62.50/hls/D888QQAAQQQQA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTINF:-1 tvg-id="ch.ef93938957bf" tvg-name="Wycombe vs MK Dons" tvg-logo="https://pbs.twimg.com/profile_images/2120895223911927809/AnYSXCag.jpg" group-title="Live: Soccer - FA Cup" source="FawaNews",Wycombe vs MK Dons [3:45 PM ET]
+http://193.47.62.41/hls/HUUUAAAQAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="ch.9a607a2e4d6d" group-title="Live: Soccer - LaLiga" source="The TV App",[HD] Deportivo Alavés vs Espanyol — 3:00 PM ET Dec 4 (Source 1)
 https://chatgpt.hereisman.net/playlist/61798/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="ch.cd61d33567ae" group-title="Live: Soccer - LaLiga" source="The TV App",[HD] Deportivo Alavés vs Espanyol — 3:00 PM ET Dec 4 (Source 2)
 https://pl.playlist6.space/playlist/61798/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="334" tvg-id="ch.0fb951f06d99" tvg-name="[LaLiga] Alavés vs Espanyol | Disney + (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Alavés vs Espanyol | Disney + (STRMXHD)
+#EXTINF:-1 tvg-chno="351" tvg-id="ch.0fb951f06d99" tvg-name="[LaLiga] Alavés vs Espanyol | Disney + (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Alavés vs Espanyol | Disney + (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney13
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/disney13/index.m3u8?token=00f5da6313026ea783465cdb74a3cd211931ce44-e0-1796441417-1796387417
-#EXTINF:-1 tvg-chno="338" tvg-id="ch.42d1807fa8e8" tvg-name="[LaLiga] Alavés vs Espanyol | Español 1 (LA18)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Alavés vs Espanyol | Español 1 (LA18)
+#EXTINF:-1 tvg-chno="355" tvg-id="ch.42d1807fa8e8" tvg-name="[LaLiga] Alavés vs Espanyol | Español 1 (LA18)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Alavés vs Espanyol | Español 1 (LA18)
 #EXTVLCOPT:http-referrer=https://la18hd.su/vivo/canales.php?stream=espn3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://c2f2zq.fubo18.com:443/espn3/mono.m3u8?token=c836d94061e2454e6f6819db793492fad5f727d1-85-1796413518-1796395518
-#EXTINF:-1 tvg-chno="339" tvg-id="ch.187da2205555" tvg-name="[LaLiga] Alavés vs Espanyol | Español 2 (LA18)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Alavés vs Espanyol | Español 2 (LA18)
+#EXTINF:-1 tvg-chno="356" tvg-id="ch.187da2205555" tvg-name="[LaLiga] Alavés vs Espanyol | Español 2 (LA18)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Alavés vs Espanyol | Español 2 (LA18)
 #EXTVLCOPT:http-referrer=https://la18hd.su/vivo/canales.php?stream=disney9
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://dw5pdgvk.fubo18.com:443/disney9/mono.m3u8?token=9f759384ce86f1dfaf8229152f4e69b010ca5e88-2d-1796413518-1796395518
-#EXTINF:-1 tvg-chno="340" tvg-id="ch.614db16df740" tvg-name="[LaLiga] Alavés vs Espanyol | Español 3 (LA18)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Alavés vs Espanyol | Español 3 (LA18)
+#EXTINF:-1 tvg-chno="357" tvg-id="ch.614db16df740" tvg-name="[LaLiga] Alavés vs Espanyol | Español 3 (LA18)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Alavés vs Espanyol | Español 3 (LA18)
 #EXTVLCOPT:http-referrer=https://la18hd.su/vivo/canales.php?stream=espndeportes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://a2lja3m.fubo18.com:443/espndeportes/mono.m3u8?token=3c56fbda79a53289dd7c5e3f21baa8ccc78e3cdd-ff-1796413518-1796395518
-#EXTINF:-1 tvg-chno="336" tvg-id="ch.9bfd5faec7c4" tvg-name="[LaLiga] Alavés vs Espanyol | ESPN 3 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Alavés vs Espanyol | ESPN 3 (STRMXHD)
+#EXTINF:-1 tvg-chno="353" tvg-id="ch.9bfd5faec7c4" tvg-name="[LaLiga] Alavés vs Espanyol | ESPN 3 (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Alavés vs Espanyol | ESPN 3 (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/espn3/index.m3u8?token=b968e0fe75ca54f4f13ac093f0a1ee646f6e012f-56-1796441418-1796387418
-#EXTINF:-1 tvg-chno="335" tvg-id="ch.f34e9ebbdbdc" tvg-name="[LaLiga] Alavés vs Espanyol | ESPN + (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Alavés vs Espanyol | ESPN + (STRMXHD)
+#EXTINF:-1 tvg-chno="352" tvg-id="ch.f34e9ebbdbdc" tvg-name="[LaLiga] Alavés vs Espanyol | ESPN + (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Alavés vs Espanyol | ESPN + (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espnplus1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/espnplus1/index.m3u8?token=0ade6eb41f70a2a210bd7d90c768d6133ee02146-0f-1796441418-1796387418
-#EXTINF:-1 tvg-chno="337" tvg-id="ch.5617b7470d06" tvg-name="[LaLiga] Alavés vs Espanyol | ESPN Deportes (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Alavés vs Espanyol | ESPN Deportes (STRMXHD)
+#EXTINF:-1 tvg-chno="354" tvg-id="ch.5617b7470d06" tvg-name="[LaLiga] Alavés vs Espanyol | ESPN Deportes (STRMXHD)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Alavés vs Espanyol | ESPN Deportes (STRMXHD)
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espndeportes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=0a3b6561ba2e38c5c51d81521b84273fd3a81b05-88-1796441418-1796387418
-#EXTINF:-1 tvg-chno="341" tvg-id="ch.2acd8508c325" tvg-name="[LaLiga] Deportivo Alavés vs Espanyol 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Deportivo Alavés vs Espanyol 1 (STP)
+#EXTINF:-1 tvg-chno="363" tvg-id="ch.2acd8508c325" tvg-name="[LaLiga] Deportivo Alavés vs Espanyol 1 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Deportivo Alavés vs Espanyol 1 (STP)
 #EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=disney7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://93.domhsd.com:443/disney7/mono.m3u8?token=729c79787ae5dea7de38256b1246b6232ca9077f-2a-1796413516-1796395516
-#EXTINF:-1 tvg-chno="342" tvg-id="ch.a8359d70c0bc" tvg-name="[LaLiga] Deportivo Alavés vs Espanyol 1 (STRMX723)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Deportivo Alavés vs Espanyol 1 (STRMX723)
+#EXTINF:-1 tvg-chno="364" tvg-id="ch.a8359d70c0bc" tvg-name="[LaLiga] Deportivo Alavés vs Espanyol 1 (STRMX723)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Deportivo Alavés vs Espanyol 1 (STRMX723)
 #EXTVLCOPT:http-referrer=https://streamx723.sbs/global1.php?channel=disney7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://65.envivosenhd.beer:443/disney7/mono.m3u8?token=02c9923c9b710bcbbdeec82356e760fb34ade747-56-1796413517-1796395517
-#EXTINF:-1 tvg-chno="343" tvg-id="ch.a3b75a43eac2" tvg-name="[LaLiga] Deportivo Alavés vs Espanyol 2 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Deportivo Alavés vs Espanyol 2 (STP)
+#EXTINF:-1 tvg-chno="365" tvg-id="ch.a3b75a43eac2" tvg-name="[LaLiga] Deportivo Alavés vs Espanyol 2 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Deportivo Alavés vs Espanyol 2 (STP)
 #EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=espn3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://93.domhsd.com:443/espn3/mono.m3u8?token=d88a3f6e7662b6c30ea4f7ac1823c1dcfac7630b-c8-1796413517-1796395517
-#EXTINF:-1 tvg-chno="344" tvg-id="ch.15859472bbc8" tvg-name="[LaLiga] Deportivo Alavés vs Espanyol 2 (STRMX723)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Deportivo Alavés vs Espanyol 2 (STRMX723)
+#EXTINF:-1 tvg-chno="366" tvg-id="ch.15859472bbc8" tvg-name="[LaLiga] Deportivo Alavés vs Espanyol 2 (STRMX723)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Deportivo Alavés vs Espanyol 2 (STRMX723)
 #EXTVLCOPT:http-referrer=https://streamx723.sbs/global1.php?channel=espnplus1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://65.envivosenhd.beer:443/espnplus1/mono.m3u8?token=23108a79150b12088f0d63f3c344244f9edffd3d-e1-1796413517-1796395517
-#EXTINF:-1 tvg-chno="345" tvg-id="ch.ebbafef31e56" tvg-name="[LaLiga] Deportivo Alavés vs Espanyol 3 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Deportivo Alavés vs Espanyol 3 (STP)
+#EXTINF:-1 tvg-chno="367" tvg-id="ch.ebbafef31e56" tvg-name="[LaLiga] Deportivo Alavés vs Espanyol 3 (STP)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Deportivo Alavés vs Espanyol 3 (STP)
 #EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=espndeportes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://93.domhsd.com:443/espndeportes/mono.m3u8?token=057d45ae2fc75ba9ac8afd411758d5f97e79d60b-e3-1796413517-1796395517
-#EXTINF:-1 tvg-chno="346" tvg-id="ch.0f3cc81100f3" tvg-name="[LaLiga] Deportivo Alavés vs Espanyol 3 (STRMX723)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Deportivo Alavés vs Espanyol 3 (STRMX723)
+#EXTINF:-1 tvg-chno="368" tvg-id="ch.0f3cc81100f3" tvg-name="[LaLiga] Deportivo Alavés vs Espanyol 3 (STRMX723)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Deportivo Alavés vs Espanyol 3 (STRMX723)
 #EXTVLCOPT:http-referrer=https://streamx723.sbs/global3.php?channel=espn3cl
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://65.envivosenhd.beer:443/espn3cl/mono.m3u8?token=ee3bfa862523f87abc1119d1ea3e5c19c88a9233-7b-1796413517-1796395517
-#EXTINF:-1 tvg-chno="347" tvg-id="ch.ef95a7aba00d" tvg-name="[LaLiga] Deportivo Alavés vs Espanyol 4 (STRMX723)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Deportivo Alavés vs Espanyol 4 (STRMX723)
+#EXTINF:-1 tvg-chno="369" tvg-id="ch.ef95a7aba00d" tvg-name="[LaLiga] Deportivo Alavés vs Espanyol 4 (STRMX723)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Deportivo Alavés vs Espanyol 4 (STRMX723)
 #EXTVLCOPT:http-referrer=https://streamx723.sbs/global1.php?channel=espn3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://65.envivosenhd.beer:443/espn3/mono.m3u8?token=321c7f4e43b951f9b0103601a1714fb4cb9cead5-f9-1796413517-1796395517
-#EXTINF:-1 tvg-chno="348" tvg-id="ch.fa1462f918aa" tvg-name="[LaLiga] Deportivo Alavés vs Espanyol 5 (STRMX723)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Deportivo Alavés vs Espanyol 5 (STRMX723)
+#EXTINF:-1 tvg-chno="370" tvg-id="ch.fa1462f918aa" tvg-name="[LaLiga] Deportivo Alavés vs Espanyol 5 (STRMX723)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Deportivo Alavés vs Espanyol 5 (STRMX723)
 #EXTVLCOPT:http-referrer=https://streamx723.sbs/global1.php?channel=espndeportes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://65.envivosenhd.beer:443/espndeportes/mono.m3u8?token=00d63811510b7a2d57c5b581a93ca6d09202f719-5c-1796413517-1796395517
-#EXTINF:-1 tvg-chno="349" tvg-id="ch.68bef5042343" tvg-name="[LaLiga] Deportivo Alavés vs Espanyol | ESPN 3 (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Deportivo Alavés vs Espanyol | ESPN 3 (TVF90)
+#EXTINF:-1 tvg-chno="371" tvg-id="ch.68bef5042343" tvg-name="[LaLiga] Deportivo Alavés vs Espanyol | ESPN 3 (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Deportivo Alavés vs Espanyol | ESPN 3 (TVF90)
 #EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=espn3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://13.ftlly.com:443/espn3/mono.m3u8?token=5d61462e7b932c9d9f77e7fea267ef101bf1b0db-f6-1796413517-1796395517
-#EXTINF:-1 tvg-chno="350" tvg-id="ch.3fa44ffc1a3a" tvg-name="[LaLiga] Deportivo Alavés vs Espanyol | ESPN 3 | HD (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Deportivo Alavés vs Espanyol | ESPN 3 | HD (TVF90)
+#EXTINF:-1 tvg-chno="372" tvg-id="ch.3fa44ffc1a3a" tvg-name="[LaLiga] Deportivo Alavés vs Espanyol | ESPN 3 | HD (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Deportivo Alavés vs Espanyol | ESPN 3 | HD (TVF90)
 #EXTVLCOPT:http-referrer=https://tvf90.com/hd.php?stream=espn3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://12.ftlly.com:443/espn3/mono.m3u8?token=62db662e3017646e39640c29d4fa37bd463367c4-91-1796413517-1796395517
-#EXTINF:-1 tvg-chno="351" tvg-id="ch.0bffb34daf24" tvg-name="[LaLiga] Deportivo Alavés vs Espanyol | ESPN 3 | OP2 (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Deportivo Alavés vs Espanyol | ESPN 3 | OP2 (TVF90)
+#EXTINF:-1 tvg-chno="373" tvg-id="ch.0bffb34daf24" tvg-name="[LaLiga] Deportivo Alavés vs Espanyol | ESPN 3 | OP2 (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Deportivo Alavés vs Espanyol | ESPN 3 | OP2 (TVF90)
 #EXTVLCOPT:http-referrer=https://tvf90.com/2.php?stream=espn3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://5.ftlly.com:443/espn3/mono.m3u8?token=eea2cf7d20d22c82e85749fd68e1e59f2f9f7618-b6-1796413517-1796395517
-#EXTINF:-1 tvg-chno="352" tvg-id="ch.a5e772b0e423" tvg-name="[LaLiga] Deportivo Alavés vs Espanyol | ESPN 3 | OP3 (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Deportivo Alavés vs Espanyol | ESPN 3 | OP3 (TVF90)
+#EXTINF:-1 tvg-chno="374" tvg-id="ch.a5e772b0e423" tvg-name="[LaLiga] Deportivo Alavés vs Espanyol | ESPN 3 | OP3 (TVF90)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live: Soccer - LaLiga" source="Doms9",[LaLiga] Deportivo Alavés vs Espanyol | ESPN 3 | OP3 (TVF90)
 #EXTVLCOPT:http-referrer=https://tvf90.com/3.php?stream=espn3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://11.ftlly.com:443/espn3/mono.m3u8?token=e33a1a9b1135875eeb5a25c21522c24711b35713-1e-1796413517-1796395517
+#EXTINF:-1 tvg-id="ch.83293adcb809" group-title="Live: Soccer - LaLiga" source="Streameast",Deportivo Alavés vs Espanyol
+https:\/\/chatgpt.hereisman.net\/playlist\/61798\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="ch.9c95f466898c" group-title="Live: Soccer - Ligue 1" source="The TV App",[HD] Toulouse vs Paris Saint-Germain — 2:45 PM ET Dec 4 (Source 1)
 https://chatgpt.hereisman.net/playlist/61795/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="ch.9830edd87839" group-title="Live: Soccer - Ligue 1" source="The TV App",[HD] Toulouse vs Paris Saint-Germain — 2:45 PM ET Dec 4 (Source 2)
 https://pl.playlist6.space/playlist/61795/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="ch.b16fae836989" group-title="Live: Soccer - Ligue 1" source="Streameast",Toulouse vs Paris Saint-Germain
+https:\/\/chatgpt.hereisman.net\/playlist\/61795\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="507" tvg-id="ch.b746ce966bcb" tvg-name="[Primeira Liga] Sporting de Lisboa vs Maritimo | Español 1 (LA18)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live: Soccer - Primeira Liga" source="Doms9",[Primeira Liga] Sporting de Lisboa vs Maritimo | Español 1 (LA18)
+#EXTVLCOPT:http-referrer=https://la18hd.su/vivo/canales.php?stream=dsports2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://ym9yzq.fubo18.com:443/dsports2/mono.m3u8?token=3410a39490c0bfa557f53c1f94ad75e51122c75e-e8-1796413519-1796395519
+#EXTINF:-1 tvg-chno="508" tvg-id="ch.107763e007df" tvg-name="[Primeira Liga] Sporting de Lisboa vs Maritimo | Español 2 (LA18)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live: Soccer - Primeira Liga" source="Doms9",[Primeira Liga] Sporting de Lisboa vs Maritimo | Español 2 (LA18)
+#EXTVLCOPT:http-referrer=https://la18hd.su/vivo/canales.php?stream=dsports2_op2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://dglvz29s.fubo18.com:443/dsports2_op2/mono.m3u8?token=f2ce388c115e4f88f8f56e929964653d41fe6165-2d-1796413519-1796395519
+#EXTINF:-1 tvg-id="ch.2915a958a70d" tvg-name="Sporting Lisbon vs Maritimo" tvg-logo="https://pbs.twimg.com/profile_images/1963974021612978176/_dTeQPEr_400x400.jpg" group-title="Live: Soccer - Primeira Liga" source="FawaNews",Sporting Lisbon vs Maritimo [4:15 PM ET]
+http://193.47.62.50/hls/F777AAAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-id="ch.fc80873ebc9d" group-title="Live: Soccer - Serie A" source="The TV App",[HD] Bologna vs AS Roma — 2:45 PM ET Dec 4 (Source 1)
 https://chatgpt.hereisman.net/playlist/61794/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="ch.dc66e41666fd" group-title="Live: Soccer - Serie A" source="The TV App",[HD] Bologna vs AS Roma — 2:45 PM ET Dec 4 (Source 2)
 https://pl.playlist6.space/playlist/61794/simplefuturetower92/caxi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="ch.21d0e7d02176" group-title="Live: Soccer - Serie A" source="Streameast",Bologna vs AS Roma
+https:\/\/chatgpt.hereisman.net\/playlist\/61794\/load-playlist-multi|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="ch.c99e4d295f28" tvg-name="Bologna vs AS Roma" tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg" group-title="Live: Soccer - Serie A" source="FawaNews",Bologna vs AS Roma [3:45 PM ET]
+http://193.47.62.41/hls/HUUUAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 group-title="Local Stations" tvg-id="ch.52aba8079f83" source="Streaming-TV",23 ABC Bakersfield CA (KERO) (720p)
 https://content.uplynk.com/channel/ff809e6d9ec34109abfb333f0d4444b5.m3u8
 #EXTINF:-1 group-title="Local Stations" tvg-id="ch.10a54e4b4f83" source="Streaming-TV",ABC 8 Dallas TX (WFAA) (1080p)
@@ -2021,9 +2061,6 @@ https://d4bq78o8d5tf5.cloudfront.net/ABC_2020.m3u8
 https://aegis-cloudfront-1.tubi.video/69c4e4f9-84fa-43eb-b38e-6d1f9464ca73/playlist.m3u8
 #EXTINF:-1 group-title="Local Stations" tvg-id="ch.0c8884fb417b" source="Streaming-TV",ABC 25 News Central Texas
 https://content.uplynk.com/channel/9d4e02c9c3544c269d32e6b316792c8f.m3u8
-#EXTINF:-1 tvg-chno="1" tvg-id="ch.3bbc72928235" tvg-name="ABC" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10003_dark_360w_270h.png" group-title="Local Stations" source="Doms9",ABC (Doms9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf6a/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjZhOjE3OTY0MTk4MDMwMDA6Y2RubGl2ZXR2LnR2OjU0NTE2YzU0ZGNjM2IxM2YuZGFiMDhiOGM3MDk0NmEzNzdhZTBkZjRhYmVhNTMyMTVkZDhjMjhmMWQ3YTcxNTllYjFlMTUzMmI1MGM4NWFiYQ
 #EXTINF:-1 tvg-id="ch.e45e176f8231" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="Local Stations" source="CeresLabX US TV",ABC KAAL
 https://amg01942-amg01942c6-stirr-us-10178.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.8c1af48df13c" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="Local Stations" source="CeresLabX US TV",ABC KATC
@@ -2128,9 +2165,6 @@ https://livevideo01.myfoxzone.com/hls/live/2017381/elvs/live.m3u8
 https://livevideo01.fox61.com/hls/live/2011658/elvs/live.m3u8
 #EXTINF:-1 group-title="Local Stations" tvg-id="ch.f1ef8dbabacc" source="Streaming-TV",Fox 61 News Hartford CT (WTIC-TV) (Streaming-TV)
 https://livevideo.tegnadigital.com/wtic/v1/master/f9c1bf9ffd6ac86b6173a7c169ff6e3f4efbd693/WTIC/elvs/live.m3u8
-#EXTINF:-1 tvg-chno="63" tvg-id="ch.212c9ccd6341" tvg-name="Fox" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s28719_dark_360w_270h.png" group-title="Local Stations" source="Doms9",Fox (Doms9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cfae/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmFlOjE3OTY0MTk4MDQyNDc6Y2RubGl2ZXR2LnR2OjUyYTA2N2QxYWQ5ZDA5NTguZmU1Zjc0MWY4MDRiNzJmNWQ0ZTJjOWFjM2UyMmI3ZjJlZGJmNzVmODk3YmU0YjM3YzBmMTY1ZjQ2ZTUwMDdmYQ
 #EXTINF:-1 tvg-id="ch.7ecbf130c526" tvg-logo="https://static.wikia.nocookie.net/tvstations/images/8/8e/KBSIO6.png" group-title="Local Stations" source="CeresLabX US TV",Fox (United States) KBSI
 https://live.field59.com/kbsi/kbsi1/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.efb05b6f1750" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="Local Stations" source="CeresLabX US TV",Fox (United States) KCPQ
@@ -2229,8 +2263,6 @@ https://securestream10.champds.com/LIVE/KOCTCALIVE2/KOCTCALIVE2.m3u8
 https://livevideo.tegnadigital.com/kpnx/v1/master/f9c1bf9ffd6ac86b6173a7c169ff6e3f4efbd693/KPNX/elvs/live.m3u8
 #EXTINF:-1 group-title="Local Stations" tvg-id="ch.08f8b803663f" source="Streaming-TV",KPNX-DT1 (1080p)
 https://livevideo01.12news.com/hls/live/2015501/elvs/live.m3u8
-#EXTINF:-1 group-title="Local Stations" tvg-id="ch.ec45335a5bed" source="Streaming-TV",KRCA-TV Estrella Los Angeles (720p)
-https://content.uplynk.com/channel/829a8c85f9e840c6bed963856c231428.m3u8
 #EXTINF:-1 group-title="Local Stations" tvg-id="ch.6e2a1d7a4bdd" source="Streaming-TV",KRIS-DT1 (720p)
 https://content.uplynk.com/channel/f805c6ab7ddf4e2489ae648bb28fb133.m3u8
 #EXTINF:-1 group-title="Local Stations" tvg-id="ch.1289cabc878b" source="Streaming-TV",KSBY News San Louis Obispo CA (720p)
@@ -3215,8 +3247,6 @@ https://amg00457-amg00457c1-stirr-us-8143.playouts.now.amagi.tv/playlist.m3u8
 https://usatodaynews-samsungus-tsv2-ghkcu.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.f203bf9ab265" group-title="News" source="Personal Free TV Kingdavid3g",USA Today News (1080p) [Geo-blocked]
 https://usatodaynews-xumo.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="ch.2e9d8feaefd4" tvg-logo="https://i.imgur.com/Q4l2uao.png" group-title="Outdoors" source="CeresLabX US TV",30A Darcizzle Offshore
-https://30a-tv.com/darcizzle.m3u8
 #EXTINF:-1 tvg-id="ch.ac36dc1ad51c" tvg-logo="https://i.imgur.com/66avgdk.png" group-title="Outdoors" source="CeresLabX US TV",AKC TV Meet the Breeds
 https://install.akctvcontrol.com/speed/broadcast/139/desktop-playlist.m3u8
 #EXTINF:-1 group-title="Outdoors" tvg-id="ch.085b1d497bba" source="Streaming-TV",America's Boating Channel
@@ -4083,15 +4113,15 @@ https://jmp2.uk/plu-64d161c93c785e0008df575e.m3u8
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/64d161c93c785e0008df575e/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2ce910-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=79a35639-aaba-46f2-bc03-c95f92f52181
 #EXTINF:-1 tvg-id="ch.d1757fb0b1af" tvg-logo="https://i.imgur.com/Lv53nh4.png" group-title="Sports" source="CeresLabX US TV",30A Golf Kingdom
 https://30a-tv.com/feeds/vidaa/golf.m3u8
-#EXTINF:-1 tvg-chno="207" tvg-id="ch.ec9a90328568" tvg-name="[Boxing] Zuffa Boxing 14 (iSTRMEAST)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Sports" source="Doms9",[Boxing] Zuffa Boxing 14 (iSTRMEAST)
+#EXTINF:-1 tvg-chno="205" tvg-id="ch.ec9a90328568" tvg-name="[Boxing] Zuffa Boxing 14 (iSTRMEAST)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Sports" source="Doms9",[Boxing] Zuffa Boxing 14 (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61790?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/61790/load-playlist
-#EXTINF:-1 tvg-chno="296" tvg-id="ch.715d2e4fefca" tvg-name="[Formula 1] Formula 1 2026 - United Arab Emirates GP (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/06/F1-logo-500x281.png" group-title="Sports" source="Doms9",[Formula 1] Formula 1 2026 - United Arab Emirates GP (iSTRMEAST)
+#EXTINF:-1 tvg-chno="307" tvg-id="ch.715d2e4fefca" tvg-name="[Formula 1] Formula 1 2026 - United Arab Emirates GP (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/06/F1-logo-500x281.png" group-title="Sports" source="Doms9",[Formula 1] Formula 1 2026 - United Arab Emirates GP (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61789?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/61789/load-playlist-multi
-#EXTINF:-1 tvg-chno="324" tvg-id="ch.c700df679336" tvg-name="[Golf] Golf World Champions Cup (FAWA)" tvg-logo="https://files.catbox.moe/0u2n4x.png" group-title="Sports" source="Doms9",[Golf] Golf World Champions Cup (FAWA)
+#EXTINF:-1 tvg-chno="345" tvg-id="ch.c700df679336" tvg-name="[Golf] Golf World Champions Cup (FAWA)" tvg-logo="https://files.catbox.moe/0u2n4x.png" group-title="Sports" source="Doms9",[Golf] Golf World Champions Cup (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.41/hls/afffa.m3u8
@@ -4117,6 +4147,8 @@ https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_
 https://xumo-drct-ch812-n4996.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/682e43b21295f98347710917/colorLogoPNG_1748886692805.png" tvg-id="ch.60ef6863c5c4" group-title="Sports" source="Personal Free TV Kingdavid3g",AWSN (720p)
 https://jmp2.uk/plu-682e43b21295f98347710917.m3u8
+#EXTINF:-1 tvg-id="ch.85e02e82453c" tvg-name="Bath vs Bristol" tvg-logo="https://pbs.twimg.com/profile_images/1947922197328134144/2PBgulm5_400x400.jpg" group-title="Sports" source="FawaNews",Bath vs Bristol [3:45 PM ET]
+http://193.47.62.55/hls/HUUUAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-chno="16" tvg-id="ch.a41e1b4f8964" tvg-name="beIN Sports USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s91308_dark_360w_270h.png" group-title="Sports" source="Buddy",beIN Sports USA
 https://tvsen6.aynaott.com/beinsports/index.m3u8
 #EXTINF:-1 tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s113143_dark_360w_270h.png" tvg-id="ch.1ccd0a13e49d" group-title="Sports" source="Personal Free TV Kingdavid3g",beIN SPORTS XTRA (1080p) (Personal Free TV Kingdavid3g)
@@ -4429,9 +4461,6 @@ https://amg01131-tracetv-amg01131c2-stirr-us-4392.playouts.now.amagi.tv/playlist
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/661827ffe8fba800086b217d/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2c9af2-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=c337cedd-1f85-47bd-9251-abc6afd2a50a
 #EXTINF:-1 tvg-chno="162" tvg-id="ch.464f7001bdca" tvg-name="TSN 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/tsn-3-ca.png" group-title="Sports" source="Buddy",TSN 3
 https://tvsen5.aynaott.com/tsn3/index.m3u8
-#EXTINF:-1 tvg-chno="171" tvg-id="ch.ba378e69937b" tvg-name="TSN 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/tsn-4-ca.png" group-title="Sports" source="Doms9",TSN 4 (Doms9)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed3f/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDNmOjE3OTY0MTk4MDg2NDY6Y2RubGl2ZXR2LnR2OjViOTY4MDExZDEyMGYyZTEuZmY3Yzk3NjNkYTZjMTVmODEwZmFmNzNkYTBkZmQ0ZThhYzJmZDVkZjE5YTA1YmY3NjVjOTRhNTliZjdhYzhkYQ
 #EXTINF:-1 group-title="Sports" tvg-id="ch.042cebc4b348" source="Streaming-TV",TVS Bowling Network (720p)
 https://bozztv.com/gusa/gusa-tvsbowling/index.m3u8
 #EXTINF:-1 group-title="Sports" tvg-id="ch.3f6936d8003d" source="Streaming-TV",TVS Boxing (360p)
@@ -4442,6 +4471,8 @@ https://bozztv.com/gusa/gusa-tvssports/index.m3u8
 https://bozztv.com/gusa/gusa-tvssportsbureau/index.m3u8
 #EXTINF:-1 group-title="Sports" tvg-id="ch.543479ca52d6" source="Streaming-TV",TVS Women Sports (720p)
 https://bozztv.com/gusa/gusa-tvswsn/index.m3u8
+#EXTINF:-1 tvg-id="ch.2cab4e275ed7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Sports" source="CeresLabX US TV",TyC Sports USA
+http://45.170.130.224:8000/play/a020/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/65ea8b928145cb0008509426/colorLogoPNG.png" tvg-id="ch.c1f8f1653c7d" group-title="Sports" source="Personal Free TV Kingdavid3g",UEFA Champions League (720p)
 https://jmp2.uk/plu-65ea8b928145cb0008509426.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/677d9adfa9a51b0008497fa0/colorLogoPNG.png" tvg-id="ch.64db04b4b59c" group-title="Sports" source="Personal Free TV Kingdavid3g",UFC
@@ -4568,10 +4599,6 @@ https://jmp2.uk/plu-6176f39e709f160007ec61c3.m3u8
 https://d2b8jic9gadlvy.cloudfront.net/v1/aenetworks_60daysin_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6000a5a9e767980007b497ca/colorLogoPNG_1767745470551.png" tvg-id="ch.858545192538" group-title="True Crime & Justice" source="Personal Free TV Kingdavid3g",A&E Crime 360 (720p)
 https://jmp2.uk/plu-6000a5a9e767980007b497ca.m3u8
-#EXTINF:-1 tvg-chno="6" tvg-id="ch.8b2b706641b2" tvg-name="ACE TV" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s137151_dark_360w_270h.png" group-title="True Crime & Justice" source="Buddy",ACE TV (Buddy)
-https://2-fss-1.streamhoster.com/pl_154/amlst:205432-2055980/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s137151_dark_360w_270h.png" group-title="True Crime & Justice" tvg-id="ch.428f8814c730" source="Streaming-TV",Ace TV (Streaming-TV)
-https://streams2.sofast.tv/WiseM3U8_30/sofast/cleanhls/master.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/65492fc7056b9700088560b5/colorLogoPNG_1763432008789.png" group-title="True Crime & Justice" tvg-id="ch.3b339dec953d" source="Streaming-TV",American Crimes
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/65492fc7056b9700088560b5/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c26a780-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=3ce66776-1850-472a-aae6-67709c1b0532
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/65492fc7056b9700088560b5/colorLogoPNG_1763432008789.png" tvg-id="ch.a007edd0da0a" group-title="True Crime & Justice" source="Personal Free TV Kingdavid3g",American Crimes (720p)
@@ -4746,6 +4773,8 @@ https://amg00426-lds-amg00426c15-samsung-au-3684.playouts.now.amagi.tv/playlist.
 http://23.237.104.106:8080/USA_FUSE/index.m3u8
 #EXTINF:-1 tvg-chno="73" tvg-id="ch.55f965a36029" tvg-name="FXX" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s17927_dark_360w_270h.png" group-title="TV Series" source="Doms9",FXX (Doms9)
 http://23.237.104.27:8080/USA_FXX/index.m3u8
+#EXTINF:-1 tvg-chno="84" tvg-id="ch.f5035a1d26ed" tvg-name="HLN" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s64549_dark_360w_270h.png" group-title="TV Series" source="Buddy",HLN
+http://23.237.104.106:8080/USA_HLN/index.m3u8
 #EXTINF:-1 tvg-id="ch.8c50b19f2275" tvg-logo="https://i.imgur.com/9EWffqx.png" group-title="TV Series" source="CeresLabX US TV",Impossible Quiz Show
 https://bbc-impossible-1-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.8bd4fe91c42c" tvg-logo="https://i.imgur.com/KBTqpJ7.png" group-title="TV Series" source="CeresLabX US TV",Johnny Carson TV
@@ -4901,177 +4930,165 @@ http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5e
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/65775e07dfed030008cb3f47/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c263251-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=9613835c-f568-4f54-a3c9-71d2371228af
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD70000412_20250520T211332SQUARE.png" tvg-id="ch.a8ba4d6c4cd2" group-title="Other" source="Personal Free TV Kingdavid3g",4UV (1080p)
 https://d3qg1liq0unuxm.cloudfront.net/4UV.m3u8
-#EXTINF:-1 tvg-chno="198" tvg-id="ch.0e4a3d6c57f3" tvg-name="[Austria Bundesliga] Altach vs Salzburg (FAWA)" tvg-logo="https://b.fssta.com/uploads/application/soccer/competition-logos/AustrianBundesliga.png" group-title="Other" source="Doms9",[Austria Bundesliga] Altach vs Salzburg (FAWA)
+#EXTINF:-1 tvg-chno="197" tvg-id="ch.0e4a3d6c57f3" tvg-name="[Austria Bundesliga] Altach vs Salzburg (FAWA)" tvg-logo="https://b.fssta.com/uploads/application/soccer/competition-logos/AustrianBundesliga.png" group-title="Other" source="Doms9",[Austria Bundesliga] Altach vs Salzburg (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/JGGGQQQQ.m3u8
-#EXTINF:-1 tvg-chno="195" tvg-id="ch.02ccd4b429af" tvg-name="[AUT 1] RB Salzburg vs SC Rheindorf Altach | English (STRMGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Other" source="Doms9",[AUT 1] RB Salzburg vs SC Rheindorf Altach | English (STRMGATE)
+#EXTINF:-1 tvg-chno="196" tvg-id="ch.02ccd4b429af" tvg-name="[AUT 1] RB Salzburg vs SC Rheindorf Altach | English (STRMGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Other" source="Doms9",[AUT 1] RB Salzburg vs SC Rheindorf Altach | English (STRMGATE)
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401881732
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://edge3.candyshop.st/live3/tv401881732/index.m3u8?st=tG4QMi_vxw_Gpnbdl9QVjQ&e=1796418008
-#EXTINF:-1 tvg-chno="200" tvg-id="ch.cb699359b199" tvg-name="[Basketball Euroleague] Besiktas vs Panathinaikos (FAWA)" tvg-logo="https://www.euroleaguebasketball.net/images/logo-default.png" group-title="Other" source="Doms9",[Basketball Euroleague] Besiktas vs Panathinaikos (FAWA)
+#EXTINF:-1 tvg-chno="198" tvg-id="ch.cb699359b199" tvg-name="[Basketball Euroleague] Besiktas vs Panathinaikos (FAWA)" tvg-logo="https://www.euroleaguebasketball.net/images/logo-default.png" group-title="Other" source="Doms9",[Basketball Euroleague] Besiktas vs Panathinaikos (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.50/hls/syyy.m3u8
-#EXTINF:-1 tvg-chno="201" tvg-id="ch.c3361abe9d1b" tvg-name="[Basketball Euroleague] Olympiacos vs Lyon-Villeurbanne (FAWA)" tvg-logo="https://www.euroleaguebasketball.net/images/logo-default.png" group-title="Other" source="Doms9",[Basketball Euroleague] Olympiacos vs Lyon-Villeurbanne (FAWA)
+#EXTINF:-1 tvg-chno="199" tvg-id="ch.c3361abe9d1b" tvg-name="[Basketball Euroleague] Olympiacos vs Lyon-Villeurbanne (FAWA)" tvg-logo="https://www.euroleaguebasketball.net/images/logo-default.png" group-title="Other" source="Doms9",[Basketball Euroleague] Olympiacos vs Lyon-Villeurbanne (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.50/hls/D888.m3u8
-#EXTINF:-1 tvg-chno="202" tvg-id="ch.5db5336f6e79" tvg-name="[Basketball Euroleague] Zalgiris Kaunas vs Dubai (FAWA)" tvg-logo="https://www.euroleaguebasketball.net/images/logo-default.png" group-title="Other" source="Doms9",[Basketball Euroleague] Zalgiris Kaunas vs Dubai (FAWA)
+#EXTINF:-1 tvg-chno="200" tvg-id="ch.5db5336f6e79" tvg-name="[Basketball Euroleague] Zalgiris Kaunas vs Dubai (FAWA)" tvg-logo="https://www.euroleaguebasketball.net/images/logo-default.png" group-title="Other" source="Doms9",[Basketball Euroleague] Zalgiris Kaunas vs Dubai (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/KPPPQQQAAQQA.m3u8
-#EXTINF:-1 tvg-chno="227" tvg-id="ch.f392c58188b2" tvg-name="[CAF Champions League] MC Alger vs Zamalek (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2391.png" group-title="Other" source="Doms9",[CAF Champions League] MC Alger vs Zamalek (FAWA)
+#EXTINF:-1 tvg-chno="231" tvg-id="ch.f392c58188b2" tvg-name="[CAF Champions League] MC Alger vs Zamalek (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2391.png" group-title="Other" source="Doms9",[CAF Champions League] MC Alger vs Zamalek (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.59/hls/GUUUAAAAAQQQQ.m3u8
-#EXTINF:-1 tvg-chno="259" tvg-id="ch.99ab2bce96a5" tvg-name="[Denmark Division 1] Aarhus Fremad vs AB Copenhagen (FAWA)" tvg-logo="https://b.fssta.com/uploads/application/soccer/competition-logos/Danish1stDivision-alternate.vresize.500.500.medium.0.png" group-title="Other" source="Doms9",[Denmark Division 1] Aarhus Fremad vs AB Copenhagen (FAWA)
+#EXTINF:-1 tvg-chno="266" tvg-id="ch.99ab2bce96a5" tvg-name="[Denmark Division 1] Aarhus Fremad vs AB Copenhagen (FAWA)" tvg-logo="https://b.fssta.com/uploads/application/soccer/competition-logos/Danish1stDivision-alternate.vresize.500.500.medium.0.png" group-title="Other" source="Doms9",[Denmark Division 1] Aarhus Fremad vs AB Copenhagen (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/LJJJ.m3u8
-#EXTINF:-1 tvg-chno="260" tvg-id="ch.a37a4b0713e4" tvg-name="[Denmark Division 1] Kolding IF vs Esbjerg (FAWA)" tvg-logo="https://b.fssta.com/uploads/application/soccer/competition-logos/Danish1stDivision-alternate.vresize.500.500.medium.0.png" group-title="Other" source="Doms9",[Denmark Division 1] Kolding IF vs Esbjerg (FAWA)
+#EXTINF:-1 tvg-chno="267" tvg-id="ch.a37a4b0713e4" tvg-name="[Denmark Division 1] Kolding IF vs Esbjerg (FAWA)" tvg-logo="https://b.fssta.com/uploads/application/soccer/competition-logos/Danish1stDivision-alternate.vresize.500.500.medium.0.png" group-title="Other" source="Doms9",[Denmark Division 1] Kolding IF vs Esbjerg (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/LJJJAAAQQ.m3u8
-#EXTINF:-1 tvg-chno="261" tvg-id="ch.d196266c2ced" tvg-name="[Dutch Eerste Divisie] Dutch Eerste Divisie Simulcast (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png" group-title="Other" source="Doms9",[Dutch Eerste Divisie] Dutch Eerste Divisie Simulcast (FAWA)
+#EXTINF:-1 tvg-chno="268" tvg-id="ch.d196266c2ced" tvg-name="[Dutch Eerste Divisie] Dutch Eerste Divisie Simulcast (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png" group-title="Other" source="Doms9",[Dutch Eerste Divisie] Dutch Eerste Divisie Simulcast (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.59/hls/GUUUAAAAA.m3u8
-#EXTINF:-1 tvg-chno="263" tvg-id="ch.1f34cf8e58e9" tvg-name="[Dutch Eerste Divisie] MVV Maastricht vs FC Dordrecht (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png" group-title="Other" source="Doms9",[Dutch Eerste Divisie] MVV Maastricht vs FC Dordrecht (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.59/hls/GUUUA.m3u8
-#EXTINF:-1 tvg-chno="297" tvg-id="ch.c12c2a28a1db" tvg-name="[France Ligue 2] Annecy vs Laval (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/96.png" group-title="Other" source="Doms9",[France Ligue 2] Annecy vs Laval (FAWA)
+#EXTINF:-1 tvg-chno="308" tvg-id="ch.c12c2a28a1db" tvg-name="[France Ligue 2] Annecy vs Laval (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/96.png" group-title="Other" source="Doms9",[France Ligue 2] Annecy vs Laval (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.59/hls/H111A.m3u8
-#EXTINF:-1 tvg-chno="298" tvg-id="ch.aa44f4e7e11c" tvg-name="[France Ligue 2] Boulogne vs Pau FC (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/96.png" group-title="Other" source="Doms9",[France Ligue 2] Boulogne vs Pau FC (FAWA)
+#EXTINF:-1 tvg-chno="309" tvg-id="ch.aa44f4e7e11c" tvg-name="[France Ligue 2] Boulogne vs Pau FC (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/96.png" group-title="Other" source="Doms9",[France Ligue 2] Boulogne vs Pau FC (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.59/hls/H111AA.m3u8
-#EXTINF:-1 tvg-chno="299" tvg-id="ch.158287862298" tvg-name="[France Ligue 2] Clermont vs Metz (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/96.png" group-title="Other" source="Doms9",[France Ligue 2] Clermont vs Metz (FAWA)
+#EXTINF:-1 tvg-chno="310" tvg-id="ch.158287862298" tvg-name="[France Ligue 2] Clermont vs Metz (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/96.png" group-title="Other" source="Doms9",[France Ligue 2] Clermont vs Metz (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.59/hls/H111AAA.m3u8
-#EXTINF:-1 tvg-chno="300" tvg-id="ch.3011d024ece3" tvg-name="[France Ligue 2] Dijon vs Sochaux (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/96.png" group-title="Other" source="Doms9",[France Ligue 2] Dijon vs Sochaux (FAWA)
+#EXTINF:-1 tvg-chno="311" tvg-id="ch.3011d024ece3" tvg-name="[France Ligue 2] Dijon vs Sochaux (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/96.png" group-title="Other" source="Doms9",[France Ligue 2] Dijon vs Sochaux (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.59/hls/H111AAAA.m3u8
-#EXTINF:-1 tvg-chno="301" tvg-id="ch.5e2c05400a0a" tvg-name="[France Ligue 2] Grenoble vs Guingamp (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/96.png" group-title="Other" source="Doms9",[France Ligue 2] Grenoble vs Guingamp (FAWA)
+#EXTINF:-1 tvg-chno="312" tvg-id="ch.5e2c05400a0a" tvg-name="[France Ligue 2] Grenoble vs Guingamp (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/96.png" group-title="Other" source="Doms9",[France Ligue 2] Grenoble vs Guingamp (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.59/hls/H111AAAAA.m3u8
-#EXTINF:-1 tvg-chno="302" tvg-id="ch.5eff8c4868bd" tvg-name="[France Rugby Pro D2] Aurillac vs Angouleme (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Other" source="Doms9",[France Rugby Pro D2] Aurillac vs Angouleme (FAWA)
+#EXTINF:-1 tvg-chno="313" tvg-id="ch.5eff8c4868bd" tvg-name="[France Rugby Pro D2] Aurillac vs Angouleme (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Other" source="Doms9",[France Rugby Pro D2] Aurillac vs Angouleme (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/JGGG.m3u8
-#EXTINF:-1 tvg-chno="303" tvg-id="ch.a126009ff550" tvg-name="[France Rugby Pro D2] Beziers vs CA Brive (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Other" source="Doms9",[France Rugby Pro D2] Beziers vs CA Brive (FAWA)
+#EXTINF:-1 tvg-chno="314" tvg-id="ch.a126009ff550" tvg-name="[France Rugby Pro D2] Beziers vs CA Brive (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Other" source="Doms9",[France Rugby Pro D2] Beziers vs CA Brive (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/KPPPQQQA.m3u8
-#EXTINF:-1 tvg-chno="304" tvg-id="ch.cec672b152b9" tvg-name="[France Rugby Pro D2] Montauban vs Valence Romans (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Other" source="Doms9",[France Rugby Pro D2] Montauban vs Valence Romans (FAWA)
+#EXTINF:-1 tvg-chno="315" tvg-id="ch.cec672b152b9" tvg-name="[France Rugby Pro D2] Montauban vs Valence Romans (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Other" source="Doms9",[France Rugby Pro D2] Montauban vs Valence Romans (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/JGGGQ.m3u8
-#EXTINF:-1 tvg-chno="305" tvg-id="ch.2cfbe97523f9" tvg-name="[France Rugby Pro D2] Nevers vs US Dax (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Other" source="Doms9",[France Rugby Pro D2] Nevers vs US Dax (FAWA)
+#EXTINF:-1 tvg-chno="316" tvg-id="ch.2cfbe97523f9" tvg-name="[France Rugby Pro D2] Nevers vs US Dax (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Other" source="Doms9",[France Rugby Pro D2] Nevers vs US Dax (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/JGGGQQ.m3u8
-#EXTINF:-1 tvg-chno="306" tvg-id="ch.f0548fdb870a" tvg-name="[France Rugby Pro D2] Nissa vs Colomiers (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Other" source="Doms9",[France Rugby Pro D2] Nissa vs Colomiers (FAWA)
+#EXTINF:-1 tvg-chno="317" tvg-id="ch.f0548fdb870a" tvg-name="[France Rugby Pro D2] Nissa vs Colomiers (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Other" source="Doms9",[France Rugby Pro D2] Nissa vs Colomiers (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/JGGGQQQ.m3u8
-#EXTINF:-1 tvg-chno="308" tvg-id="ch.97fa302daedf" tvg-name="[Friendly Match] Algeria W vs Nigeria W (FAWA)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Other" source="Doms9",[Friendly Match] Algeria W vs Nigeria W (FAWA) (Doms9)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.44/hls/gtgtgt.m3u8
-#EXTINF:-1 tvg-chno="313" tvg-id="ch.3262c456d989" tvg-name="[GER 2] Dynamo Dresden vs Arminia Bielefeld | English (STRMGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Other" source="Doms9",[GER 2] Dynamo Dresden vs Arminia Bielefeld | English (STRMGATE)
+#EXTINF:-1 tvg-chno="321" tvg-id="ch.3262c456d989" tvg-name="[GER 2] Dynamo Dresden vs Arminia Bielefeld | English (STRMGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Other" source="Doms9",[GER 2] Dynamo Dresden vs Arminia Bielefeld | English (STRMGATE)
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401885031
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://edge3.candyshop.st/live3/tv401885031/index.m3u8?st=DHWb5xENTcFbUxjYfiHbGA&e=1796414415
-#EXTINF:-1 tvg-chno="314" tvg-id="ch.81f80dedffe0" tvg-name="[GER 2] VfL Osnabruck vs Energie Cottbus | English (STRMGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Other" source="Doms9",[GER 2] VfL Osnabruck vs Energie Cottbus | English (STRMGATE)
+#EXTINF:-1 tvg-chno="322" tvg-id="ch.81f80dedffe0" tvg-name="[GER 2] VfL Osnabruck vs Energie Cottbus | English (STRMGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Other" source="Doms9",[GER 2] VfL Osnabruck vs Energie Cottbus | English (STRMGATE)
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401885030
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://edge2.candyshop.st/live3/tv401885030/index.m3u8?st=cfk7StRBrtOCr3Gd3oO9Rw&e=1796414416
-#EXTINF:-1 tvg-chno="321" tvg-id="ch.09ab1eb05302" tvg-name="[German 2 Bundesliga] Arminia Bielefeld vs SG Dynamo Dresden (FAWA)" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/2._Bundesliga_logo.svg/1280px-2._Bundesliga_logo.svg.png" group-title="Other" source="Doms9",[German 2 Bundesliga] Arminia Bielefeld vs SG Dynamo Dresden (FAWA)
+#EXTINF:-1 tvg-chno="342" tvg-id="ch.09ab1eb05302" tvg-name="[German 2 Bundesliga] Arminia Bielefeld vs SG Dynamo Dresden (FAWA)" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/2._Bundesliga_logo.svg/1280px-2._Bundesliga_logo.svg.png" group-title="Other" source="Doms9",[German 2 Bundesliga] Arminia Bielefeld vs SG Dynamo Dresden (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.41/hls/qaaa.m3u8
-#EXTINF:-1 tvg-chno="322" tvg-id="ch.eaa82b1cd4f1" tvg-name="[German 2 Bundesliga] Cottbus vs VfL Osnabruck (FAWA)" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/2._Bundesliga_logo.svg/1280px-2._Bundesliga_logo.svg.png" group-title="Other" source="Doms9",[German 2 Bundesliga] Cottbus vs VfL Osnabruck (FAWA)
+#EXTINF:-1 tvg-chno="343" tvg-id="ch.eaa82b1cd4f1" tvg-name="[German 2 Bundesliga] Cottbus vs VfL Osnabruck (FAWA)" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/2._Bundesliga_logo.svg/1280px-2._Bundesliga_logo.svg.png" group-title="Other" source="Doms9",[German 2 Bundesliga] Cottbus vs VfL Osnabruck (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.41/hls/qaaaQ.m3u8
-#EXTINF:-1 tvg-chno="323" tvg-id="ch.8e7f094abed9" tvg-name="[German 3 liga] Duisburg vs Mannheim (FAWA)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/73/3liga.png/revision/latest" group-title="Other" source="Doms9",[German 3 liga] Duisburg vs Mannheim (FAWA)
+#EXTINF:-1 tvg-chno="344" tvg-id="ch.8e7f094abed9" tvg-name="[German 3 liga] Duisburg vs Mannheim (FAWA)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/73/3liga.png/revision/latest" group-title="Other" source="Doms9",[German 3 liga] Duisburg vs Mannheim (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/LJJJAAAQ.m3u8
 #EXTINF:-1 tvg-id="ch.25cdf6603297" group-title="Other" source="The TV App",[HD] Al-Nassr vs Al-Qadsiah — In Progress (Source 1)
 https://chatgpt.hereisman.net/playlist/61786/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="430" tvg-id="ch.bef99f2c1f81" tvg-name="[Norway Eliteserien] Molde vs Viking (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/13.png" group-title="Other" source="Doms9",[Norway Eliteserien] Molde vs Viking (FAWA)
+#EXTINF:-1 tvg-chno="485" tvg-id="ch.bef99f2c1f81" tvg-name="[Norway Eliteserien] Molde vs Viking (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/13.png" group-title="Other" source="Doms9",[Norway Eliteserien] Molde vs Viking (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/LJJJA.m3u8
-#EXTINF:-1 tvg-chno="431" tvg-id="ch.a00c0fd23856" tvg-name="[Poland Division 1] Pogon Siedlce vs Legnica (FAWA)" tvg-logo="https://assets.football-logos.cc/logos/poland/1500x1500/1-liga.c3871b6c.png" group-title="Other" source="Doms9",[Poland Division 1] Pogon Siedlce vs Legnica (FAWA)
+#EXTINF:-1 tvg-chno="486" tvg-id="ch.a00c0fd23856" tvg-name="[Poland Division 1] Pogon Siedlce vs Legnica (FAWA)" tvg-logo="https://assets.football-logos.cc/logos/poland/1500x1500/1-liga.c3871b6c.png" group-title="Other" source="Doms9",[Poland Division 1] Pogon Siedlce vs Legnica (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.50/hls/syyyQQQ.m3u8
-#EXTINF:-1 tvg-chno="432" tvg-id="ch.11a3a9c7544d" tvg-name="[Poland Ekstraklasa] Wieczysta Krakow vs Korona Kielce (FAWA)" tvg-logo="https://assets.football-logos.cc/logos/poland/700x700/ekstraklasa.007755e8.png" group-title="Other" source="Doms9",[Poland Ekstraklasa] Wieczysta Krakow vs Korona Kielce (FAWA)
+#EXTINF:-1 tvg-chno="487" tvg-id="ch.11a3a9c7544d" tvg-name="[Poland Ekstraklasa] Wieczysta Krakow vs Korona Kielce (FAWA)" tvg-logo="https://assets.football-logos.cc/logos/poland/700x700/ekstraklasa.007755e8.png" group-title="Other" source="Doms9",[Poland Ekstraklasa] Wieczysta Krakow vs Korona Kielce (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.50/hls/syyyQQQQQ.m3u8
-#EXTINF:-1 tvg-chno="433" tvg-id="ch.13dfa3a931b5" tvg-name="[Portugal Liga 2] Leixoes vs Feirense (FAWA)" tvg-logo="https://files.catbox.moe/s7w0we.png" group-title="Other" source="Doms9",[Portugal Liga 2] Leixoes vs Feirense (FAWA)
+#EXTINF:-1 tvg-chno="488" tvg-id="ch.13dfa3a931b5" tvg-name="[Portugal Liga 2] Leixoes vs Feirense (FAWA)" tvg-logo="https://files.catbox.moe/s7w0we.png" group-title="Other" source="Doms9",[Portugal Liga 2] Leixoes vs Feirense (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/LJJJAAA.m3u8
-#EXTINF:-1 tvg-chno="460" tvg-id="ch.39f7c0a0ca73" tvg-name="[Romania Superliga] Farul Constanta vs FCSB (FAWA)" tvg-logo="https://images.fotmob.com/image_resources/logo/leaguelogo/189.png" group-title="Other" source="Doms9",[Romania Superliga] Farul Constanta vs FCSB (FAWA)
+#EXTINF:-1 tvg-chno="527" tvg-id="ch.39f7c0a0ca73" tvg-name="[Romania Superliga] Farul Constanta vs FCSB (FAWA)" tvg-logo="https://images.fotmob.com/image_resources/logo/leaguelogo/189.png" group-title="Other" source="Doms9",[Romania Superliga] Farul Constanta vs FCSB (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/LJJJAA.m3u8
-#EXTINF:-1 tvg-chno="465" tvg-id="ch.7a4588530594" tvg-name="[Saudi Premier League] Al Nassr vs Al Qadsiah (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Other" source="Doms9",[Saudi Premier League] Al Nassr vs Al Qadsiah (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.41/hls/qaaaQQQ.m3u8
-#EXTINF:-1 tvg-chno="468" tvg-id="ch.d1638f5f6ea2" tvg-name="[Saudi Pro League] Al-Nassr vs Al-Qadsiah (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Other" source="Doms9",[Saudi Pro League] Al-Nassr vs Al-Qadsiah (iSTRMEAST)
+#EXTINF:-1 tvg-chno="533" tvg-id="ch.d1638f5f6ea2" tvg-name="[Saudi Pro League] Al-Nassr vs Al-Qadsiah (iSTRMEAST)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Other" source="Doms9",[Saudi Pro League] Al-Nassr vs Al-Qadsiah (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61786?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/61786/load-playlist-multi
-#EXTINF:-1 tvg-chno="476" tvg-id="ch.07911ab92d7f" tvg-name="[South Africa Betway Premiership] Marumo Gallants vs Chippa Utd (FAWA)" tvg-logo="https://i.namu.wiki/i/mQeWpjDZ4jPnOdBn5shW18IbWNuYVa8FZsevJqU1EIeG-6dzRaDeCvLO1NPiDZjZg7aiWflJw_CFTDrSQEhobQ.webp" group-title="Other" source="Doms9",[South Africa Betway Premiership] Marumo Gallants vs Chippa Utd (FAWA)
+#EXTINF:-1 tvg-chno="551" tvg-id="ch.07911ab92d7f" tvg-name="[South Africa Betway Premiership] Marumo Gallants vs Chippa Utd (FAWA)" tvg-logo="https://i.namu.wiki/i/mQeWpjDZ4jPnOdBn5shW18IbWNuYVa8FZsevJqU1EIeG-6dzRaDeCvLO1NPiDZjZg7aiWflJw_CFTDrSQEhobQ.webp" group-title="Other" source="Doms9",[South Africa Betway Premiership] Marumo Gallants vs Chippa Utd (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.41/hls/qaaaQQ.m3u8
-#EXTINF:-1 tvg-chno="462" tvg-id="ch.1a87eb199f17" tvg-name="[SPL] Al Nassr FC vs Al-Qadsiah | Main Feed (FUTBOLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Other" source="Doms9",[SPL] Al Nassr FC vs Al-Qadsiah | Main Feed (FUTBOLX)
+#EXTINF:-1 tvg-chno="530" tvg-id="ch.1a87eb199f17" tvg-name="[SPL] Al Nassr FC vs Al-Qadsiah | Main Feed (FUTBOLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Other" source="Doms9",[SPL] Al Nassr FC vs Al-Qadsiah | Main Feed (FUTBOLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://afk.futbol-tv.online/ansr/index.m3u8?token=29632f76128ee0eeb2c1382aa390d156dd799db5-431d25b317751c481a1a1b5ac47d9545-1796421607-1796406907&remote=no_check_ip
-#EXTINF:-1 tvg-chno="483" tvg-id="ch.b009150904c7" tvg-name="[Sweden HockeyAllsvenskan] Almtuna vs Oskarshamn (FAWA)" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/2/29/HockeyAllsvenskan_logo.svg/960px-HockeyAllsvenskan_logo.svg.png" group-title="Other" source="Doms9",[Sweden HockeyAllsvenskan] Almtuna vs Oskarshamn (FAWA)
+#EXTINF:-1 tvg-chno="559" tvg-id="ch.b009150904c7" tvg-name="[Sweden HockeyAllsvenskan] Almtuna vs Oskarshamn (FAWA)" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/2/29/HockeyAllsvenskan_logo.svg/960px-HockeyAllsvenskan_logo.svg.png" group-title="Other" source="Doms9",[Sweden HockeyAllsvenskan] Almtuna vs Oskarshamn (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/KPPP.m3u8
-#EXTINF:-1 tvg-chno="484" tvg-id="ch.dbc650ed10f3" tvg-name="[Sweden HockeyAllsvenskan] BIK Karlskoga vs Modo (FAWA)" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/2/29/HockeyAllsvenskan_logo.svg/960px-HockeyAllsvenskan_logo.svg.png" group-title="Other" source="Doms9",[Sweden HockeyAllsvenskan] BIK Karlskoga vs Modo (FAWA)
+#EXTINF:-1 tvg-chno="560" tvg-id="ch.dbc650ed10f3" tvg-name="[Sweden HockeyAllsvenskan] BIK Karlskoga vs Modo (FAWA)" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/2/29/HockeyAllsvenskan_logo.svg/960px-HockeyAllsvenskan_logo.svg.png" group-title="Other" source="Doms9",[Sweden HockeyAllsvenskan] BIK Karlskoga vs Modo (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/KPPPQ.m3u8
-#EXTINF:-1 tvg-chno="485" tvg-id="ch.02784b6e95d7" tvg-name="[Sweden HockeyAllsvenskan] Mora vs Kalmar (FAWA)" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/2/29/HockeyAllsvenskan_logo.svg/960px-HockeyAllsvenskan_logo.svg.png" group-title="Other" source="Doms9",[Sweden HockeyAllsvenskan] Mora vs Kalmar (FAWA)
+#EXTINF:-1 tvg-chno="561" tvg-id="ch.02784b6e95d7" tvg-name="[Sweden HockeyAllsvenskan] Mora vs Kalmar (FAWA)" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/2/29/HockeyAllsvenskan_logo.svg/960px-HockeyAllsvenskan_logo.svg.png" group-title="Other" source="Doms9",[Sweden HockeyAllsvenskan] Mora vs Kalmar (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/KPPPQQ.m3u8
-#EXTINF:-1 tvg-chno="487" tvg-id="ch.94d44e40beff" tvg-name="[Sweden HockeyAllsvenskan] Sodertalje vs Leksand (FAWA)" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/2/29/HockeyAllsvenskan_logo.svg/960px-HockeyAllsvenskan_logo.svg.png" group-title="Other" source="Doms9",[Sweden HockeyAllsvenskan] Sodertalje vs Leksand (FAWA)
+#EXTINF:-1 tvg-chno="563" tvg-id="ch.94d44e40beff" tvg-name="[Sweden HockeyAllsvenskan] Sodertalje vs Leksand (FAWA)" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/2/29/HockeyAllsvenskan_logo.svg/960px-HockeyAllsvenskan_logo.svg.png" group-title="Other" source="Doms9",[Sweden HockeyAllsvenskan] Sodertalje vs Leksand (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/KPPPQQQAA.m3u8
-#EXTINF:-1 tvg-chno="488" tvg-id="ch.0f2face3a6d0" tvg-name="[Sweden HockeyAllsvenskan] Vasteras vs Vimmerby (FAWA)" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/2/29/HockeyAllsvenskan_logo.svg/960px-HockeyAllsvenskan_logo.svg.png" group-title="Other" source="Doms9",[Sweden HockeyAllsvenskan] Vasteras vs Vimmerby (FAWA)
+#EXTINF:-1 tvg-chno="564" tvg-id="ch.0f2face3a6d0" tvg-name="[Sweden HockeyAllsvenskan] Vasteras vs Vimmerby (FAWA)" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/2/29/HockeyAllsvenskan_logo.svg/960px-HockeyAllsvenskan_logo.svg.png" group-title="Other" source="Doms9",[Sweden HockeyAllsvenskan] Vasteras vs Vimmerby (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/KPPPQQQAAA.m3u8
-#EXTINF:-1 tvg-chno="489" tvg-id="ch.ae6144fed3d4" tvg-name="[Sweden HockeyAllsvenskan] Visby Roma vs AIK (FAWA)" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/2/29/HockeyAllsvenskan_logo.svg/960px-HockeyAllsvenskan_logo.svg.png" group-title="Other" source="Doms9",[Sweden HockeyAllsvenskan] Visby Roma vs AIK (FAWA)
+#EXTINF:-1 tvg-chno="565" tvg-id="ch.ae6144fed3d4" tvg-name="[Sweden HockeyAllsvenskan] Visby Roma vs AIK (FAWA)" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/2/29/HockeyAllsvenskan_logo.svg/960px-HockeyAllsvenskan_logo.svg.png" group-title="Other" source="Doms9",[Sweden HockeyAllsvenskan] Visby Roma vs AIK (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/KPPPQQQAAQA.m3u8
-#EXTINF:-1 tvg-chno="494" tvg-id="ch.3a9df1fa2574" tvg-name="[Süper Lig] Galatasaray vs Rizespor | Main Feed (FUTBOLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png" group-title="Other" source="Doms9",[Süper Lig] Galatasaray vs Rizespor | Main Feed (FUTBOLX)
+#EXTINF:-1 tvg-chno="570" tvg-id="ch.3a9df1fa2574" tvg-name="[Süper Lig] Galatasaray vs Rizespor | Main Feed (FUTBOLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png" group-title="Other" source="Doms9",[Süper Lig] Galatasaray vs Rizespor | Main Feed (FUTBOLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://afk.futbol-tv.online/gala/index.m3u8?token=cf11cb0c48e7dc42e0031219a15c91e73330c923-30b71c280612670e70a650651fc3304a-1796418008-1796403308&remote=no_check_ip
-#EXTINF:-1 tvg-chno="501" tvg-id="ch.e8df1065bfd4" tvg-name="[Turkey Super Lig] Galatasaray vs Rizespor (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png" group-title="Other" source="Doms9",[Turkey Super Lig] Galatasaray vs Rizespor (FAWA)
+#EXTINF:-1 tvg-chno="576" tvg-id="ch.e8df1065bfd4" tvg-name="[Turkey Super Lig] Galatasaray vs Rizespor (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png" group-title="Other" source="Doms9",[Turkey Super Lig] Galatasaray vs Rizespor (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.50/hls/syyyQQQQ.m3u8
@@ -5087,6 +5104,8 @@ https://castus-vod-dev.s3.amazonaws.com/vod_clients/athens/live/ch2/video.m3u8
 https://install.akctvcontrol.com/speed/broadcast/138/desktop-playlist.m3u8
 #EXTINF:-1 group-title="Other" tvg-id="ch.5e4d43c9e326" source="Streaming-TV",Al Horreya TV (720p)
 http://media.smc-host.com:1935/alhorreya.tv/alhorreya.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ch.75c5e220588c" tvg-name="Alaves vs Espanyol" tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="Other" source="FawaNews",Alaves vs Espanyol [4:00 PM ET]
+http://193.47.62.50/hls/F777AAAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 group-title="Other" tvg-id="ch.c863809bf960" source="Streaming-TV",Alkarma TV Australia (1080p) [Not 24/7]
 https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmaau.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.ea09a8a96e44" group-title="Other" source="Personal Free TV Kingdavid3g",American Stories (1080p)
@@ -5275,6 +5294,8 @@ https://2-fss-1.streamhoster.com/pl_122/200226-1427780-1/playlist.m3u8
 https://tgn.bozztv.com/lifevision/lifevision/index.m3u8
 #EXTINF:-1 group-title="Other" tvg-id="ch.964e3fe3d1fb" source="Streaming-TV",Little Angel's Playroom
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5eb301b7395671000780d100/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c298db1-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=87da2eb1-308b-4018-9aeb-e6093b4de358
+#EXTINF:-1 tvg-id="ch.04dc488fad9b" tvg-name="Livingston vs Raith" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/17/Scottish_Championship.svg" group-title="Other" source="FawaNews",Livingston vs Raith [3:30 PM ET]
+http://193.47.62.50/hls/D888QQAAQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 group-title="Other" tvg-id="ch.fcbb96c08291" source="Streaming-TV",Logos TV (720p) [Not 24/7]
 https://597f64b67707a.streamlock.net/logoschannel.com/logostv.smil/playlist.m3u8
 #EXTINF:-1 group-title="Other" tvg-id="ch.612235eccc5d" source="Streaming-TV",Love 2 Hate TV
@@ -5325,6 +5346,8 @@ https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/pinole/G0032_002/playlist.m3u8
 https://streams2.sofast.tv/WiseM3U8_26/sofast/cleanhls/master.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB520002604_20250325T015251SQUARE.png" tvg-id="ch.9078b715b87d" group-title="Other" source="Personal Free TV Kingdavid3g",Perform (720p)
 https://d3shpb2wdlx9qj.cloudfront.net/v1/aenetworks_perform_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="ch.02d9bae51ac6" tvg-name="Pisa vs Sampdoria" tvg-logo="https://pbs.twimg.com/profile_images/2078047440620412928/8SA6AdGj_400x400.jpg" group-title="Other" source="FawaNews",Pisa vs Sampdoria [3:30 PM ET]
+http://193.47.62.50/hls/D888QQAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 group-title="Other" tvg-id="ch.9a37bd54d314" source="Streaming-TV",pocket.watch (Streaming-TV)
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5dae0a40e8ee0d000975e99b/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2b6273-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=298d60df-b4bb-48e1-8d15-ae444466d9d9
 #EXTINF:-1 tvg-id="ch.2de1bc5944ab" group-title="Other" source="Personal Free TV Kingdavid3g",Property & Reno (1080p) [Geo-blocked]
@@ -5361,6 +5384,8 @@ https://dnwqx9ivbd7ay.cloudfront.net/bbb/samshow/samshow.m3u8
 https://candlelightmedia-sparklightlove-4-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.6071fef57277" tvg-logo="https://i.imgur.com/gDwP0b8.png" group-title="Other" source="CeresLabX US TV",Spark TV Light & Love
 https://wurlcandlelight.global.transmit.live/hls/68714af3296cf9171b9d7de5/playlist.m3u8
+#EXTINF:-1 tvg-id="ch.a70e62f98c06" tvg-name="Stal Mielec vs Arka Gdynia" tvg-logo="https://pbs.twimg.com/profile_images/720539064781262848/q0CEFj5f_400x400.jpg" group-title="Other" source="FawaNews",Stal Mielec vs Arka Gdynia [3:30 PM ET]
+http://193.47.62.50/hls/D888QQAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US52000010Y_20260421T141805SQUARE.png" group-title="Other" tvg-id="ch.3c657c618238" source="Streaming-TV",StarTalk TV
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/65775a88b3801200084a39ed/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2bd7a6-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=cd6592b8-5304-4442-bf9d-cc398c532be8
 #EXTINF:-1 tvg-id="ch.4579d55dd40e" tvg-logo="https://i.imgur.com/N7oSm4d.png" group-title="Other" source="CeresLabX US TV",Starz West (CeresLabX US TV)
@@ -5445,71 +5470,55 @@ https://cdn.whiplash.cc/whiplash-2/index.m3u8
 https://cdn.whiplash.cc/whiplash-windowtv/index.m3u8
 #EXTINF:-1 tvg-id="ch.1737521d9fe8" tvg-logo="https://i.imgur.com/zAtt7oq.png" group-title="Other" source="CeresLabX US TV",Wired2FishTV
 https://wire2fish-klowdtv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ch.fb457b0e5f4f" tvg-name="Zaglebie vs Wisla" tvg-logo="https://pbs.twimg.com/profile_images/2072189899344613376/DeGLZ4Il_400x400.jpg" group-title="Other" source="FawaNews",Zaglebie vs Wisla [3:30 PM ET]
+http://193.47.62.50/hls/D888QQAAQQQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTINF:-1 group-title="Other" tvg-id="ch.83ce38d2330a" source="Streaming-TV",Три Ангела
 https://3abn.bozztv.com/3abn2/Rus_live/smil:Rus_live.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ch.2e9d8feaefd4" tvg-logo="https://i.imgur.com/Q4l2uao.png" group-title="Not Working" source="CeresLabX US TV",30A Darcizzle Offshore
+https://30a-tv.com/darcizzle.m3u8
 #EXTINF:-1 tvg-id="ch.f057e11151e2" tvg-logo="https://m.media-amazon.com/images/I/51FJ5A0mEyL.jpg" group-title="Not Working" source="CeresLabX US TV",30A Luxe Life Discovered
 https://30a-tv.com/feeds/vidaa/luxelife.m3u8
-#EXTINF:-1 tvg-chno="196" tvg-id="ch.7c550097156f" tvg-name="[Armenia Premier League] BKMA vs FC Gandzasar (FAWA)" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/h4o8zq1687710680.png" group-title="Not Working" source="Doms9",[Armenia Premier League] BKMA vs FC Gandzasar (FAWA)
+#EXTINF:-1 tvg-chno="201" tvg-id="ch.b1edc3398b06" tvg-name="[Belgium Challenger Pro League] Gent U23 vs Virton (FAWA)" tvg-logo="https://contentful-asset-proxy.sd.indazn.com/vhp9jnid12wf/2zjU9OgUHSaFEE48DfzaQS/301815d826b3b3b3ffbe48edfbd1be6b/Challenger_Pro_League-modified.png" group-title="Not Working" source="Doms9",[Belgium Challenger Pro League] Gent U23 vs Virton (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.50/hls/H666QQQQAA.m3u8
-#EXTINF:-1 tvg-chno="197" tvg-id="ch.e831aec4ab60" tvg-name="[Australia Championship] Preston Lions vs Sydney Utd (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Not Working" source="Doms9",[Australia Championship] Preston Lions vs Sydney Utd (FAWA)
+http://193.47.62.59/hls/GUUUAAAAAQQ.m3u8
+#EXTINF:-1 tvg-chno="202" tvg-id="ch.f0cc5227df36" tvg-name="[Belgium Challenger Pro League] RFC Liege vs Sporting Lokeren (FAWA)" tvg-logo="https://contentful-asset-proxy.sd.indazn.com/vhp9jnid12wf/2zjU9OgUHSaFEE48DfzaQS/301815d826b3b3b3ffbe48edfbd1be6b/Challenger_Pro_League-modified.png" group-title="Not Working" source="Doms9",[Belgium Challenger Pro League] RFC Liege vs Sporting Lokeren (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.55/hls/crrr.m3u8
-#EXTINF:-1 tvg-chno="199" tvg-id="ch.3a198541ac9c" tvg-name="[Azerbaijan Premier League] Zira vs Sabah FC (FAWA)" tvg-logo="https://gfr1.b-cdn.net/GFR%20League%20Logos/Azerbaijan%20Premier%20League.png" group-title="Not Working" source="Doms9",[Azerbaijan Premier League] Zira vs Sabah FC (FAWA)
+http://193.47.62.59/hls/GUUUAAAAAQQQ.m3u8
+#EXTINF:-1 tvg-chno="232" tvg-id="ch.7d01dc482296" tvg-name="[CAF Confederation Cup] Durban City vs Azam (FAWA)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/97/CAFCCOr.png/revision/latest" group-title="Not Working" source="Doms9",[CAF Confederation Cup] Durban City vs Azam (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.50/hls/H666QQQ.m3u8
-#EXTINF:-1 tvg-chno="203" tvg-id="ch.16761cfd7209" tvg-name="[Basketball NBL] Illawarra Hawks vs Sydney (FAWA)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Not Working" source="Doms9",[Basketball NBL] Illawarra Hawks vs Sydney (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.55/hls/DDDDA.m3u8
-#EXTINF:-1 tvg-chno="204" tvg-id="ch.5c1904eadecd" tvg-name="[Belarus Cup] Dinamo Minsk vs ML Vitebsk (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Not Working" source="Doms9",[Belarus Cup] Dinamo Minsk vs ML Vitebsk (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.50/hls/H666QQQQA.m3u8
-#EXTINF:-1 tvg-chno="208" tvg-id="ch.60b50171ecca" tvg-name="[Bulgaria efbet League] Slavia Sofia vs Botev Vratsa (FAWA)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/Efbet_Liga_logo.png" group-title="Not Working" source="Doms9",[Bulgaria efbet League] Slavia Sofia vs Botev Vratsa (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.55/hls/crrrAAA.m3u8
-#EXTINF:-1 tvg-chno="256" tvg-id="ch.53bae0b56081" tvg-name="[Cross-country skiing] Cross-country Skiing World Cup (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Not Working" source="Doms9",[Cross-country skiing] Cross-country Skiing World Cup (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.55/hls/DDDDAA.m3u8
-#EXTINF:-1 tvg-chno="257" tvg-id="ch.d74898d85d76" tvg-name="[Cyprus 2nd League] Kitiou vs Doxa (FAWA)" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/9guxil1615835119.png" group-title="Not Working" source="Doms9",[Cyprus 2nd League] Kitiou vs Doxa (FAWA)
+http://193.47.62.59/hls/gtgtgtAAAAAQQ.m3u8
+#EXTINF:-1 tvg-chno="264" tvg-id="ch.d74898d85d76" tvg-name="[Cyprus 2nd League] Kitiou vs Doxa (FAWA)" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/9guxil1615835119.png" group-title="Not Working" source="Doms9",[Cyprus 2nd League] Kitiou vs Doxa (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.50/hls/syyyQQQQQQ.m3u8
-#EXTINF:-1 tvg-chno="258" tvg-id="ch.2144c0413704" tvg-name="[Czech Chance Liga] FK Pardubice vs Slavia Prague (FAWA)" tvg-logo="https://cdn.prod.website-files.com/68f550992570ca0322737dc2/68fe4cde8ecaae94ebe64622_chance-liga-footballlogos-org.webp" group-title="Not Working" source="Doms9",[Czech Chance Liga] FK Pardubice vs Slavia Prague (FAWA)
+#EXTINF:-1 tvg-chno="265" tvg-id="ch.2144c0413704" tvg-name="[Czech Chance Liga] FK Pardubice vs Slavia Prague (FAWA)" tvg-logo="https://cdn.prod.website-files.com/68f550992570ca0322737dc2/68fe4cde8ecaae94ebe64622_chance-liga-footballlogos-org.webp" group-title="Not Working" source="Doms9",[Czech Chance Liga] FK Pardubice vs Slavia Prague (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/gtgtgtAAAA.m3u8
-#EXTINF:-1 tvg-chno="288" tvg-id="ch.b492db0411ae" tvg-name="[Formula 1 GP] Formula 1 GP Abu Dhabi 1 (FAWA)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/06/F1-logo-500x281.png" group-title="Not Working" source="Doms9",[Formula 1 GP] Formula 1 GP Abu Dhabi 1 (FAWA)
+#EXTINF:-1 tvg-chno="270" tvg-id="ch.1f34cf8e58e9" tvg-name="[Dutch Eerste Divisie] MVV Maastricht vs FC Dordrecht (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png" group-title="Not Working" source="Doms9",[Dutch Eerste Divisie] MVV Maastricht vs FC Dordrecht (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.55/hls/DDDDAAA.m3u8
-#EXTINF:-1 tvg-chno="309" tvg-id="ch.ca4bd2f3b183" tvg-name="[Friendly Match] China W vs Malawi W (FAWA)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Not Working" source="Doms9",[Friendly Match] China W vs Malawi W (FAWA)
+http://193.47.62.59/hls/GUUUA.m3u8
+#EXTINF:-1 tvg-chno="319" tvg-id="ch.97fa302daedf" tvg-name="[Friendly Match] Algeria W vs Nigeria W (FAWA)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Not Working" source="Doms9",[Friendly Match] Algeria W vs Nigeria W (FAWA) (Doms9)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.41/hls/JJ777AAA.m3u8
-#EXTINF:-1 tvg-chno="310" tvg-id="ch.fbab797d2950" tvg-name="[Friendly Match] Myanmar W vs Hong Kong W (FAWA)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Not Working" source="Doms9",[Friendly Match] Myanmar W vs Hong Kong W (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.55/hls/crrrAAAA.m3u8
-#EXTINF:-1 tvg-chno="312" tvg-id="ch.14b386527ebd" tvg-name="[Friendly Match] Turkey W vs Cameroon W (FAWA)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="Not Working" source="Doms9",[Friendly Match] Turkey W vs Cameroon W (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.41/hls/JJ777.m3u8
-#EXTINF:-1 tvg-chno="326" tvg-id="ch.92f54fbe9103" tvg-name="[Handball EHF Euro Women] Austria W vs Croatia W (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Not Working" source="Doms9",[Handball EHF Euro Women] Austria W vs Croatia W (FAWA)
+http://193.47.62.44/hls/gtgtgt.m3u8
+#EXTINF:-1 tvg-chno="346" tvg-id="ch.92f54fbe9103" tvg-name="[Handball EHF Euro Women] Austria W vs Croatia W (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Not Working" source="Doms9",[Handball EHF Euro Women] Austria W vs Croatia W (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.50/hls/syyyQ.m3u8
-#EXTINF:-1 tvg-chno="328" tvg-id="ch.a17ac5d74d2d" tvg-name="[Handball EHF Euro Women] Sweden W vs Germany W (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Not Working" source="Doms9",[Handball EHF Euro Women] Sweden W vs Germany W (FAWA)
+#EXTINF:-1 tvg-chno="347" tvg-id="ch.8c663b07c5bc" tvg-name="[Handball EHF Euro Women] Norway W vs Romania W (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Not Working" source="Doms9",[Handball EHF Euro Women] Norway W vs Romania W (FAWA)
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.59/hls/H111.m3u8
+#EXTINF:-1 tvg-chno="348" tvg-id="ch.a17ac5d74d2d" tvg-name="[Handball EHF Euro Women] Sweden W vs Germany W (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Not Working" source="Doms9",[Handball EHF Euro Women] Sweden W vs Germany W (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.50/hls/syyyQQ.m3u8
-#EXTINF:-1 tvg-chno="329" tvg-id="ch.d22c37802eb6" tvg-name="[Handball EHF Euro Women] Switzerland W vs North Macedonia W (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Not Working" source="Doms9",[Handball EHF Euro Women] Switzerland W vs North Macedonia W (FAWA)
+#EXTINF:-1 tvg-chno="349" tvg-id="ch.d22c37802eb6" tvg-name="[Handball EHF Euro Women] Switzerland W vs North Macedonia W (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Not Working" source="Doms9",[Handball EHF Euro Women] Switzerland W vs North Macedonia W (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/gtgtgtAAAAA.m3u8
@@ -5517,110 +5526,68 @@ http://193.47.62.44/hls/gtgtgtAAAAA.m3u8
 https://chatgpt.hereisman.net/playlist/61787/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="ch.09d0dca008fb" group-title="Not Working" source="The TV App",[HD] St. John's Red Storm vs Providence Friars — In Progress (Source 1)
 https://chatgpt.hereisman.net/playlist/61792/load-playlist|referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="330" tvg-id="ch.059277f31111" tvg-name="[Horse Racing] Horse Racing 1 (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Not Working" source="Doms9",[Horse Racing] Horse Racing 1 (FAWA)
+#EXTINF:-1 tvg-chno="442" tvg-id="ch.d87778b32ef1" tvg-name="[Ligue 2 France] Montpellier vs Nantes (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/96.png" group-title="Not Working" source="Doms9",[Ligue 2 France] Montpellier vs Nantes (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.55/hls/vavavava.m3u8
-#EXTINF:-1 tvg-chno="331" tvg-id="ch.15f85c56adc4" tvg-name="[Horse Racing] Horse Racing 2 (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Not Working" source="Doms9",[Horse Racing] Horse Racing 2 (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.55/hls/vavavavaq.m3u8
-#EXTINF:-1 tvg-chno="332" tvg-id="ch.c25a90c335b6" tvg-name="[India ISL Super League] East Bengal vs Punjab (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Not Working" source="Doms9",[India ISL Super League] East Bengal vs Punjab (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.50/hls/H666.m3u8
-#EXTINF:-1 tvg-chno="333" tvg-id="ch.92342d46cda7" tvg-name="[India ISL Super League] Odisha FC vs Bengaluru FC (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Not Working" source="Doms9",[India ISL Super League] Odisha FC vs Bengaluru FC (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.41/hls/JJ777AA.m3u8
-#EXTINF:-1 tvg-chno="392" tvg-id="ch.981e8ef36116" tvg-name="[Malaysia Super League] Kelantan Red Warrior vs Negeri Sembilan (FAWA)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/73/Malaysian_Super_League_%282023%29.svg/revision/latest/scale-to-width-down/150" group-title="Not Working" source="Doms9",[Malaysia Super League] Kelantan Red Warrior vs Negeri Sembilan (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.50/hls/FAFAFAAAQQQ.m3u8
-#EXTINF:-1 tvg-chno="403" tvg-id="ch.3121e58b61ca" tvg-name="[NCAA Women] Xavier Musketeers vs Marquette Golden Eagles (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Women] Xavier Musketeers vs Marquette Golden Eagles (iSTRMEAST)
+http://193.47.62.59/hls/GUUUAAAAAQ.m3u8
+#EXTINF:-1 tvg-chno="458" tvg-id="ch.3121e58b61ca" tvg-name="[NCAA Women] Xavier Musketeers vs Marquette Golden Eagles (iSTRMEAST)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Not Working" source="Doms9",[NCAA Women] Xavier Musketeers vs Marquette Golden Eagles (iSTRMEAST)
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61791?ad=111
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://chatgpt.hereisman.net/playlist/61791/load-playlist
-#EXTINF:-1 tvg-chno="457" tvg-id="ch.22e03f6d36e4" tvg-name="[Qatar QSL] Al Sailiya vs Al Duhail (FAWA)" tvg-logo="https://www.qsl.qa/sites/default/files/2021-09/QSL_Logo_Port_CMYK3.png" group-title="Not Working" source="Doms9",[Qatar QSL] Al Sailiya vs Al Duhail (FAWA)
+#EXTINF:-1 tvg-chno="526" tvg-id="ch.22e03f6d36e4" tvg-name="[Qatar QSL] Al Sailiya vs Al Duhail (FAWA)" tvg-logo="https://www.qsl.qa/sites/default/files/2021-09/QSL_Logo_Port_CMYK3.png" group-title="Not Working" source="Doms9",[Qatar QSL] Al Sailiya vs Al Duhail (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.50/hls/H666QQQQAAAQQ.m3u8
-#EXTINF:-1 tvg-chno="458" tvg-id="ch.4f882ec090d3" tvg-name="[Qatar QSL] Al Shahaniya vs Al Gharafa (FAWA)" tvg-logo="https://www.qsl.qa/sites/default/files/2021-09/QSL_Logo_Port_CMYK3.png" group-title="Not Working" source="Doms9",[Qatar QSL] Al Shahaniya vs Al Gharafa (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.50/hls/FAFAFAAAQ.m3u8
-#EXTINF:-1 tvg-chno="459" tvg-id="ch.a5ec4694efb8" tvg-name="[Romania Liga 2] Popesti Leordeni vs Concordia (FAWA)" tvg-logo="https://images.fotmob.com/image_resources/logo/leaguelogo/9113.png" group-title="Not Working" source="Doms9",[Romania Liga 2] Popesti Leordeni vs Concordia (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.50/hls/H666QQQQ.m3u8
-#EXTINF:-1 tvg-chno="461" tvg-id="ch.21dcca20fdb9" tvg-name="[Russia Premier League] Dynamo Makhachkala vs Krylya Sovetov (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/106.png" group-title="Not Working" source="Doms9",[Russia Premier League] Dynamo Makhachkala vs Krylya Sovetov (FAWA)
+#EXTINF:-1 tvg-chno="528" tvg-id="ch.21dcca20fdb9" tvg-name="[Russia Premier League] Dynamo Makhachkala vs Krylya Sovetov (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/106.png" group-title="Not Working" source="Doms9",[Russia Premier League] Dynamo Makhachkala vs Krylya Sovetov (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/gtgtgtAAAAAQ.m3u8
-#EXTINF:-1 tvg-chno="463" tvg-id="ch.758b63fd0156" tvg-name="[Saudi Premier League] Al Ahli SC vs Al Faisaly (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Not Working" source="Doms9",[Saudi Premier League] Al Ahli SC vs Al Faisaly (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.50/hls/H666QQQQAAA.m3u8
-#EXTINF:-1 tvg-chno="464" tvg-id="ch.481c4904a697" tvg-name="[Saudi Premier League] Al Khaleej vs Al Ittihad (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Not Working" source="Doms9",[Saudi Premier League] Al Khaleej vs Al Ittihad (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.50/hls/FAFAFAAA.m3u8
-#EXTINF:-1 tvg-chno="466" tvg-id="ch.144069c9943f" tvg-name="[Saudi Premier League] Al Nassr vs Al Qadsiah 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Not Working" source="Doms9",[Saudi Premier League] Al Nassr vs Al Qadsiah 2 (FAWA)
+#EXTINF:-1 tvg-chno="532" tvg-id="ch.144069c9943f" tvg-name="[Saudi Premier League] Al Nassr vs Al Qadsiah 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Not Working" source="Doms9",[Saudi Premier League] Al Nassr vs Al Qadsiah 2 (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4599661_gqzm.m3u8?auth_key=1796409364-0-0-73cc4cc449298b779a4ee375b18321c5&token=bda5a67d69afc5b1&device=4&platform=rrty
-#EXTINF:-1 tvg-chno="467" tvg-id="ch.eed121f1060f" tvg-name="[Saudi Premier League] Neom SC vs Al Kholood (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Not Working" source="Doms9",[Saudi Premier League] Neom SC vs Al Kholood (FAWA)
+#EXTINF:-1 tvg-chno="531" tvg-id="ch.7a4588530594" tvg-name="[Saudi Premier League] Al Nassr vs Al Qadsiah (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Not Working" source="Doms9",[Saudi Premier League] Al Nassr vs Al Qadsiah (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.50/hls/FAFAFA.m3u8
-#EXTINF:-1 tvg-chno="473" tvg-id="ch.6990d9eb501f" tvg-name="[Slovenia Prva Liga] Aluminij vs Mura (FAWA)" tvg-logo="https://assets.football-logos.cc/logos/slovenia/700x700/slovenian-prvaliga--no-text.43825296.png" group-title="Not Working" source="Doms9",[Slovenia Prva Liga] Aluminij vs Mura (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.50/hls/H666QQ.m3u8
+http://193.47.62.41/hls/qaaaQQQ.m3u8
 #EXTINF:-1 tvg-chno="396" tvg-id="ch.9c76b53490dd" tvg-name="[Snooker] Snooker UK Championshipe 1 (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Not Working" source="Buddy",[Snooker] Snooker UK Championshipe 1 (FAWA)
 http://193.47.62.41/hls/SASASAAQQ.m3u8|referer=http://www.fawanews.sc/|user-agent=http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-chno="397" tvg-id="ch.e78c046f2ce7" tvg-name="[Snooker] Snooker UK Championshipe 2 (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Not Working" source="Buddy",[Snooker] Snooker UK Championshipe 2 (FAWA)
 http://193.47.62.41/hls/SASASAAQ.m3u8|referer=http://www.fawanews.sc/|user-agent=http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-chno="495" tvg-id="ch.924243c7f63b" tvg-name="[Thailand Thai league 1] Rayong FC vs Sukhothai (FAWA)" tvg-logo="https://assets.football-logos.cc/logos/thailand/1500x1500/thai-league-1.3069b0a9.png" group-title="Not Working" source="Doms9",[Thailand Thai league 1] Rayong FC vs Sukhothai (FAWA)
+#EXTINF:-1 tvg-chno="566" tvg-id="ch.b54e4a15031a" tvg-name="[Switzerland Challenge League] Stade Nyonnais vs Kriens (FAWA)" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/5816yi1635867610.png" group-title="Not Working" source="Doms9",[Switzerland Challenge League] Stade Nyonnais vs Kriens (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.41/hls/JJ777AAAa.m3u8
-#EXTINF:-1 tvg-chno="502" tvg-id="ch.2d300f08166f" tvg-name="[Turkey Super Lig] Galatasaray vs Rizespor 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png" group-title="Not Working" source="Doms9",[Turkey Super Lig] Galatasaray vs Rizespor 2 (FAWA)
+http://193.47.62.50/hls/D888Q.m3u8
+#EXTINF:-1 tvg-chno="577" tvg-id="ch.2d300f08166f" tvg-name="[Turkey Super Lig] Galatasaray vs Rizespor 2 (FAWA)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png" group-title="Not Working" source="Doms9",[Turkey Super Lig] Galatasaray vs Rizespor 2 (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4581390_gqzm.m3u8?auth_key=1796409978-0-0-7c355044cdae4885942ec33c39f7e540&token=0606aec541b3284f&device=4&platform=rrty
-#EXTINF:-1 tvg-chno="503" tvg-id="ch.65d1e6dc6c87" tvg-name="[UAE League] Ajman vs United FC (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Not Working" source="Doms9",[UAE League] Ajman vs United FC (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.50/hls/FAFAFAA.m3u8
-#EXTINF:-1 tvg-chno="504" tvg-id="ch.131530c8db10" tvg-name="[UAE League] Al Nasr vs Shabab Al Ahli Dubai (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Not Working" source="Doms9",[UAE League] Al Nasr vs Shabab Al Ahli Dubai (FAWA)
+#EXTINF:-1 tvg-chno="578" tvg-id="ch.131530c8db10" tvg-name="[UAE League] Al Nasr vs Shabab Al Ahli Dubai (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Not Working" source="Doms9",[UAE League] Al Nasr vs Shabab Al Ahli Dubai (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.50/hls/H666QQQQAAAQ.m3u8
-#EXTINF:-1 tvg-chno="505" tvg-id="ch.f796f2b5d85c" tvg-name="[Ukraine Premier League] Shakhtar Donetsk vs Kryvbas (FAWA)" tvg-logo="https://1000logos.net/wp-content/uploads/2023/06/Ukrainian-Premier-League-Logo-2016.png" group-title="Not Working" source="Doms9",[Ukraine Premier League] Shakhtar Donetsk vs Kryvbas (FAWA)
+#EXTINF:-1 tvg-chno="585" tvg-id="ch.f796f2b5d85c" tvg-name="[Ukraine Premier League] Shakhtar Donetsk vs Kryvbas (FAWA)" tvg-logo="https://1000logos.net/wp-content/uploads/2023/06/Ukrainian-Premier-League-Logo-2016.png" group-title="Not Working" source="Doms9",[Ukraine Premier League] Shakhtar Donetsk vs Kryvbas (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/gtgtgtAA.m3u8
-#EXTINF:-1 tvg-chno="506" tvg-id="ch.1639f3f27811" tvg-name="[Vietnam V League] Ho Chi Minh vs Nam Dinh (FAWA)" tvg-logo="https://files.catbox.moe/gvdiyr.png" group-title="Not Working" source="Doms9",[Vietnam V League] Ho Chi Minh vs Nam Dinh (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.41/hls/JJ777A.m3u8
-#EXTINF:-1 tvg-chno="507" tvg-id="ch.d006f5fe1757" tvg-name="[World Cup U17] Greece U17 vs Senegal U17 (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Not Working" source="Doms9",[World Cup U17] Greece U17 vs Senegal U17 (FAWA)
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-http://193.47.62.50/hls/H666Q.m3u8
-#EXTINF:-1 tvg-chno="508" tvg-id="ch.f85c2e12bddc" tvg-name="[World Cup U17] Japan U17 vs Colombia U17 (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Not Working" source="Doms9",[World Cup U17] Japan U17 vs Colombia U17 (FAWA)
+#EXTINF:-1 tvg-chno="586" tvg-id="ch.f85c2e12bddc" tvg-name="[World Cup U17] Japan U17 vs Colombia U17 (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Not Working" source="Doms9",[World Cup U17] Japan U17 vs Colombia U17 (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.44/hls/gtgtgtAAA.m3u8
-#EXTINF:-1 tvg-chno="509" tvg-id="ch.065dae97adf1" tvg-name="[World Cup U17] Mali U17 vs Venezuela U17 (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Not Working" source="Doms9",[World Cup U17] Mali U17 vs Venezuela U17 (FAWA)
+#EXTINF:-1 tvg-chno="587" tvg-id="ch.065dae97adf1" tvg-name="[World Cup U17] Serbia U17 vs France U17 (FAWA)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Not Working" source="Doms9",[World Cup U17] Serbia U17 vs France U17 (FAWA)
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 http://193.47.62.50/hls/FAFAFAAAQQ.m3u8
 #EXTINF:-1 tvg-chno="1" tvg-id="ch.0ee732ab9675" tvg-name="ABC" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10003_dark_360w_270h.png" group-title="Not Working" source="Buddy",ABC (Buddy)
 https://cache0.wonvt.st/live/178232v17z1k5v1nckt35/master.m3u8|referer=https://tvnow.st/|user-agent=http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-chno="1" tvg-id="ch.3bbc72928235" tvg-name="ABC" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10003_dark_360w_270h.png" group-title="Not Working" source="Doms9",ABC (Doms9)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf6a/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjZhOjE3OTY0MTk4MDMwMDA6Y2RubGl2ZXR2LnR2OjU0NTE2YzU0ZGNjM2IxM2YuZGFiMDhiOGM3MDk0NmEzNzdhZTBkZjRhYmVhNTMyMTVkZDhjMjhmMWQ3YTcxNTllYjFlMTUzMmI1MGM4NWFiYQ
 #EXTINF:-1 tvg-id="ch.aa8a2e0dc93a" tvg-logo="https://i.imgur.com/h5EWT2n.png" group-title="Not Working" source="CeresLabX US TV",Aliento Vision
 https://627bb251f23c7.streamlock.net:444/Alientoenvivo/Alientoenvivo/playlist.m3u8
+#EXTINF:-1 tvg-chno="8" tvg-id="ch.a0c8cc206d5d" tvg-name="Altitude Sports" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s44263_dark_360w_270h.png" group-title="Not Working" source="Doms9",Altitude Sports (Doms9)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ced8/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWQ4OjE3OTY0MTk4MDMyMTI6Y2RubGl2ZXR2LnR2Ojc0NzBlNDAyMTUyM2QxODIuMTU1ZTc2MzcwM2ViNjY0ZjYwNGNhMGRmMWI5M2YwYjRkMDYyZTljNGM3ZWY0M2Q3ZjA0MTg5NjRmMmFmZDJlMg
 #EXTINF:-1 tvg-id="ch.f26f4e9fbb72" tvg-logo="https://image.roku.com/developer_channels/prod/16f5571a82819e8992a748c70b256cbe63105f4b546b73d129668dc2cb701d91.png" group-title="Not Working" source="CeresLabX US TV",American Horrors
 http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.eb57e00c48fd" tvg-logo="https://i.imgur.com/NTlC6e7.png" group-title="Not Working" source="CeresLabX US TV",AMGA TV
@@ -5660,6 +5627,9 @@ https://vt-ip.vodep39240327.workers.dev/4172.ts
 https://faithnow-hls.secdn.net/faithnow-holland-channel/play/FaithTV.smil/playlist.m3u8
 #EXTINF:-1 tvg-chno="62" tvg-id="ch.a42438178ce4" tvg-name="Fox" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s28719_dark_360w_270h.png" group-title="Not Working" source="Buddy",Fox (Buddy)
 https://tvsen6.aynaott.com/fox5/index.m3u8
+#EXTINF:-1 tvg-chno="63" tvg-id="ch.212c9ccd6341" tvg-name="Fox" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s28719_dark_360w_270h.png" group-title="Not Working" source="Doms9",Fox (Doms9)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cfae/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmFlOjE3OTY0MTk4MDQyNDc6Y2RubGl2ZXR2LnR2OjUyYTA2N2QxYWQ5ZDA5NTguZmU1Zjc0MWY4MDRiNzJmNWQ0ZTJjOWFjM2UyMmI3ZjJlZGJmNzVmODk3YmU0YjM3YzBmMTY1ZjQ2ZTUwMDdmYQ
 #EXTINF:-1 tvg-id="ch.399f72192547" tvg-logo="" group-title="Not Working" source="VT IP 392",FOX WFOX JACKSONVILLE 4K
 https://vt-ip.vodep39240327.workers.dev/6538.ts
 #EXTINF:-1 tvg-id="ch.8e0b48181bcc" tvg-logo="https://i.imgur.com/qFNRJLb.png" group-title="Not Working" source="CeresLabX US TV",Fubo Sports Network HD
@@ -5684,8 +5654,6 @@ https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/199.ts
 https://vt-ip.vodep39240327.workers.dev/3572.ts
 #EXTINF:-1 tvg-chno="82" tvg-id="ch.50de7398da58" tvg-name="History Channel" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s87679_dark_360w_270h.png" group-title="Not Working" source="Buddy",History Channel
 http://212.5.144.156:8080/history/index.m3u8
-#EXTINF:-1 tvg-chno="84" tvg-id="ch.f5035a1d26ed" tvg-name="HLN" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s64549_dark_360w_270h.png" group-title="Not Working" source="Buddy",HLN
-http://23.237.104.106:8080/USA_HLN/index.m3u8
 #EXTINF:-1 tvg-chno="87" tvg-id="ch.a95e4e28bdeb" tvg-name="INSP" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11066_dark_360w_270h.png" group-title="Not Working" source="Doms9",INSP (Doms9)
 https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/394.ts
 #EXTINF:-1 tvg-chno="87" tvg-id="ch.0949f1f68e0f" tvg-name="Investigation Discovery" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s16615_dark_360w_270h.png" group-title="Not Working" source="Buddy",Investigation Discovery
@@ -5694,6 +5662,8 @@ http://212.5.144.156:8080/id/index.m3u8
 https://vt-ip.vodep39240327.workers.dev/2480.ts
 #EXTINF:-1 tvg-id="ch.2706ec407dea" tvg-logo="" group-title="Not Working" source="VT IP 392",KOCHU TV
 https://vt-ip.vodep39240327.workers.dev/5588.ts
+#EXTINF:-1 group-title="Not Working" tvg-id="ch.ec45335a5bed" source="Streaming-TV",KRCA-TV Estrella Los Angeles (720p)
+https://content.uplynk.com/channel/829a8c85f9e840c6bed963856c231428.m3u8
 #EXTINF:-1 tvg-id="ch.5eb9c41107d9" tvg-logo="" group-title="Not Working" source="VT IP 392",LAT | MX CANAL ONCE HD
 https://vt-ip.vodep39240327.workers.dev/6185.ts
 #EXTINF:-1 tvg-id="ch.29df061e8990" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Marquee_Sports_Network_Logo.svg/960px-Marquee_Sports_Network_Logo.svg.png" group-title="Not Working" source="CeresLabX US TV",Marquee Sports Network
@@ -5768,18 +5738,26 @@ https://a-cdn.klowdtv.com/live2/countrytv_720p/playlist.m3u8
 https://dh18i7whff86v.cloudfront.net/index.m3u8
 #EXTINF:-1 tvg-id="ch.ff4102ad080d" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Not Working" source="CeresLabX US TV",TNT (United States)
 http://212.5.144.156/tnt/index.m3u8
+#EXTINF:-1 tvg-id="ch.22bbfa3cbe90" tvg-name="Toulouse vs PSG" tvg-url="https://roxiestreams.info/soccer-streams-6" group-title="Not Working" source="Roxiestreams",Toulouse vs PSG - Dec 04 (2:45 PM EST) EST
+https://admin2.formaturamaxi.com.br/beines.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #EXTINF:-1 group-title="Not Working" tvg-id="ch.daad12512a18" source="Streaming-TV",Traverse Area Community Media CommunityTV Channel 189 (Traverse City MI) (1080p) [Geo-blocked]
 https://reflect-tacm.cablecast.tv/live-3/live/live.m3u8
 #EXTINF:-1 tvg-chno="160" tvg-id="ch.964292aff574" tvg-name="TSN 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/tsn-1-ca.png" group-title="Not Working" source="Buddy",TSN 1
 https://tvsen5.aynaott.com/tsn1/index.m3u8
+#EXTINF:-1 tvg-chno="171" tvg-id="ch.ba378e69937b" tvg-name="TSN 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/tsn-4-ca.png" group-title="Not Working" source="Doms9",TSN 4 (Doms9)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed3f/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDNmOjE3OTY0MTk4MDg2NDY6Y2RubGl2ZXR2LnR2OjViOTY4MDExZDEyMGYyZTEuZmY3Yzk3NjNkYTZjMTVmODEwZmFmNzNkYTBkZmQ0ZThhYzJmZDVkZjE5YTA1YmY3NjVjOTRhNTliZjdhYzhkYQ
 #EXTINF:-1 tvg-chno="172" tvg-id="ch.151aa939a0a1" tvg-name="TSN 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/tsn-5-ca.png" group-title="Not Working" source="Doms9",TSN 5 (Doms9)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed42/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDQyOjE3OTY0MTk4MDg4Mjk6Y2RubGl2ZXR2LnR2OjQzYmM3ODc0MjQ3YzJkMGYuOWI4Nzg1ODY3ZjUwOGEyNzNhNmVjMDc3NzFhZDZmZjM0ODIwZTM2YzRkMDliOTE1NGM5NTRlMzA3NGM0NzhhYQ
-#EXTINF:-1 tvg-id="ch.2cab4e275ed7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Not Working" source="CeresLabX US TV",TyC Sports USA
-http://45.170.130.224:8000/play/a020/index.m3u8
+#EXTINF:-1 tvg-chno="175" tvg-id="ch.b1dd1922a7e8" tvg-name="TV ONE" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s35513_dark_360w_270h.png" group-title="Not Working" source="Doms9",TV ONE (Doms9)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d032/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMDMyOjE3OTY0MTk4MDkwMzg6Y2RubGl2ZXR2LnR2OjM2ZTgzZDZiNTk1ODU5ZTIuYjYwMTljNWI5MmM2YzhlMDVhNWFlYTQ4Mzg4NTlkZjkxMzEzODIxNGI5ZWJjN2I4ZGY0ZmY0MWQ0MTU4NDQxNg
 #EXTINF:-1 tvg-id="ch.4646771454b2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png" group-title="Not Working" source="CeresLabX US TV",UniMas Mountain
 http://168.228.44.241:9997/play/a09e/index.m3u8
 #EXTINF:-1 tvg-chno="168" tvg-id="ch.3e273599e338" tvg-name="Univision Network" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11118_dark_360w_270h.png" group-title="Not Working" source="Buddy",Univision Network
 http://168.228.44.241:9997/play/a01n/index.m3u8
+#EXTINF:-1 tvg-id="ch.f149fc2d9c3d" tvg-logo="https://i.imgur.com/G7lONcu.png" group-title="Not Working" source="CeresLabX US TV",Vegas Life TV
+https://cdn.vegasplus.us/vegas/vltv/playlist.m3u8
 #EXTINF:-1 tvg-id="ch.d1acf06f0f0b" tvg-name="WWE Smackdown" tvg-url="https://roxiestreams.info/wwe-streams" group-title="Not Working" source="Roxiestreams",WWE Smackdown - Dec 04 (8:00 PM EST) EST
 https://admin2.formaturamaxi.com.br/wwe.m3u8|referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site

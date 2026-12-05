@@ -37,6 +37,8 @@ import argparse
 import datetime as dt
 import difflib
 import gzip
+import shutil
+from functools import lru_cache
 import hashlib
 import json
 import os
@@ -266,6 +268,7 @@ def read_channels(path: Path) -> dict[str, GuideChannel]:
     return chans
 
 
+@lru_cache(maxsize=65536)
 def parse_time(value: str) -> dt.datetime | None:
     try:
         stamp, _, offset = value.strip().partition(" ")
@@ -401,7 +404,7 @@ class Index:
         compatible=sorted({cid for cid in cids if self.compatible(cid,tvg_id,name,exact)})
         return compatible[0] if len(compatible)==1 else None
 
-    def match(self,tvg_id,name,url=""):
+    def match(self,tvg_id,name,url="",allow_fuzzy=True):
         override=taxonomy.CONFIG.get("epg_overrides",{}).get(run.stable_id(url)) if url else None
         if override and override.get("namespace")==self.namespace and override.get("guide_id") in self.by_id:
             cid=override["guide_id"]
@@ -438,7 +441,7 @@ class Index:
         if exact_hits:
             return None  # ambiguous exact identity must not fall through to fuzzy
         key=clean_name(name)
-        if FUZZY_CUTOFF<=1 and len(key)>=10 and len(key.split())>=2:
+        if allow_fuzzy and FUZZY_CUTOFF<=1 and len(key)>=10 and len(key.split())>=2:
             close=difflib.get_close_matches(key,self.names,n=3,cutoff=max(.97,FUZZY_CUTOFF))
             close=[k for k in close if k.split()[0]==key.split()[0] and re.findall(r"\d+",k)==re.findall(r"\d+",key)]
             if len(close)==1:
@@ -618,7 +621,7 @@ def is_due(prep: dict, epg_lines: list[tuple[str, str]], force: bool) -> bool:
     return False
 
 
-def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
+def build(prep: dict, epg_lines: list[tuple[str, str]], emit_keys=None) -> dict:
     now = dt.datetime.now(dt.timezone.utc)
     win_start = now - dt.timedelta(hours=2)
     win_end = now + dt.timedelta(days=GUIDE_DAYS)
@@ -685,7 +688,8 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
                 continue
             tentative: dict[str, tuple[str, str]] = {}
             for c in todo:
-                m = index.match(c["tvg"], c["name"], c["key"])
+                # Fuzzy confidence (80) is below the production acceptance floor (85).
+                m = index.match(c["tvg"], c["name"], c["key"], allow_fuzzy=False)
                 if m:
                     tentative[c["key"]] = m
             wanted = {cid for cid, _ in tentative.values()}
@@ -699,13 +703,17 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
             last_t = parse_time(span[0][1]) if span else None
             listings = (f"{first_t:%b %d} to {last_t:%b %d}" if first_t and last_t else "none")
             used = 0
+            normalized = {}
             for key, (cid, method) in tentative.items():
-                rows = ordered_programmes([r for r in progs.get(cid, []) if b"No listings available for this channel" not in r])
-                # Require at least one current or upcoming real programme.
-                if not any(programme_interval(r)[1]>now and programme_interval(r)[0]<soon for r in rows):
+                if cid not in normalized:
+                    rows = ordered_programmes([r for r in progs.get(cid, []) if b"No listings available for this channel" not in r])
+                    usable = any(stop>now and start<soon for start,stop in map(programme_interval,rows))
+                    normalized[cid] = (rows, current_real_until(rows,now)) if usable else ([],None)
+                rows, coverage = normalized[cid]
+                if not rows:
                     continue
                 found[(key, url)] = (cid, method)
-                current_coverage[(key,url)]=current_real_until(rows,now)
+                current_coverage[(key,url)]=coverage
                 programmes[(url, cid)] = rows
                 channel_meta[(url, cid)] = index.by_id[cid]
                 used += 1
@@ -769,14 +777,20 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
     tmp_out = GUIDE_OUTPUT.with_suffix(".tmp")
     generic_names = []
     epg_urls = [u for _, u in epg_lines]
-    with gzip.open(tmp_out, "wt", encoding="utf-8", compresslevel=9) as out:
+    derived = {}
+    emitted = 0
+    with tempfile.TemporaryFile(mode="w+t",encoding="utf-8") as body, gzip.open(tmp_out, "wt", encoding="utf-8", compresslevel=6) as out:
         out.write('<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="ledger">\n')
-        bodies: list[str] = []
+        def write_rows(rows):
+            for row in rows:
+                body.write(row+"\n")
         for c in chans:
             oid = run.stable_id(c["key"])
             decision=prep.get("decisions",{}).get(oid,{})
             display = run.normalized_channel_name(c["entry"],decision=decision,reference=now)
             display=taxonomy.local_display_name(display,decision)
+            emit = emit_keys is None or c["key"] in emit_keys
+            emitted += int(emit)
             hit = result.get(c["key"])
             if hit:
                 url, cid, method = hit
@@ -784,38 +798,43 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
                 names = [display] + [n for n in meta.names if n != c["name"] and n!=display][:2]
                 if display!=c["name"]:
                     names=[display]+[events.central_label(n,now) for n in names[1:]]
-                out.write(f"<channel id={quoteattr(oid)}>")
-                for dn in names:
-                    out.write(f"<display-name>{escape(dn)}</display-name>")
-                if meta.icon:
-                    out.write(f"<icon src={quoteattr(meta.icon)}/>")
-                out.write("</channel>\n")
-                rows = ordered_programmes(programmes[(url, cid)])
-                last_stop = win_start
-                for raw in rows:
-                    start,stop=programme_interval(raw)
-                    if start>last_stop:
-                        bodies.extend(generic_programmes(oid,display,last_stop,min(start,win_end),align=False))
-                    bodies.append(_retarget(tag_title(raw, c["name"], sched), oid))
-                    last_stop=max(last_stop,stop)
-                # Fill any gap after the listings end with generic blocks.
-                if last_stop < win_end:
-                    bodies.extend(generic_programmes(oid, display, last_stop, win_end, align=False))
-                genre_count: dict[str, int] = {}
-                for raw in rows:
-                    if b"No listings available for this channel" in raw:
-                        continue
-                    a = re.search(rb'start="([^"]+)"', raw)
-                    b = re.search(rb'stop="([^"]+)"', raw)
-                    st = parse_time(a.group(1).decode()) if a else None
-                    en = parse_time(b.group(1).decode()) if b else None
-                    minutes = max(1,min(720,int((en-st).total_seconds()/60))) if st and en else 1
-                    for genre in set(CATEGORY_RE.findall(raw)):
-                        genre = escape_back(genre.decode("utf-8","replace")).strip()
-                        if genre:
-                            genre_count[genre] = genre_count.get(genre,0)+minutes
-                top = sorted(genre_count,key=lambda g:-genre_count[g])[:3]
-                ev = live_listings(rows) if MATCH_CONFIDENCE[method]>=90 else []
+                rows = programmes[(url, cid)]
+                if emit:
+                    out.write(f"<channel id={quoteattr(oid)}>")
+                    for dn in names:
+                        out.write(f"<display-name>{escape(dn)}</display-name>")
+                    if meta.icon:
+                        out.write(f"<icon src={quoteattr(meta.icon)}/>")
+                    out.write("</channel>\n")
+                    last_stop = win_start
+                    for raw in rows:
+                        start,stop=programme_interval(raw)
+                        if start>last_stop:
+                            write_rows(generic_programmes(oid,display,last_stop,min(start,win_end),align=False))
+                        write_rows((_retarget(tag_title(raw, c["name"], sched), oid),))
+                        last_stop=max(last_stop,stop)
+                    if last_stop < win_end:
+                        write_rows(generic_programmes(oid, display, last_stop, win_end, align=False))
+                if (url,cid) not in derived:
+                    genre_count: dict[str, int] = {}
+                    for raw in rows:
+                        if b"No listings available for this channel" in raw:
+                            continue
+                        a = re.search(rb'start="([^"]+)"', raw)
+                        b = re.search(rb'stop="([^"]+)"', raw)
+                        st = parse_time(a.group(1).decode()) if a else None
+                        en = parse_time(b.group(1).decode()) if b else None
+                        minutes = max(1,min(720,int((en-st).total_seconds()/60))) if st and en else 1
+                        for genre in set(CATEGORY_RE.findall(raw)):
+                            genre = escape_back(genre.decode("utf-8","replace")).strip()
+                            if genre:
+                                genre_count[genre] = genre_count.get(genre,0)+minutes
+                    top = sorted(genre_count,key=lambda g:-genre_count[g])[:3]
+                    ev = live_listings(rows)
+                    derived[(url,cid)] = (genre_count,top,ev)
+                genre_count,top,ev = derived[(url,cid)]
+                if MATCH_CONFIDENCE[method]<90:
+                    ev=[]
                 if ev:
                     events_out[c["key"]] = ev
                 origin = "own playlist guide" if url not in epg_urls else \
@@ -828,17 +847,18 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
                                      "guide_call_signs":sorted(callsigns(cid,*meta.names)),
                                      "current_real_until":(current_coverage[(c["key"],url)].isoformat() if current_coverage.get((c["key"],url)) else "")}
             else:
-                out.write(f"<channel id={quoteattr(oid)}><display-name>{escape(display)}</display-name></channel>\n")
-                bodies.extend(generic_programmes(oid, display, win_start, win_end))
+                if emit:
+                    out.write(f"<channel id={quoteattr(oid)}><display-name>{escape(display)}</display-name></channel>\n")
+                    write_rows(generic_programmes(oid, display, win_start, win_end))
                 epg_map[c["key"]] = {"method":"generic","confidence":0,"verified":False,"source_tvg_id":c["tvg"],"current_real_until":""}
                 label = "generic guide"
                 generic_names.append(f"[{sources[c['order']][0]}] {c['name']}")
             methods[label] = methods.get(label, 0) + 1
-        for b in bodies:
-            out.write(b)
-            out.write("\n")
+        body.seek(0)
+        shutil.copyfileobj(body,out)
         out.write("</tv>\n")
     tmp_out.replace(GUIDE_OUTPUT)
+    log(f"guide: emitted {emitted}/{len(chans)} candidate channel identities")
 
     MAP_FILE.parent.mkdir(parents=True, exist_ok=True)
     MAP_FILE.write_text(json.dumps(epg_map, indent=0, sort_keys=True) + "\n", encoding="utf-8")

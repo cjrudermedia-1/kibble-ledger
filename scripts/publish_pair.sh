@@ -22,7 +22,9 @@ if [ "$guide_built" != true ]; then
   git show "$old_guide:ledger.xml.gz" > ledger.xml.gz
 fi
 test -s ledger.xml.gz
-overlay=$(python3 scripts/event_epg.py)
+overlay_args=()
+if [ "${COMPACT_GUIDE:-0}" = 1 ]; then overlay_args+=(--prune); fi
+overlay=$(python3 scripts/event_epg.py "${overlay_args[@]}")
 case "$overlay" in changed|unchanged) ;; *) echo "::error::Unexpected event overlay result"; exit 1;; esac
 if [ "$guide_built" = true ] || [ "$overlay" = changed ]; then
   if [ -n "$old_guide" ]; then

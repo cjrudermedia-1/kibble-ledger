@@ -28,6 +28,8 @@ jobs:
           bash -n scripts/publish_pair.sh
           python3 scripts/test_atomic_publish.py
           python3 scripts/test_pipeline.py
+          python3 scripts/test_event_epg.py
+          python3 scripts/test_optimization.py
       - name: Before and after snapshot audit
         if: always()
         env:
@@ -76,6 +78,8 @@ jobs:
           bash -n scripts/publish_pair.sh
           python3 scripts/test_atomic_publish.py
           python3 scripts/test_pipeline.py
+          python3 scripts/test_event_epg.py
+          python3 scripts/test_optimization.py
 
   preference-source-preview:
     if: github.event_name == 'pull_request' && startsWith(github.head_ref, 'review/lineup-preferences')

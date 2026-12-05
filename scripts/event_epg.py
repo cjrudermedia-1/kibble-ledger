@@ -146,8 +146,9 @@ def update_programme(el,wanted):
         changed=True
     return changed
 
-def overlay(playlist, epg):
+def overlay(playlist, epg, prune=False):
     enabled,entries=plan(playlist)
+    wanted_ids={e.attr('tvg-id') for e in run.parse(Path(playlist).read_text(encoding='utf-8-sig'))} if prune else None
     path=Path(epg)
     changed=False
     matched=set()
@@ -170,6 +171,14 @@ def overlay(playlist, epg):
                         out.write(header[:-3]+b">\n")
                     continue
                 if depth==2:
+                    if wanted_ids is not None and el.tag in ("channel","programme"):
+                        cid=el.get("id" if el.tag=="channel" else "channel","")
+                        if cid not in wanted_ids:
+                            changed=True
+                            root.remove(el)
+                            el.clear()
+                            depth-=1
+                            continue
                     if el.tag=="programme":
                         wanted=expected(el,entries)
                         if wanted:
@@ -196,8 +205,9 @@ def main():
     p=argparse.ArgumentParser()
     p.add_argument("--playlist",default="ledger.m3u")
     p.add_argument("--guide",default="ledger.xml.gz")
+    p.add_argument("--prune",action="store_true")
     a=p.parse_args()
-    report=overlay(a.playlist,a.guide)
+    report=overlay(a.playlist,a.guide,prune=a.prune)
     print(json.dumps(report),file=sys.stderr)
     if report["unmatched_channels"]:
         print("::warning::Some Live channels have no safely matching programme; no start time invented.",file=sys.stderr)

@@ -50,6 +50,7 @@ def scope(prep,results,previous,health,now=None):
         verdict=(results.get(key) or [None])[0]
         # Conservative superset: prior published/recent, any pass, and dedicated
         # events eligible for early insertion. Final publish prunes exact IDs.
+        if verdict==run.VOD or (h.get("vod") and verdict!=run.ALIVE):continue
         if not run.CHECK_LINKS or key in previous or verdict==run.ALIVE or run.is_good(h.get("h","")) or now-int(h.get("ok",0))<run.KEEP_LISTED_H*3600 or events.is_event_feed(e.name):
             out.add(key)
     return out
@@ -109,7 +110,8 @@ def execute(work):
     oldplan=events.load_json(PLAN)
     selected=scope(prep,read_results(work),previous,run.load_health())
     if not selected:raise ValueError("No candidate guide scope")
-    mode,affected=choose_mode(oldplan if old_ok else {},gh,records,selected,previous,oldmap,oldmeta,time.time())
+    inventory=set(oldplan.get("emitted",[])) if old_ok and "emitted" in oldplan else previous
+    mode,affected=choose_mode(oldplan if old_ok else {},gh,records,selected,inventory,oldmap,oldmeta,time.time())
     # A priority network's missing real coverage must be retried promptly.
     now=events.utcnow()
     if mode!="full":
@@ -143,7 +145,8 @@ def execute(work):
         write_json(guide.EVENTS_FILE,{"format":2,"built":oldevents.get("built",freshevents.get("built","")),"channels":merged_events})
         methods=Counter(v.get("method","generic") for v in mergedmap.values())
         write_json(guide.META_FILE,dict(oldmeta,plan=guide.plan_hash(prep,epg_lines),methods=methods,incremental_at=int(time.time())))
-    write_json(PLAN,{"global":gh,"records":records})
+    reserve={k for _,e in run.prep_entries(prep) if events.is_event_feed(e.name) for k in [e.url.split("|",1)[0]]}
+    write_json(PLAN,{"global":gh,"records":records,"emitted":sorted(selected),"reserve":sorted(reserve&selected)})
     (work/"guide-built").write_text("1")
     return True
 

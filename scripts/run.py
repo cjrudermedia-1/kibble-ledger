@@ -78,6 +78,7 @@ import subprocess
 import os
 import re
 import socket
+import sync_policy
 import sys
 import time
 import urllib.error
@@ -1022,8 +1023,8 @@ def check_stream(entry: Entry) -> tuple[str, str]:
     url = entry.url.split("|", 1)[0]
     with host_slot(url):
         verdict, reason = check_once(entry)
-        if RETRY_FAILURES and verdict != VOD and is_failure(verdict) and not is_permanent(reason):
-            time.sleep(2)
+        if RETRY_FAILURES and verdict != VOD and is_failure(verdict) and not is_permanent(reason) and not is_throttled(verdict,reason):
+            time.sleep(random.uniform(1.5,4.0))
             verdict2, reason2 = check_once(entry)
             if not is_failure(verdict2):
                 return verdict2, reason2 + " (passed on retry)"
@@ -1639,7 +1640,9 @@ def shard_of(url_key: str, shards: int) -> int:
 def stage_check(prep: dict, shard: int = 0, shards: int = 1) -> dict[str, list[str]]:
     """Check the streams of one shard. Returns {url_key: [verdict, reason]}."""
     merged = prep_entries(prep)
-    mine = [e for _, e in merged if shard_of(e.url.split("|", 1)[0], shards) == shard]
+    scheduled = set(prep.get("check_keys",[])) if "check_keys" in prep else None
+    mine = [e for _, e in merged if (scheduled is None or e.url.split("|",1)[0] in scheduled)
+            and sync_policy.shard(e.url.split("|", 1)[0], shards) == shard]
     if REQUIRE_FFMPEG and not FFMPEG:
         log(f"shard {shard + 1}/{shards}: FFmpeg is not available, so {len(mine)} streams were not "
             f"checked this run; they keep their last status")
@@ -1648,7 +1651,8 @@ def stage_check(prep: dict, shard: int = 0, shards: int = 1) -> dict[str, list[s
     # Preserve established playback coverage before testing new candidates.
     # Within each tier the randomized order still spreads host requests.
     previous_keys={e.url.split("|",1)[0] for e in parse(OUTPUT.read_text(encoding="utf-8"))} if OUTPUT.exists() else set()
-    mine.sort(key=lambda e: (e.url.split("|",1)[0] not in previous_keys, not e.attr("group-title").startswith("Local Stations - ")))
+    previous_keys.update(prep.get("published_keys",[]))
+    mine=list(sync_policy.fair_order(mine,previous_keys))
     log(f"shard {shard + 1}/{shards}: checking {len(mine)} of {len(merged)} streams with "
         f"{'FFmpeg' if FFMPEG else 'HTTP only (FFmpeg not found)'}{', strict' if STRICT else ''}")
     t0 = time.monotonic()
@@ -1664,8 +1668,7 @@ def stage_check(prep: dict, shard: int = 0, shards: int = 1) -> dict[str, list[s
         except Exception as err:
             verdict, reason = UNKNOWN, str(err)
         if is_throttled(verdict, reason):
-            throttled += 1  # not judged this run; keeps its last status
-            continue
+            throttled += 1  # record a cooldown, never a failed playback sample
         results[futures[fut].url.split("|", 1)[0]] = [verdict, input_safety.redacted(reason)]
     if throttled:
         log(f"shard {shard + 1}/{shards}: {throttled} streams answered 'too many requests'; "
@@ -1720,6 +1723,8 @@ def refresh_publish_categories(prep):
 
 def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
     prep=refresh_publish_categories(prep)
+    throttles={k:v for k,v in results.items() if len(v)==2 and is_throttled(*v)}
+    results={k:v for k,v in results.items() if k not in throttles}
     sources = [tuple(s) for s in prep["sources"]]
     prune_cache(sources)
     status, found, epg_urls = prep["status"], prep["found"], prep["epg"]
@@ -1767,13 +1772,18 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
             keep = []
             not_working: list = []
             now_ts = int(time.time())
+            previous_keys={e.url.split("|",1)[0] for e in previous.values()}
             for item in merged:
                 key = item[1].url.split("|", 1)[0]
                 rec = dict(health.get(key) or {})
                 hist = rec.get("h", "")
                 was_good = is_good(hist)
                 verdict, reason = results.get(key, (None, ""))
+                if key in throttles:
+                    rec.update(sync_policy.throttle(rec,now_ts,key in previous_keys))
                 if verdict is not None:
+                    rec["checked"]=now_ts
+                    rec.pop("retry_at",None);rec.pop("throttle_count",None)
                     failed = is_failure(verdict)
                     hist = (hist + ("F" if failed else "P"))[-WINDOW:]
                     if failed:
@@ -1796,15 +1806,18 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
                     # so a scheduled TiviMate recording still finds its channel.
                     if now_ts - int(rec.get("ok", 0)) < KEEP_LISTED_H * 3600:
                         not_working.append(item)
-                if hist:
+                if hist or key in throttles or rec.get("retry_at"):
                     metrics = health_metrics(hist, reason if verdict == ALIVE else "")
                     if verdict is None and isinstance(rec.get("metrics"),dict):
                         metrics = rec["metrics"]
                     rec["metrics"] = metrics
-                    new_health[key] = {k: rec[k] for k in ("h", "why", "ok", "metrics") if k in rec}
+                    new_health[key] = {k: rec[k] for k in ("h", "why", "ok", "metrics","checked","retry_at","throttle_count") if k in rec}
             current_keys={u.split("|",1)[0] for _,_,u,_ in prep["entries"]}
             for key in quarantine & current_keys:
-                new_health[key] = {"h":"F","why":"vod: positive on-demand evidence","vod":True}
+                rec=dict(health.get(key,{}) or {})
+                if key in results:rec["checked"]=now_ts
+                if key in throttles:rec.update(sync_policy.throttle(rec,now_ts,key in previous_keys))
+                new_health[key] = {**{k:rec[k] for k in ("checked","retry_at","throttle_count") if k in rec},"h":"F","why":"vod: positive on-demand evidence","vod":True}
             save_health(new_health)
         merged = keep
         log(f"left out {sum(dead_counts)} streams")
@@ -2059,8 +2072,19 @@ def main() -> int:
             print("none")  # nothing to check; the workflow skips the rest
             return 0
         work.mkdir(parents=True, exist_ok=True)
+        mode=os.getenv("SYNC_MODE","full")
+        health=load_health()
+        previous={e.url.split("|",1)[0] for e in parse(OUTPUT.read_text(encoding="utf-8"))} if OUTPUT.exists() else set()
+        now=int(time.time())
+        prep["mode"]=mode
+        prep["started"]=now
+        prep["published_keys"]=sorted(previous)
+        prep["check_keys"]=[e.url.split("|",1)[0] for _,e in prep_entries(prep)
+            if sync_policy.due(e.url.split("|",1)[0],e,health.get(e.url.split("|",1)[0],{}),
+                e.url.split("|",1)[0] in previous,mode,events.is_event_feed(e.name),now)]
         (work / "prep.json").write_text(json.dumps(prep), encoding="utf-8")
-        print(len(prep["entries"]))
+        log(f"sync mode {mode}: {len(prep['check_keys'])}/{len(prep['entries'])} stream checks due")
+        print(len(prep["check_keys"]))
         return 0
     prep = json.loads((work / "prep.json").read_text(encoding="utf-8"))
     if args.stage == "check":
@@ -2076,7 +2100,14 @@ def main() -> int:
             results.update(json.loads(path.read_text(encoding="utf-8")))
         except (OSError, ValueError) as err:
             log(f"could not read {path}: {err}")
-    return stage_publish(prep, results)
+    code=stage_publish(prep, results)
+    if code==0 and prep.get("mode") in ("full","light"):
+        state=events.load_json(Path(".schedule/sync-state.json"))
+        state.update(last_mode=prep["mode"],last_started=prep["started"])
+        if prep["mode"]=="full":state["last_full_started"]=prep["started"]
+        Path(".schedule").mkdir(exist_ok=True)
+        Path(".schedule/sync-state.json").write_text(json.dumps(state,sort_keys=True)+"\n")
+    return code
 
 
 if __name__ == "__main__":

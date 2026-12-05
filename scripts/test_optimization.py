@@ -9,6 +9,7 @@ import guide
 import run
 import guide_sync
 import guide_cache
+import sync_policy
 
 def test_prune():
     with tempfile.TemporaryDirectory() as temp:
@@ -49,6 +50,18 @@ def test_incremental():
         assert [x.get("id") for x in root.findall("channel")]==["a","b","c"]
         assert [x.get("channel") for x in root.findall("programme")]==["a","b","c"]
 
+def test_schedule():
+    now=100000
+    assert sync_policy.select_mode(True,now-1800,now)=="light"
+    assert sync_policy.select_mode(True,now-3600,now)=="full"
+    assert sync_policy.select_mode(False,now-60,now)=="full"
+    assert not sync_policy.due("x",None,{},False,"light",False,now)
+    assert sync_policy.due("x",None,{},True,"light",False,now)
+    assert not sync_policy.due("x",None,{"h":"FFFFFF","checked":now-3600},False,"full",False,now)
+    assert sync_policy.due("x",None,{"h":"FFFFFF","checked":now-13*3600},False,"full",False,now)
+    assert len({sync_policy.shard("https://example.invalid/"+str(i),20) for i in range(1000)})<=4
+    assert sync_policy.throttle({},now,True)["retry_at"]==now+900
+
 if __name__=="__main__":
-    test_prune();test_fuzzy();test_incremental()
+    test_prune();test_fuzzy();test_incremental();test_schedule()
     print("Guide scope, idempotence, matching and time cache tests passed.")

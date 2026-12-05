@@ -19,7 +19,9 @@ def paths(url):
     return p.with_suffix(".xml"),p.with_suffix(".json")
 
 def meta(path):
-    try:return json.loads(path.read_text())
+    try:
+        data=json.loads(path.read_text())
+        return data if isinstance(data,dict) else {}
     except (OSError,ValueError,AttributeError):return {}
 
 def valid(blob,data,age):

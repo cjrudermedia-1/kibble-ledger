@@ -66,7 +66,7 @@ MAP_FILE = Path(os.getenv("EPG_MAP_FILE", ".schedule/epg-map.json"))
 META_FILE = Path(os.getenv("GUIDE_META_FILE", ".schedule/guide-meta.json"))
 DOWNLOAD_TIMEOUT = 120
 # Bump when the guide format changes, so the next run rebuilds it.
-GUIDE_FORMAT = 9  # bump to force one rebuild after a format change (5: LIVE/REPLAY title tags)
+GUIDE_FORMAT = 10  # bump to force one rebuild after a format change (5: LIVE/REPLAY title tags)
 FUZZY_CUTOFF = {"strict": 1.01, "balanced": 0.97, "aggressive": 0.97}.get(MATCHING, 0.97)
 USE_CALLSIGN = MATCHING != "strict"
 
@@ -181,6 +181,7 @@ def language_signature(*texts):
 def provider_namespace(text):
     t=text.casefold()
     if "epgshare01" in t:return "epgshare"
+    if "epg.pw" in t:return "epgpw"
     if "acidjesuz/epgtalk" in t:return "epgtalk"
     for names,provider in [(("pluto","plu-"),"pluto"),(("samsung","sam-","stv-"),"samsung"),(("plex",),"plex"),(("roku","rok-"),"roku")]:
         if any(n in t for n in names):
@@ -352,7 +353,7 @@ class Index:
         # A national/FAST brand cannot inherit a local affiliate's guide. An
         # explicit matching digital subchannel is allowed, not the main station.
         if identity and identity[0] not in ("Local Stations","Local News") and target_calls:
-            if not (source_calls==target_calls and ((source_sub and source_sub==target_sub) or (exact and identity[0]=="General TV Networks" and taxonomy.norm(identity[1]) in {"abc","cbs","fox","nbc","cw","pbs"} and not source_sub and not target_sub and tvg_id.casefold()==cid.casefold()))):
+            if not (source_calls==target_calls and ((source_sub and source_sub==target_sub) or (exact and identity[0]=="General TV Networks" and taxonomy.norm(identity[1]) in {"abc","cbs","fox","nbc","cw","pbs"} and not source_sub and not target_sub))):
                 return False
         if source_calls and source_calls==target_calls:
             sa,sb=station_service(*a),station_service(*b)
@@ -556,6 +557,23 @@ def plan_hash(prep: dict, epg_lines: list[tuple[str, str]]) -> str:
     return h.hexdigest()[:16]
 
 
+def priority_network(name,tvg_id=""):
+    """Provider explicitly selected these station IDs; never guess an affiliate."""
+    rule=taxonomy.CONFIG.get("priority_network_epg",{}).get(taxonomy.norm(taxonomy.plain_name(name)))
+    return rule if rule and tvg_id.casefold()==rule["source_id"].casefold() else None
+
+
+def current_real_until(rows, now):
+    """Continuous current real coverage; future-only listings do not count."""
+    end=now
+    for raw in rows:
+        st,en=programme_interval(raw)
+        if not st or not en or en<=end:continue
+        if st>end:break
+        end=max(end,en)
+    return end if end>now else None
+
+
 def is_due(prep: dict, epg_lines: list[tuple[str, str]], force: bool) -> bool:
     if force:
         return True
@@ -569,6 +587,14 @@ def is_due(prep: dict, epg_lines: list[tuple[str, str]], force: bool) -> bool:
     age_h = (time.time() - meta.get("built", 0)) / 3600
     if age_h < 0 or age_h >= GUIDE_REFRESH_H or not MAP_FILE.exists() or not EVENTS_FILE.exists():
         return True
+    saved=events.load_json(MAP_FILE)
+    now=events.utcnow()
+    for _,e in run.prep_entries(prep):
+        if priority_network(e.name,e.attr("tvg-id")):
+            coverage=events.parse_iso((saved.get(e.url.split("|",1)[0]) or {}).get("current_real_until",""))
+            if not coverage or coverage<=now:
+                log("guide: priority network real coverage expired or missing; retrying guide sources")
+                return True
     log(f"guide: built {age_h:.1f}h ago, next rebuild after {GUIDE_REFRESH_H:g}h")
     return False
 
@@ -600,6 +626,7 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
 
     # Load every guide once, recording which channels each one can serve.
     found: dict[tuple[str, str], tuple[str, str]] = {}   # (key, url) -> (guide channel id, method)
+    current_coverage: dict[tuple[str,str], dt.datetime | None] = {}
     programmes: dict[tuple[str, str], list[bytes]] = {}
     channel_meta: dict[tuple[str, str], GuideChannel] = {}
     source_stats = []
@@ -659,6 +686,7 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
                 if not any(programme_interval(r)[1]>now and programme_interval(r)[0]<soon for r in rows):
                     continue
                 found[(key, url)] = (cid, method)
+                current_coverage[(key,url)]=current_real_until(rows,now)
                 programmes[(url, cid)] = rows
                 channel_meta[(url, cid)] = index.by_id[cid]
                 used += 1
@@ -677,7 +705,14 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
     # name-based matches from guides listed higher.
     for c in chans:
         hits = [(url, found[(c["key"], url)]) for url in c["candidates"] if (c["key"], url) in found]
-        hits.sort(key=lambda h: -MATCH_CONFIDENCE[h[1][1]])
+        priority=priority_network(c["name"],c["tvg"])
+        if priority:
+            # Same-station evidence is mandatory, including mapped numeric IDs.
+            hits=[h for h in hits if callsigns(h[1][0],*channel_meta[(h[0],h[1][0])].names)=={priority["call_sign"]}]
+        def rank(hit):
+            url,(_,method)=hit
+            return (bool(current_coverage.get((c["key"],url))) if priority else False,MATCH_CONFIDENCE[method])
+        hits.sort(key=rank,reverse=True)
         if hits:
             url, (cid, method) = hits[0]
             # Equal-strength candidates with contradictory identities abstain.
@@ -685,7 +720,7 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
             sig = (callsigns(cid,*meta.names),subchannel_signature(cid,*meta.names),feed_signature(cid,*meta.names),country_signature(cid,*meta.names))
             conflict = False
             for other_url,(other_id,other_method) in hits[1:]:
-                if MATCH_CONFIDENCE[other_method] != MATCH_CONFIDENCE[method]:
+                if rank((other_url,(other_id,other_method))) != rank((url,(cid,method))):
                     break
                 other = channel_meta[(other_url,other_id)]
                 alt = (callsigns(other_id,*other.names),subchannel_signature(other_id,*other.names),feed_signature(other_id,*other.names),country_signature(other_id,*other.names))
@@ -769,11 +804,14 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
                 label = f"{origin} ({method})"
                 epg_map[c["key"]] = {"logo":meta.icon,"guide_id":cid,"method":method,"source":origin,
                                      "confidence":MATCH_CONFIDENCE[method],"verified":MATCH_CONFIDENCE[method]>=90,
-                                     "genre_minutes":genre_count,"genres":top}
+                                     "genre_minutes":genre_count,"genres":top,
+                                     "source_tvg_id":c["tvg"],"guide_names":meta.names[:5],
+                                     "guide_call_signs":sorted(callsigns(cid,*meta.names)),
+                                     "current_real_until":(current_coverage[(c["key"],url)].isoformat() if current_coverage.get((c["key"],url)) else "")}
             else:
                 out.write(f"<channel id={quoteattr(oid)}><display-name>{escape(display)}</display-name></channel>\n")
                 bodies.extend(generic_programmes(oid, display, win_start, win_end))
-                epg_map[c["key"]] = {"method":"generic","confidence":0,"verified":False}
+                epg_map[c["key"]] = {"method":"generic","confidence":0,"verified":False,"source_tvg_id":c["tvg"],"current_real_until":""}
                 label = "generic guide"
                 generic_names.append(f"[{sources[c['order']][0]}] {c['name']}")
             methods[label] = methods.get(label, 0) + 1

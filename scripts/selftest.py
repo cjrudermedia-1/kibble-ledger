@@ -290,6 +290,11 @@ def test_categories() -> None:
     for (name, group), cat in want.items():
         got = c.categorize(name, group)
         check(f"category {name!r}", got == cat, f"got {got}")
+    for name,cat in [("WeatherNation (Buddy)","Weather"),("Fox Weather","Weather"),("INSP","Westerns"),
+                     ("MotoAmerica TV","Sports - Racing & Motorsports"),("Tooncast (720p)","Kids"),
+                     ("HBO Xtreme Latin America (1080p)","Movies"),("GEB Network KBPX-LD","Religious"),
+                     ("Mark Rober TV","Technology & Creators"),("RugbyPass TV","Sports - Rugby")]:
+        check("audited channel "+name,c.classify(name,"TV")["category"]==cat,str(c.classify(name,"TV")))
     check("genre fallback", c.categorize("Zzq", "Samsung TV Plus", ["Reality", "Drama"]) == "Reality")
     check("host fallback", c.categorize("Zzq", "", None, "https://livestream.telvue.com/x/y.m3u8")
           == "Government & Public Access")
@@ -476,6 +481,19 @@ def test_stricter_classification_and_matching():
     for name,cid in zip(("CBS","CW","Fox","NBC"),locals):
         check("explicit affiliate "+name,local_idx.match(cid,name)==(cid,"id"))
     check("unrelated affiliate rejected",local_idx.match("WCBS-DT.us_locals1","Doctor Who Classic") is None)
+    alt=guide.Index({"470335":guide.GuideChannel("470335",["WGN-DT"],""),
+                     "470816":guide.GuideChannel("470816",["WFXT-DT"],"")},"epgpw")
+    check("CW same-station alternate guide",alt.match("WGN-DT.us_locals1","CW")==("470335","override"))
+    check("Fox same-station alternate guide",alt.match("WFXT-DT.us_locals1","Fox")==("470816","override"))
+    check("no arbitrary affiliate for generic CW",alt.match("","CW") is None)
+    check("no arbitrary affiliate for generic Fox",alt.match("","Fox") is None)
+    check("CW priority source identity",guide.priority_network("CW","WGN-DT.us_locals1")["call_sign"]=="WGN")
+    check("wrong affiliate not priority",guide.priority_network("CW","WFXT-DT.us_locals1") is None)
+    now=dt.datetime(2026,12,5,22,tzinfo=dt.timezone.utc)
+    rows=[b'<programme start="20261205230000 +0000" stop="20261206000000 +0000"><title>Future</title></programme>']
+    check("future real listings not current coverage",guide.current_real_until(rows,now) is None)
+    rows.insert(0,b'<programme start="20261205210000 +0000" stop="20261205230000 +0000"><title>Current</title></programme>')
+    check("continuous current real coverage",guide.current_real_until(rows,now)==dt.datetime(2026,12,6,tzinfo=dt.timezone.utc))
     east="Comedy.Central.HD.us2"
     west="Comedy.Central.HD.(Pacific).us2"
     idx=guide.Index({x:guide.GuideChannel(x,[x],"") for x in (east,west)},"epgshare")

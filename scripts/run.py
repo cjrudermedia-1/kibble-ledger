@@ -1945,6 +1945,14 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
     recording_safety_check(old, merged, sources)
     import audit
     audit.write_publish_audit(previous, merged, prep.get('decisions', {}), epg_map, live)
+    category_evidence={}
+    for _,e in merged:
+        cid=e.attr("tvg-id")
+        d=prep.get("decisions",{}).get(cid,{})
+        category_evidence[cid]={k:d.get(k) for k in ("category","confidence","reason","review","canonical_name","source_group")}
+    evidence_path=Path(".schedule/category-evidence.json")
+    evidence_path.parent.mkdir(parents=True,exist_ok=True)
+    evidence_path.write_text(json.dumps(category_evidence,ensure_ascii=False,sort_keys=True,separators=(",",":"))+"\n",encoding="utf-8")
     if "legacy_history" in prep:
         Path(".schedule").mkdir(exist_ok=True)
         Path(".schedule/classification-legacy.json").write_text(json.dumps(prep["legacy_history"],sort_keys=True)+"\n",encoding="utf-8")

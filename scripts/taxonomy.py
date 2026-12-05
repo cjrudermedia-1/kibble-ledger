@@ -227,6 +227,8 @@ def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id="")
         else:
             reason += "; competing category: " + ranked[1][1]
             score, cat = min(score, 69), "Other"
+    if alias and not explicit_event:
+        cat, score, reason = alias[0], SCORES["alias"], "canonical alias: " + alias[1]
     if score < SCORES["provisional"]:
         cat = "Other"
     if cat=="Other" and db_cat and db_cat not in ("Adult","General TV Networks","Entertainment") and "competing category" not in reason:

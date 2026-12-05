@@ -24,7 +24,7 @@ def digest(path):
             h.update(data)
     return h.hexdigest()
 
-def validate(playlist,epg,expected_url="",now=None,strict=True):
+def validate(playlist,epg,expected_url="",now=None,strict=True,qa_path=None):
     now=now or dt.datetime.now(dt.timezone.utc)
     text=Path(playlist).read_text(encoding="utf-8-sig")
     lines=text.splitlines()
@@ -59,6 +59,11 @@ def validate(playlist,epg,expected_url="",now=None,strict=True):
     overlay_enabled,event_plan=event_epg.plan(playlist)
     annotated=set(); annotated_known=set(); annotation_rows=0
     channel_ids=set(); programmes=Counter(); current=set(); actual=set()
+    current_real=set(); real_counts=Counter(); generic_counts=Counter()
+    current_titles={}; current_stops={}
+    mappings=run.events.load_json(Path(".schedule/epg-map.json")) if qa_path else {}
+    evidence=run.events.load_json(Path(".schedule/category-evidence.json")) if qa_path else {}
+    priority_ids={e.attr("tvg-id"):e for e in entries if e.attr("group-title")=="General TV Networks" and run.events.taxonomy.norm(run.events.taxonomy.plain_name(e.name)) in ("cw","fox")}
     intervals={}; bad_intervals=0; overlap=0; root=None; total=0
     # A gzip CRC/truncation failure raises before the pair can be published.
     if Path(epg).stat().st_size>run.MAX_OUTPUT_BYTES:raise ValueError("Guide exceeds safe output size")
@@ -93,8 +98,15 @@ def validate(playlist,epg,expected_url="",now=None,strict=True):
                         if event_plan[cid]["start"] is not None: annotated_known.add(cid)
                     elif any(suffixes):
                         raise ValueError(f"Stale event description suffix for {cid}")
-                if st<=now<en:current.add(cid)
-                if "No listings available for this channel" not in (el.findtext("desc") or ""):actual.add(cid)
+                generic=any(event_epg.GENERIC in "".join(d.itertext()) for d in el.findall("desc"))
+                if cid in ids:
+                    (generic_counts if generic else real_counts)[cid]+=1
+                    if st<=now<en:
+                        current.add(cid)
+                        if not generic:current_real.add(cid)
+                        current_titles[cid]=el.findtext("title") or ""
+                        current_stops[cid]=en.isoformat()
+                if not generic:actual.add(cid)
                 if cid in intervals and st<intervals[cid]:overlap+=1
                 intervals[cid]=max(intervals.get(cid,en),en)
                 root.clear()
@@ -106,7 +118,29 @@ def validate(playlist,epg,expected_url="",now=None,strict=True):
         raise ValueError(f"Guide missing {len(missing)} playlist IDs and {len(uncovered)} current listings")
     if strict and (bad_intervals or overlap):
         raise ValueError(f"Invalid XMLTV intervals: {bad_intervals}; overlapping/out-of-order programmes: {overlap}")
+    def qa_row(e):
+        cid=e.attr("tvg-id")
+        info=mappings.get(e.url.split("|",1)[0],{}) or {}
+        decision=evidence.get(cid,{}) or {}
+        return {"id":cid,"name":e.name,"group":e.attr("group-title"),"category_evidence":decision,
+                "guide_method":info.get("method","unknown"),"guide_id":info.get("guide_id",""),
+                "guide_source":info.get("source",""),"source_tvg_id":info.get("source_tvg_id",""),
+                "guide_call_signs":info.get("guide_call_signs",[]),
+                "guide_verified":bool(info.get("verified")),
+                "real_programmes":real_counts[cid],"generic_programmes":generic_counts[cid],
+                "current_real":cid in current_real,"current_title":current_titles.get(cid,""),
+                "current_stop":current_stops.get(cid,"")}
+    priority=[qa_row(e) for e in priority_ids.values()]
+    if qa_path:
+        rows=[qa_row(e) for e in entries]
+        p=Path(qa_path);p.parent.mkdir(parents=True,exist_ok=True)
+        p.write_text(json.dumps({"checked_at":now.isoformat(),"channels":rows},ensure_ascii=False,separators=(",",":"))+"\n",encoding="utf-8")
+        for row in priority:
+            if not row["current_real"] or not row["guide_verified"]:
+                print(f"::warning::Priority network {row['name']} has no verified current real listing; next guide refresh retries.",file=sys.stderr)
     return {"channels":len(ids),"guide_channels":len(channel_ids),"real_guide_channels":len(ids&actual),
+            "current_real_guide_channels":len(current_real),"current_generic_guide_channels":len(ids-current_real),
+            "priority_networks":priority,
             "current_guide_channels":len(ids&current),"programmes":total,"invalid_intervals":bad_intervals,
             "overlaps":overlap,"playlist_sha256":digest(playlist),"guide_sha256":digest(epg),
             "live_event_channels":len(event_plan),"event_description_channels":len(annotated),
@@ -125,7 +159,8 @@ def main():
     p.add_argument("--source-commit",default="")
     args=p.parse_args()
     try:
-        data=validate(args.playlist,args.guide,args.expected_url,strict=not args.legacy_guide)
+        data=validate(args.playlist,args.guide,args.expected_url,strict=not args.legacy_guide,
+                      qa_path=Path(args.manifest).with_name("channel-qa.json") if args.manifest else None)
         data.update(verified_at=dt.datetime.now(dt.timezone.utc).isoformat(),guide_commit=args.guide_commit,source_commit=args.source_commit)
         try:
             meta=json.loads(Path(".schedule/guide-meta.json").read_text(encoding="utf-8"))

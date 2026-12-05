@@ -120,7 +120,7 @@ def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id="")
     if not call:
         call = re.search(r"^(?:ABC|CBS|NBC|FOX|Fox|PBS|MNT|CW|The CW|Telemundo|UniMas|Univision)\s+(?:\(United States\)\s+)?([KW][A-Z]{3})(?:-?(?:TV|DT|LD|CD|LP|CA)\d*)?\s*$", clean)
     if call and legacy and (call.group(1).upper() not in legacy.NOT_CALL_SIGNS or re.search(r"\b"+re.escape(call.group(1))+r"-(?:TV|DT|LD|CD|LP|CA)\d*\b",clean)) and not explicit_event:
-        add("Local Stations", 94, "station-form call sign or network affiliation")
+        add("Local Stations", 96, "station-form call sign or network affiliation")
     elif re.match(r"^(?:abc|cbs|nbc|fox|cw|pbs)\s+(?:\d{1,2}\b|local\b)\s+[a-z]", low) and not explicit_event:
         add("Local Stations", 88, "affiliate and market pattern")
     if re.search(r"\b(?:webcams?|cams?|live view|earthcam)\b",low):
@@ -134,7 +134,14 @@ def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id="")
     # Strong Spanish language evidence. Do not infer a country from language.
     spanish_identity = bool(re.search(r"\b(?:en espa[nñ]ol|espa[nñ]ol|spanish|telemundo|univisi[oó]n|unim[aá]s|noticias|tudn|galavisi[oó]n|latinos?|latinas?|deportes|novelas?|estrella\s*(?:tv|news|games)|hispanic)\b|^cine\s+", low))
     if spanish_identity:
-        add("Spanish", 91, "explicit Spanish language or brand")
+        add("Spanish", 94, "explicit Spanish language or brand")
+    for provider, groups in CONFIG.get("provider_genres",{}).items():
+        if key.startswith(provider+" "):
+            mapped=groups.get(key[len(provider)+1:])
+            if mapped:
+                add(mapped,92,"provider + exact genre label")
+    if re.match(r"^(?:vevo|xite|stingray)\b",low):
+        add("Music",94,"music service brand")
     if not explicit_event and re.match(r'^\s*(NFL|NBA|NHL|MLB|MLS|WNBA)\s*:\s*\S', name, re.I):
         add('Sports - Team Channels', 93, 'dedicated team feed label')
     elif not explicit_event and sport and not alias:
@@ -171,19 +178,24 @@ def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id="")
                 continue
             add(cat, score, "name phrase: " + token)
         weights = defaultdict(int)
-        # Guide writer supplies duration-ranked genres; generic listings contribute none.
-        for rank, genre in enumerate(genres or []):
+        # Accept duration weights from verified guides; old list fixtures remain supported.
+        genre_evidence = list(genres.items()) if isinstance(genres,dict) else [(g,max(1,3-i)) for i,g in enumerate(genres or [])]
+        for genre, duration in genre_evidence:
             for cat, rx in legacy._GENRE:
                 if rx.search(genre.casefold()):
                     if cat == "Sports":
                         cat = sport_category(sport) if sport else "Sports - General Networks"
-                    weights[cat] += max(1, 3-rank)
+                    weights[cat] += max(1,int(duration))
                     break
         if weights:
             ordered = sorted(weights.items(), key=lambda x: (-x[1], x[0]))
             top, weight = ordered[0]
             if len(ordered) == 1 or weight > ordered[1][1]:
-                add(top, SCORES["genre"] if len(ordered)==1 else 77, "dominant guide genres")
+                share=weight/sum(weights.values())
+                if share>=0.6:
+                    add(top,SCORES["genre"],"dominant guide genres: "+str(round(share*100))+"% of mapped duration")
+                else:
+                    add(top,77,"provisional guide genre plurality")
     ranked = []
     for cat, evidence in candidates.items():
         best = max(s for s, _ in evidence)
@@ -222,8 +234,12 @@ def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id="")
     if override:
         cat, score, reason = override['category'], 100, 'approved override: ' + override.get('reason','configured')
         geography.update(override.get('geography',{}))
+    language = "es" if cat=="Spanish" or spanish_identity else ""
+    for label,code in (("english","en"),("hindi","hi"),("arabic","ar"),("french","fr"),("portuguese","pt"),("korean","ko"),("japanese","ja"),("german","de"),("punjabi","pa"),("urdu","ur")):
+        if not language and re.search(r"\b"+label+r"\b", source_group.casefold()):
+            language=code
     return {"category": cat, "confidence": score, "reason": reason,
             "canonical_name": alias[1] if alias else clean, "sport": comp[0] if comp else sport,
-            "competition": comp[1] if comp else "", "language": "es" if cat == "Spanish" or spanish_identity else "",
+            "competition": comp[1] if comp else "", "language": language,
             "geography": geography, "review": score < SCORES["automatic"],
             "alternatives": [{"category": c, "confidence": s} for s,c,_ in ranked[1:4]]}

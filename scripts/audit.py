@@ -6,7 +6,8 @@ from pathlib import Path
 
 FIELDS = ["tvg_id","channel","old_group","new_group","base_group","source_group","legacy_group","confidence",
           "review","reason","canonical_name","sport","competition","language","geography","epg_method","epg_identity",
-          "epg_confidence","live_status","live_event","change"]
+          "epg_confidence","live_status","live_event","change","source_exclusion","legacy_exclusion","new_exclusion",
+          "new_non_placeholder_programmes","new_placeholder_programmes"]
 def write_rows(directory, rows):
     directory = Path(directory)
     directory.mkdir(parents=True, exist_ok=True)

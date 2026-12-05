@@ -232,6 +232,10 @@ def _side_aliases(g, league):
                 continue  # short abbreviations are too collision-prone
             strong.append(a)
         if strong:
+            for family in taxonomy.CONFIG.get("team_aliases",{}).get(g.get("_competition_key",""),[]):
+                normalized=[_norm(a) for a in family]
+                if any(a in strong for a in normalized):
+                    strong=list(dict.fromkeys(strong+normalized))
             out.append((strong, school))
     return out
 
@@ -252,7 +256,7 @@ class Schedule:
                 start = parse_iso(g.get("start",""))
                 if not start:
                     continue
-                sides = _side_aliases(g, league)
+                sides = _side_aliases(dict(g,_competition_key=key), league)
                 if len(sides) == 2:
                     self.games.append((sport,league,start,g,sides))
                 else:
@@ -268,6 +272,8 @@ class Schedule:
             sport, league = explicit[:2]
         sport = sport or taxonomy.sport_identity(text)
         padded = " " + _norm(text) + " "
+        segments=re.split(r"\b(?:vs\.?|versus|v\.?|at)\s+|\s@\s",text, maxsplit=1, flags=re.I)
+        halves=[" "+_norm(s)+" " for s in segments] if len(segments)==2 else []
         matches = []
         for sp,lg,start,g,sides in self.games:
             if sport and sp != sport or not _compatible_league(league,lg):
@@ -276,17 +282,21 @@ class Schedule:
                 continue
             if near and abs((start-near).total_seconds()) > 3600:
                 continue
-            scores = []
-            for strong,school in sides:
-                hits = [a for a in strong if " "+a+" " in padded]
-                weak = [a for a in school if " "+a+" " in padded] if sport and lg in COLLEGE else []
-                if hits:
-                    scores.append(max(2 + len(a.split()) for a in hits))
-                elif weak:
-                    scores.append(1)
-                else:
-                    break
-            if len(scores) != 2:
+            def side_score(side, segment):
+                strong,school=side
+                hits=[a for a in strong if " "+a+" " in segment]
+                weak=[a for a in school if " "+a+" " in segment] if sport and lg in COLLEGE else []
+                return max((2+len(a.split()) for a in hits),default=1 if weak else 0)
+            if halves:
+                pairs=[(side_score(sides[0],halves[i]),side_score(sides[1],halves[1-i])) for i in (0,1)]
+                scores=max(pairs,key=lambda p:(min(p),sum(p)))
+            else:
+                # Without a separator, require distinct strong aliases; never reuse a shared nickname.
+                left=[a for a in sides[0][0] if " "+a+" " in padded]
+                right=[a for a in sides[1][0] if " "+a+" " in padded]
+                pairs=[(2+len(a.split()),2+len(b.split())) for a in left for b in right if a!=b and a not in b and b not in a]
+                scores=max(pairs,key=sum,default=(0,0))
+            if not all(scores):
                 continue
             if min(scores)==1 and not sport:
                 continue
@@ -391,6 +401,8 @@ def _event_status(g, start, now):
         return "completed"
     if STATUS_BAD.search(g.get("status_detail","")):
         return "unverified"
+    if re.search(r"\bdelay",g.get("status_detail",""),re.I):
+        return "delayed"
     if g.get("state") == "in":
         return "in_progress"
     if g.get("state") == "pre":
@@ -402,11 +414,15 @@ def _result(sp,lg,start,stop,title,status,confidence,method,g=None):
             "title":title,"status":status,"confidence":confidence,"method":method,
             "event_id":(g or {}).get("event_id",""),"verified":True}
 
-def find_event(name: str, listings: list, sched: Schedule, now: dt.datetime) -> dict | None:
+def find_event(name: str, listings: list, sched: Schedule, now: dt.datetime, source_group="") -> dict | None:
     horizon = now + dt.timedelta(hours=LEAD_HOURS)
     earliest = now - dt.timedelta(hours=MAX_EVENT_HOURS)
     found = []
     channel_comp = taxonomy.competition(name)
+    source_comp = taxonomy.competition(source_group)
+    if channel_comp and source_comp and not _compatible_league(channel_comp[1],source_comp[1]):
+        return None
+    channel_comp = channel_comp or source_comp
     sport_hint = channel_comp[0] if channel_comp else sport_from_text(name)
     league_hint = channel_comp[1] if channel_comp else ""
     event_time = _explicit_time(name,now)

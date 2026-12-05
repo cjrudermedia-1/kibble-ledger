@@ -1081,6 +1081,10 @@ def stage_fetch() -> dict | None:
         guide_meta = {}
     decisions = {}
     legacy_groups = {}
+    try:
+        legacy_history = json.loads(Path(".schedule/classification-legacy.json").read_text(encoding="utf-8"))
+    except (OSError,ValueError):
+        legacy_history = {}
     orig_groups: list[str] = []
     blocked_by = [0] * len(sources)
     dupes_by = [0] * len(sources)
@@ -1113,11 +1117,13 @@ def stage_fetch() -> dict | None:
             url_key = entry.url.split("|", 1)[0]
             source_group = entry.attr("group-title").strip()
             legacy_group = categories.legacy_categorize(entry.name, source_group, genres.get(url_key), url_key)
+            old_legacy_group = legacy_history.setdefault(stable_id(url_key),legacy_group)
             guide_info = guide_meta.get(url_key) or {}
-            decision = categories.classify(entry.name, source_group, guide_info.get('genres') if guide_info.get('verified') else None, url_key, entry.attr('tvg-id'))
+            decision = categories.classify(entry.name, source_group, (guide_info.get('genre_minutes') or guide_info.get('genres')) if guide_info.get('verified') else None, url_key, entry.attr('tvg-id'))
             category = decision['category']
             if rules and (is_excluded(rules, title, source_group or NO_GROUP, entry.name)
                           or is_excluded(rules, title, legacy_group, entry.name)
+                          or is_excluded(rules, title, old_legacy_group, entry.name)
                           or is_excluded(rules, title, category, entry.name)):
                 excluded_count += 1
                 continue
@@ -1155,7 +1161,7 @@ def stage_fetch() -> dict | None:
         "excluded": excluded_count,
         "blocked": blocked_by, "dupes": dupes_by, "orig_groups": orig_groups,
         "off": disabled_playlists(),
-        "decisions": decisions, "legacy_groups": legacy_groups,
+        "decisions": decisions, "legacy_groups": legacy_groups, "legacy_history": legacy_history,
         "entries": [[o, e.extinf, e.url, e.options] for o, e in merged],
     }
 
@@ -1190,7 +1196,8 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
         prev = old_state.get(key)
         if prev and not prev.get("verified"):
             prev = None  # invalidate pre-v2, potentially cross-sport state
-        ev = events.find_event(e.name, listings.get(key), sched, now)
+        decision = prep.get("decisions",{}).get(stable_id(key),{})
+        ev = events.find_event(e.name, listings.get(key), sched, now, decision.get("source_group",""))
         include = ended = False
         if ev and ev.get("verified") and ev.get("confidence",0) >= 95:
             start = events.parse_iso(ev["start"]) or now
@@ -1508,6 +1515,9 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
     recording_safety_check(old, merged, sources)
     import audit
     audit.write_publish_audit(previous, merged, prep.get('decisions', {}), epg_map, live)
+    if "legacy_history" in prep:
+        Path(".schedule").mkdir(exist_ok=True)
+        Path(".schedule/classification-legacy.json").write_text(json.dumps(prep["legacy_history"],sort_keys=True)+"\n",encoding="utf-8")
     if old == content:
         log(f"no changes ({len(merged)} channels)")
         note = (note + " No changes since the last run.").strip()

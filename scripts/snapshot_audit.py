@@ -43,6 +43,9 @@ def main():
     guide=old_guide
     listings={}
     fresh_methods={}
+    programme_counts={}
+    preview_coverage={}
+    rules=run.read_exclusions()
     if args.refresh_guide:
         import guide as gd
         directory=Path(args.out).resolve()
@@ -59,6 +62,21 @@ def main():
         fresh_methods=gd.build(prep,gd.read_epg_lines())
         guide=events.load_json(gd.MAP_FILE)
         listings=events.load_json(gd.EVENTS_FILE).get("channels",{})
+        import gzip
+        import xml.etree.ElementTree as ET
+        with gzip.open(gd.GUIDE_OUTPUT,"rb") as stream:
+            root=None
+            for typ,el in ET.iterparse(stream,events=("start","end")):
+                if typ=="start":
+                    if root is None: root=el
+                    continue
+                if el.tag=="channel": root.clear()
+                if el.tag=="programme":
+                    counts=programme_counts.setdefault(el.get("channel"),[0,0])
+                    generic="No listings available for this channel" in (el.findtext("desc") or "")
+                    counts[int(generic)]+=1
+                    root.clear()
+        preview_coverage={"real_only":sum(a>0 and b==0 for a,b in programme_counts.values()),"mixed":sum(a>0 and b>0 for a,b in programme_counts.values()),"generic_only":sum(a==0 and b>0 for a,b in programme_counts.values()),"non_placeholder_programmes":sum(a for a,b in programme_counts.values()),"placeholder_programmes":sum(b for a,b in programme_counts.values())}
         for pth in (gd.GUIDE_OUTPUT,gd.MAP_FILE,gd.META_FILE,gd.EVENTS_FILE):
             pth.unlink(missing_ok=True)
     schedule_data=events.load_json(Path(".schedule/espn.json"))
@@ -74,16 +92,23 @@ def main():
         group=orig.attr("group-title") if orig else ""
         gid=orig.attr("tvg-id") if orig else ""
         info=guide.get(key,{}) or {}
-        d=categories.classify(n,group,info.get("genres") if info.get("verified") else None,key,gid)
+        d=categories.classify(n,group,(info.get("genre_minutes") or info.get("genres")) if info.get("verified") else None,key,gid)
         d["source_group"]=group
         d["legacy_group"]=categories.legacy_categorize(n,group,info.get("genres"),key)
         old=e.attr("group-title")
-        ev=events.find_event(n,listings.get(key,[]),sched,asof) if old!="Not Working" else None
+        ev=events.find_event(n,listings.get(key,[]),sched,asof,group) if old!="Not Working" else None
         new="Not Working" if old=="Not Working" else ev["label"] if ev else d["category"]
         # Preserve exact output identity. Do not fabricate a newly matched guide.
         if not args.refresh_guide and not info.get("verified"):
             info=dict(info,method="legacy map: needs upstream revalidation",confidence=0,verified=False)
         r=audit.row(e,old,new,d,info,ev or {})
+        source=sources[source_order[key]][0] if key in source_order else e.attr("source")
+        r["source_exclusion"]=bool(run.is_excluded(rules,source,group,n))
+        r["legacy_exclusion"]=bool(run.is_excluded(rules,source,d["legacy_group"],n))
+        r["new_exclusion"]=bool(run.is_excluded(rules,source,d["category"],n))
+        counts=programme_counts.get(e.attr("tvg-id"))
+        if counts is not None:
+            r["new_non_placeholder_programmes"],r["new_placeholder_programmes"]=counts
         rows.append(r)
         ids.append(e.attr("tvg-id"))
         if old.startswith("Live:") and not ev:
@@ -94,7 +119,8 @@ def main():
                     "stable_id_mismatches":sum(e.attr("tvg-id")!=run.stable_id(e.url.split("|",1)[0]) for e in entries),
                     "cached_source_matches":sum(e.url.split("|",1)[0] in original for e in entries),
                     "preserved_display_names":len(entries),"preserved_stream_urls":len(entries),
-                    "fresh_epg_methods":fresh_methods,
+                    "fresh_epg_methods":fresh_methods,"preview_epg_coverage":preview_coverage,
+                    "new_exclusions_only":sum(r["new_exclusion"] and not (r["legacy_exclusion"] or r["source_exclusion"]) for r in rows),
                     "limitations":["Category preview, not a generated production playlist; no playback check.",
                                    "New EPG matches use current upstream listings; baseline lacks original provider IDs." if args.refresh_guide else "No fresh upstream EPG identity verification.",
                                    "Legacy EPG live evidence deliberately excluded; only schedule or freshly matched guide evidence may promote Live."]})

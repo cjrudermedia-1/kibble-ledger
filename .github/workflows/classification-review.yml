@@ -6,6 +6,9 @@ on:
     branches: [review/classification-epg-sports-v2]
 permissions:
   contents: read
+concurrency:
+  group: classification-review-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
 jobs:
   review:
     runs-on: ubuntu-latest

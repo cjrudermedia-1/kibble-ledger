@@ -423,6 +423,13 @@ def test_stricter_classification_and_matching():
         "NFL: PITTSBURGH STEELERS 4K":"Sports - Team Channels",
         "[Sweden Hockey SHL] Farjestad vs HV 71":"Sports - Events",
         "Unrelated Channel":"Other",
+        "Universal Action (1080p)":"Action & Adventure",
+        "MeTV Toons":"Kids",
+        "The First 48":"True Crime & Justice",
+        "WBTV Classic Cinema":"Movies",
+        "Vevo Country Rewind":"Music",
+        "ABC KXXV":"Local Stations",
+        "Estrella News":"Spanish",
     }.items():
         got=c.classify(n)
         check("strict category "+n,got["category"]==expected,str(got))

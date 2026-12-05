@@ -184,13 +184,6 @@ def refresh_espn(path: Path = ESPN_FILE) -> dict:
     if ok == 0:
         log("events: ESPN schedules unreachable; using the last saved copy")
         return load_json(path)
-    # Preserve a still-fresh league cache on partial upstream failure, not indefinitely.
-    previous = load_json(path)
-    previous_at = parse_iso(previous.get("fetched", ""))
-    if previous_at and now - previous_at < dt.timedelta(hours=6):
-        for key, value in (previous.get("leagues") or {}).items():
-            if key not in result:
-                result[key] = value
     data = {"fetched": now.isoformat(), "leagues": result}
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data, separators=(",", ":")) + "\n", encoding="utf-8")
@@ -455,6 +448,10 @@ def find_event(name: str, listings: list, sched: Schedule, now: dt.datetime) -> 
                 continue  # completed, canceled or ambiguous cannot fall through
             found.append(_result(g[0],g[1],g[2],stop,title,status,98,"schedule + guide",g[3]))
         elif not next_game and is_live_listing(title,cats,live_flag,name) and sp:
+            # If a recognized matchup has a conflicting scheduled time, abstain.
+            contradictory = sched.match(title,None,sp,lg,earliest,horizon)
+            if contradictory:
+                continue
             # Explicit live indicator in a verified guide, with a compatible sport.
             # Unsupported leagues may be classified but never invented from cities.
             if not stop:

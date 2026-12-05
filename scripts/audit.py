@@ -15,11 +15,12 @@ def write_rows(directory, rows):
         ("unclassified-channels.csv", [r for r in rows if r["review"] or r["new_group"] == "Other"]),
         ("epg-match-audit.csv", rows),
         ("sports-classification-audit.csv", [r for r in rows if any(str(r[k]).startswith(("Sports","Live:")) for k in ("old_group","new_group","base_group"))]),
-        ("live-event-match-audit.csv", [r for r in rows if r["live_status"] or str(r["old_group"]).startswith("Live:")])):
+        ("live-event-match-audit.csv", [r for r in rows if r["live_status"] or str(r["old_group"]).startswith("Live:")]),
+        ("unverified-sports-events.csv", [r for r in rows if r["base_group"]=="Sports - Events" and not str(r["new_group"]).startswith("Live:")])):
         with (directory/name).open("w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, fieldnames=FIELDS)
             w.writeheader()
-            w.writerows(selected)
+            w.writerows({k: ("'"+v if isinstance(v,str) and v.startswith(('=','+','-','@')) else v) for k,v in r.items()} for r in selected)
     summary = {"rows": len(rows), "before": dict(Counter(r["old_group"] for r in rows)),
                "after": dict(Counter(r["new_group"] for r in rows)),
                "changes": sum(r["old_group"] != r["new_group"] for r in rows),

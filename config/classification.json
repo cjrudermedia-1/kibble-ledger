@@ -14,12 +14,10 @@
     ],
     "Comedy": [
       "America's Funniest Home Videos",
-      "Saved by the Bell",
-      "The Young Turks Comedy"
+      "Saved by the Bell"
     ],
     "Arts & Culture": [
-      "The Bob Ross Channel",
-      "Our Vinyl"
+      "The Bob Ross Channel"
     ],
     "Home & Lifestyle": [
       "The Martha Stewart Channel",
@@ -27,7 +25,6 @@
       "TheSorryGirls TV",
       "AWE",
       "AWE Encore",
-      "AWE International",
       "AWE Plus",
       "Luxury Dreams TV"
     ],
@@ -37,8 +34,7 @@
       "Foodies"
     ],
     "Game Shows": [
-      "Celebrity Name Game",
-      "BBC Impossible"
+      "Celebrity Name Game"
     ],
     "Movies": [
       "Miramax Channel",
@@ -46,9 +42,7 @@
       "Filmex",
       "Filmex Clásico",
       "Starz West",
-      "Showtime Extreme",
-      "WeShort",
-      "Scares by Shudder"
+      "Showtime Extreme"
     ],
     "Family": [
       "Dove Channel",
@@ -57,8 +51,7 @@
     "Local Stations": [
       "ABC Tallahassee",
       "Boston 25",
-      "CBS WTSPDT",
-      "3TV"
+      "CBS WTSPDT"
     ],
     "True Crime & Justice": [
       "ABC 20/20",
@@ -67,8 +60,7 @@
     "News": [
       "The Young Turks",
       "Free Speech TV",
-      "teleSUR",
-      "ABN Freedom of Speech"
+      "teleSUR"
     ],
     "Spanish": [
       "Newsmax Spanish",
@@ -92,21 +84,18 @@
     ],
     "Science & Tech": [
       "StarTalk TV",
-      "DroneTV",
-      "Fairground AI Creator TV"
+      "DroneTV"
     ],
     "Nature & Animals": [
       "AKC TV",
       "EarthDay 365",
-      "Unchained TV",
       "Unleashed by DOGTV",
       "INWILD"
     ],
     "Travel": [
       "INTRAVEL",
       "JOURNY TV",
-      "Heritage Tourism",
-      "RVTV"
+      "Heritage Tourism"
     ],
     "Outdoors": [
       "PursuitUP",
@@ -130,24 +119,20 @@
       "RVTV Prime",
       "RVTV Voices",
       "CVC Public",
-      "PCTV 28",
-      "Orange TV"
+      "PCTV 28"
     ],
     "Religious": [
       "ABN I AM",
       "Al Horreya TV",
       "Alkarma TV Australia",
       "Better Life TV",
-      "GoodLife 45",
       "His Glory TV",
       "LIFE! End Times TV",
       "LifevisionTV",
       "Logos TV",
       "NRB TV",
-      "RightNow TV",
       "Scientology Network",
       "The Walk TV",
-      "Spark TV Light & Love",
       "Три Ангела",
       "Daystar"
     ],
@@ -158,13 +143,11 @@
       "Payvand TV",
       "IraneFarda TV",
       "Tin TV",
-      "Flowers TV USA",
-      "Feva TV"
+      "Flowers TV USA"
     ],
     "Kids": [
       "All Babies Channel",
       "Little Angel's Playroom",
-      "No Parents Allowed",
       "pocket.watch",
       "Transformers TV"
     ],
@@ -173,9 +156,9 @@
       "Toonami Aftermath East"
     ],
     "Music": [
-      "Circle",
       "CMC",
-      "CMC (California Music Channel)"
+      "CMC (California Music Channel)",
+      "Our Vinyl"
     ],
     "Shopping": [
       "HSN2",
@@ -187,9 +170,7 @@
       "DeFiance Media"
     ],
     "Auto": [
-      "Motorvision",
-      "Torque",
-      "RIG TV"
+      "Motorvision"
     ],
     "General TV Networks": [
       "ABC",
@@ -198,7 +179,6 @@
       "FOX",
       "CW",
       "PBS",
-      "AMG TV",
       "BYU TV"
     ],
     "Sports - General Networks": [
@@ -252,7 +232,8 @@
       "CBS Sports Golazo Network",
       "FIFA+",
       "Goal TV",
-      "UEFA Champions League"
+      "UEFA Champions League",
+      "Sky Sports Football"
     ],
     "Sports - College": [
       "ACC Digital Network",
@@ -276,8 +257,7 @@
       "Rally TV",
       "Sky Sports F1",
       "Speed Sport 1",
-      "Monster Jam",
-      "Chrono"
+      "Monster Jam"
     ],
     "Sports - MMA": [
       "UFC",
@@ -358,8 +338,7 @@
     "Sports - Equestrian & Rodeo": [
       "HorseTV",
       "PBR RidePass",
-      "Equus TV",
-      "Chukker"
+      "Equus TV"
     ],
     "Sports - Olympic & Multi-Sport": [
       "Team USA TV"
@@ -384,6 +363,9 @@
       "ACL Cornhole TV",
       "Strongman Champions League",
       "Shooting Sports Life"
+    ],
+    "Horror": [
+      "Scares by Shudder"
     ]
   },
   "leagues": [
@@ -1377,7 +1359,6 @@
       "state": "MA",
       "market": "Boston"
     },
-    "kmg h": {},
     "kgw": {
       "country": "US",
       "state": "OR",
@@ -1397,8 +1378,7 @@
       "country": "US",
       "state": "MO",
       "market": "Kansas City"
-    },
-    "kc tv": {}
+    }
   },
   "source_group_overrides": {
     "relax": "Ambient & Relaxation",
@@ -1488,5 +1468,23 @@
     "business",
     "gaming",
     "religious"
-  ]
+  ],
+  "channel_overrides": {},
+  "epg_overrides": {},
+  "epg_name_aliases": {
+    "fs1": [
+      "Fox Sports 1",
+      "FS1 Fox Sports 1"
+    ],
+    "fs2": [
+      "Fox Sports 2",
+      "FS2 Fox Sports 2"
+    ],
+    "cbs sports golazo network": [
+      "Golazo Network"
+    ],
+    "tennis channel 2": [
+      "TennisChannel 2"
+    ]
+  }
 }

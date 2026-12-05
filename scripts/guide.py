@@ -120,7 +120,7 @@ def callsigns(*texts: str) -> set[str]:
         for m in re.finditer(r"@([KW][A-Z]{3})(?:TV|DT|LD|CD)\b",text,re.I):
             out.add(m.group(1).upper())
         # Only explicit station syntax; never uppercase arbitrary words (e.g. WHO).
-        for m in re.finditer(r"(?<![A-Za-z0-9])([KW][A-Z]{2,3})(?:-(?:TV|DT|CD|LD|LP|CA)\d*|(?=\s+\d{1,2}(?:\.\d)?\b)|(?=\.(?:us|ca)))",text):
+        for m in re.finditer(r"(?<![A-Za-z0-9])([KW][A-Z]{2,3})(?:-?(?:TV|DT|CD|LD|LP|CA)\d*\b|(?=\s+\d{1,2}(?:\.\d)?\b)|(?=\.(?:us|ca)))",text):
             if m.group(1) not in run.categories.NOT_CALL_SIGNS:
                 out.add(m.group(1))
         for m in re.finditer(r"\(([KW][A-Z]{3})\)",text):
@@ -132,7 +132,7 @@ def feed_signature(*texts):
     feeds = set()
     if re.search(r"\b(?:west|pacific|western)\b",low): feeds.add("west")
     if re.search(r"\b(?:east|eastern)\b",low): feeds.add("east")
-    if re.search(r"\b(?:central|mountain)\b",low): feeds.add("central/mountain")
+    if re.search(r"\b(?:central time|mountain time|ct feed|mt feed)\b",low): feeds.add("central/mountain")
     return feeds
 
 def subchannel_signature(*texts):
@@ -310,6 +310,9 @@ class Index:
 
     def compatible(self,cid,tvg_id,name,exact=False):
         ch=self.by_id[cid]
+        identity=taxonomy.ALIASES.get(taxonomy.norm(taxonomy.plain_name(name)))
+        if identity and identity[0] not in ("Local Stations","Local News") and callsigns(cid,*ch.names):
+            return False
         a=[tvg_id,name]
         b=[cid]+ch.names
         for sig in (callsigns,subchannel_signature,country_signature,language_signature,feed_signature):
@@ -327,6 +330,11 @@ class Index:
         return compatible[0] if len(compatible)==1 else None
 
     def match(self,tvg_id,name,url=""):
+        override=taxonomy.CONFIG.get("epg_overrides",{}).get(run.stable_id(url)) if url else None
+        if override and override.get("namespace")==self.namespace and override.get("guide_id") in self.by_id:
+            cid=override["guide_id"]
+            if self.compatible(cid,tvg_id,name,True):
+                return cid,"override"
         if tvg_id:
             cid=self.pick(self.by_lower_id.get(tvg_id.lower(),[]),tvg_id,name,True)
             if cid:
@@ -343,6 +351,10 @@ class Index:
             if cid:
                 return cid,"call sign"
         keys=name_keys(name)
+        for primary, variants in taxonomy.CONFIG.get("epg_name_aliases",{}).items():
+            family={clean_name(n) for n in [primary]+variants}
+            if keys & family:
+                keys.update(family)
         exact_hits=[cid for k in keys for cid in self.by_name.get(k,[])]
         cid=self.pick(exact_hits,tvg_id,name)
         if cid:
@@ -359,7 +371,7 @@ class Index:
                     return cid,"fuzzy"
         return None
 
-MATCH_CONFIDENCE = {"stream id":99,"id":98,"call sign":96,"name":90,"fuzzy":80}
+MATCH_CONFIDENCE = {"override":100,"stream id":99,"id":98,"call sign":96,"name":90,"fuzzy":80}
 
 CATEGORY_RE = re.compile(rb"<category[^>]*>([^<]{1,60})</category>")
 TITLE_RE = re.compile(rb"<title[^>]*>([^<]{1,200})</title>")

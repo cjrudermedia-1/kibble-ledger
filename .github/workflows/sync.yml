@@ -262,6 +262,15 @@ jobs:
           ls work
           python3 scripts/run.py --stage publish --work work
 
+      - name: Upload classification audit
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: classification-audit
+          path: work/audit/
+          if-no-files-found: ignore
+          retention-days: 14
+
       # The guide lives on its own "guide" branch, replaced in place each time,
       # so its history never builds up. Link: .../guide/ledger.xml.gz
       - name: Publish guide

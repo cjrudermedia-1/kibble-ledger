@@ -3,6 +3,7 @@ No network I/O. Scores are policy thresholds, not statistical probabilities.
 """
 from __future__ import annotations
 import json
+import hashlib
 import re
 import unicodedata
 from pathlib import Path
@@ -31,6 +32,12 @@ LEAGUE_ALIASES = sorted([(norm(a), sport, league, country) for sport, league, al
                         key=lambda x: (-len(x[0]), x[0]))
 def competition(text):
     """Longest explicit alias wins; ambiguous, non-overlapping aliases abstain."""
+    # Explicit provider league tags are stronger than incidental network names.
+    for bracket in re.findall(r'\[([^\]]+)\]', text):
+        tag = norm(bracket)
+        exact = [(s,l,c) for a,s,l,c in LEAGUE_ALIASES if a == tag]
+        if len(set(exact)) == 1:
+            return exact[0]
     n = " " + norm(text) + " "
     hits = []
     spans = []
@@ -41,6 +48,8 @@ def competition(text):
             spans.append((m.start(), m.end()))
             hits.append((sport, league, country))
     distinct = set(hits)
+    if {x[:2] for x in distinct} == {('Basketball','NBA'),('Basketball','NBA Cup')}:
+        return next(x for x in distinct if x[1]=='NBA Cup')
     return hits[0] if len(distinct) == 1 else None
 
 SPORT_PATTERNS = [
@@ -121,7 +130,9 @@ def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id="")
     # Strong Spanish language evidence. Do not infer a country from language.
     if re.search(r"\b(?:en espa[nñ]ol|espa[nñ]ol|spanish|telemundo|univisi[oó]n|unim[aá]s|noticias|tudn|galavisi[oó]n)\b", low):
         add("Spanish", 91, "explicit Spanish language or brand")
-    if not explicit_event and sport and not alias:
+    if not explicit_event and re.match(r'^\s*(NFL|NBA|NHL|MLB|MLS|WNBA)\s*:\s*\S', name, re.I):
+        add('Sports - Team Channels', 93, 'dedicated team feed label')
+    elif not explicit_event and sport and not alias:
         add(sport_category(sport), 87 if comp else 79, "sport/competition name")
     if legacy:
         for part in re.split(r"[;,/]", source_group.casefold()):
@@ -184,6 +195,11 @@ def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id="")
             geography.setdefault("country", "US")
     if comp and comp[2]:
         geography["competition_country"] = comp[2]
+    stream_id = 'ch.' + hashlib.sha1(url.split('|',1)[0].encode()).hexdigest()[:12] if url else ''
+    override = CONFIG.get('channel_overrides',{}).get(stream_id) or CONFIG.get('channel_overrides',{}).get(key)
+    if override:
+        cat, score, reason = override['category'], 100, 'approved override: ' + override.get('reason','configured')
+        geography.update(override.get('geography',{}))
     return {"category": cat, "confidence": score, "reason": reason,
             "canonical_name": alias[1] if alias else clean, "sport": comp[0] if comp else sport,
             "competition": comp[1] if comp else "", "language": "es" if cat == "Spanish" else "",

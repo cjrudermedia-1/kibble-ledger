@@ -1,0 +1,34 @@
+name: Classification review (offline)
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [review/classification-epg-sports-v2]
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - name: Compile Python
+        run: python3 -m compileall -q scripts
+      - name: Offline regression tests
+        env:
+          EVENTS_OFFLINE: "1"
+        run: python3 scripts/selftest.py
+      - name: Before and after snapshot audit
+        if: always()
+        env:
+          EVENTS_OFFLINE: "1"
+        run: python3 scripts/snapshot_audit.py
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: classification-review-audit
+          path: work/review-audit/
+          retention-days: 30

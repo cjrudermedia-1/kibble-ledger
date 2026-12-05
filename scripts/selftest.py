@@ -132,7 +132,7 @@ def test_matching() -> None:
         "6a16-66635fc0ca7b22f4c3a2d743": guide.GuideChannel("6a16-66635fc0ca7b22f4c3a2d743", ["CW Forever"], ""),
     }
     saved = (guide.USE_CALLSIGN, guide.FUZZY_CUTOFF)
-    guide.USE_CALLSIGN, guide.FUZZY_CUTOFF = True, 0.92  # test balanced matching logic
+    guide.USE_CALLSIGN, guide.FUZZY_CUTOFF = True, 0.97  # test balanced matching logic
     try:
         _match_cases(chans)
     finally:
@@ -143,7 +143,9 @@ def _match_cases(chans: dict) -> None:
     idx = guide.Index(chans)
     want = {
         ("ESPN.us", "ESPN (1080p)"): "ESPN.HD.us2",
-        ("", "A&E"): "A.and.E.HD.East.us2",
+        ("", "A&E"): None,
+        ("", "A&E East"): "A.and.E.HD.East.us2",
+        ("", "A&E West"): "A.and.E.HD.Pacific.us2",
         ("", "FOX Sports 1"): "FS1.Fox.Sports.1.HD.us2",
         ("", "Fox News Channel"): "Fox.News.Channel.HD.us2",
         ("ABC.us@KTRKTV", "ABC KTRK-TV (1080p)"): "KTRK-DT.us_locals1",
@@ -161,7 +163,7 @@ def _match_cases(chans: dict) -> None:
         "https://jmp2.uk/plu-000000000000000000000000.m3u8": None,
     }
     for url, cid in by_url.items():
-        got = idx.match("pftv.123", "Some Other Name", url)
+        got = guide.Index(chans,guide.provider_namespace(url)).match("pftv.123", "Some Other Name", url)
         check(f"stream id {url[-40:]!r}", (got[0] if got else None) == cid, f"got {got}")
 
 
@@ -278,7 +280,7 @@ def test_categories() -> None:
         ("Telemundo Noticias Noreste", ""): "Spanish",
         ("WeatherNation New York", ""): "Weather",
         ("Access Hollywood", ""): "Entertainment",
-        ("WWE", ""): "Sports",
+        ("WWE", ""): "Sports - Wrestling",
         ("Daystar", "Religious"): "Religious",
         ("Beach Cam Miami", ""): "Live Cams",
         ("CAN TV19", "General"): "Government & Public Access",
@@ -364,7 +366,7 @@ def test_live_events() -> None:
         try:
             a = 'http://a/1.m3u8'
             b = 'http://b/2.m3u8'
-            ev.GUIDE_EVENTS_FILE.write_text(json.dumps({b: lst}), encoding="utf-8")
+            ev.GUIDE_EVENTS_FILE.write_text(json.dumps({"format":2,"channels":{b:lst}}), encoding="utf-8")
             prep = {"entries": [[0, '#EXTINF:-1 group-title="Sports",Always On', a, []],
                                 [0, '#EXTINF:-1 group-title="Sports",Big 12 Studios [Not 24/7]', b, []]]}
             merged = [(0, run.Entry(extinf=prep["entries"][0][1], url=a))]
@@ -383,13 +385,13 @@ def test_live_events() -> None:
             check("event feed leaves when broken", b not in live and not merged, str(live))
             # Finished event: an event feed stays (ENDED) while it plays, up to KEEP_DAYS.
             ev.STATE_FILE.write_text(json.dumps({b: {"label": "Live: Basketball - NBA", "start": iso(-3),
-                "stop": iso(-1), "title": "Pacers at Cavaliers", "base": "Big 12 Studios", "feed": True}}), encoding="utf-8")
+                "stop": iso(-1), "title": "Pacers at Cavaliers", "base": "Big 12 Studios", "feed": True, "verified": True, "confidence": 98}}), encoding="utf-8")
             merged = [(0, run.Entry(extinf=prep["entries"][1][1], url=b))]
             live = run.live_pass(prep, merged, {b: ["alive", ""]})
             check("recently ended feed stays, tagged", b in live and "ENDED: Pacers at Cavaliers" in live[b]["name"],
                   str(live))
             ev.STATE_FILE.write_text(json.dumps({b: {"label": "Live: Basketball - NBA", "start": iso(-80),
-                "stop": iso(-75), "title": "Pacers at Cavaliers", "base": "Big 12 Studios", "feed": True}}), encoding="utf-8")
+                "stop": iso(-75), "title": "Pacers at Cavaliers", "base": "Big 12 Studios", "feed": True, "verified": True, "confidence": 98}}), encoding="utf-8")
             merged = [(0, run.Entry(extinf=prep["entries"][1][1], url=b))]
             live = run.live_pass(prep, merged, {b: ["alive", ""]})
             check("ended over 3 days ago leaves", b not in live, str(live))
@@ -397,12 +399,67 @@ def test_live_events() -> None:
             ev.STATE_FILE, ev.GUIDE_EVENTS_FILE, ev.refresh_espn = saved
 
 
+
+def test_stricter_classification_and_matching():
+    import categories as c
+    import taxonomy
+    import events as ev
+    for n,expected in {
+        "Doctor Who Classic":"Sci-Fi & Fantasy",
+        "Murder She Wrote":"Crime & Mystery",
+        "Little House on the Prairie":"Westerns",
+        "America's Funniest Home Videos":"Comedy",
+        "The Bob Ross Channel (720p) [Geo-blocked]":"Arts & Culture",
+        "The Martha Stewart Channel (1080p)":"Home & Lifestyle",
+        "Miramax Channel":"Movies",
+        "Pluto TV Cult Films":"Movies",
+        "The Young Turks":"News",
+        "Story Television":"Documentary & History",
+        "ABC 20/20":"True Crime & Justice",
+        "ABC Tallahassee":"Local Stations",
+        "Billiard TV":"Sports - Poker & Billiards",
+        "MotoGP Channel":"Sports - Racing & Motorsports",
+        "[POL 1] Motor Lublin vs Lech Poznan":"Sports - Events",
+        "NFL: PITTSBURGH STEELERS 4K":"Sports - Team Channels",
+        "[Sweden Hockey SHL] Farjestad vs HV 71":"Sports - Events",
+        "Unrelated Channel":"Other",
+    }.items():
+        got=c.classify(n)
+        check("strict category "+n,got["category"]==expected,str(got))
+    check("Austrian league distinct",taxonomy.competition("[AUT 1] Hartberg vs Grazer AK")[:2]==("Soccer","Austrian Bundesliga"))
+    check("women's qualifier",taxonomy.competition("[Women World Cup Qualifications] Ireland W vs Poland W")[:2]==("Soccer","FIFA Women's World Cup Qualifying"))
+    check("NBA Cup over incidental NBA",taxonomy.competition("[NBA Cup] Boston Celtics vs Detroit Pistons | NBA League Pass")[:2]==("Basketball","NBA Cup"))
+    now=ev.utcnow().replace(second=0,microsecond=0)
+    iso=lambda h:(now+dt.timedelta(hours=h)).isoformat()
+    nba={"start":iso(2),"name":"Boston Celtics at Detroit Pistons","teams":[["Boston Celtics","Celtics","Boston"],["Detroit Pistons","Pistons","Detroit"]],"state":"pre","completed":False,"event_id":"NBA1"}
+    nhl={"start":iso(0),"name":"Boston Bruins at Detroit Red Wings","teams":[["Boston Bruins","Bruins","Boston"],["Detroit Red Wings","Red Wings","Detroit"]],"state":"in","completed":False,"event_id":"NHL1"}
+    schedule=ev.Schedule({"leagues":{"Hockey|NHL":[nhl],"Basketball|NBA":[nba]}})
+    found=ev.find_event("[NBA Cup] Boston Celtics vs Detroit Pistons",[],schedule,now)
+    check("cross-sport regression",bool(found and found["label"]=="Live: Basketball - NBA Cup"),str(found))
+    check("city-only rejected",schedule.match("Boston vs Detroit") is None)
+    check("explicit sport conflict rejected",schedule.match("Boston Celtics vs Detroit Pistons",sport="Hockey") is None)
+    check("no missing ESPN replay",ev.classify_listing("Unknown A vs Unknown B",["Soccer"],False,now,"X",schedule,now)=="")
+    check("next game placeholder not live",ev.find_event("NFL: PITTSBURGH STEELERS 4K",[[iso(0),iso(2),"Next game: Houston Texans at Pittsburgh Steelers",["Basketball"],True]],schedule,now) is None)
+    check("non-matchup live racing",bool(ev.find_event("F1 Channel",[[iso(0),iso(2),"Formula 1 Abu Dhabi Grand Prix",["Racing"],True]],ev.Schedule({}),now)))
+    complete=dict(nba,completed=True,state="post",start=iso(0))
+    check("completed event rejected",ev.find_event("[NBA] Boston Celtics vs Detroit Pistons",[],ev.Schedule({"leagues":{"Basketball|NBA":[complete]}}),now) is None)
+    check("in-progress guide prioritized",ev.find_event("X",[[iso(2),iso(4),"Pacers vs Cavaliers",["Basketball"],True],[iso(-1),iso(1),"Lions vs Tigers",["Rugby"],True]],ev.Schedule({}),now)["label"]=="Live: Rugby")
+    chans={"WHO-DT.us":guide.GuideChannel("WHO-DT.us",["WHO-DT"],""),"WCIU-DT.us":guide.GuideChannel("WCIU-DT.us",["Story Television"],""),"WLTV-DT.us":guide.GuideChannel("WLTV-DT.us",["Univision Network"],"")}
+    idx=guide.Index(chans)
+    check("Doctor Who not a station",idx.match("","Doctor Who Classic") is None)
+    check("Story Television not main station",idx.match("","Story Television") is None)
+    check("Univision not local affiliate",idx.match("","Univision Network") is None)
+    check("explicit incompatible id rejected",idx.match("WHO-DT.us","Doctor Who Classic") is None)
+    check("provider namespace required",guide.Index({"5421f71da6af422839419cb3":guide.GuideChannel("5421f71da6af422839419cb3",["X"],"")},"roku").match("","Y","https://jmp2.uk/plu-5421f71da6af422839419cb3.m3u8") is None)
+
+
+
 def main() -> int:
     os.environ.pop("GITHUB_STEP_SUMMARY", None)  # keep test output out of the run summary
     os.environ["SYNC_WARNINGS"] = "0"  # test inputs are meant to be messy
     os.environ["EVENTS_OFFLINE"] = "1"
     for test in (test_playlist_parsing, test_sources_file, test_messy_sources_file, test_health_rules, test_matching, test_guide_build,
-                 test_lineup, test_categories, test_live_events):
+                 test_lineup, test_categories, test_live_events, test_stricter_classification_and_matching):
         try:
             test()
         except Exception as err:  # a crash is a failure too

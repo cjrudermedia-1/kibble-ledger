@@ -1261,6 +1261,23 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
     return live
 
 
+def retained_display_name(entry,old_entry,source_label,duplicate,info=None,reference=None):
+    """Preserve names and source suffixes unless a reused event slot is verified."""
+    suffix=f" ({source_label})"
+    info=info or {}
+    reference=events.parse_iso(info.get("start","")) or reference or events.utcnow()
+    if old_entry and old_entry.url.split("|",1)[0]==entry.url.split("|",1)[0]:
+        old_name=old_entry.name
+        old_has_suffix=old_name.endswith(suffix)
+        previous_base=old_name[:-len(suffix)] if old_has_suffix else old_name
+        a=events.taxonomy.norm(events.taxonomy.plain_name(events.central_label(entry.name,reference,True)))
+        b=events.taxonomy.norm(events.taxonomy.plain_name(events.central_label(previous_base,reference,True)))
+        reused=events.is_event_feed(entry.name) and events.taxonomy.MATCHUP.search(entry.name) and info.get("verified") and info.get("status") in ("upcoming","in_progress","delayed") and a!=b
+        if not reused:
+            return old_name
+        return entry.name+suffix if (duplicate or old_has_suffix) and not entry.name.endswith(suffix) else entry.name
+    return entry.name+suffix if duplicate and not entry.name.endswith(suffix) else entry.name
+
 def normalized_channel_name(entry, info=None, decision=None, reference=None):
     """Only explicit sports/event clocks change; all other published names are stable."""
     info=info or {}
@@ -1490,17 +1507,8 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
     for order, e in merged:
         key = e.url.split("|", 1)[0]
         old_entry = previous.get(stable_id(key))
-        if old_entry and old_entry.url.split('|', 1)[0] == key:
-            # Permanent network names are stable. A provider may reuse an event
-            # slot for a different verified matchup; do not freeze the old event.
-            old_group=old_entry.attr("group-title")
-            source_name=e.name
-            if not (events.is_event_feed(source_name) and events.taxonomy.MATCHUP.search(source_name) and live.get(key) and
-                    live[key].get("status") in ("upcoming","in_progress","delayed") and
-                    events.taxonomy.norm(events.central_label(source_name))!=events.taxonomy.norm(events.central_label(old_entry.name))):
-                e.rename(old_entry.name)
-        elif seen_names.get((base_group.get(key, ""), e.name.casefold()), 0) > 1:
-            e.rename(f"{e.name} ({sources[order][0]})")
+        duplicate=seen_names.get((base_group.get(key,""),e.name.casefold()),0)>1
+        e.rename(retained_display_name(e,old_entry,sources[order][0],duplicate,live.get(key)))
         e.rename(normalized_channel_name(e,live.get(key),prep.get("decisions",{}).get(stable_id(key),{})))
     merged.sort(key=lambda item: (categories.sort_key(entry_group(item[1])),
                                   categories.name_key(item[1].name), item[0]))

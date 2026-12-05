@@ -495,6 +495,13 @@ def test_central_time():
     check("time-only migration keeps id and URL",entry.name=="Game Dec 5 6:30 PM CT" and entry.attr("tvg-id")==old and entry.url=="http://example.invalid/1")
     nonsports=run.Entry('#EXTINF:-1 group-title="News",News at 7:30 PM ET',"http://example.invalid/2")
     check("non-sports name unchanged",run.normalized_channel_name(nonsports,reference=winter)==nonsports.name)
+    source=run.Entry('#EXTINF:-1 group-title="Sports - Events",[NBA] Celtics vs Pistons Dec 5 7:30 PM ET',"http://example.invalid/slot")
+    old=run.Entry('#EXTINF:-1 group-title="Sports - Events",[NBA] Celtics vs Pistons Dec 5 6:30 PM CT (Provider)',source.url)
+    info={"verified":True,"status":"upcoming","start":"2026-12-06T00:30:00Z"}
+    check("same event retains provider suffix",run.retained_display_name(source,old,"Provider",True,info,winter)==old.name)
+    next_event=run.Entry('#EXTINF:-1 group-title="Sports - Events",[NBA] Knicks vs Heat Dec 5 7:30 PM ET',source.url)
+    check("verified reused event slot retains provider suffix",run.retained_display_name(next_event,old,"Provider",True,info,winter)==next_event.name+" (Provider)")
+    check("unverified reused event slot keeps prior name",run.retained_display_name(next_event,old,"Provider",True,{},winter)==old.name)
     raw=b'<programme start="20261205230000 +0000" stop="20261206010000 +0000" channel="fixed"><title>LIVE: NBA Game Dec 5 7:30 PM ET</title><category>Basketball</category></programme>'
     got=guide.tag_title(raw,"NBA",None)
     check("EPG label only changes, not UTC interval",b"Dec 5 6:30 PM CT" in got and b'start="20261205230000 +0000"' in got and b'stop="20261206010000 +0000"' in got)
@@ -555,6 +562,7 @@ def test_local_epg_identity():
     a={"entries":[[0,'#EXTINF:-1,A',"http://a",[]],[0,'#EXTINF:-1,B',"http://b",[]]]}
     b={"entries":list(reversed(a["entries"]))}
     check("guide plan stable against source ordering",guide.plan_hash(a,[])==guide.plan_hash(b,[]))
+    check("West feed not a call sign",not guide.callsigns("ABC.us@West","ABC West"))
 
 
 def main() -> int:

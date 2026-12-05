@@ -122,7 +122,8 @@ def callsigns(*texts: str) -> set[str]:
             out.add(m.group(1).upper())
         # IPTV-org network feeds often use ABC.us@KAAL (without TV/DT).
         for m in re.finditer(r"^(?:ABC|CBS|NBC|FOX|PBS|MNT|THECW|CW|UNIVISION|UNIMAS|TELEMUNDO|MEGATV)\.[a-z]{2}@([KW][A-Z]{2,3})(?:TV|DT|LD|CD)?\b",text,re.I):
-            out.add(m.group(1).upper())
+            if m.group(1).upper()!="WEST":
+                out.add(m.group(1).upper())
         m=re.search(r"^(?:ABC|CBS|NBC|FOX|PBS|MNT|THE CW|CW|UNIVISION|UNIMAS|TELEMUNDO|MEGA TV)\s+(?:\(United States\)\s+)?([KW][A-Z]{2,3})(?:-?(?:TV|DT|CD|LD|LP|CA)\d*)?(?:\s+\([^)]*\))*\s*$",text,re.I)
         if m and m.group(1).isupper() and m.group(1) not in run.categories.NOT_CALL_SIGNS:
             out.add(m.group(1))

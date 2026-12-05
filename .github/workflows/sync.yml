@@ -255,10 +255,19 @@ jobs:
 
       # Only when this run actually rebuilt the guide (every 6 hours or on change).
       - uses: actions/download-artifact@v8
+        id: guide_download
         if: needs.guide.result == 'success' && needs.guide.outputs.built == 'true'
-        continue-on-error: true
         with:
           name: guide
+
+      - name: Verify guide artifact completeness
+        if: needs.guide.outputs.built == 'true'
+        run: |
+          test -s ledger.xml.gz
+          test -s .schedule/epg-map.json
+          test -s .schedule/events.json
+          test -s .schedule/guide-meta.json
+          gzip -t ledger.xml.gz
 
       - name: Recheck current editorial inputs
         run: |

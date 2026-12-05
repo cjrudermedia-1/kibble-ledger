@@ -507,6 +507,7 @@ def find_event(name: str, listings: list, sched: Schedule, now: dt.datetime, sou
                 found.append(_result(g[0],g[1],g[2],None,g[3].get("name") or name,status,98,"schedule + event feed",g[3]))
     for start_s,stop_s,title,cats,live_flag in listings or []:
         start,stop = parse_iso(start_s),parse_iso(stop_s)
+        programme_start = start
         if not start or start>horizon or (stop and stop<=now) or (not stop and start<earliest):
             continue
         if NOT_LIVE_RE.search(title) or past_year(title,now):
@@ -534,7 +535,10 @@ def find_event(name: str, listings: list, sched: Schedule, now: dt.datetime, sou
             status = _event_status(g[3],g[2],now)
             if status not in ("upcoming","in_progress","delayed"):
                 continue  # completed, canceled or ambiguous cannot fall through
-            found.append(_result(g[0],g[1],g[2],stop,title,status,98,"schedule + guide",g[3]))
+            item = _result(g[0],g[1],g[2],stop,title,status,98,"schedule + guide",g[3])
+            if not next_game:
+                item.update(programme_start=programme_start.isoformat(), programme_title=title)
+            found.append(item)
         elif not next_game and is_live_listing(title,cats,live_flag,name) and sp:
             # If a recognized matchup has a conflicting scheduled time, abstain.
             contradictory = sched.match(title,None,sp,lg,earliest,horizon)
@@ -545,12 +549,14 @@ def find_event(name: str, listings: list, sched: Schedule, now: dt.datetime, sou
             if not stop:
                 continue
             status = "in_progress" if start<=now<stop else "upcoming"
-            found.append(_result(sp,lg,start,stop,title,status,95,"verified live guide"))
+            item = _result(sp,lg,start,stop,title,status,95,"verified live guide")
+            item.update(programme_start=programme_start.isoformat(), programme_title=title)
+            found.append(item)
     if not found:
         return None
     # A currently airing event outranks future events, then earliest upcoming.
     found.sort(key=lambda x:(0 if x["status"]=="in_progress" else 1,
-                             parse_iso(x["start"]),-x["confidence"]))
+                             parse_iso(x["start"]),-x["confidence"],not bool(x.get("programme_start"))))
     return found[0]
 
 def completed_match(name, sched, now, source_group=""):

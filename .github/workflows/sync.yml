@@ -106,6 +106,7 @@ jobs:
           bash -n scripts/publish_pair.sh
           python3 scripts/test_atomic_publish.py
           python3 scripts/test_pipeline.py
+          python3 scripts/test_event_epg.py
 
       - name: Fetch and merge sources
         id: plan

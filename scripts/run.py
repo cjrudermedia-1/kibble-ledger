@@ -1498,8 +1498,10 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
                 "verified": ev.get("status") not in ("unverified","completed"), "confidence": ev.get("confidence",95), "method": ev.get("method","retained verified event"),
                 "event_id": ev.get("event_id",""), "status": "completed" if ended else ev.get("status","unverified"),
                 "broadcast_networks": ev.get("broadcast_networks",[]) if ev.get("status") not in ("unverified","completed") and not ended else []}
+        info["programme_start"] = ev.get("programme_start","")
+        info["programme_title"] = ev.get("programme_title","")
         info["broadcast_match"] = events.corroborating_network(e.name, e.attr("tvg-name"), info["broadcast_networks"])
-        state[key] = {k: info[k] for k in ("label", "start", "stop", "title", "base", "feed", "verified", "confidence", "method", "event_id", "status", "broadcast_networks", "broadcast_match")}
+        state[key] = {k: info[k] for k in ("label", "start", "stop", "title", "base", "feed", "verified", "confidence", "method", "event_id", "status", "broadcast_networks", "broadcast_match", "programme_start", "programme_title")}
         live[key] = info
     # Apply to the playlist list.
     # Channel names never change (TiviMate recordings and favorites follow
@@ -1762,11 +1764,36 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
             set_attr(e,"group-title",events.taxonomy.event_group(e.name,d))
 
     # Keep event verification independent of the shared category.
+    # Derive publication metadata from current source names, never inherited
+    # x-event-* attributes or previously retained display names.
+    event_reference = events.utcnow()
     for _, entry in merged:
+        end=name_start(entry.extinf)
+        if end>=0:
+            entry.extinf=re.sub(r'\s+x-(?:event-[\w-]+|playback-status)="[^"]*"', "", entry.extinf[:end],flags=re.I)+entry.extinf[end:]
         k = entry.url.split("|", 1)[0]
         info = live.get(k)
         if entry_group(entry).startswith("Live: "):
             set_attr(entry, "x-event-status", (info or {}).get("status", "unverified"))
+            evidence = info or {}
+            start = events.parse_iso(evidence.get("start",""))
+            source = ("schedule" if evidence.get("event_id") else "guide") if evidence.get("verified") else "retained"
+            if not start:
+                # An explicitly dated, zoned provider clock is useful, but
+                # must not be represented as an independently verified start.
+                start=event_time.explicit_time(entry.name,event_reference,dated_only=True)
+                if start and not (event_reference-dt_minutes(events.MAX_EVENT_HOURS*60)<=start<=event_reference+dt_minutes(events.LEAD_HOURS*60)):
+                    start=None
+                source="provider" if start else "unknown"
+            set_attr(entry,"x-event-start",start.isoformat() if start else "")
+            set_attr(entry,"x-event-time-source",source)
+            set_attr(entry,"x-event-reference",event_reference.isoformat())
+            set_attr(entry,"x-event-feed","yes" if evidence.get("feed") or events.is_event_feed(entry.name) or not info else "no")
+            set_attr(entry,"x-event-title",evidence.get("title") or entry.name)
+            set_attr(entry,"x-event-stop",evidence.get("stop",""))
+            if evidence.get("programme_start") and evidence.get("verified"):
+                set_attr(entry,"x-event-programme-start",evidence["programme_start"])
+                set_attr(entry,"x-event-programme-title",evidence.get("programme_title",""))
             verdict=(results.get(k) or [None])[0]
             playback=("pending" if (info or {}).get("early") else "passed" if verdict==ALIVE
                       else "recent-failure" if verdict and is_failure(verdict) else "not-checked")
@@ -1821,7 +1848,7 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
     kept = [0] * len(sources)
     for order, _ in merged:
         kept[order] += 1
-    first = "#EXTM3U"
+    first = '#EXTM3U x-ledger-event-start="1"'
     if guide_url:  # always the same guide address, so TiviMate's EPG source never changes
         first += f' url-tvg="{guide_url}" x-tvg-url="{guide_url}"'
     elif epg_urls:

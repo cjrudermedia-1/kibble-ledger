@@ -15,6 +15,7 @@ from urllib.parse import urlsplit
 import run
 import guide
 import input_safety
+import event_epg
 
 def digest(path):
     h=hashlib.sha256()
@@ -55,6 +56,8 @@ def validate(playlist,epg,expected_url="",now=None,strict=True):
         if cid!=run.stable_id(key) or cid in ids or key in urls:
             raise ValueError("Duplicate or inconsistent permanent channel identity")
         ids.add(cid); urls.add(key)
+    overlay_enabled,event_plan=event_epg.plan(playlist)
+    annotated=set(); annotated_known=set(); annotation_rows=0
     channel_ids=set(); programmes=Counter(); current=set(); actual=set()
     intervals={}; bad_intervals=0; overlap=0; root=None; total=0
     # A gzip CRC/truncation failure raises before the pair can be published.
@@ -80,6 +83,16 @@ def validate(playlist,epg,expected_url="",now=None,strict=True):
                     bad_intervals+=1
                     root.clear();continue
                 total+=1;programmes[cid]+=1
+                if overlay_enabled:
+                    wanted=event_epg.expected(el,event_plan)
+                    suffixes=[event_epg.existing_suffix(d) for d in el.findall("desc")]
+                    if wanted:
+                        if not suffixes or any(s!=wanted for s in suffixes):
+                            raise ValueError(f"Missing or inconsistent event description suffix for {cid}")
+                        annotated.add(cid); annotation_rows+=1
+                        if event_plan[cid]["start"] is not None: annotated_known.add(cid)
+                    elif any(suffixes):
+                        raise ValueError(f"Stale event description suffix for {cid}")
                 if st<=now<en:current.add(cid)
                 if "No listings available for this channel" not in (el.findtext("desc") or ""):actual.add(cid)
                 if cid in intervals and st<intervals[cid]:overlap+=1
@@ -95,7 +108,11 @@ def validate(playlist,epg,expected_url="",now=None,strict=True):
         raise ValueError(f"Invalid XMLTV intervals: {bad_intervals}; overlapping/out-of-order programmes: {overlap}")
     return {"channels":len(ids),"guide_channels":len(channel_ids),"real_guide_channels":len(ids&actual),
             "current_guide_channels":len(ids&current),"programmes":total,"invalid_intervals":bad_intervals,
-            "overlaps":overlap,"playlist_sha256":digest(playlist),"guide_sha256":digest(epg)}
+            "overlaps":overlap,"playlist_sha256":digest(playlist),"guide_sha256":digest(epg),
+            "live_event_channels":len(event_plan),"event_description_channels":len(annotated),
+            "event_description_known_start_channels":len(annotated_known),
+            "event_description_unmatched_channels":len(set(event_plan)-annotated),
+            "event_description_programmes":annotation_rows}
 
 def main():
     p=argparse.ArgumentParser()

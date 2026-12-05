@@ -13,23 +13,29 @@ old_guide=$(git ls-remote --heads origin refs/heads/guide | awk '{print $1}')
 old_backup=$(git ls-remote --heads origin refs/heads/guide-backup | awk '{print $1}')
 backup_lease=()
 backup_ref=()
-if [ "$guide_built" = true ]; then
+# Obtain the actual guide before the final event overlay. This runs on
+# every publication, including guide reuse, not just full EPG rebuilds.
+if [ "$guide_built" != true ]; then
+  test -n "$old_guide" || { echo "::error::No existing guide to pair with the playlist"; exit 1; }
+  git fetch -q --depth=1 origin +refs/heads/guide:refs/remotes/origin/guide
+  test "$(git rev-parse refs/remotes/origin/guide)" = "$old_guide" || { echo "::error::Guide changed during validation"; exit 1; }
+  git show "$old_guide:ledger.xml.gz" > ledger.xml.gz
+fi
+test -s ledger.xml.gz
+overlay=$(python3 scripts/event_epg.py)
+case "$overlay" in changed|unchanged) ;; *) echo "::error::Unexpected event overlay result"; exit 1;; esac
+if [ "$guide_built" = true ] || [ "$overlay" = changed ]; then
   if [ -n "$old_guide" ]; then
     git fetch -q --depth=1 origin +refs/heads/guide:refs/remotes/origin/guide
     test "$(git rev-parse refs/remotes/origin/guide)" = "$old_guide" || { echo "::error::Guide changed during backup preparation"; exit 1; }
     backup_lease+=(--force-with-lease="refs/heads/guide-backup:$old_backup")
     backup_ref+=("$old_guide:refs/heads/guide-backup")
   fi
-  test -s ledger.xml.gz
   blob=$(git hash-object -w ledger.xml.gz)
   tree=$(printf '100644 blob %s\tledger.xml.gz\n' "$blob" | git mktree)
   guide_commit=$(printf 'validated guide %s\n' "$(date -u +'%Y-%m-%d %H:%M')" | git commit-tree "$tree")
 else
-  test -n "$old_guide" || { echo "::error::No existing guide to pair with the playlist"; exit 1; }
-  git fetch -q --depth=1 origin +refs/heads/guide:refs/remotes/origin/guide
-  guide_commit=$(git rev-parse refs/remotes/origin/guide)
-  test "$guide_commit" = "$old_guide" || { echo "::error::Guide changed during validation"; exit 1; }
-  git show "$guide_commit:ledger.xml.gz" > ledger.xml.gz
+  guide_commit="$old_guide"
 fi
 # Existing public guide may predate strict interval rules; require identity/current
 # coverage regardless. All new guides must satisfy the strict validator.

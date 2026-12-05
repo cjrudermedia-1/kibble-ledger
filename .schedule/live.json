@@ -6,7 +6,7 @@
 "confidence": 98,
 "event_id": "401876382",
 "feed": true,
-"label": "Live: Soccer - Ligue 1 (Ended)",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "start": "2026-12-05T19:45:00+00:00",
 "status": "completed",
@@ -21,7 +21,7 @@
 "confidence": 98,
 "event_id": "401876381",
 "feed": true,
-"label": "Live: Soccer - Ligue 1 (Ended)",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "start": "2026-12-05T19:45:00+00:00",
 "status": "completed",
@@ -36,7 +36,7 @@
 "confidence": 98,
 "event_id": "401874788",
 "feed": true,
-"label": "Live: Soccer - Serie A (Ended)",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "start": "2026-12-05T19:45:00+00:00",
 "status": "completed",
@@ -51,7 +51,7 @@
 "confidence": 98,
 "event_id": "401875526",
 "feed": true,
-"label": "Live: Soccer - Eredivisie (Ended)",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "start": "2026-12-05T20:00:00+00:00",
 "status": "completed",
@@ -74,22 +74,50 @@
 "title": "Arouca at Braga",
 "verified": true
 },
-"http://193.47.62.41/hls/hiiiAAQQQQAA.m3u8": {
-"base": "[NCAA American Football] Georgia vs Texas (FAWA)",
+"http://193.47.62.41/hls/K444AAAQ.m3u8": {
+"base": "[Chile Liga de Primera] Huachipato vs Nublense (FAWA)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ABC"
-],
+"broadcast_networks": [],
 "confidence": 98,
-"event_id": "401869545",
+"event_id": "401850710",
 "feed": true,
-"label": "Live: Football - College Football",
+"label": "Live: Soccer - Chile Primera Divisi\u00f3n",
 "method": "schedule + event feed",
 "start": "2026-12-05T21:00:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "Texas Longhorns at Georgia Bulldogs",
+"title": "\u00d1ublense at Huachipato",
 "verified": true
+},
+"http://193.47.62.41/hls/K444AAAQQQ.m3u8": {
+"base": "[Chile Liga de Primera] Limache vs D Concepcion (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401850709",
+"feed": true,
+"label": "Live: Soccer - Chile Primera Divisi\u00f3n",
+"method": "schedule + event feed",
+"start": "2026-12-05T21:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Deportes Concepcion at Deportes Limache",
+"verified": true
+},
+"http://193.47.62.41/hls/hiiiAAQQQQAA.m3u8": {
+"base": "[NCAA American Football] Georgia vs Texas (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401869545",
+"feed": true,
+"label": "Live: Football",
+"method": "schedule + event feed",
+"start": "2026-12-05T21:00:00+00:00",
+"status": "unverified",
+"stop": "",
+"title": "Texas Longhorns at Georgia Bulldogs",
+"verified": false
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5de94dacb394a300099fa22a/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2ac630-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=6c2b7359-0375-4f34-996b-4fb9429ead78": {
 "base": "PGA Tour",
@@ -115,10 +143,10 @@
 "feed": false,
 "label": "Live: Soccer - CONCACAF Women's Championship",
 "method": "verified live guide",
-"start": "2026-12-05T20:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-05T22:00:00+00:00",
-"title": "Concacaf W Championship Third Place: USA vs. Mexico Star Cam",
+"start": "2026-12-05T23:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-06T01:30:00+00:00",
+"title": "2026 CONCACAF W Championship",
 "verified": true
 },
 "https://65.envivosenhd.beer:443/amazon1/mono.m3u8?token=aeb3827a1197da977fec97d989a4c67dc6f3dc21-cf-1796512521-1796494521": {
@@ -372,7 +400,7 @@
 "confidence": 98,
 "event_id": "401879214",
 "feed": true,
-"label": "Live: Soccer - Premier League (Ended)",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "start": "2026-12-05T20:00:00+00:00",
 "status": "completed",
@@ -383,19 +411,17 @@
 "https://afk.futbol-tv.online/lon/index.m3u8?token=5673f118251e04db893e2d5525988d57c0d6469c-d9e8690f405b13bb1b8b94e764f461d1-1796518813-1796504113&remote=no_check_ip": {
 "base": "[College Football] Longhorns @ Bulldogs | Main Feed (FUTBOLX)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ABC"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401869545",
 "feed": true,
 "label": "Live: Football - College Football",
 "method": "schedule + event feed",
 "start": "2026-12-05T21:00:00+00:00",
-"status": "in_progress",
+"status": "unverified",
 "stop": "",
 "title": "Texas Longhorns at Georgia Bulldogs",
-"verified": true
+"verified": false
 },
 "https://afk.futbol-tv.online/mci/index.m3u8?token=99c9d865e081ccac2e5485833042ab868f69659a-cc079ce448c02964f05905ab46771cc9-1796515208-1796500508&remote=no_check_ip": {
 "base": "[EPL] Brentford vs Man City | Feed 2 (FUTBOLX)",
@@ -404,31 +430,13 @@
 "confidence": 98,
 "event_id": "401879214",
 "feed": true,
-"label": "Live: Soccer - Premier League (Ended)",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "start": "2026-12-05T20:00:00+00:00",
 "status": "completed",
 "stop": "",
 "title": "Manchester City at Brentford",
 "verified": false
-},
-"https://cdnhls.xbdbotv.live/live/MTk3MzI1OTk6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnZlZHV6d2cybmtmc3l1b2pqcGRrZ3VncA/index.m3u8": {
-"base": "03:00 06/12 [ - ] FC Barcelona vs Celta Vigo [VDQG Tay Ban Nha] [HLS]",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882783",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"start": "2026-12-05T20:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Celta Vigo at Barcelona",
-"verified": true
 },
 "https://chatgpt.hereisman.net/playlist/61893/load-playlist": {
 "base": "[NHL] Pittsburgh Penguins vs New Jersey Devils (iSTRMEAST)",
@@ -446,89 +454,6 @@
 "status": "in_progress",
 "stop": "",
 "title": "New Jersey Devils at Pittsburgh Penguins",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/61896/load-playlist": {
-"base": "[NCAA Women] Wisconsin Badgers vs Illinois Fighting Illini (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"B1G+"
-],
-"confidence": 98,
-"event_id": "401921851",
-"feed": true,
-"label": "Live: Basketball - Women's College Basketball",
-"method": "schedule + event feed",
-"start": "2026-12-05T20:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Illinois Fighting Illini at Wisconsin Badgers",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/61897/load-playlist": {
-"base": "[HD] Brentford vs Manchester City \u2014 In Progress (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401879214",
-"feed": true,
-"label": "Live: Soccer - Premier League (Ended)",
-"method": "schedule + event feed",
-"start": "2026-12-05T20:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Manchester City at Brentford",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/61897/load-playlist-multi": {
-"base": "[Premier League] Brentford vs Manchester City (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401879214",
-"feed": true,
-"label": "Live: Soccer - Premier League (Ended)",
-"method": "schedule + event feed",
-"start": "2026-12-05T20:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Manchester City at Brentford",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/61898/load-playlist": {
-"base": "[HD] FC Barcelona vs Celta Vigo \u2014 In Progress (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882783",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"start": "2026-12-05T20:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Celta Vigo at Barcelona",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/61898/load-playlist-multi": {
-"base": "[LaLiga] FC Barcelona vs Celta Vigo (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882783",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"start": "2026-12-05T20:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Celta Vigo at Barcelona",
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/61901/load-playlist": {
@@ -549,21 +474,70 @@
 "title": "Washington Capitals at Calgary Flames",
 "verified": true
 },
+"https://chatgpt.hereisman.net/playlist/61902/load-playlist": {
+"base": "[NCAA Women] Rice Owls vs Princeton Tigers (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPNU"
+],
+"confidence": 98,
+"event_id": "401913838",
+"feed": false,
+"label": "Live: Basketball - Women's College Basketball",
+"method": "schedule + event feed",
+"start": "2026-12-05T21:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Princeton Tigers at Rice Owls",
+"verified": true
+},
 "https://chatgpt.hereisman.net/playlist/61904/load-playlist": {
 "base": "[CFB] Georgia Bulldogs vs Texas (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ABC"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401869545",
 "feed": true,
 "label": "Live: Football - College Football",
 "method": "schedule + event feed",
 "start": "2026-12-05T21:00:00+00:00",
-"status": "in_progress",
+"status": "unverified",
 "stop": "",
 "title": "Texas Longhorns at Georgia Bulldogs",
+"verified": false
+},
+"https://chatgpt.hereisman.net/playlist/61905/load-playlist": {
+"base": "[NCAA Men] West Virginia vs Virginia Tech (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"FS1"
+],
+"confidence": 98,
+"event_id": "401920384",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"start": "2026-12-05T21:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Virginia Tech Hokies at West Virginia Mountaineers",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/61906/load-playlist": {
+"base": "[NCAA Men] San Diego St vs UNLV (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net"
+],
+"confidence": 98,
+"event_id": "401924914",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"start": "2026-12-05T21:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "UNLV Rebels at San Diego State Aztecs",
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/61908/load-playlist": {
@@ -595,9 +569,77 @@
 "label": "Live: Basketball - College Basketball",
 "method": "schedule + event feed",
 "start": "2026-12-05T22:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Stetson Hatters at Miami Hurricanes",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/61914/load-playlist": {
+"base": "[HD] DePaul Blue Demons vs Southern Methodist Mustangs \u2014 4:30 PM CT Dec 5 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"TNT"
+],
+"confidence": 98,
+"event_id": "401909508",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"start": "2026-12-05T22:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "SMU Mustangs at DePaul Blue Demons",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/61915/load-playlist": {
+"base": "[HD] Houston Cougars vs Texas State Bobcats \u2014 4:30 PM CT Dec 5 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN2"
+],
+"confidence": 98,
+"event_id": "401925704",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"start": "2026-12-05T22:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Texas State Bobcats at Houston Cougars",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/61922/load-playlist": {
+"base": "[HD] Iowa Hawkeyes vs Nebraska Cornhuskers \u2014 5:00 PM CT Dec 5 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"BTN"
+],
+"confidence": 98,
+"event_id": "401921848",
+"feed": true,
+"label": "Live: Basketball - Women's College Basketball",
+"method": "schedule + event feed",
+"start": "2026-12-05T23:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Nebraska Cornhuskers at Iowa Hawkeyes",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/61923/load-playlist": {
+"base": "[HD] Washington Huskies vs USC Trojans \u2014 5:00 PM CT Dec 5 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBCSN"
+],
+"confidence": 98,
+"event_id": "401921850",
+"feed": true,
+"label": "Live: Basketball - Women's College Basketball",
+"method": "schedule + event feed",
+"start": "2026-12-05T23:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "USC Trojans at Washington Huskies",
 "verified": true
 },
 "https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8": {
@@ -613,24 +655,6 @@
 "status": "upcoming",
 "stop": "2026-12-06T03:35:00+00:00",
 "title": "2025 Hero World Challenge - Final Round",
-"verified": true
-},
-"https://edge2.candyshop.st/live3/tv401882783/index.m3u8?st=ivvkvTYlr8ZN4JKApobHvQ&e=1796515218": {
-"base": "[La Liga] Celta Vigo vs Barcelona | English (STRMGATE)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882783",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"start": "2026-12-05T20:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Celta Vigo at Barcelona",
 "verified": true
 },
 "https://edge2.candyshop.st/live3/tv401892862/index.m3u8?st=xQw8vEsgsBAxEUf1fUtujg&e=1796509808": {
@@ -686,59 +710,50 @@
 "title": "Kidderminster Harriers at Barrow",
 "verified": true
 },
-"https://edge3.candyshop.st/live3/tv401882783_es/index.m3u8?st=OMkt3XoTYJ5X4nTDFmLqIg&e=1796515219": {
-"base": "[La Liga] Celta Vigo vs Barcelona | english (STRMGATE)",
+"https://edge3.candyshop.st/live3/tv401885382/index.m3u8?st=UF7x1BvXF4vCNEyMELWKRQ&e=1796515222": {
+"base": "[POR 1] Arouca vs Braga | English (STRMGATE)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
+"broadcast_networks": [],
 "confidence": 98,
-"event_id": "401882783",
+"event_id": "401885382",
 "feed": true,
-"label": "Live: Soccer - LaLiga",
+"label": "Live: Soccer - Primeira Liga",
 "method": "schedule + event feed",
-"start": "2026-12-05T20:00:00+00:00",
+"start": "2026-12-05T20:30:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "Celta Vigo at Barcelona",
+"title": "Arouca at Braga",
 "verified": true
 },
 "https://gb.futbol-tv.online/bar/index.m3u8?token=0b3f78ca9cc9fac40de573534ad8451aff817d79-b18a18965beadc4b6be2e84ba232f3ca-1796515208-1796500508&remote=no_check_ip": {
 "base": "[Laliga] Barcelona vs Celta Vigo | Main Feed En (FUTBOLX)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401882783",
 "feed": true,
-"label": "Live: Soccer - LaLiga",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "start": "2026-12-05T20:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Celta Vigo at Barcelona",
-"verified": true
+"verified": false
 },
 "https://gb.futbol-tv.online/cel/index.m3u8?token=75afe4059e7536d53d2122d159ab58aed5d74edd-e9f6d519044f0ea66e99567aed3b400e-1796515208-1796500508&remote=no_check_ip": {
 "base": "[Laliga] Barcelona vs Celta Vigo | Feed 2 Esp (FUTBOLX)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401882783",
 "feed": true,
-"label": "Live: Soccer - LaLiga",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "start": "2026-12-05T20:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Celta Vigo at Barcelona",
-"verified": true
+"verified": false
 },
 "https://gb.futbol-tv.online/mon/index.m3u8?token=0f9e38471bc01558afd1f6f3bb7571d91f85141e-e6cb3b70116e9e5cbfcb9ad7ddf425d1-1796515207-1796500507&remote=no_check_ip": {
 "base": "[Ligue 1] Monaco vs Angers | Main Feed (FUTBOLX)",
@@ -747,7 +762,7 @@
 "confidence": 98,
 "event_id": "401876382",
 "feed": true,
-"label": "Live: Soccer - Ligue 1 (Ended)",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "start": "2026-12-05T19:45:00+00:00",
 "status": "completed",
@@ -762,7 +777,7 @@
 "confidence": 98,
 "event_id": "401874788",
 "feed": true,
-"label": "Live: Unclassified Events (Ended)",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "start": "2026-12-05T19:45:00+00:00",
 "status": "completed",
@@ -777,7 +792,7 @@
 "confidence": 98,
 "event_id": "401876381",
 "feed": true,
-"label": "Live: Soccer - Ligue 1 (Ended)",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "start": "2026-12-05T19:45:00+00:00",
 "status": "completed",
@@ -792,58 +807,13 @@
 "confidence": 98,
 "event_id": "401876379",
 "feed": true,
-"label": "Live: Soccer - Ligue 1 (Ended)",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "start": "2026-12-05T19:45:00+00:00",
 "status": "completed",
 "stop": "",
 "title": "Lorient at Strasbourg",
 "verified": false
-},
-"https://jmp2.uk/plu-5de94dacb394a300099fa22a.m3u8": {
-"base": "PGA TOUR",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"start": "2026-12-06T00:00:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-06T03:35:00+00:00",
-"title": "2025 Hero World Challenge - Final Round",
-"verified": true
-},
-"https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8": {
-"base": "Golazo Network (720p)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Soccer - CONCACAF Women's Championship",
-"method": "verified live guide",
-"start": "2026-12-05T20:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-05T22:00:00+00:00",
-"title": "Concacaf W Championship Third Place: USA vs. Mexico Star Cam",
-"verified": true
-},
-"https://jmp2.uk/plu-683df56f5195c2a60a3f5559.m3u8": {
-"base": "Swerve Sports (720p)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Softball",
-"method": "verified live guide",
-"start": "2026-12-05T19:42:23+00:00",
-"status": "in_progress",
-"stop": "2026-12-05T21:58:56+00:00",
-"title": "Softball: Washington vs South Carolina",
-"verified": true
 },
 "https://khala.futvivosk.com/global/amazon1/index.m3u8?token=cb12a215b0fed8ff5f019850df439733c1c5636e-3a-1796540423-1796486423": {
 "base": "[NBA Cup] Boston Celtics vs Detroit Pistons | Prime Video (STRMXHD)",
@@ -949,140 +919,72 @@
 "title": "New Jersey Devils at Pittsburgh Penguins",
 "verified": true
 },
-"https://live01-cn-ali.kdptepw.cn/live/05460957_tsc.m3u8": {
-"base": "[English Premier League] Brentford vs Manchester City 2 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401879214",
-"feed": true,
-"label": "Live: Soccer - Premier League (Ended)",
-"method": "schedule + event feed",
-"start": "2026-12-05T20:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Manchester City at Brentford",
-"verified": false
-},
-"https://live01-cn-ali.kdptepw.cn/live/92977782_tsc.m3u8": {
-"base": "FC Barcelona vs Celta Vigo - CH 2 [3:00 PM CT]",
+"https://pl.playlist6.space/playlist/61914/simplefuturetower92/caxi": {
+"base": "[HD] DePaul Blue Demons vs Southern Methodist Mustangs \u2014 4:30 PM CT Dec 5 (Source 2)",
 "broadcast_match": "",
 "broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
+"TNT"
 ],
 "confidence": 98,
-"event_id": "401882783",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"start": "2026-12-05T20:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Celta Vigo at Barcelona",
-"verified": true
-},
-"https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs": {
-"base": "03:00 06/12 Brentford vs Manchester City | Bong da | Premier League | BLV BLV Kho Coc | Main",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401879214",
-"feed": true,
-"label": "Live: Soccer - Premier League (Ended)",
-"method": "schedule + event feed",
-"start": "2026-12-05T20:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Manchester City at Brentford",
-"verified": false
-},
-"https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615": {
-"base": "03:00 06/12 Barcelona vs Celta Vigo | Bong da | La Liga | BLV BLV Tam Mao | Main",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882783",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"start": "2026-12-05T20:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Celta Vigo at Barcelona",
-"verified": true
-},
-"https://node-88894cb5.mlb9.com/6b14ebdd.cd7d652di5c3b601d.1d233.a77d46e1/free.live.sportsnet/master.m3u8": {
-"base": "[NHL] Washington Capitals vs Calgary Flames (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MNMT"
-],
-"confidence": 98,
-"event_id": "401892863",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"start": "2026-12-05T20:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Washington Capitals at Calgary Flames",
-"verified": true
-},
-"https://pl.playlist6.space/playlist/61908/simplefuturetower92/caxi": {
-"base": "[HD] Connecticut Huskies vs Maryland Terrapins \u2014 3:30 PM CT Dec 5 (Source 2)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fox"
-],
-"confidence": 98,
-"event_id": "401911743",
-"feed": true,
-"label": "Live: Basketball - Women's College Basketball",
-"method": "schedule + event feed",
-"start": "2026-12-05T21:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Maryland Terrapins at UConn Huskies",
-"verified": true
-},
-"https://pl.playlist6.space/playlist/61912/simplefuturetower92/caxi": {
-"base": "[HD] Miami Hurricanes vs Stetson Hatters \u2014 4:00 PM CT Dec 5 (Source 2)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ACC Network"
-],
-"confidence": 98,
-"event_id": "401921724",
+"event_id": "401909508",
 "feed": true,
 "label": "Live: Basketball - College Basketball",
 "method": "schedule + event feed",
-"start": "2026-12-05T22:00:00+00:00",
+"start": "2026-12-05T22:30:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Stetson Hatters at Miami Hurricanes",
+"title": "SMU Mustangs at DePaul Blue Demons",
 "verified": true
 },
-"https://vt-ip.vodep39240327.workers.dev/4992.ts": {
-"base": "NHL: CALGARY FLAMES 4K",
+"https://pl.playlist6.space/playlist/61915/simplefuturetower92/caxi": {
+"base": "[HD] Houston Cougars vs Texas State Bobcats \u2014 4:30 PM CT Dec 5 (Source 2)",
 "broadcast_match": "",
 "broadcast_networks": [
-"ESPN+",
-"MNMT"
+"ESPN2"
 ],
 "confidence": 98,
-"event_id": "401892863",
+"event_id": "401925704",
 "feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"start": "2026-12-05T20:30:00+00:00",
-"status": "in_progress",
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"start": "2026-12-05T22:30:00+00:00",
+"status": "upcoming",
 "stop": "",
-"title": "Next game: Washington Capitals at Calgary Flames at 12/05/2026 2:30 PM CT",
+"title": "Texas State Bobcats at Houston Cougars",
+"verified": true
+},
+"https://pl.playlist6.space/playlist/61922/simplefuturetower92/caxi": {
+"base": "[HD] Iowa Hawkeyes vs Nebraska Cornhuskers \u2014 5:00 PM CT Dec 5 (Source 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"BTN"
+],
+"confidence": 98,
+"event_id": "401921848",
+"feed": true,
+"label": "Live: Basketball - Women's College Basketball",
+"method": "schedule + event feed",
+"start": "2026-12-05T23:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Nebraska Cornhuskers at Iowa Hawkeyes",
+"verified": true
+},
+"https://pl.playlist6.space/playlist/61923/simplefuturetower92/caxi": {
+"base": "[HD] Washington Huskies vs USC Trojans \u2014 5:00 PM CT Dec 5 (Source 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBCSN"
+],
+"confidence": 98,
+"event_id": "401921850",
+"feed": true,
+"label": "Live: Basketball - Women's College Basketball",
+"method": "schedule + event feed",
+"start": "2026-12-05T23:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "USC Trojans at Washington Huskies",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/4993.ts": {
@@ -1180,24 +1082,6 @@
 "title": "Next game: Philadelphia Flyers at Minnesota Wild at 12/05/2026 7:00 PM CT",
 "verified": true
 },
-"https://vt-ip.vodep39240327.workers.dev/5005.ts": {
-"base": "NHL: NEW JERSEY DEVILS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSGSN"
-],
-"confidence": 98,
-"event_id": "401892862",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"start": "2026-12-05T20:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Next game: New Jersey Devils at Pittsburgh Penguins at 12/05/2026 2:00 PM CT",
-"verified": true
-},
 "https://vt-ip.vodep39240327.workers.dev/5007.ts": {
 "base": "NHL: NEW YORK RANGERS 4K",
 "broadcast_match": "",
@@ -1252,24 +1136,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: Philadelphia Flyers at Minnesota Wild at 12/05/2026 7:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5010.ts": {
-"base": "NHL: PITTSBURGH PENGUINS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSGSN"
-],
-"confidence": 98,
-"event_id": "401892862",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"start": "2026-12-05T20:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Next game: New Jersey Devils at Pittsburgh Penguins at 12/05/2026 2:00 PM CT",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/5014.ts": {
@@ -1345,24 +1211,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: Dallas Stars at Vancouver Canucks at 12/05/2026 9:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5019.ts": {
-"base": "NHL: WASHINGTON CAPITALS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MNMT"
-],
-"confidence": 98,
-"event_id": "401892863",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"start": "2026-12-05T20:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Next game: Washington Capitals at Calgary Flames at 12/05/2026 2:30 PM CT",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/5020.ts": {

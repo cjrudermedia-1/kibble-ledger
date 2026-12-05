@@ -27,6 +27,9 @@ import json
 import os
 import re
 import sys
+import unicodedata
+import taxonomy
+import event_time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -35,6 +38,8 @@ LEAD_HOURS = float(os.getenv("LIVE_LEAD_HOURS", "12"))
 KEEP_DAYS = float(os.getenv("LIVE_KEEP_DAYS", "3"))
 START_GRACE_MIN = float(os.getenv("LIVE_START_GRACE_MIN", "45"))
 MAX_EVENT_HOURS = float(os.getenv("LIVE_MAX_EVENT_HOURS", "8"))  # safety cap without an end time
+GUIDE_MAX_AGE_H = float(os.getenv("LIVE_GUIDE_MAX_AGE_H", "8"))
+ESPN_MAX_AGE_H = float(os.getenv("LIVE_SCHEDULE_MAX_AGE_H", "6"))
 ESPN_FILE = Path(os.getenv("ESPN_FILE", ".schedule/espn.json"))
 STATE_FILE = Path(os.getenv("LIVE_STATE_FILE", ".schedule/live.json"))
 GUIDE_EVENTS_FILE = Path(os.getenv("GUIDE_EVENTS_FILE", ".schedule/events.json"))
@@ -101,13 +106,7 @@ SPORT_WORDS = [
 SPORT_RES = [(sport, re.compile(rx, re.I)) for sport, rx in SPORT_WORDS]
 MATCHUP_RE = re.compile(r"\b(vs\.?|v\.?|versus|at|@)\s", re.I)
 NOT_24_7_RE = re.compile(r"\[\s*not 24/7\s*\]", re.I)
-CT = None
-try:
-    from zoneinfo import ZoneInfo
-    CT = ZoneInfo("America/Chicago")
-except Exception:
-    CT = dt.timezone(dt.timedelta(hours=-6))
-
+CT = event_time.CT
 
 def log(msg: str) -> None:
     print(msg, file=sys.stderr, flush=True)
@@ -136,18 +135,21 @@ def _espn_one(sport: str, league: str, day: str) -> list[dict]:
     for ev in data.get("events", []):
         comp = (ev.get("competitions") or [{}])[0]
         teams = []  # one list of names per competitor
+        participants = []
         for c in comp.get("competitors", []):
             t = c.get("team") or c.get("athlete") or {}
             names = []
-            for k in ("displayName", "shortDisplayName", "name", "location"):
+            for k in ("displayName", "shortDisplayName", "name", "abbreviation"):
                 v = (t.get(k) or "").strip()
                 if v and len(v) >= 4 and v not in names:
                     names.append(v)
             if names:
                 teams.append(names)
+                participants.append({"id": str(t.get("id") or c.get("id") or ""), "aliases": names, "location": t.get("location", "")})
         status = ((ev.get("status") or {}).get("type") or {})
         out.append({"start": ev.get("date", ""), "name": ev.get("name", ""), "short": ev.get("shortName", ""),
-                    "teams": teams, "state": status.get("state", ""), "completed": bool(status.get("completed"))})
+                    "teams": teams, "participants": participants, "event_id": str(ev.get("id") or ""),
+                    "status_detail": status.get("description", ""), "state": status.get("state", ""), "completed": bool(status.get("completed"))})
     return out
 
 
@@ -179,7 +181,15 @@ def refresh_espn(path: Path = ESPN_FILE) -> dict:
     if ok == 0:
         log("events: ESPN schedules unreachable; using the last saved copy")
         return load_json(path)
-    data = {"fetched": now.isoformat(), "leagues": result}
+    old=load_json(path)
+    stamps={key:now.isoformat() for key in result}
+    # Preserve entirely failed league feeds only until their own freshness limit.
+    for key,games in (old.get("leagues") or {}).items():
+        stamp=parse_iso((old.get("league_fetched") or {}).get(key,"")) or parse_iso(old.get("fetched",""))
+        if key not in result and stamp and now-stamp<=dt.timedelta(hours=ESPN_MAX_AGE_H):
+            result[key]=games
+            stamps[key]=stamp.isoformat()
+    data = {"fetched": now.isoformat(), "league_fetched":stamps,"leagues": result}
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data, separators=(",", ":")) + "\n", encoding="utf-8")
     log(f"events: ESPN {sum(len(v) for v in result.values())} games in {len(result)} leagues "
@@ -189,66 +199,172 @@ def refresh_espn(path: Path = ESPN_FILE) -> dict:
 
 def load_json(path: Path) -> dict:
     try:
-        return json.loads(path.read_text(encoding="utf-8"))
+        data=json.loads(path.read_text(encoding="utf-8"))
+        return data if isinstance(data,dict) else {}
     except (OSError, ValueError):
         return {}
+
+def guide_listings(data,now):
+    built=parse_iso(data.get("built",""))
+    if data.get("format")!=2 or not built or not (dt.timedelta(minutes=-5)<=now-built<=dt.timedelta(hours=GUIDE_MAX_AGE_H)):
+        return {}
+    return data.get("channels",{}) if isinstance(data.get("channels"),dict) else {}
 
 
 # ------------------------------------------------------------------ matching
 
 def _norm(text: str) -> str:
-    return " ".join(re.sub(r"[^a-z0-9 ]", " ", text.casefold()).split())
+    return taxonomy.norm(text)
 
+COLLEGE = {"College Football", "College Basketball", "Women's College Basketball", "College Baseball", "College Hockey"}
+def _side_aliases(g, league):
+    """Remove bare geographic aliases from old and new schedule formats.
+    College school-only aliases may be used only with explicit compatible sport.
+    """
+    out = []
+    participants = g.get("participants") or []
+    rows = [p.get("aliases",[]) for p in participants] if participants else g.get("teams",[])
+    for i, side in enumerate(rows):
+        raw = [side] if isinstance(side,str) else side
+        aliases = list(dict.fromkeys(_norm(a) for a in raw if len(_norm(a)) >= 3))
+        if not aliases:
+            continue
+        full = aliases[0]
+        location = _norm(participants[i].get("location","")) if participants else ""
+        strong, school = [], []
+        for a in aliases:
+            # A leading substring is commonly a city/school, not the participant.
+            # E.g. Detroit in Detroit Pistons and Boston in Boston Celtics.
+            is_location = a != full and (a == location or full.startswith(a + " "))
+            if is_location:
+                if league in COLLEGE:
+                    school.append(a)
+                continue
+            if len(a) < 4:
+                continue  # short abbreviations are too collision-prone
+            strong.append(a)
+        if strong:
+            for family in taxonomy.CONFIG.get("team_aliases",{}).get(g.get("_competition_key",""),[]):
+                normalized=[_norm(a) for a in family]
+                if any(a in strong for a in normalized):
+                    strong=list(dict.fromkeys(strong+normalized))
+            out.append((strong, school))
+    return out
+
+def _compatible_league(expected, actual):
+    return not expected or expected == actual or {expected,actual} == {"NBA Cup","NBA"}
 
 class Schedule:
-    """ESPN games indexed for matching titles like 'Pacers at Cavaliers'."""
-
+    """Match canonical participants and competition, never shared city names."""
     def __init__(self, espn: dict):
         self.games = []
+        self.nonteam = []
+        self.fetched = parse_iso(espn.get("fetched",""))
+        self.league_fetched=espn.get("league_fetched") or {}
         for key, games in (espn.get("leagues") or {}).items():
-            sport, league = key.split("|", 1)
+            if "|" not in key:
+                continue
+            sport, league = key.split("|",1)
             for g in games:
-                start = parse_iso(g.get("start", ""))
+                stamp=parse_iso(self.league_fetched.get(key,"")) or self.fetched
+                g=dict(g,_verified_at=stamp.isoformat()) if stamp else g
+                start = parse_iso(g.get("start",""))
                 if not start:
                     continue
-                teams = []
-                for side in g.get("teams", []):
-                    side = [side] if isinstance(side, str) else side
-                    names = [_norm(t) for t in side if len(_norm(t)) >= 4]
-                    if names:
-                        teams.append(names)
-                if len(teams) == 2:  # team games only; golf/racing fields are not matchups
-                    self.games.append((sport, league, start, g, teams))
+                sides = _side_aliases(dict(g,_competition_key=key), league)
+                if len(sides) == 2:
+                    self.games.append((sport,league,start,g,sides))
+                else:
+                    self.nonteam.append((sport,league,start,g))
 
-    def match(self, text: str, near: dt.datetime | None = None) -> tuple[str, str, dt.datetime, dict] | None:
-        t = _norm(text)
-        best = None
-        padded = f" {t} "
-        for sport, league, start, g, teams in self.games:
-            # Both sides must be named: "Pacers at Cavaliers", "Utah vs TCU".
-            if not all(any(f" {n} " in padded for n in side) for side in teams):
+    def fresh(self,g,now=None):
+        stamp=parse_iso(g.get("_verified_at","")) or self.fetched
+        return not stamp or dt.timedelta(minutes=-5)<=(now or utcnow())-stamp<=dt.timedelta(hours=ESPN_MAX_AGE_H)
+
+    def prior_status(self,prior,now):
+        start=parse_iso(prior.get("start",""))
+        if not start or not prior.get("event_id"): return ""
+        candidates=[]
+        for sp,lg,t,g in [(a,b,c,d) for a,b,c,d,_ in self.games]+self.nonteam:
+            if g.get("event_id")==prior["event_id"] and self.fresh(g,now) and abs((t-start).total_seconds())<=3600:
+                candidates.append(g)
+        return _event_status(candidates[0],start,now) if len(candidates)==1 else ""
+
+    def match(self, text, near=None, sport="", league="", earliest=None, latest=None):
+        if self.fetched and utcnow() - self.fetched > dt.timedelta(hours=ESPN_MAX_AGE_H):
+            return None
+        explicit = taxonomy.competition(text)
+        if explicit:
+            if sport and sport != explicit[0] or league and not _compatible_league(league,explicit[1]):
+                return None
+            sport, league = explicit[:2]
+        sport = sport or taxonomy.sport_identity(text)
+        padded = " " + _norm(text) + " "
+        segments=re.split(r"\b(?:vs\.?|versus|v\.?|at)\s+|\s@\s",text, maxsplit=1, flags=re.I)
+        halves=[" "+_norm(s)+" " for s in segments] if len(segments)==2 else []
+        matches = []
+        for sp,lg,start,g,sides in self.games:
+            if not self.fresh(g):continue
+            if sport and sp != sport or not _compatible_league(league,lg):
                 continue
-            if near and abs((start - near).total_seconds()) > 3600:
+            if earliest and start < earliest or latest and start > latest:
                 continue
-            score = -abs((start - (near or start)).total_seconds())
-            if best is None or score > best[0]:
-                best = (score, (sport, league, start, g))
-        return best[1] if best else None
+            if near and abs((start-near).total_seconds()) > 3600:
+                continue
+            def side_score(side, segment):
+                strong,school=side
+                hits=[a for a in strong if " "+a+" " in segment]
+                weak=[a for a in school if " "+a+" " in segment] if sport and lg in COLLEGE else []
+                return max((2+len(a.split()) for a in hits),default=1 if weak else 0)
+            if halves:
+                pairs=[(side_score(sides[0],halves[i]),side_score(sides[1],halves[1-i])) for i in (0,1)]
+                scores=max(pairs,key=lambda p:(min(p),sum(p)))
+            else:
+                # Without a separator, require distinct strong aliases; never reuse a shared nickname.
+                left=[a for a in sides[0][0] if " "+a+" " in padded]
+                right=[a for a in sides[1][0] if " "+a+" " in padded]
+                pairs=[(2+len(a.split()),2+len(b.split())) for a in left for b in right if a!=b and a not in b and b not in a]
+                scores=max(pairs,key=sum,default=(0,0))
+            if not all(scores):
+                continue
+            if min(scores)==1 and not sport:
+                continue
+            matches.append((sum(scores), -abs((start-(near or start)).total_seconds()), sp,lg,start,g))
+        if not matches and explicit and not MATCHUP_RE.search(text):
+            # Non-team events require a named competition AND a specific scheduled
+            # event title, rather than a generic "Formula 1" or "PGA Tour" label.
+            key = _norm(text)
+            for sp,lg,start,g in self.nonteam:
+                if not self.fresh(g):continue
+                if sp != sport or not _compatible_league(league,lg):
+                    continue
+                if earliest and start < earliest or latest and start > latest:
+                    continue
+                if near and abs((start-near).total_seconds()) > 3600:
+                    continue
+                title = _norm(g.get("name",""))
+                if len(title.split()) >= 3 and (" "+title+" " in " "+key+" " or key == title):
+                    matches.append((8,-abs((start-(near or start)).total_seconds()),sp,lg,start,g))
+        if not matches:
+            return None
+        matches.sort(key=lambda x:(x[0],x[1]), reverse=True)
+        # Different competitions or event identities cannot win on iteration order.
+        first = matches[0]
+        other = [m for m in matches[1:] if (m[2],m[3],m[4],m[5].get("event_id") or m[5].get("name")) !=
+                 (first[2],first[3],first[4],first[5].get("event_id") or first[5].get("name"))]
+        if other and (other[0][0] >= first[0] or (not sport and other[0][2] != first[2])):
+            return None
+        _,_,sp,lg,start,g = first
+        if league == "NBA Cup" and lg == "NBA":
+            lg = league
+        return sp,lg,start,g
 
-
-def league_from_text(text: str) -> tuple[str, str] | None:
-    for rx, sport, league in LEAGUE_RES:
-        if rx.search(text):
-            return sport, league
-    return None
-
+def league_from_text(text: str):
+    comp = taxonomy.competition(text)
+    return comp[:2] if comp else None
 
 def sport_from_text(text: str) -> str:
-    for sport, rx in SPORT_RES:
-        if rx.search(text):
-            return sport
-    return ""
-
+    return taxonomy.sport_identity(text)
 
 def label(sport: str, league: str) -> str:
     if sport and league:
@@ -268,120 +384,155 @@ SPORTY_CAT_RE = re.compile(r"sport|football|basketball|baseball|hockey|soccer|go
                            r"boxing|wrestl|rugby|cricket|volleyball|rodeo|lacrosse|softball", re.I)
 
 
+NEXT_RE = re.compile(r"\b(?:next game|next match|next event|upcoming|starts in|coming soon)\b",re.I)
+NONTEAM_EVENT_RE = re.compile(r"\b(?:grand prix|qualifying|race|tournament|championship|finals?|fight night|main card|prelims|open|round \d+|stage \d+|heat \d+|meet)\b",re.I)
+STATUS_BAD = re.compile(r"cancel|postpon|suspend|abandon|forfeit",re.I)
 def is_live_listing(title: str, cats: list[str], live_flag: bool, channel: str) -> bool:
-    """Without an ESPN match: the guide must flag it live, it must name a
-    matchup, carry a sports genre, and show no replay/archive marker."""
-    if NOT_LIVE_RE.search(title) or past_year(title, utcnow()):
+    if NOT_LIVE_RE.search(title) or NEXT_RE.search(title) or past_year(title, utcnow()):
         return False
     sporty = any(SPORTY_CAT_RE.search(c) for c in cats)
-    return live_flag and sporty and bool(MATCHUP_RE.search(title))
+    event = MATCHUP_RE.search(title) or (taxonomy.competition(title) and NONTEAM_EVENT_RE.search(title))
+    return bool(live_flag and sporty and event)
 
+def _explicit_time(text, now, dated_only=False):
+    return event_time.explicit_time(text, now, dated_only=dated_only)
 
-def find_event(name: str, listings: list, sched: Schedule, now: dt.datetime) -> dict | None:
-    """The live event a channel carries now or within LEAD_HOURS, if any.
-    listings: [[start_iso, stop_iso, title, [categories], live_flag], ...] from the guide."""
+def central_label(text, reference=None, trusted=False):
+    return event_time.normalize(text, reference or utcnow(), trusted=trusted)[0]
+
+def _event_status(g, start, now):
+    if STATUS_BAD.search(g.get("status_detail","")):
+        return "canceled"
+    if g.get("completed") or g.get("state") == "post":
+        return "completed"
+    if re.search(r"\bdelay",g.get("status_detail",""),re.I):
+        return "delayed"
+    if g.get("state") == "in":
+        return "in_progress"
+    if g.get("state") == "pre":
+        return "upcoming" if start > now else "delayed"
+    return "unverified"
+
+def _result(sp,lg,start,stop,title,status,confidence,method,g=None):
+    return {"label":label(sp,lg),"start":start.isoformat(),"stop":stop.isoformat() if stop else "",
+            "title":central_label(title,start,True),"status":status,"confidence":confidence,"method":method,
+            "event_id":(g or {}).get("event_id",""),"verified":True}
+
+def find_event(name: str, listings: list, sched: Schedule, now: dt.datetime, source_group="") -> dict | None:
     horizon = now + dt.timedelta(hours=LEAD_HOURS)
-    # 1. The channel name itself announces a game.
-    if MATCHUP_RE.search(name):
-        g = sched.match(name, now)
-        if g and g[2] <= horizon and not g[3].get("completed") \
-                and now - g[2] < dt.timedelta(hours=MAX_EVENT_HOURS):
-            return {"label": label(g[0], g[1]), "start": g[2].isoformat(), "stop": "",
-                    "title": g[3].get("short") or g[3].get("name") or ""}
-
-    # 2. Guide listings.
-    for start_s, stop_s, title, cats, live_flag in listings or []:
-        start, stop = parse_iso(start_s), parse_iso(stop_s)
-        if not start or start > horizon:
+    earliest = now - dt.timedelta(hours=MAX_EVENT_HOURS)
+    found = []
+    channel_comp = taxonomy.competition(name)
+    source_comp = taxonomy.competition(source_group)
+    if channel_comp and source_comp and not _compatible_league(channel_comp[1],source_comp[1]):
+        return None
+    channel_comp = channel_comp or source_comp
+    sport_hint = channel_comp[0] if channel_comp else sport_from_text(name)
+    league_hint = channel_comp[1] if channel_comp else ""
+    named_time = _explicit_time(name,now)
+    # Dedicated event feeds may be promoted on exact schedule corroboration.
+    if not NOT_LIVE_RE.search(name) and not past_year(name,now) and (taxonomy.is_event_name(name) or MATCHUP_RE.search(name) or (channel_comp and NONTEAM_EVENT_RE.search(name))):
+        g = sched.match(name,named_time,sport_hint,league_hint,earliest,horizon)
+        if g:
+            status = _event_status(g[3],g[2],now)
+            if status in ("upcoming","in_progress","delayed") and g[2]<=horizon:
+                found.append(_result(g[0],g[1],g[2],None,g[3].get("name") or name,status,98,"schedule + event feed",g[3]))
+    for start_s,stop_s,title,cats,live_flag in listings or []:
+        start,stop = parse_iso(start_s),parse_iso(stop_s)
+        if not start or start>horizon or (stop and stop<=now) or (not stop and start<earliest):
             continue
-        if stop and stop <= now:
+        if NOT_LIVE_RE.search(title) or past_year(title,now):
             continue
-        if not stop and now - start > dt.timedelta(hours=MAX_EVENT_HOURS):
+        title_comp = taxonomy.competition(title)
+        title_sport = title_comp[0] if title_comp else sport_from_text(" ".join([title]+cats))
+        # Competition-specific channel name constrains sport, but multi-league
+        # networks such as ESPN/Golazo may legitimately carry different leagues.
+        if sport_hint and title_sport and sport_hint != title_sport:
             continue
-        if NOT_LIVE_RE.search(title) or past_year(title, now):
+        sp = title_sport or sport_hint
+        lg = title_comp[1] if title_comp else league_hint
+        if title_comp and league_hint and is_event_feed(name) and not _compatible_league(league_hint,lg):
             continue
-        g = sched.match(title, start)
-        if g and not g[3].get("completed"):
-            sport, league = g[0], g[1]
-        elif is_live_listing(title, cats, live_flag, name):
-            lg = league_from_text(f"{title} {' '.join(cats)} {name}")
-            sport, league = lg if lg else (sport_from_text(f"{title} {' '.join(cats)} {name}"), "")
-            if not sport:
-                continue  # cannot name the sport: leave the channel where it is
-        else:
-            continue
-        return {"label": label(sport, league), "start": start.isoformat(),
-                "stop": stop.isoformat() if stop else "", "title": title}
-    return None
-
+        next_game = NEXT_RE.search(title)
+        if next_game:
+            if not is_event_feed(name):
+                continue
+            embedded = _explicit_time(title,now,dated_only=True)
+            if not embedded or not (earliest<=embedded<=horizon):
+                continue
+            start,stop = embedded,None
+        g = sched.match(title,start,sp,lg,earliest,horizon)
+        if g:
+            status = _event_status(g[3],g[2],now)
+            if status not in ("upcoming","in_progress","delayed"):
+                continue  # completed, canceled or ambiguous cannot fall through
+            found.append(_result(g[0],g[1],g[2],stop,title,status,98,"schedule + guide",g[3]))
+        elif not next_game and is_live_listing(title,cats,live_flag,name) and sp:
+            # If a recognized matchup has a conflicting scheduled time, abstain.
+            contradictory = sched.match(title,None,sp,lg,earliest,horizon)
+            if contradictory:
+                continue
+            # Explicit live indicator in a verified guide, with a compatible sport.
+            # Unsupported leagues may be classified but never invented from cities.
+            if not stop:
+                continue
+            status = "in_progress" if start<=now<stop else "upcoming"
+            found.append(_result(sp,lg,start,stop,title,status,95,"verified live guide"))
+    if not found:
+        return None
+    # A currently airing event outranks future events, then earliest upcoming.
+    found.sort(key=lambda x:(0 if x["status"]=="in_progress" else 1,
+                             parse_iso(x["start"]),-x["confidence"]))
+    return found[0]
 
 YEAR_RE = re.compile(r"(?<!\d)(19[5-9]\d|20\d\d)(?!\d)")
 
 
 def past_year(title: str, now: dt.datetime) -> bool:
     """Title names a season or event year before the current one ('2013 ACC ...')."""
-    return any(int(y) < now.year for y in YEAR_RE.findall(title))
+    return any(int(y) < now.year - 1 for y in YEAR_RE.findall(title)) or bool(re.search(r"\b(?:19[5-9]\d|20\d\d)\s+(?:classic|archive|replay)\b", title, re.I))
 
 
-def replay_now(name: str, listings: list, sched: Schedule, now: dt.datetime) -> str:
-    """Title of a past game or event airing on the channel right now ('' if none).
-    A sports matchup or dated sports event counts as a replay when ESPN does not
-    show it as a game happening now, or the listing has a replay/classic/year marker."""
-    for start_s, stop_s, title, cats, live_flag in listings or []:
-        start, stop = parse_iso(start_s), parse_iso(stop_s)
-        if not start or start > now or (stop and stop <= now) or \
-                (not stop and now - start > dt.timedelta(hours=3)):
+REPLAY_RE = re.compile(r"\b(replay|re-?airs?|rerun|encore|classics?|vintage|archives?|full fights?|full games?|full match(es)?|vault|throwback|flashback|rewind)\b",re.I)
+
+def replay_now(name: str,listings: list,sched: Schedule,now: dt.datetime) -> str:
+    for start_s,stop_s,title,cats,live_flag in listings or []:
+        start,stop = parse_iso(start_s),parse_iso(stop_s)
+        if not start or start>now or (stop and stop<=now) or (not stop and now-start>dt.timedelta(hours=3)):
             continue
-        text = f"{title} {' '.join(cats)}"
-        sporty = any(SPORTY_CAT_RE.search(c) for c in cats) or league_from_text(text) or sport_from_text(text)
-        if not sporty:
-            continue
-        matchup = bool(MATCHUP_RE.search(title))
-        dated = past_year(title, now)
-        marked = bool(re.search(r"\b(replay|re-?airs?|rerun|encore|classics?|vintage|archives?|"
-                                r"rewind|greatest|legends|full fights?|full games?|full match(es)?|vault|throwback|flashback)\b", title, re.I))
-        if not (matchup or dated or marked):
-            continue
-        g = sched.match(title, start)
-        if g and not g[3].get("completed") and (g[3].get("state") in ("in", "pre")):
-            continue  # a real game happening now: handled as live
-        return title
+        if classify_listing(title,cats,live_flag,start,name,sched,now)=="replay":
+            return title
     return ""
 
-
-def classify_listing(title: str, cats: list[str], live_flag: bool, start: dt.datetime,
-                     channel: str, sched: Schedule, now: dt.datetime) -> str:
-    """'live', 'replay' or '' for one guide listing (used to tag guide titles)."""
-    text = f"{title} {' '.join(cats)}"
-    sporty = any(SPORTY_CAT_RE.search(c) for c in cats) or league_from_text(text) or sport_from_text(text)
-    if not sporty:
+def classify_listing(title: str,cats: list[str],live_flag: bool,start: dt.datetime,
+                     channel: str,sched: Schedule,now: dt.datetime) -> str:
+    text = " ".join([title]+cats)
+    sporty = any(SPORTY_CAT_RE.search(c) for c in cats) or taxonomy.competition(text) or sport_from_text(text)
+    if not sporty or NEXT_RE.search(title):
         return ""
-    if NOT_LIVE_RE.search(title) and re.search(r"\b(replay|re-?airs?|rerun|encore|classics?|vintage|"
-                                               r"archives?|full fights?|full games?|full match(es)?|vault|"
-                                               r"throwback|flashback|rewind)\b", title, re.I):
+    if REPLAY_RE.search(title) or past_year(title,now):
         return "replay"
-    if past_year(title, now):
-        return "replay"
-    matchup = bool(MATCHUP_RE.search(title))
-    g = sched.match(title, start) if matchup else None
+    if NOT_LIVE_RE.search(title):
+        return ""
+    g = sched.match(title,start,sport_from_text(text))
     if g:
-        return "replay" if g[3].get("completed") and g[2] < now - dt.timedelta(hours=MAX_EVENT_HOURS) \
-            else "live"
-    if is_live_listing(title, cats, live_flag, channel):
+        status = _event_status(g[3],g[2],now)
+        if status == "completed":
+            # A completed game that is still within the original broadcast window
+            # is not proof of a replay. Explicit rebroadcast evidence is required.
+            return "replay" if start > g[2]+dt.timedelta(hours=MAX_EVENT_HOURS) else ""
+        return "live" if status in ("upcoming","in_progress","delayed") else ""
+    if is_live_listing(title,cats,live_flag,channel):
         return "live"
-    # A matchup inside the window ESPN covers that matches no scheduled game.
-    if matchup and sched.games and now - dt.timedelta(hours=6) <= start <= now + dt.timedelta(hours=24):
-        return "replay"
-    return ""
-
+    return ""  # absence from ESPN never proves replay
 
 def time_tag(start_iso: str) -> str:
     t = parse_iso(start_iso)
     if not t:
         return ""
     local = t.astimezone(CT)
-    return local.strftime("%-I:%M %p CT")
+    return event_time.time_label(t)
 
 
 def is_event_feed(name: str) -> bool:
-    return bool(NOT_24_7_RE.search(name))
+    return bool(NOT_24_7_RE.search(name) or taxonomy.is_event_name(name) or re.match(r"^\s*(NFL|NBA|NHL|MLB|MLS|WNBA)\s*:\s*[^:]+", name, re.I))

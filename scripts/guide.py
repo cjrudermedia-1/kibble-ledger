@@ -53,9 +53,12 @@ from xml.sax.saxutils import escape, quoteattr
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import run  # noqa: E402  (shares playlist parsing and settings)
 import events  # noqa: E402
+import taxonomy  # noqa: E402
+import input_safety  # noqa: E402
 
 GUIDE_OUTPUT = Path(os.getenv("GUIDE_OUTPUT", "ledger.xml.gz"))
 GUIDE_REFRESH_H = float(os.getenv("GUIDE_REFRESH_H", "6"))
+GUIDE_MIN_RETAIN_RATIO = float(os.getenv("GUIDE_MIN_RETAIN_RATIO", "0.6"))
 GUIDE_DAYS = float(os.getenv("GUIDE_DAYS", "3"))
 GENERIC_BLOCK_MIN = max(5, int(os.getenv("GENERIC_BLOCK_MIN", "60")))
 MATCHING = os.getenv("MATCHING", "balanced").lower()
@@ -63,8 +66,8 @@ MAP_FILE = Path(os.getenv("EPG_MAP_FILE", ".schedule/epg-map.json"))
 META_FILE = Path(os.getenv("GUIDE_META_FILE", ".schedule/guide-meta.json"))
 DOWNLOAD_TIMEOUT = 120
 # Bump when the guide format changes, so the next run rebuilds it.
-GUIDE_FORMAT = 5  # bump to force one rebuild after a format change (5: LIVE/REPLAY title tags)
-FUZZY_CUTOFF = {"strict": 1.01, "balanced": 0.92, "aggressive": 0.82}.get(MATCHING, 0.92)
+GUIDE_FORMAT = 8  # bump to force one rebuild after a format change (5: LIVE/REPLAY title tags)
+FUZZY_CUTOFF = {"strict": 1.01, "balanced": 0.97, "aggressive": 0.97}.get(MATCHING, 0.97)
 USE_CALLSIGN = MATCHING != "strict"
 
 log = run.log
@@ -72,9 +75,8 @@ log = run.log
 # ------------------------------------------------------------ name cleanup
 
 NOISE_WORDS = {
-    "hd", "fhd", "uhd", "sd", "4k", "8k", "hevc", "h265", "east", "eastern", "feed", "tv",
-    "channel", "network", "the", "us", "usa", "united", "states", "live", "official",
-    "geo", "blocked", "not", "24", "7",
+    "hd", "fhd", "uhd", "sd", "4k", "8k", "hevc", "h265", "feed", "the", "official",
+    "geo", "blocked",
 }
 SUFFIX_RE = re.compile(r"\.(us\d*|us_[a-z]+\d*|[a-z]{2}\d*)$", re.I)       # .us2, .us_locals1
 TAGS_RE = re.compile(r"\[[^\]]*\]|\([^)]*\d{3,4}p[^)]*\)|\(\s*\d{3,4}p\s*\)", re.I)
@@ -86,6 +88,9 @@ WEST_RE = re.compile(r"\b(pacific|west)\b", re.I)
 def clean_name(text: str) -> str:
     t = SUFFIX_RE.sub("", text.strip())
     t = TAGS_RE.sub(" ", t)
+    t = taxonomy.plain_name(t)
+    t = re.sub(r"\b(?:pacific|western)\b", "west", t, flags=re.I)
+    t = re.sub(r"\beastern\b", "east", t, flags=re.I)
     t = t.replace("&", " and ").replace("+", " plus ")
     t = re.sub(r"[._\-/:,'!()]", " ", t).lower()
     words = [w for w in re.split(r"\s+", t) if w and w not in NOISE_WORDS]
@@ -110,22 +115,75 @@ def name_keys(text: str) -> set[str]:
 
 
 def callsigns(*texts: str) -> set[str]:
-    out: set[str] = set()
+    out = set()
     for text in texts:
         if not text:
             continue
-        # iptv-org ids look like ABC.us@KTRKTV
-        if "@" in text:
-            feed = text.split("@", 1)[1]
-            m = re.match(r"([KW][A-Z]{3})", feed)
-            if m:
+        for m in re.finditer(r"@([KW][A-Z]{3})(?:TV|DT|LD|CD)\b",text,re.I):
+            out.add(m.group(1).upper())
+        # IPTV-org network feeds often use ABC.us@KAAL (without TV/DT).
+        for m in re.finditer(r"^(?:ABC|CBS|NBC|FOX|PBS|MNT|THECW|CW|UNIVISION|UNIMAS|TELEMUNDO|MEGATV)\.[a-z]{2}@([KW][A-Z]{2,3})(?:TV|DT|LD|CD)?\b",text,re.I):
+            if m.group(1).upper()!="WEST":
+                out.add(m.group(1).upper())
+        m=re.search(r"^(?:ABC|CBS|NBC|FOX|PBS|MNT|THE CW|CW|UNIVISION|UNIMAS|TELEMUNDO|MEGA TV)\s+(?:\(United States\)\s+)?([KW][A-Z]{2,3})(?:-?(?:TV|DT|CD|LD|LP|CA)\d*)?(?:\s+\([^)]*\))*\s*$",text,re.I)
+        if m and m.group(1).isupper() and m.group(1) not in run.categories.NOT_CALL_SIGNS:
+            out.add(m.group(1))
+        # Only explicit station syntax; never uppercase arbitrary words (e.g. WHO).
+        for m in re.finditer(r"(?<![A-Za-z0-9])([KW][A-Z]{2,3})(?:-?(?:TV|DT|CD|LD|LP|CA)\d*\b|(?=\s+\d{1,2}(?:\.\d)?\b)|(?=\.(?:us|ca)))",text):
+            if m.group(1) not in run.categories.NOT_CALL_SIGNS or re.search(r"-(?:TV|DT|CD|LD|LP|CA)\d*\b",m.group(0)):
                 out.add(m.group(1))
-        for m in CALLSIGN_RE.finditer(text.upper()):
+        for m in re.finditer(r"\(([KW][A-Z]{3})\)",text):
             out.add(m.group(1))
     return out
 
+def station_service(*texts):
+    services=set()
+    for text in texts:
+        for m in re.finditer(r"\b[KW][A-Z]{2,3}-?(TV|DT|LD|CD|LP|CA)(?:[2-9])?(?=\W|$)",text):
+            services.add("main" if m[1] in ("TV","DT") else m[1])
+    return services
 
-# ------------------------------------------------------------ guide sources
+def network_signature(*texts):
+    out=set()
+    for text in texts:
+        m=re.search(r"^(ABC|CBS|NBC|FOX|PBS|MNT|THE\s?CW|CW|UNIVISION|UNIMAS|TELEMUNDO|MEGA\s?TV)(?=\.|\s|$)",text,re.I)
+        if m:
+            n=m[1].upper().replace(" ","")
+            out.add("CW" if n=="THECW" else n)
+    return out
+
+def feed_signature(*texts):
+    low = " ".join(texts).casefold()
+    feeds = set()
+    if re.search(r"\b(?:west|pacific|western)\b",low): feeds.add("west")
+    if re.search(r"\b(?:east|eastern)\b",low): feeds.add("east")
+    if re.search(r"\b(?:central time|mountain time|ct feed|mt feed)\b",low): feeds.add("central/mountain")
+    return feeds
+
+def subchannel_signature(*texts):
+    out=set()
+    for t in texts:
+        for m in re.finditer(r"\b\d{1,2}\.([2-9])\b|(?:-?(?:DT|TV))([2-9])\b",t,re.I):
+            out.add(m.group(1) or m.group(2))
+    return out
+
+def country_signature(*texts):
+    out=set()
+    for t in texts:
+        for m in re.finditer(r"\.([a-z]{2})(?:\d*|_locals\d*)($|@)",t,re.I):
+            out.add(m.group(1).lower())
+    return out
+
+def language_signature(*texts):
+    t=" ".join(texts).casefold()
+    return {"es"} if re.search(r"\b(?:spanish|espa[nñ]ol|en espa[nñ]ol)\b",t) else ({"en"} if re.search(r"\benglish\b",t) else set())
+
+def provider_namespace(text):
+    t=text.casefold()
+    for names,provider in [(("pluto","plu-"),"pluto"),(("samsung","sam-","stv-"),"samsung"),(("plex",),"plex"),(("roku","rok-"),"roku")]:
+        if any(n in t for n in names):
+            return provider
+    return ""
 
 class GuideChannel:
     __slots__ = ("id", "names", "icon", "west")
@@ -139,18 +197,23 @@ class GuideChannel:
 
 def download(url: str, dest: Path) -> None:
     if "://" not in url:
-        src = (run.REPO_ROOT / url).resolve()
-        dest.write_bytes(src.read_bytes())
+        src = input_safety.local_path(run.REPO_ROOT,url)
+        with src.open("rb") as stream:
+            dest.write_bytes(input_safety.read_limited(stream,input_safety.EPG_LIMIT))
         return
     last: Exception | None = None
     for attempt in range(1, 4):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": run.USER_AGENT, "Accept": "*/*"})
-            with urllib.request.urlopen(req, timeout=DOWNLOAD_TIMEOUT) as resp, open(dest, "wb") as fh:
+            with input_safety.open_url(req, timeout=DOWNLOAD_TIMEOUT) as resp, open(dest, "wb") as fh:
+                deadline=time.monotonic()+DOWNLOAD_TIMEOUT*2
+                count=0
                 while True:
-                    chunk = resp.read(1 << 20)
-                    if not chunk:
-                        break
+                    chunk=resp.read1(1<<20)
+                    if not chunk:break
+                    count+=len(chunk)
+                    if count>input_safety.EPG_LIMIT or time.monotonic()>deadline:
+                        raise ValueError("EPG download exceeded size/time budget")
                     fh.write(chunk)
             return
         except Exception as err:  # network blips: wait and try again
@@ -163,7 +226,7 @@ def download(url: str, dest: Path) -> None:
 def open_xml(path: Path):
     with open(path, "rb") as fh:
         magic = fh.read(2)
-    return gzip.open(path, "rb") if magic == b"\x1f\x8b" else open(path, "rb")
+    return input_safety.BoundedXML(gzip.open(path,"rb") if magic==b"\x1f\x8b" else open(path,"rb"))
 
 
 def read_channels(path: Path) -> dict[str, GuideChannel]:
@@ -192,7 +255,9 @@ def parse_time(value: str) -> dt.datetime | None:
     try:
         stamp, _, offset = value.strip().partition(" ")
         base = dt.datetime.strptime(stamp[:14], "%Y%m%d%H%M%S")
-        if offset and re.fullmatch(r"[+-]\d{4}", offset):
+        if offset:
+            if not re.fullmatch(r"[+-]\d{4}",offset) or int(offset[1:3])>14 or int(offset[3:5])>59:
+                return None
             sign = 1 if offset[0] == "+" else -1
             delta = dt.timedelta(hours=int(offset[1:3]), minutes=int(offset[3:5]))
             base = base - sign * delta
@@ -257,88 +322,133 @@ def stream_ids(url: str) -> list[str]:
 
 
 class Index:
-    def __init__(self, chans: dict[str, GuideChannel]):
-        self.by_id = chans
-        self.by_lower_id = {cid.lower(): cid for cid in chans}
-        # Plex ids are "<provider>-<channel>": also index the channel part.
-        self.by_tail = {cid.rsplit("-", 1)[-1].lower(): cid for cid in chans if "-" in cid}
-        self.by_call: dict[str, list[str]] = {}
-        self.by_name: dict[str, list[str]] = {}
-        for cid, ch in chans.items():
-            for cs in callsigns(cid, *ch.names):
-                self.by_call.setdefault(cs, []).append(cid)
-            for n in [cid] + ch.names:
+    def __init__(self,chans: dict[str,GuideChannel],namespace=""):
+        self.by_id=chans
+        self.namespace=namespace
+        self.by_lower_id={}
+        self.by_tail={}
+        self.by_call={}
+        self.by_name={}
+        for cid,ch in chans.items():
+            self.by_lower_id.setdefault(cid.lower(),[]).append(cid)
+            if "-" in cid:
+                self.by_tail.setdefault(cid.rsplit("-",1)[-1].lower(),[]).append(cid)
+            for cs in callsigns(cid,*ch.names):
+                self.by_call.setdefault(cs,[]).append(cid)
+            for n in [cid]+ch.names:
                 for key in name_keys(n):
-                    self.by_name.setdefault(key, []).append(cid)
-        self.names = list(self.by_name)
+                    self.by_name.setdefault(key,[]).append(cid)
+        self.names=list(self.by_name)
 
-    def pick(self, cids: list[str]) -> str:
-        # Prefer the East/main feed over Pacific/West copies.
-        cids = sorted(set(cids), key=lambda c: (self.by_id[c].west, len(c), c))
-        return cids[0]
+    def compatible(self,cid,tvg_id,name,exact=False):
+        ch=self.by_id[cid]
+        identity=taxonomy.ALIASES.get(taxonomy.norm(taxonomy.plain_name(name)))
+        a=[tvg_id,name]
+        b=[cid]+ch.names
+        source_calls,target_calls=callsigns(*a),callsigns(*b)
+        source_sub,target_sub=subchannel_signature(*a),subchannel_signature(*b)
+        # A national/FAST brand cannot inherit a local affiliate's guide. An
+        # explicit matching digital subchannel is allowed, not the main station.
+        if identity and identity[0] not in ("Local Stations","Local News") and target_calls:
+            if not (source_calls==target_calls and source_sub and source_sub==target_sub):
+                return False
+        if source_calls and source_calls==target_calls:
+            sa,sb=station_service(*a),station_service(*b)
+            if sa and sb and sa!=sb and not exact:
+                return False
+            na,nb=network_signature(*a),network_signature(*b)
+            if na and nb and na!=nb:
+                return False
+            # MNT and CW are frequently carried on another station's subchannel.
+            # A bare main call sign is insufficient when that affiliation is unknown.
+            if na & {"MNT","CW"} and not nb and not source_sub and not exact:
+                return False
+        for sig in (callsigns,subchannel_signature,country_signature,language_signature,feed_signature):
+            if sig==feed_signature and source_calls and source_calls==target_calls:
+                continue  # "West Texas" is a market, not a time-shifted network feed.
+            x,y=sig(*a),sig(*b)
+            if x and y and x!=y:
+                return False
+            if sig in (callsigns,subchannel_signature) and x!=y and (x or y):
+                return False
+            if sig==feed_signature and x!=y and (x or y) and not exact:
+                return False
+        return True
 
-    def match(self, tvg_id: str, name: str, url: str = "") -> tuple[str, str] | None:
-        if tvg_id and tvg_id in self.by_id:
-            return tvg_id, "id"
-        if tvg_id and tvg_id.lower() in self.by_lower_id:
-            return self.by_lower_id[tvg_id.lower()], "id"
-        for sid in stream_ids(url):
-            cid = self.by_lower_id.get(sid) or self.by_tail.get(sid)
+    def pick(self,cids,tvg_id,name,exact=False):
+        compatible=sorted({cid for cid in cids if self.compatible(cid,tvg_id,name,exact)})
+        return compatible[0] if len(compatible)==1 else None
+
+    def match(self,tvg_id,name,url=""):
+        override=taxonomy.CONFIG.get("epg_overrides",{}).get(run.stable_id(url)) if url else None
+        if override and override.get("namespace")==self.namespace and override.get("guide_id") in self.by_id:
+            cid=override["guide_id"]
+            if self.compatible(cid,tvg_id,name,True):
+                return cid,"override"
+        if tvg_id:
+            cid=self.pick(self.by_lower_id.get(tvg_id.lower(),[]),tvg_id,name,True)
             if cid:
-                return cid, "stream id"
-        if USE_CALLSIGN and not SUBCHANNEL_RE.search(name):
-            calls = callsigns(tvg_id, name)
-            hits = [cid for cs in calls for cid in self.by_call.get(cs, [])]
-            if hits:
-                return self.pick(hits), "call sign"
-        for k in sorted(name_keys(name), key=len, reverse=True):
-            if k in self.by_name:
-                return self.pick(self.by_name[k]), "name"
-        key = clean_name(name)
-        if key and FUZZY_CUTOFF <= 1 and len(key) >= 4:
-            close = difflib.get_close_matches(key, self.names, n=3, cutoff=FUZZY_CUTOFF)
-            # Same first word, so "fox news" never matches "fox sports".
-            close = [c for c in close if c.split()[0] == key.split()[0]]
-            if close:
-                return self.pick(self.by_name[close[0]]), "fuzzy"
+                return cid,"id"
+        namespace=provider_namespace(url)
+        if namespace and self.namespace==namespace:
+            for sid in stream_ids(url):
+                cid=self.pick(self.by_lower_id.get(sid,[])+self.by_tail.get(sid,[]),tvg_id,name,True)
+                if cid:
+                    return cid,"stream id"
+        if USE_CALLSIGN:
+            hits=[cid for cs in callsigns(tvg_id,name) for cid in self.by_call.get(cs,[])]
+            cid=self.pick(hits,tvg_id,name)
+            if cid:
+                return cid,"call sign"
+        keys=name_keys(name)
+        for primary, variants in taxonomy.CONFIG.get("epg_name_aliases",{}).items():
+            family={clean_name(n) for n in [primary]+variants}
+            if keys & family:
+                keys.update(family)
+        exact_hits=[cid for k in keys for cid in self.by_name.get(k,[])]
+        cid=self.pick(exact_hits,tvg_id,name)
+        if cid:
+            return cid,"name"
+        if exact_hits:
+            return None  # ambiguous exact identity must not fall through to fuzzy
+        key=clean_name(name)
+        if FUZZY_CUTOFF<=1 and len(key)>=10 and len(key.split())>=2:
+            close=difflib.get_close_matches(key,self.names,n=3,cutoff=max(.97,FUZZY_CUTOFF))
+            close=[k for k in close if k.split()[0]==key.split()[0] and re.findall(r"\d+",k)==re.findall(r"\d+",key)]
+            if len(close)==1:
+                cid=self.pick(self.by_name[close[0]],tvg_id,name)
+                if cid:
+                    return cid,"fuzzy"
         return None
 
-
-# ------------------------------------------------------------ generic guide
+MATCH_CONFIDENCE = {"override":100,"stream id":99,"id":98,"call sign":96,"name":90,"fuzzy":80}
 
 CATEGORY_RE = re.compile(rb"<category[^>]*>([^<]{1,60})</category>")
-TITLE_RE = re.compile(rb"<title[^>]*>([^<]{1,200})</title>")
+TITLE_RE = re.compile(rb"<title(?:\s[^>]*)?>([^<]*)</title>",re.S)
 EVENTS_FILE = Path(os.getenv("GUIDE_EVENTS_FILE", ".schedule/events.json"))
 SPORTY_RE = re.compile(r"sport|football|basketball|baseball|hockey|soccer|golf|tennis|racing|mma|boxing|"
                        r"wrestl|rugby|cricket|ufc|nfl|nba|mlb|nhl|\bvs\.?\b|\bv\.\s|\s@\s|\sat\s", re.I)
 
 
 def tag_title(raw: bytes, channel: str, sched) -> bytes:
-    """Prefix sports listings with 'LIVE: ' or 'REPLAY: ' (see events.classify_listing).
-    TiviMate shows the programme title on the info bar and names recordings after it."""
-    if sched is None:
-        return raw
+    """Normalize sports title clocks; keep XMLTV timestamps unchanged."""
     try:
-        mt = TITLE_RE.search(raw)
-        ms = re.search(rb'start="([^"]+)"', raw)
-        if not mt or not ms:
-            return raw
-        title = escape_back(mt.group(1).decode("utf-8", "replace"))
-        if title.upper().startswith(("LIVE:", "REPLAY:")):
-            return raw
-        start = parse_time(ms.group(1).decode())
-        if not start:
-            return raw
-        cats = [escape_back(c.decode("utf-8", "replace")) for c in CATEGORY_RE.findall(raw)][:4]
-        kind = events.classify_listing(title, cats, b"<live" in raw, start, channel, sched,
-                                       dt.datetime.now(dt.timezone.utc))
-        if not kind:
-            return raw
-        prefix = b"LIVE: " if kind == "live" else b"REPLAY: "
-        return raw[:mt.start(1)] + prefix + raw[mt.start(1):]
-    except Exception:
+        mt=TITLE_RE.search(raw)
+        ms=re.search(rb'start="([^"]+)"',raw)
+        if not mt or not ms: return raw
+        original=escape_back(mt.group(1).decode("utf-8","replace"))
+        start=parse_time(ms.group(1).decode())
+        if not start: return raw
+        cats=[escape_back(c.decode("utf-8","replace")) for c in CATEGORY_RE.findall(raw)][:4]
+        sporty=bool(events.sport_from_text(" ".join([original,channel]+cats)) or any(events.SPORTY_CAT_RE.search(c) for c in cats) or events.is_event_feed(channel))
+        title=events.central_label(original,start,True) if sporty else original
+        if sched is not None and not title.upper().startswith(("LIVE:","REPLAY:")):
+            kind=events.classify_listing(original,cats,b"<live" in raw,start,channel,sched,events.utcnow())
+            if kind: title=("LIVE: " if kind=="live" else "REPLAY: ")+title
+        if title==original: return raw
+        return raw[:mt.start(1)]+escape(title).encode("utf-8")+raw[mt.end(1):]
+    except (ValueError,TypeError,AttributeError,UnicodeError):
         return raw
-
 
 def live_listings(rows: list[bytes], hours: int = 30) -> list:
     """Upcoming listings that could be live games/events, for scripts/events.py:
@@ -369,8 +479,32 @@ def escape_back(text: str) -> str:
             .replace("&apos;", "'").replace("&amp;", "&"))
 
 
+def programme_interval(raw):
+    a=re.search(rb'start="([^"]+)"',raw)
+    b=re.search(rb'stop="([^"]+)"',raw)
+    return (parse_time(a.group(1).decode()) if a else None,parse_time(b.group(1).decode()) if b else None)
+
+def ordered_programmes(rows):
+    """Sort valid intervals; reject duplicates and overlaps, never shift real times."""
+    valid=[]
+    for raw in rows:
+        start,stop=programme_interval(raw)
+        if start and stop and stop>start:
+            title=TITLE_RE.search(raw)
+            if not title or not escape_back(title.group(1).decode("utf-8","replace")).strip():
+                continue  # generic interval filler handles missing programme titles
+            valid.append((start,stop,raw))
+    valid.sort(key=lambda x:(x[0],x[1],x[2]))
+    out=[]; last=None
+    for start,stop,raw in valid:
+        if last is not None and start<last:
+            continue
+        out.append(raw); last=stop
+    return out
+
 def generic_programmes(out_id: str, title: str, start: dt.datetime, end: dt.datetime,
                        align: bool = True) -> list[str]:
+    if end<=start: return []
     block = dt.timedelta(minutes=GENERIC_BLOCK_MIN)
     epoch = dt.datetime(2000, 1, 1, tzinfo=dt.timezone.utc)
     # Align blocks to the clock (on the hour for 60-minute blocks). When
@@ -378,7 +512,7 @@ def generic_programmes(out_id: str, title: str, start: dt.datetime, end: dt.date
     t = epoch + ((start - epoch) // block) * block if align else start
     rows = []
     while t < end:
-        stop = epoch + ((t - epoch) // block + 1) * block
+        stop = min(end,epoch + ((t - epoch) // block + 1) * block)
         rows.append(
             f'<programme start="{t:%Y%m%d%H%M%S} +0000" stop="{stop:%Y%m%d%H%M%S} +0000" '
             f'channel={quoteattr(out_id)}><title lang="en">{escape(title)}</title>'
@@ -402,7 +536,7 @@ def read_epg_lines() -> list[tuple[str, str]]:
 
 def plan_hash(prep: dict, epg_lines: list[tuple[str, str]]) -> str:
     h = hashlib.sha1()
-    for _, xinf, url, _ in prep["entries"]:
+    for _, xinf, url, _ in sorted(prep["entries"],key=lambda r:(r[2].split("|",1)[0],r[0])):
         e = run.Entry(extinf=xinf, url=url)
         h.update(url.split("|", 1)[0].encode())
         h.update(f"{e.attr('tvg-id')}|{e.attr('tvg-url')}|{e.name}".encode())
@@ -411,6 +545,7 @@ def plan_hash(prep: dict, epg_lines: list[tuple[str, str]]) -> str:
     for label, url in epg_lines:
         h.update(f"{label}|{url}".encode())
     h.update(f"{GENERIC_BLOCK_MIN}|{MATCHING}|{GUIDE_DAYS}|{GUIDE_FORMAT}".encode())
+    h.update(json.dumps(taxonomy.CONFIG,sort_keys=True).encode())
     return h.hexdigest()[:16]
 
 
@@ -425,7 +560,7 @@ def is_due(prep: dict, epg_lines: list[tuple[str, str]], force: bool) -> bool:
         log("guide: channels or EPG list changed, rebuilding")
         return True
     age_h = (time.time() - meta.get("built", 0)) / 3600
-    if age_h >= GUIDE_REFRESH_H:
+    if age_h < 0 or age_h >= GUIDE_REFRESH_H or not MAP_FILE.exists() or not EVENTS_FILE.exists():
         return True
     log(f"guide: built {age_h:.1f}h ago, next rebuild after {GUIDE_REFRESH_H:g}h")
     return False
@@ -489,7 +624,7 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
                 source_stats.append((url, "failed", 0, 0, ""))
                 continue
             try:
-                index = Index(read_channels(path))
+                index = Index(read_channels(path), provider_namespace(url + " " + next((lbl for lbl,u in epg_lines if u==url),"")))
             except Exception as err:
                 note = run.warn if url in {u for _, u in epg_lines} else log
                 note(f"guide: could not read {url} (not a valid XMLTV file?): {str(err)[:200]}")
@@ -512,9 +647,9 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
             listings = (f"{first_t:%b %d} to {last_t:%b %d}" if first_t and last_t else "none")
             used = 0
             for key, (cid, method) in tentative.items():
-                rows = progs.get(cid, [])
-                # Only count a guide that has listings over the next few hours.
-                if not any(_starts_before(r, soon) for r in rows):
+                rows = ordered_programmes([r for r in progs.get(cid, []) if b"No listings available for this channel" not in r])
+                # Require at least one current or upcoming real programme.
+                if not any(programme_interval(r)[1]>now and programme_interval(r)[0]<soon for r in rows):
                     continue
                 found[(key, url)] = (cid, method)
                 programmes[(url, cid)] = rows
@@ -535,12 +670,31 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
     # name-based matches from guides listed higher.
     for c in chans:
         hits = [(url, found[(c["key"], url)]) for url in c["candidates"] if (c["key"], url) in found]
-        exact = [h for h in hits if h[1][1] in ("id", "stream id")]
-        pick = (exact or hits)[:1]
-        if pick:
-            url, (cid, method) = pick[0]
-            result[c["key"]] = (url, cid, method)
+        hits.sort(key=lambda h: -MATCH_CONFIDENCE[h[1][1]])
+        if hits:
+            url, (cid, method) = hits[0]
+            # Equal-strength candidates with contradictory identities abstain.
+            meta = channel_meta[(url,cid)]
+            sig = (callsigns(cid,*meta.names),subchannel_signature(cid,*meta.names),feed_signature(cid,*meta.names),country_signature(cid,*meta.names))
+            conflict = False
+            for other_url,(other_id,other_method) in hits[1:]:
+                if MATCH_CONFIDENCE[other_method] != MATCH_CONFIDENCE[method]:
+                    break
+                other = channel_meta[(other_url,other_id)]
+                alt = (callsigns(other_id,*other.names),subchannel_signature(other_id,*other.names),feed_signature(other_id,*other.names),country_signature(other_id,*other.names))
+                if any(x and y and x!=y for x,y in zip(sig,alt)):
+                    conflict = True
+                    break
+            if not conflict and MATCH_CONFIDENCE[method]>=85:
+                result[c["key"]] = (url,cid,method)
 
+    # Do not replace a functioning guide with all placeholders during an outage.
+    if all_urls and chans and not result:
+        raise RuntimeError("No usable upstream EPG matches; keeping last published guide")
+    previous_map=events.load_json(MAP_FILE)
+    known={c["key"] for c in chans if (previous_map.get(c["key"]) or {}).get("verified")}
+    if len(known)>=50 and len(known & result.keys())/len(known)<GUIDE_MIN_RETAIN_RATIO:
+        raise RuntimeError("Severe loss of previously verified EPG coverage; keeping last published guide")
     # Write the combined guide. Every channel gets its permanent id; channels
     # that share a guide entry each get their own copy of the listings.
     epg_map: dict[str, dict] = {}
@@ -559,48 +713,58 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
         bodies: list[str] = []
         for c in chans:
             oid = run.stable_id(c["key"])
+            display = run.normalized_channel_name(c["entry"],decision=prep.get("decisions",{}).get(oid,{}),reference=now)
             hit = result.get(c["key"])
             if hit:
                 url, cid, method = hit
                 meta = channel_meta[(url, cid)]
-                names = [c["name"]] + [n for n in meta.names if n != c["name"]][:2]
+                names = [display] + [n for n in meta.names if n != c["name"] and n!=display][:2]
+                if display!=c["name"]:
+                    names=[display]+[events.central_label(n,now) for n in names[1:]]
                 out.write(f"<channel id={quoteattr(oid)}>")
                 for dn in names:
                     out.write(f"<display-name>{escape(dn)}</display-name>")
                 if meta.icon:
                     out.write(f"<icon src={quoteattr(meta.icon)}/>")
                 out.write("</channel>\n")
-                rows = programmes[(url, cid)]
+                rows = ordered_programmes(programmes[(url, cid)])
                 last_stop = win_start
                 for raw in rows:
+                    start,stop=programme_interval(raw)
+                    if start>last_stop:
+                        bodies.extend(generic_programmes(oid,display,last_stop,min(start,win_end),align=False))
                     bodies.append(_retarget(tag_title(raw, c["name"], sched), oid))
-                    m = re.search(rb'stop="([^"]+)"', raw)
-                    stop = parse_time(m.group(1).decode()) if m else None
-                    if stop and stop > last_stop:
-                        last_stop = stop
+                    last_stop=max(last_stop,stop)
                 # Fill any gap after the listings end with generic blocks.
                 if last_stop < win_end:
-                    bodies.extend(generic_programmes(oid, c["name"], last_stop, win_end, align=False))
+                    bodies.extend(generic_programmes(oid, display, last_stop, win_end, align=False))
                 genre_count: dict[str, int] = {}
                 for raw in rows:
-                    for g in CATEGORY_RE.findall(raw):
-                        g = g.decode("utf-8", "replace").strip()
-                        if g:
-                            genre_count[g] = genre_count.get(g, 0) + 1
-                top = sorted(genre_count, key=lambda g: -genre_count[g])[:3]
-                ev = live_listings(rows)
+                    if b"No listings available for this channel" in raw:
+                        continue
+                    a = re.search(rb'start="([^"]+)"', raw)
+                    b = re.search(rb'stop="([^"]+)"', raw)
+                    st = parse_time(a.group(1).decode()) if a else None
+                    en = parse_time(b.group(1).decode()) if b else None
+                    minutes = max(1,min(720,int((en-st).total_seconds()/60))) if st and en else 1
+                    for genre in set(CATEGORY_RE.findall(raw)):
+                        genre = escape_back(genre.decode("utf-8","replace")).strip()
+                        if genre:
+                            genre_count[genre] = genre_count.get(genre,0)+minutes
+                top = sorted(genre_count,key=lambda g:-genre_count[g])[:3]
+                ev = live_listings(rows) if MATCH_CONFIDENCE[method]>=90 else []
                 if ev:
                     events_out[c["key"]] = ev
                 origin = "own playlist guide" if url not in epg_urls else \
                     next(lbl for lbl, u in epg_lines if u == url)
                 label = f"{origin} ({method})"
-                epg_map[c["key"]] = {"logo": meta.icon} if meta.icon else {}
-                if top:
-                    epg_map[c["key"]]["genres"] = top
+                epg_map[c["key"]] = {"logo":meta.icon,"guide_id":cid,"method":method,"source":origin,
+                                     "confidence":MATCH_CONFIDENCE[method],"verified":MATCH_CONFIDENCE[method]>=90,
+                                     "genre_minutes":genre_count,"genres":top}
             else:
-                out.write(f"<channel id={quoteattr(oid)}><display-name>{escape(c['name'])}</display-name></channel>\n")
-                bodies.extend(generic_programmes(oid, c["name"], win_start, win_end))
-                epg_map[c["key"]] = {}
+                out.write(f"<channel id={quoteattr(oid)}><display-name>{escape(display)}</display-name></channel>\n")
+                bodies.extend(generic_programmes(oid, display, win_start, win_end))
+                epg_map[c["key"]] = {"method":"generic","confidence":0,"verified":False}
                 label = "generic guide"
                 generic_names.append(f"[{sources[c['order']][0]}] {c['name']}")
             methods[label] = methods.get(label, 0) + 1
@@ -613,7 +777,7 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
     MAP_FILE.parent.mkdir(parents=True, exist_ok=True)
     MAP_FILE.write_text(json.dumps(epg_map, indent=0, sort_keys=True) + "\n", encoding="utf-8")
     EVENTS_FILE.parent.mkdir(parents=True, exist_ok=True)
-    EVENTS_FILE.write_text(json.dumps(events_out, separators=(",", ":"), sort_keys=True) + "\n", encoding="utf-8")
+    EVENTS_FILE.write_text(json.dumps({"format":2,"built":now.isoformat(),"channels":events_out}, separators=(",", ":"), sort_keys=True) + "\n", encoding="utf-8")
     log(f"guide: {sum(len(v) for v in events_out.values())} upcoming sports/live listings "
         f"on {len(events_out)} channels saved for live events")
     META_FILE.write_text(json.dumps({"built": int(time.time()), "plan": plan_hash(prep, epg_lines),

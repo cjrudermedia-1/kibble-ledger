@@ -89,6 +89,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import categories  # noqa: E402  (same folder)
 import events  # noqa: E402
+import event_time  # noqa: E402
+import input_safety  # noqa: E402
 
 SOURCES_FILE = Path(os.getenv("SOURCES_FILE", "playlists.txt"))
 # A failing channel that played within this many hours stays listed under
@@ -105,6 +107,7 @@ LINK_BUDGET = float(os.getenv("LINK_BUDGET", "1200"))
 DEDUPE_BY_ID = os.getenv("DEDUPE_BY_ID", "0") == "1"
 SKIP_LABELS = [s.strip().lower() for s in os.getenv("SKIP_LABELS", "").split(",") if s.strip()]
 MAX_DEAD_RATIO = float(os.getenv("MAX_DEAD_RATIO", "0.5"))
+MIN_CHECK_COVERAGE = float(os.getenv("MIN_CHECK_COVERAGE", "0.5"))
 STRICT = os.getenv("STRICT", "1") == "1"
 MIN_SPEED = float(os.getenv("MIN_SPEED", "2.0"))
 MAX_STARTUP = float(os.getenv("MAX_STARTUP", "8"))
@@ -140,10 +143,12 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 
 def name_start(extinf: str) -> int:
     """Index of the comma that starts the display name in an #EXTINF line."""
-    last = None
-    for last in ATTR_RE.finditer(extinf):
-        pass
-    return extinf.find(",", last.end() if last else len("#EXTINF:"))
+    quoted=False
+    for i in range(len("#EXTINF:"),len(extinf)):
+        ch=extinf[i]
+        if ch=='"':quoted=not quoted
+        elif ch=="," and not quoted:return i
+    return -1
 
 
 @dataclass
@@ -153,7 +158,9 @@ class Entry:
     options: list[str] = field(default_factory=list)
 
     def attr(self, name: str) -> str:
-        for key, value in ATTR_RE.findall(self.extinf):
+        end=name_start(self.extinf)
+        if end<0:return ""
+        for key, value in ATTR_RE.findall(self.extinf[:end]):
             if key == name:
                 return value
         return ""
@@ -168,7 +175,9 @@ class Entry:
         headers = {"User-Agent": self.attr("http-user-agent") or USER_AGENT}
         referrer = self.attr("http-referrer")
         for opt in self.options:
-            if opt.startswith("#EXTVLCOPT:http-referrer="):
+            if opt.startswith("#EXTVLCOPT:http-origin="):
+                headers["Origin"] = opt.split("=",1)[1]
+            elif opt.startswith("#EXTVLCOPT:http-referrer="):
                 referrer = opt.split("=", 1)[1]
             elif opt.startswith("#EXTVLCOPT:http-user-agent="):
                 headers["User-Agent"] = opt.split("=", 1)[1]
@@ -185,7 +194,7 @@ class Entry:
                     headers["Origin"] = value
         if referrer:
             headers["Referer"] = referrer
-        return headers
+        return {k:v for k,v in headers.items() if input_safety.safe_header(v)}
 
     def render(self) -> str:
         return "\n".join([self.extinf, *self.options, self.url])
@@ -197,7 +206,7 @@ class Entry:
 
 
 def log(msg: str) -> None:
-    print(msg, file=sys.stderr, flush=True)
+    print(input_safety.redacted(msg), file=sys.stderr, flush=True)
 
 
 def warn(msg: str) -> None:
@@ -206,33 +215,52 @@ def warn(msg: str) -> None:
     log(msg)
     if os.getenv("GITHUB_ACTIONS") == "true" and os.getenv("SYNC_WARNINGS", "1") == "1":
         # stderr: the fetch step reads stdout for the stream count.
-        print(f"::warning::{msg}", file=sys.stderr, flush=True)
+        print(f"::warning::{input_safety.redacted(msg)}", file=sys.stderr, flush=True)
 
 
 def decode(data: bytes) -> str:
-    if data[:2] == b"\x1f\x8b":
-        data = gzip.decompress(data)
-    return data.decode("utf-8-sig", errors="replace")
+    return input_safety.decode_playlist(data)
 
+
+def is_hls_manifest(text):
+    """HLS master/media playlists describe one stream, not separate TV channels."""
+    lines=text.lstrip("\ufeff \t\r\n").splitlines()
+    return bool(lines and lines[0].strip()=="#EXTM3U" and any(
+        re.match(r"^#EXT-X-(?:STREAM-INF|I-FRAME-STREAM-INF|TARGETDURATION|MEDIA-SEQUENCE|PART-INF|PART|MAP|PLAYLIST-TYPE|ENDLIST)(?::|$)",line.strip())
+        for line in lines[1:]))
+
+def is_playlist(text):
+    return text.lstrip("\ufeff \t\r\n").startswith("#EXTM3U") and ("#EXTINF:" in text or is_hls_manifest(text))
+
+def direct_stream(title,url):
+    """Synthetic one-channel M3U; keep the original manifest URL and stable ID."""
+    label=re.sub(r"^STREAM\s*:\s*","",title,flags=re.I).strip()
+    if not label or not input_safety.public_url(url.split("|",1)[0]):
+        raise ValueError("Direct stream requires a name and a public HTTP(S) URL")
+    if not input_safety.safe_header(label):
+        raise ValueError("Invalid direct stream name")
+    entry=Entry("#EXTINF:-1,"+label,url)
+    return [entry], "#EXTM3U\n"+entry.render()+"\n", "direct stream"
 
 def fetch(url: str) -> str:
     # A source without a scheme is a path to a file in this repo.
     if "://" not in url:
-        path = (REPO_ROOT / url).resolve()
+        path = input_safety.local_path(REPO_ROOT,url)
         try:
-            text = decode(path.read_bytes())
+            with path.open("rb") as stream:
+                text = input_safety.decode_playlist(input_safety.read_limited(stream,input_safety.PLAYLIST_LIMIT))
         except OSError as err:
             raise RuntimeError(f"cannot read {url}: {err}") from err
-        if "#EXTINF" not in text:
+        if not is_playlist(text):
             raise RuntimeError(f"{url} is not an M3U playlist")
         return text
     last_err: Exception | None = None
     for attempt in range(1, FETCH_RETRIES + 1):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "*/*"})
-            with urllib.request.urlopen(req, timeout=FETCH_TIMEOUT) as resp:
-                text = decode(resp.read())
-            if "#EXTINF" not in text:
+            with input_safety.open_url(req, timeout=FETCH_TIMEOUT) as resp:
+                text = input_safety.decode_playlist(input_safety.read_limited(resp,input_safety.PLAYLIST_LIMIT,time.monotonic()+FETCH_TIMEOUT*2))
+            if not is_playlist(text):
                 raise ValueError("response is not an M3U playlist")
             return text
         except (urllib.error.URLError, TimeoutError, ValueError, OSError, EOFError) as err:
@@ -319,16 +347,18 @@ def is_blocked(url: str, hosts: list[str]) -> bool:
 def read_sources(quiet: bool = True) -> list[tuple[str, str]]:
     """Return (label, url) pairs for the playlist lines."""
     sources: list[tuple[str, str]] = []
+    seen_urls=set()
     for n, title, url in source_lines(quiet):
         if is_epg_label(title) or is_block_label(title):
             continue
         title = title.replace('"', "'")
         url = normalize_url(url)
-        if (title, url) in sources:
+        if url in seen_urls:
             if not quiet:
                 warn(f"{SOURCES_FILE.name} line {n}: same playlist listed twice; using it once")
             continue
         sources.append((title, url))
+        seen_urls.add(url)
     return sources
 
 
@@ -359,13 +389,16 @@ def prune_cache(sources: list[tuple[str, str]]) -> None:
     if not CACHE_DIR.is_dir():
         return
     keep = {url_hash(u) for _, u in sources}
-    for path in CACHE_DIR.glob("*.m3u"):
-        if path.stem.rsplit("-", 1)[-1] not in keep:
+    for path in list(CACHE_DIR.glob("*.m3u"))+list(CACHE_DIR.glob("*.quarantine.json")):
+        stem=path.name.split(".quarantine.json")[0] if path.name.endswith(".quarantine.json") else path.stem
+        if stem.rsplit("-", 1)[-1] not in keep:
             path.unlink()
             log(f"removed old cache file {path.name}")
 
 
 def parse(text: str) -> list[Entry]:
+    if is_hls_manifest(text):
+        return []  # never turn transient media segments into channels
     entries: list[Entry] = []
     current: Entry | None = None
     for raw in text.splitlines():
@@ -384,19 +417,52 @@ def parse(text: str) -> list[Entry]:
     return entries
 
 
+def usable_entries(text):
+    return [e for e in parse(text) if e.name and input_safety.public_url(e.url.split("|",1)[0])]
+
 def load_source(title: str, url: str) -> tuple[list[Entry], str, str] | None:
     """Return (entries, raw text, status) or None."""
+    if re.match(r"^STREAM\s*:",title,re.I):
+        try:
+            return direct_stream(title,url)
+        except ValueError as err:
+            warn(str(err));return None
     cache_file = CACHE_DIR / cache_name(title, url)
+    prior_cache=find_cache(title,url)
     try:
         text = fetch(url)
-        entries = parse(text)
+        if is_hls_manifest(text):
+            if "://" not in url:
+                raise ValueError("Local HLS manifests cannot be used as public stream URLs")
+            entries,text,_=direct_stream(title,url)
+        else:
+            entries = usable_entries(text)
         if not entries:
             raise RuntimeError(f"{url} returned no channels")
         CACHE_DIR.mkdir(parents=True, exist_ok=True)
+        # Quarantine large accidental truncations, but accept a persistent
+        # shrink after three observations so legitimate changes converge.
+        quarantine=cache_file.with_suffix(".quarantine.json")
+        if prior_cache and prior_cache.exists():
+            old_text=prior_cache.read_text(encoding="utf-8")
+            old_entries=usable_entries(old_text)
+            if len(old_entries)>=50 and len(entries)<len(old_entries)*0.5:
+                prior=events.load_json(quarantine)
+                count=(prior.get("observations") if isinstance(prior.get("observations"),int) else 0)+1
+                if not isinstance(prior.get("count"),int) or abs(prior.get("count",0)-len(entries))>max(5,len(entries)*0.15):
+                    count=1
+                quarantine.write_text(json.dumps({"observations":count,"count":len(entries)}),encoding="utf-8")
+                if count<3:
+                    warn(f"source {title}: unusually small download ({len(entries)} vs {len(old_entries)}); retained cached copy ({count}/3)")
+                    return old_entries,old_text,"FAILED, used cached copy (shrink quarantine)"
+                warn(f"source {title}: persistent shrink confirmed after three observations")
+        quarantine.unlink(missing_ok=True)
         for old in CACHE_DIR.glob(f"*-{url_hash(url)}.m3u"):
             if old != cache_file:
                 old.unlink()
-        cache_file.write_text(text, encoding="utf-8")
+        tmp=cache_file.with_suffix(".tmp")
+        tmp.write_text(text, encoding="utf-8")
+        tmp.replace(cache_file)
         log(f"fetched {title}: {len(entries)} channels")
         return entries, text, "fetched"
     except Exception as err:  # any download or parse problem: fall back to the last good copy
@@ -405,7 +471,8 @@ def load_source(title: str, url: str) -> tuple[list[Entry], str, str] | None:
             cached = find_cache(title, url)
             if cached is not None:
                 text = cached.read_text(encoding="utf-8")
-                entries = parse(text)
+                entries = usable_entries(text)
+                if not entries:raise ValueError("No usable cached streams")
                 warn(f"playlist '{title}' could not be downloaded; used its last good copy "
                      f"({len(entries)} channels)")
                 return entries, text, "FAILED, used cached copy"
@@ -425,25 +492,26 @@ def stable_id(url_key: str) -> str:
 
 
 def set_attr(entry: Entry, name: str, value: str) -> None:
-    """Set or add an attribute in the #EXTINF line."""
-    pattern = re.compile(rf'\b{re.escape(name)}="[^"]*"')
-    new = f'{name}="{value.replace(chr(34), "")}"'
-    if pattern.search(entry.extinf):
-        entry.extinf = pattern.sub(lambda _m: new, entry.extinf, count=1)
-        return
-    m = re.match(r"(#EXTINF:\s*-?\d+(?:\.\d+)?)", entry.extinf)
-    if m:
-        entry.extinf = f"{m.group(1)} {new}{entry.extinf[m.end():]}"
-
+    """Set a header attribute only; never rewrite a similarly named title."""
+    end=name_start(entry.extinf)
+    if end<0:return
+    head,tail=entry.extinf[:end],entry.extinf[end:]
+    pattern=re.compile(rf'\b{re.escape(name)}="[^"]*"')
+    new=f'{name}="{value.replace(chr(34),"")}"'
+    matches=list(pattern.finditer(head))
+    if matches:
+        for m in reversed(matches[1:]):
+            head=head[:m.start()]+head[m.end():]
+        head=pattern.sub(lambda _:new,head,count=1)
+    else:
+        m=re.match(r"(#EXTINF:\s*-?\d+(?:\.\d+)?)",head)
+        if not m:return
+        head=head[:m.end()]+" "+new+head[m.end():]
+    entry.extinf=head+tail
 
 def tag_source(entry: Entry, label: str) -> None:
     """Add source="<label>" to the #EXTINF attributes. Players ignore it."""
-    extinf = SOURCE_RE.sub("", entry.extinf)
-    comma = name_start(extinf)
-    if comma == -1:
-        entry.extinf = f'{extinf} source="{label}",'
-    else:
-        entry.extinf = f'{extinf[:comma].rstrip()} source="{label}"{extinf[comma:]}'
+    set_attr(entry,"source",label)
 
 
 
@@ -491,13 +559,13 @@ def host_slot(url: str) -> threading.Semaphore:
 def check_http(entry: Entry) -> tuple[str, str]:
     """Fallback when FFmpeg is not installed."""
     url = entry.url.split("|", 1)[0]
-    if not url.startswith(("http://", "https://")):
-        return UNKNOWN, "not http"
+    if not input_safety.public_url(url):
+        return UNKNOWN, "unsafe or unsupported URL"
     headers = entry.headers()
     headers["Range"] = "bytes=0-2047"
     try:
         req = urllib.request.Request(url, headers=headers)
-        with urllib.request.urlopen(req, timeout=LINK_TIMEOUT) as resp:
+        with input_safety.open_url(req, timeout=LINK_TIMEOUT) as resp:
             ctype = resp.headers.get("Content-Type", "").lower()
             head = resp.read(2048).lstrip()[:200].lower()
         # A web page where a stream should be is an offline or error page.
@@ -543,9 +611,11 @@ def check_decode(entry: Entry, media_url: str | None = None) -> tuple[str, str]:
     variant, their start times differ, and the 4-second limit can end before
     the chosen picture starts ('nothing decoded' on streams that play)."""
     url = media_url or entry.url.split("|", 1)[0]
+    if not input_safety.public_url(url):return UNKNOWN,"unsafe or unsupported URL"
     headers = entry.headers()
     cmd = [FFMPEG, "-nostdin", "-hide_banner", "-v", "error",
-           "-rw_timeout", str(int(LINK_TIMEOUT * 1_000_000))]
+           "-rw_timeout", str(int(LINK_TIMEOUT * 1_000_000)),
+           "-protocol_whitelist", "http,https,tcp,tls,crypto,httpproxy"]
     if media_url:
         cmd += _hls_extra_opts()
     if url.startswith(("http://", "https://")):
@@ -594,7 +664,7 @@ def http_get(url: str, headers: dict[str, str], limit: int) -> tuple[bytes, str]
     3x LINK_TIMEOUT, so a server trickling data cannot hold a check open."""
     deadline = time.monotonic() + LINK_TIMEOUT * 3
     req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=LINK_TIMEOUT) as resp:
+    with input_safety.open_url(req, timeout=LINK_TIMEOUT) as resp:
         chunks: list[bytes] = []
         got = 0
         while got < limit:
@@ -633,7 +703,10 @@ def hls_speed(entry: Entry) -> tuple[str, str, dict | None]:
     body, base = http_get(url, headers, 512_000)
     text = decode(body)
     if not text.lstrip().startswith("#EXTM3U"):
-        return ALIVE, "not HLS", None
+        head=body.lstrip()[:256].lower()
+        if head.startswith((b"<!doctype",b"<html",b"{",b"[")):
+            return UNKNOWN,"non-media response",None
+        return ALIVE, "not HLS; decode check required", None
     if "#EXT-X-STREAM-INF" in text:
         variants: list[tuple[int, str]] = []
         lines = text.splitlines()
@@ -645,16 +718,39 @@ def hls_speed(entry: Entry) -> tuple[str, str, dict | None]:
                     variants.append((int(bw.group(1)) if bw else 0, urljoin(base, nxt)))
         if not variants:
             return DEAD, "master playlist has no variants", None
-        media_url = max(variants)[1]  # the quality a player climbs to
-        body, base = http_get(media_url, headers, 2_000_000)
-        text = decode(body)
-    else:
-        media_url = url
-    if "#EXT-X-BYTERANGE" in text:
-        return ALIVE, "byte-range HLS", None
+        ranked=sorted(set(variants),reverse=True)
+        # Try at most two distinct variants. A broken high-bitrate rendition
+        # is not proof that the adaptive stream is entirely unavailable.
+        choices=[ranked[0]]
+        if len(ranked)>1:
+            choices.append(ranked[len(ranked)//2])
+        outcomes=[]
+        for _,media_url in choices:
+            try:
+                variant_start=time.monotonic()
+                body, media_base=http_get(media_url,headers,2_000_000)
+                variant_text=decode(body)
+                if not is_hls_manifest(variant_text) or "#EXT-X-STREAM-INF" in variant_text:
+                    outcomes.append((UNKNOWN,"variant is not a media manifest",None));continue
+                outcome=probe_media(variant_text,media_base,media_url,headers,variant_start)
+                if outcome[0]==ALIVE:
+                    verdict,note,state=outcome
+                    if media_url!=choices[0][1]:note+=" (adaptive fallback)"
+                    return verdict,note,state
+                outcomes.append(outcome)
+            except (urllib.error.URLError,TimeoutError,ValueError,OSError) as err:
+                outcomes.append((UNKNOWN,input_safety.redacted(err),None))
+        return outcomes[0] if outcomes else (UNKNOWN,"no usable HLS variant",None)
+    return probe_media(text,base,url,headers,t0)
+
+def probe_media(text,base,media_url,headers,t0):
+    if "#EXT-X-BYTERANGE" in text or "#EXT-X-PART:" in text:
+        # FFmpeg decodes byte-range / low-latency HLS directly; a partial range
+        # or incomplete low-latency segment is not an ordinary speed sample.
+        return ALIVE, "specialized HLS; decode check required", None
     segs = media_segments(text, base)
     if not segs:
-        return DEAD, "playlist has no segments", None
+        return UNKNOWN, "playlist has no complete segments yet", None
     td = TD_RE.search(text)
     target = float(td.group(1)) if td else max(d for d, _ in segs)
 
@@ -671,7 +767,7 @@ def hls_speed(entry: Entry) -> tuple[str, str, dict | None]:
         if n == 0:
             startup = time.monotonic() - t0
         if not data:
-            return DEAD, "empty segment", None
+            return UNKNOWN, "empty segment", None
         total_dur += dur
         total_dl += dl
         total_bytes += len(data)
@@ -1075,6 +1171,16 @@ def stage_fetch() -> dict | None:
     blocked_hosts = read_blocked_hosts()
     excluded_count = blocked_count = 0
     genres = load_genres()
+    try:
+        guide_meta = json.loads(Path(os.getenv('EPG_MAP_FILE', '.schedule/epg-map.json')).read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        guide_meta = {}
+    decisions = {}
+    legacy_groups = {}
+    try:
+        legacy_history = json.loads(Path(".schedule/classification-legacy.json").read_text(encoding="utf-8"))
+    except (OSError,ValueError):
+        legacy_history = {}
     orig_groups: list[str] = []
     blocked_by = [0] * len(sources)
     dupes_by = [0] * len(sources)
@@ -1106,8 +1212,14 @@ def stage_fetch() -> dict | None:
                 continue
             url_key = entry.url.split("|", 1)[0]
             source_group = entry.attr("group-title").strip()
-            category = categories.categorize(entry.name, source_group, genres.get(url_key), url_key)
+            legacy_group = categories.legacy_categorize(entry.name, source_group, genres.get(url_key), url_key)
+            old_legacy_group = legacy_history.setdefault(stable_id(url_key),legacy_group)
+            guide_info = guide_meta.get(url_key) or {}
+            decision = categories.classify(entry.name, source_group, (guide_info.get('genre_minutes') or guide_info.get('genres')) if guide_info.get('verified') else None, url_key, entry.attr('tvg-id'))
+            category = decision['category']
             if rules and (is_excluded(rules, title, source_group or NO_GROUP, entry.name)
+                          or is_excluded(rules, title, legacy_group, entry.name)
+                          or is_excluded(rules, title, old_legacy_group, entry.name)
                           or is_excluded(rules, title, category, entry.name)):
                 excluded_count += 1
                 continue
@@ -1120,8 +1232,12 @@ def stage_fetch() -> dict | None:
                 skipped_dupes += 1
                 dupes_by[order] += 1
                 continue
+            # Retain only known player HTTP header directives from untrusted inputs.
+            entry.options=[x for x in entry.options if x.startswith(("#EXTVLCOPT:http-user-agent=","#EXTVLCOPT:http-referrer=","#EXTVLCOPT:http-origin=")) and input_safety.safe_header(x)]
             set_attr(entry, "group-title", category)
             orig_groups.append(source_group)
+            decisions[stable_id(url_key)] = dict(decision, source_group=source_group, legacy_group=legacy_group)
+            legacy_groups[stable_id(url_key)] = legacy_group
             seen_urls.add(url_key)
             if tvg_id:
                 seen_ids.add(tvg_id)
@@ -1143,6 +1259,7 @@ def stage_fetch() -> dict | None:
         "excluded": excluded_count,
         "blocked": blocked_by, "dupes": dupes_by, "orig_groups": orig_groups,
         "off": disabled_playlists(),
+        "decisions": decisions, "legacy_groups": legacy_groups, "legacy_history": legacy_history,
         "entries": [[o, e.extinf, e.url, e.options] for o, e in merged],
     }
 
@@ -1161,7 +1278,8 @@ def live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
 def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
     now = events.utcnow()
     sched = events.Schedule(events.refresh_espn())
-    listings = events.load_json(events.GUIDE_EVENTS_FILE)
+    listing_data = events.load_json(events.GUIDE_EVENTS_FILE)
+    listings = events.guide_listings(listing_data,now)
     old_state = events.load_json(events.STATE_FILE)
     state: dict[str, dict] = {}
     keep_keys = {e.url.split("|", 1)[0] for _, e in merged}
@@ -1174,37 +1292,49 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
         failed = verdict is not None and is_failure(verdict)
         good = key in keep_keys
         prev = old_state.get(key)
-        ev = events.find_event(e.name, listings.get(key), sched, now)
+        if prev and not prev.get("verified"):
+            prev = None  # invalidate pre-v2, potentially cross-sport state
+        decision = prep.get("decisions",{}).get(stable_id(key),{})
+        ev = events.find_event(e.name, listings.get(key), sched, now, decision.get("source_group",""))
         include = ended = False
-        if ev:
+        if ev and ev.get("verified") and ev.get("confidence",0) >= 95:
             start = events.parse_iso(ev["start"]) or now
             if start > now:
-                include = True  # within the lead time: add early if its feed is not up
+                include = good or passed or events.is_event_feed(e.name)  # only dedicated feeds can be added early
             elif good or passed or (now - start) < grace or (prev and not failed):
                 include = True
         elif prev:
             # Event-only feeds stay until their stream fails or KEEP_DAYS after
             # the event, whichever comes first; always-on channels leave once
             # the guide shows no live event.
-            end = events.parse_iso(prev.get("stop", "")) or events.parse_iso(prev.get("start", "")) or now
-            recent = now - end < dt_minutes(events.KEEP_DAYS * 24 * 60)
-            if (prev.get("feed") or events.is_event_feed(e.name)) and not failed and recent:
-                include, ev = True, prev
-                ended = end <= now and bool(prev.get("stop"))
+            start=events.parse_iso(prev.get("start",""))
+            stop=events.parse_iso(prev.get("stop",""))
+            prior_status=sched.prior_status(prev,now)
+            if start:
+                deadline=stop or start+dt_minutes(events.MAX_EVENT_HOURS*60)
+                ended=prior_status=="completed" or bool(stop and stop<=now)
+                # Missing fresh evidence never asserts LIVE NOW. Retain a playable
+                # dedicated feed in Sports - Events, bounded by the existing retention.
+                recent=now<deadline+dt_minutes(events.KEEP_DAYS*24*60)
+                if (prev.get("feed") or events.is_event_feed(e.name)) and good and not failed and recent and prior_status!="canceled":
+                    include,ev=True,dict(prev,status="completed" if ended else "unverified",
+                                         label="Sports - Events")
         if not include:
             # Not live: label a past game or event airing now as a replay.
             continue  # replays are labelled in the guide, not in channel names
         early = key not in keep_keys
         when = events.time_tag(ev["start"])
         title = ev.get("title") or ""
-        started = (events.parse_iso(ev["start"]) or now) <= now
-        head = "ENDED" if ended else "LIVE NOW" if started else when
+        started = ev.get("status") == "in_progress"
+        head = "ENDED" if ended else "LIVE NOW" if started else "DELAYED" if ev.get("status") == "delayed" else "UNVERIFIED" if ev.get("status") == "unverified" else when
         tag = f"{head}: {title}" if title else head
-        base = prev.get("base") if prev and prev.get("base") else e.name
+        base = events.central_label(e.name, events.parse_iso(ev["start"]) or now, True)
         info = {"label": ev["label"], "start": ev["start"], "stop": ev.get("stop", ""), "title": title,
                 "base": base, "name": f"{base} | {tag}" if tag else base, "when": when,
-                "early": early, "feed": bool((prev or {}).get("feed") or early or events.is_event_feed(e.name))}
-        state[key] = {k: info[k] for k in ("label", "start", "stop", "title", "base", "feed")}
+                "early": early, "feed": bool((prev or {}).get("feed") or early or events.is_event_feed(e.name)),
+                "verified": True, "confidence": ev.get("confidence",95), "method": ev.get("method","retained verified event"),
+                "event_id": ev.get("event_id",""), "status": "completed" if ended else ev.get("status","unverified")}
+        state[key] = {k: info[k] for k in ("label", "start", "stop", "title", "base", "feed", "verified", "confidence", "method", "event_id", "status")}
         live[key] = info
     # Apply to the playlist list.
     # Channel names never change (TiviMate recordings and favorites follow
@@ -1220,12 +1350,41 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
             merged.append((order, e))
     events.STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
     events.STATE_FILE.write_text(json.dumps(state, indent=0, sort_keys=True) + "\n", encoding="utf-8")
-    n_live = sum(1 for i in live.values() if i["label"])
+    n_live = sum(1 for i in live.values() if i["label"].startswith("Live:"))
     log(f"live events: {n_live} channels in Live categories "
         f"({sum(1 for i in live.values() if i['early'])} added before their feed is up), "
-        f"{len(live) - n_live} labelled REPLAY")
+        f"{len(live) - n_live} retained outside Live")
     return live
 
+
+def retained_display_name(entry,old_entry,source_label,duplicate,info=None,reference=None):
+    """Preserve names and source suffixes unless a reused event slot is verified."""
+    suffix=f" ({source_label})"
+    info=info or {}
+    reference=events.parse_iso(info.get("start","")) or reference or events.utcnow()
+    if old_entry and old_entry.url.split("|",1)[0]==entry.url.split("|",1)[0]:
+        old_name=old_entry.name
+        old_has_suffix=old_name.endswith(suffix)
+        previous_base=old_name[:-len(suffix)] if old_has_suffix else old_name
+        a=events.taxonomy.norm(events.taxonomy.plain_name(events.central_label(entry.name,reference,True)))
+        b=events.taxonomy.norm(events.taxonomy.plain_name(events.central_label(previous_base,reference,True)))
+        reused=events.is_event_feed(entry.name) and events.taxonomy.MATCHUP.search(entry.name) and info.get("verified") and info.get("status") in ("upcoming","in_progress","delayed") and a!=b
+        if not reused:
+            return old_name
+        return entry.name+suffix if (duplicate or old_has_suffix) and not entry.name.endswith(suffix) else entry.name
+    return entry.name+suffix if duplicate and not entry.name.endswith(suffix) else entry.name
+
+def normalized_channel_name(entry, info=None, decision=None, reference=None):
+    """Only explicit sports/event clocks change; all other published names are stable."""
+    info=info or {}
+    decision=decision or {}
+    group=entry_group(entry)
+    if not (group.startswith(("Live:","Sports")) or decision.get("sport") or
+            str(decision.get("category","")).startswith("Sports") or events.is_event_feed(entry.name)
+            or (events.taxonomy.MATCHUP.search(entry.name) and event_time.explicit_time(entry.name,reference or events.utcnow()))):
+        return entry.name
+    start=events.parse_iso(info.get("start",""))
+    return events.central_label(entry.name,start or reference or events.utcnow(),bool(start))
 
 def dt_minutes(m: float):
     import datetime as _dt
@@ -1267,7 +1426,7 @@ def stage_check(prep: dict, shard: int = 0, shards: int = 1) -> dict[str, list[s
         if is_throttled(verdict, reason):
             throttled += 1  # not judged this run; keeps its last status
             continue
-        results[futures[fut].url.split("|", 1)[0]] = [verdict, reason]
+        results[futures[fut].url.split("|", 1)[0]] = [verdict, input_safety.redacted(reason)]
     if throttled:
         log(f"shard {shard + 1}/{shards}: {throttled} streams answered 'too many requests'; "
             f"they keep their last status")
@@ -1276,11 +1435,61 @@ def stage_check(prep: dict, shard: int = 0, shards: int = 1) -> dict[str, list[s
     return results
 
 
+def publication_hold_reason(prep, results, previous, check_links):
+    """Fail closed on upstream/check outages, not intentional exclusions."""
+    if not previous:
+        return ""
+    failed_sources={s[0] for s,status in zip(prep.get("sources",[]),prep.get("status",[])) if status.startswith("FAILED, no")}
+    if failed_sources and any(e.attr("source") in failed_sources for e in previous.values()):
+        return "Previously published source has no usable download or cache."
+    if not check_links or not prep.get("entries"):
+        return ""
+    current={u.split("|",1)[0] for _,_,u,_ in prep["entries"]}
+    protected={e.url.split("|",1)[0] for e in previous.values() if e.attr("group-title")!="Not Working" and not events.is_event_feed(e.name)} & current
+    checked={key for key in protected if key in results and results[key] and not is_throttled(*results[key])}
+    if protected and len(checked)/len(protected)<MIN_CHECK_COVERAGE:
+        return f"Only {len(checked)}/{len(protected)} previously working streams checked; hold previous publication."
+    if checked and sum(is_failure(results[key][0]) for key in checked)/len(checked)>MAX_DEAD_RATIO:
+        return "Widespread failures among previously working streams; hold previous publication."
+    return ""
+
+def refresh_publish_categories(prep):
+    """Use the current guide, including a guide rebuilt by this run. Keep exclusions."""
+    if not prep.get("decisions"):
+        return prep
+    guide=events.load_json(Path(os.getenv("EPG_MAP_FILE",".schedule/epg-map.json")))
+    rules=read_exclusions()
+    result=dict(prep,entries=[],decisions=dict(prep["decisions"]))
+    for order,entry in prep_entries(prep):
+        key=entry.url.split("|",1)[0]
+        cid=stable_id(key)
+        prior=prep["decisions"].get(cid,{})
+        source_group=prior.get("source_group","")
+        info=guide.get(key,{}) or {}
+        d=categories.classify(entry.name,source_group,(info.get("genre_minutes") or info.get("genres")) if info.get("verified") else None,key,entry.attr("tvg-id"))
+        d.update(source_group=source_group,legacy_group=prior.get("legacy_group",""))
+        source=prep["sources"][order][0]
+        if rules and any(is_excluded(rules,source,group,entry.name) for group in
+            (source_group or NO_GROUP,prior.get("legacy_group",""),prep.get("legacy_history",{}).get(cid,""),prior.get("category",""),d["category"])):
+            result["excluded"]=result.get("excluded",0)+1
+            continue
+        set_attr(entry,"group-title",d["category"])
+        result["decisions"][cid]=d
+        result["entries"].append([order,entry.extinf,entry.url,entry.options])
+    return result
+
 def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
+    prep=refresh_publish_categories(prep)
     sources = [tuple(s) for s in prep["sources"]]
     prune_cache(sources)
     status, found, epg_urls = prep["status"], prep["found"], prep["epg"]
     merged = prep_entries(prep)
+    previous = {e.attr("tvg-id"): e for e in parse(OUTPUT.read_text(encoding="utf-8"))} if OUTPUT.exists() else {}
+    hold=publication_hold_reason(prep,results,previous,CHECK_LINKS)
+    if hold:
+        warn(hold)
+        write_summary([],len(previous),hold)
+        return 2
     sources_ok = sum(1 for st in status if not st.startswith("FAILED, no"))
     dead_counts = [0] * len(sources)
     not_working: list = []  # recently played but failing: listed under "Not Working"
@@ -1303,7 +1512,7 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
             log(msg)
             if OUTPUT.exists():
                 write_summary([], 0, msg, reasons)
-                return 0
+                return 2
             note = (note + " " + msg + " No previous playlist, so streams were published unchecked.").strip()
             keep = list(merged)
         else:
@@ -1388,13 +1597,15 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
     seen_names: dict[tuple[str, str], int] = {}
     base_group: dict[str, str] = {}
     for _, e in prep_entries(prep):
-        k = (entry_group(e), e.name.casefold())
+        k = (prep.get('legacy_groups', {}).get(stable_id(e.url.split('|', 1)[0]), entry_group(e)), e.name.casefold())
         seen_names[k] = seen_names.get(k, 0) + 1
-        base_group[e.url.split("|", 1)[0]] = entry_group(e)
+        base_group[e.url.split("|", 1)[0]] = k[0]
     for order, e in merged:
         key = e.url.split("|", 1)[0]
-        if seen_names.get((base_group.get(key, ""), e.name.casefold()), 0) > 1:
-            e.rename(f"{e.name} ({sources[order][0]})")
+        old_entry = previous.get(stable_id(key))
+        duplicate=seen_names.get((base_group.get(key,""),e.name.casefold()),0)>1
+        e.rename(retained_display_name(e,old_entry,sources[order][0],duplicate,live.get(key)))
+        e.rename(normalized_channel_name(e,live.get(key),prep.get("decisions",{}).get(stable_id(key),{})))
     merged.sort(key=lambda item: (categories.sort_key(entry_group(item[1])),
                                   categories.name_key(item[1].name), item[0]))
     kept = [0] * len(sources)
@@ -1412,11 +1623,16 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
     rows = [(t, status[i], found[i], kept[i], dead_counts[i]) for i, (t, _) in enumerate(sources)]
 
     # Lineup listing: every non-excluded channel, grouped, with how many are playing.
-    playing_keys = {e.url.split("|", 1)[0] for _, e in merged}
+    published_by_key = {e.url.split("|", 1)[0]:e for _,e in merged}
+    playing_keys = set(published_by_key)
     grouped: dict[tuple[int, str], list[Entry]] = {}
     for order, e in prep_entries(prep):
         k = e.url.split("|", 1)[0]
         info = live.get(k)
+        if k in published_by_key:
+            e.rename(published_by_key[k].name)
+        else:
+            e.rename(normalized_channel_name(e,info,prep.get("decisions",{}).get(stable_id(k),{})))
         if info and info["label"]:
             set_attr(e, "group-title", info["label"])
         elif k in nw_keys:
@@ -1466,24 +1682,28 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
                                    for i in range(len(sources))],
                              not_working=len(nw_keys))
     payload = {"groups": lineup, "summary": summary}
-    Path(os.getenv("LINEUP_WORK", "work/lineup.json")).parent.mkdir(parents=True, exist_ok=True)
-    Path(os.getenv("LINEUP_WORK", "work/lineup.json")).write_text(json.dumps(payload), encoding="utf-8")
-    write_lineup(payload)
-
     nothing_listed = not prep["entries"]  # everything excluded on purpose
     if not merged and not nothing_listed and OUTPUT.exists() and OUTPUT.read_text(encoding="utf-8").count("#EXTINF"):
         msg = "No streams passed this run. Kept the previous playlist instead of publishing an empty one."
         warn(msg)
         write_summary(rows, 0, msg, reasons)
-        return 0
+        return 2
     size = len(content.encode("utf-8"))
     if size > MAX_OUTPUT_BYTES:
         msg = f"Output would be {size // (1024 * 1024)} MB, over GitHub's 100 MB file limit. Kept the old file."
         warn(msg)
         write_summary([], len(merged), msg)
-        return 0
+        return 2
     old = OUTPUT.read_text(encoding="utf-8") if OUTPUT.exists() else ""
     recording_safety_check(old, merged, sources)
+    import audit
+    audit.write_publish_audit(previous, merged, prep.get('decisions', {}), epg_map, live)
+    if "legacy_history" in prep:
+        Path(".schedule").mkdir(exist_ok=True)
+        Path(".schedule/classification-legacy.json").write_text(json.dumps(prep["legacy_history"],sort_keys=True)+"\n",encoding="utf-8")
+    Path(os.getenv("LINEUP_WORK", "work/lineup.json")).parent.mkdir(parents=True, exist_ok=True)
+    Path(os.getenv("LINEUP_WORK", "work/lineup.json")).write_text(json.dumps(payload), encoding="utf-8")
+    write_lineup(payload)
     if old == content:
         log(f"no changes ({len(merged)} channels)")
         note = (note + " No changes since the last run.").strip()

@@ -132,7 +132,7 @@ def test_matching() -> None:
         "6a16-66635fc0ca7b22f4c3a2d743": guide.GuideChannel("6a16-66635fc0ca7b22f4c3a2d743", ["CW Forever"], ""),
     }
     saved = (guide.USE_CALLSIGN, guide.FUZZY_CUTOFF)
-    guide.USE_CALLSIGN, guide.FUZZY_CUTOFF = True, 0.92  # test balanced matching logic
+    guide.USE_CALLSIGN, guide.FUZZY_CUTOFF = True, 0.97  # test balanced matching logic
     try:
         _match_cases(chans)
     finally:
@@ -143,7 +143,9 @@ def _match_cases(chans: dict) -> None:
     idx = guide.Index(chans)
     want = {
         ("ESPN.us", "ESPN (1080p)"): "ESPN.HD.us2",
-        ("", "A&E"): "A.and.E.HD.East.us2",
+        ("", "A&E"): None,
+        ("", "A&E East"): "A.and.E.HD.East.us2",
+        ("", "A&E West"): "A.and.E.HD.Pacific.us2",
         ("", "FOX Sports 1"): "FS1.Fox.Sports.1.HD.us2",
         ("", "Fox News Channel"): "Fox.News.Channel.HD.us2",
         ("ABC.us@KTRKTV", "ABC KTRK-TV (1080p)"): "KTRK-DT.us_locals1",
@@ -161,7 +163,7 @@ def _match_cases(chans: dict) -> None:
         "https://jmp2.uk/plu-000000000000000000000000.m3u8": None,
     }
     for url, cid in by_url.items():
-        got = idx.match("pftv.123", "Some Other Name", url)
+        got = guide.Index(chans,guide.provider_namespace(url)).match("pftv.123", "Some Other Name", url)
         check(f"stream id {url[-40:]!r}", (got[0] if got else None) == cid, f"got {got}")
 
 
@@ -278,7 +280,7 @@ def test_categories() -> None:
         ("Telemundo Noticias Noreste", ""): "Spanish",
         ("WeatherNation New York", ""): "Weather",
         ("Access Hollywood", ""): "Entertainment",
-        ("WWE", ""): "Sports",
+        ("WWE", ""): "Sports - Wrestling",
         ("Daystar", "Religious"): "Religious",
         ("Beach Cam Miami", ""): "Live Cams",
         ("CAN TV19", "General"): "Government & Public Access",
@@ -364,7 +366,7 @@ def test_live_events() -> None:
         try:
             a = 'http://a/1.m3u8'
             b = 'http://b/2.m3u8'
-            ev.GUIDE_EVENTS_FILE.write_text(json.dumps({b: lst}), encoding="utf-8")
+            ev.GUIDE_EVENTS_FILE.write_text(json.dumps({"format":2,"built":now.isoformat(),"channels":{b:lst}}), encoding="utf-8")
             prep = {"entries": [[0, '#EXTINF:-1 group-title="Sports",Always On', a, []],
                                 [0, '#EXTINF:-1 group-title="Sports",Big 12 Studios [Not 24/7]', b, []]]}
             merged = [(0, run.Entry(extinf=prep["entries"][0][1], url=a))]
@@ -383,13 +385,13 @@ def test_live_events() -> None:
             check("event feed leaves when broken", b not in live and not merged, str(live))
             # Finished event: an event feed stays (ENDED) while it plays, up to KEEP_DAYS.
             ev.STATE_FILE.write_text(json.dumps({b: {"label": "Live: Basketball - NBA", "start": iso(-3),
-                "stop": iso(-1), "title": "Pacers at Cavaliers", "base": "Big 12 Studios", "feed": True}}), encoding="utf-8")
+                "stop": iso(-1), "title": "Pacers at Cavaliers", "base": "Big 12 Studios", "feed": True, "verified": True, "confidence": 98}}), encoding="utf-8")
             merged = [(0, run.Entry(extinf=prep["entries"][1][1], url=b))]
             live = run.live_pass(prep, merged, {b: ["alive", ""]})
             check("recently ended feed stays, tagged", b in live and "ENDED: Pacers at Cavaliers" in live[b]["name"],
                   str(live))
             ev.STATE_FILE.write_text(json.dumps({b: {"label": "Live: Basketball - NBA", "start": iso(-80),
-                "stop": iso(-75), "title": "Pacers at Cavaliers", "base": "Big 12 Studios", "feed": True}}), encoding="utf-8")
+                "stop": iso(-75), "title": "Pacers at Cavaliers", "base": "Big 12 Studios", "feed": True, "verified": True, "confidence": 98}}), encoding="utf-8")
             merged = [(0, run.Entry(extinf=prep["entries"][1][1], url=b))]
             live = run.live_pass(prep, merged, {b: ["alive", ""]})
             check("ended over 3 days ago leaves", b not in live, str(live))
@@ -397,12 +399,279 @@ def test_live_events() -> None:
             ev.STATE_FILE, ev.GUIDE_EVENTS_FILE, ev.refresh_espn = saved
 
 
+
+def test_stricter_classification_and_matching():
+    import categories as c
+    import taxonomy
+    import events as ev
+    for n,expected in {
+        "Doctor Who Classic":"Sci-Fi & Fantasy",
+        "Murder She Wrote":"Crime & Mystery",
+        "Little House on the Prairie":"Westerns",
+        "America's Funniest Home Videos":"Comedy",
+        "The Bob Ross Channel (720p) [Geo-blocked]":"Arts & Culture",
+        "The Martha Stewart Channel (1080p)":"Home & Lifestyle",
+        "Miramax Channel":"Movies",
+        "Pluto TV Cult Films":"Movies",
+        "The Young Turks":"News",
+        "Story Television":"Documentary & History",
+        "ABC 20/20":"True Crime & Justice",
+        "ABC Tallahassee":"Local Stations",
+        "Billiard TV":"Sports - Poker & Billiards",
+        "MotoGP Channel":"Sports - Racing & Motorsports",
+        "[POL 1] Motor Lublin vs Lech Poznan":"Sports - Events",
+        "NFL: PITTSBURGH STEELERS 4K":"Sports - Team Channels",
+        "[Sweden Hockey SHL] Farjestad vs HV 71":"Sports - Events",
+        "Unrelated Channel":"Other",
+        "Universal Action (1080p)":"Action & Adventure",
+        "MeTV Toons":"Kids",
+        "The First 48":"True Crime & Justice",
+        "WBTV Classic Cinema":"Movies",
+        "Vevo Country Rewind":"Music",
+        "ABC KXXV":"Local Stations",
+        "Estrella News":"Spanish",
+    }.items():
+        got=c.classify(n)
+        check("strict category "+n,got["category"]==expected,str(got))
+    check("Austrian league distinct",taxonomy.competition("[AUT 1] Hartberg vs Grazer AK")[:2]==("Soccer","Austrian Bundesliga"))
+    check("women's qualifier",taxonomy.competition("[Women World Cup Qualifications] Ireland W vs Poland W")[:2]==("Soccer","FIFA Women's World Cup Qualifying"))
+    check("NBA Cup over incidental NBA",taxonomy.competition("[NBA Cup] Boston Celtics vs Detroit Pistons | NBA League Pass")[:2]==("Basketball","NBA Cup"))
+    now=ev.utcnow().replace(second=0,microsecond=0)
+    iso=lambda h:(now+dt.timedelta(hours=h)).isoformat()
+    nba={"start":iso(2),"name":"Boston Celtics at Detroit Pistons","teams":[["Boston Celtics","Celtics","Boston"],["Detroit Pistons","Pistons","Detroit"]],"state":"pre","completed":False,"event_id":"NBA1"}
+    nhl={"start":iso(0),"name":"Boston Bruins at Detroit Red Wings","teams":[["Boston Bruins","Bruins","Boston"],["Detroit Red Wings","Red Wings","Detroit"]],"state":"in","completed":False,"event_id":"NHL1"}
+    schedule=ev.Schedule({"leagues":{"Hockey|NHL":[nhl],"Basketball|NBA":[nba]}})
+    found=ev.find_event("[NBA Cup] Boston Celtics vs Detroit Pistons",[],schedule,now)
+    check("cross-sport regression",bool(found and found["label"]=="Live: Basketball - NBA Cup"),str(found))
+    check("city-only rejected",schedule.match("Boston vs Detroit") is None)
+    check("explicit sport conflict rejected",schedule.match("Boston Celtics vs Detroit Pistons",sport="Hockey") is None)
+    check("no missing ESPN replay",ev.classify_listing("Unknown A vs Unknown B",["Soccer"],False,now,"X",schedule,now)=="")
+    check("next game placeholder not live",ev.find_event("NFL: PITTSBURGH STEELERS 4K",[[iso(0),iso(2),"Next game: Houston Texans at Pittsburgh Steelers",["Basketball"],True]],schedule,now) is None)
+    check("non-matchup live racing",bool(ev.find_event("F1 Channel",[[iso(0),iso(2),"Formula 1 Abu Dhabi Grand Prix",["Racing"],True]],ev.Schedule({}),now)))
+    complete=dict(nba,completed=True,state="post",start=iso(0))
+    check("completed event rejected",ev.find_event("[NBA] Boston Celtics vs Detroit Pistons",[],ev.Schedule({"leagues":{"Basketball|NBA":[complete]}}),now) is None)
+    check("in-progress guide prioritized",ev.find_event("X",[[iso(2),iso(4),"Pacers vs Cavaliers",["Basketball"],True],[iso(-1),iso(1),"Lions vs Tigers",["Rugby"],True]],ev.Schedule({}),now)["label"]=="Live: Rugby")
+    chans={"WHO-DT.us":guide.GuideChannel("WHO-DT.us",["WHO-DT"],""),"WCIU-DT.us":guide.GuideChannel("WCIU-DT.us",["Story Television"],""),"WLTV-DT.us":guide.GuideChannel("WLTV-DT.us",["Univision Network"],"")}
+    idx=guide.Index(chans)
+    check("Doctor Who not a station",idx.match("","Doctor Who Classic") is None)
+    check("Story Television not main station",idx.match("","Story Television") is None)
+    check("Univision not local affiliate",idx.match("","Univision Network") is None)
+    check("explicit incompatible id rejected",idx.match("WHO-DT.us","Doctor Who Classic") is None)
+    check("provider namespace required",guide.Index({"5421f71da6af422839419cb3":guide.GuideChannel("5421f71da6af422839419cb3",["X"],"")},"roku").match("","Y","https://jmp2.uk/plu-5421f71da6af422839419cb3.m3u8") is None)
+
+
+
+def test_central_time():
+    import event_time as ct
+    import events as ev
+    winter=dt.datetime(2026,12,5,18,tzinfo=dt.timezone.utc)
+    summer=dt.datetime(2026,7,5,18,tzinfo=dt.timezone.utc)
+    cases=[
+        ("Celtics vs Pistons - Dec 05 (7:30 PM EST) EST",winter,"Celtics vs Pistons - Dec 05 (6:30 PM CT)"),
+        ("Game - Jul 05 (7:30 PM EST) EST",summer,"Game - Jul 05 (6:30 PM CT)"),
+        ("Game 1:00 PM ET Dec 5 (Source 1)",winter,"Game 12:00 PM CT Dec 5 (Source 1)"),
+        ("Game [2:00 PM ET]",winter,"Game [1:00 PM CT]"),
+        ("Next game: Team at Team at 12/06/2026 08:20 PM EST",winter,"Next game: Team at Team at 12/06/2026 7:20 PM CT"),
+        ("Game Dec 05 (12:15 AM ET)",winter,"Game Dec 04 (11:15 PM CT)"),
+        ("Game Jul 5 7:30 PM PDT",summer,"Game Jul 5 9:30 PM CT"),
+        ("Game Jul 5 7:30 PM CT",summer,"Game Jul 5 7:30 PM CT"),
+        ("Game Jul 5 7 PM ET",summer,"Game Jul 5 6:00 PM CT"),
+    ]
+    for name,ref,expected in cases:
+        got,count,unresolved=ct.normalize(name,ref)
+        check("CT "+name,got==expected and unresolved==0,str((got,expected)))
+        check("CT idempotent "+name,ct.normalize(got,ref)[0]==got)
+    spring=dt.datetime(2026,3,8,12,tzinfo=dt.timezone.utc)
+    fall=dt.datetime(2026,11,1,12,tzinfo=dt.timezone.utc)
+    check("nonexistent spring clock abstains",ct.normalize("Mar 8 2:30 AM ET",spring)[2]==1)
+    check("ambiguous fall clock abstains",ct.normalize("Nov 1 1:30 AM ET",fall)[2]==1)
+    check("fall EDT earlier instant",ct.explicit_time("Nov 1 1:30 AM EDT",fall)==dt.datetime(2026,11,1,5,30,tzinfo=dt.timezone.utc))
+    check("fall EST later instant",ct.explicit_time("Nov 1 1:30 AM EST",fall)==dt.datetime(2026,11,1,6,30,tzinfo=dt.timezone.utc))
+    check("winter UTC",ev.time_tag("2026-12-05T23:00:00Z")=="5:00 PM CT")
+    check("summer UTC",ev.time_tag("2026-07-05T23:00:00Z")=="6:00 PM CT")
+    entry=run.Entry('#EXTINF:-1 tvg-id="fixed" group-title="Sports - Events",Game Dec 5 7:30 PM ET',"http://example.invalid/1")
+    old=entry.attr("tvg-id")
+    entry.rename(run.normalized_channel_name(entry,reference=winter))
+    check("time-only migration keeps id and URL",entry.name=="Game Dec 5 6:30 PM CT" and entry.attr("tvg-id")==old and entry.url=="http://example.invalid/1")
+    nonsports=run.Entry('#EXTINF:-1 group-title="News",News at 7:30 PM ET',"http://example.invalid/2")
+    check("non-sports name unchanged",run.normalized_channel_name(nonsports,reference=winter)==nonsports.name)
+    source=run.Entry('#EXTINF:-1 group-title="Sports - Events",[NBA] Celtics vs Pistons Dec 5 7:30 PM ET',"http://example.invalid/slot")
+    old=run.Entry('#EXTINF:-1 group-title="Sports - Events",[NBA] Celtics vs Pistons Dec 5 6:30 PM CT (Provider)',source.url)
+    info={"verified":True,"status":"upcoming","start":"2026-12-06T00:30:00Z"}
+    check("same event retains provider suffix",run.retained_display_name(source,old,"Provider",True,info,winter)==old.name)
+    next_event=run.Entry('#EXTINF:-1 group-title="Sports - Events",[NBA] Knicks vs Heat Dec 5 7:30 PM ET',source.url)
+    check("verified reused event slot retains provider suffix",run.retained_display_name(next_event,old,"Provider",True,info,winter)==next_event.name+" (Provider)")
+    check("unverified reused event slot keeps prior name",run.retained_display_name(next_event,old,"Provider",True,{},winter)==old.name)
+    raw=b'<programme start="20261205230000 +0000" stop="20261206010000 +0000" channel="fixed"><title>LIVE: NBA Game Dec 5 7:30 PM ET</title><category>Basketball</category></programme>'
+    got=guide.tag_title(raw,"NBA",None)
+    check("EPG label only changes, not UTC interval",b"Dec 5 6:30 PM CT" in got and b'start="20261205230000 +0000"' in got and b'stop="20261206010000 +0000"' in got)
+
+
+def test_resilience():
+    import events as ev
+    now=ev.utcnow()
+    check("fresh guide accepted",ev.guide_listings({"format":2,"built":now.isoformat(),"channels":{"x":[]}},now)=={"x":[]})
+    check("stale guide ignored",ev.guide_listings({"format":2,"built":(now-dt.timedelta(hours=24)).isoformat(),"channels":{"x":[]}},now)=={})
+    check("invalid guide cache ignored",ev.guide_listings({"format":2,"channels":{"x":[]}},now)=={})
+    g={"start":now.isoformat(),"name":"Pacers at Cavaliers","teams":[["Pacers"],["Cavaliers"]],"state":"in","event_id":"42"}
+    schedule=ev.Schedule({"fetched":now.isoformat(),"league_fetched":{"Basketball|NBA":(now-dt.timedelta(hours=12)).isoformat()},"leagues":{"Basketball|NBA":[g]}})
+    check("stale individual league cannot match",schedule.match("Pacers at Cavaliers",now) is None)
+    source="Source"
+    entry=run.Entry('#EXTINF:-1 source="Source" group-title="News" tvg-id="fixed",News',"https://example.invalid/news")
+    previous={"fixed":entry}
+    prep={"sources":[[source,"https://example.invalid/list"]],"status":["fetched"],"entries":[[0,entry.extinf,entry.url,[]]]}
+    check("empty check results hold",bool(run.publication_hold_reason(prep,{},previous,True)))
+    check("success permits publish",not run.publication_hold_reason(prep,{entry.url:[run.ALIVE,""]},previous,True))
+    check("mass failure holds",bool(run.publication_hold_reason(prep,{entry.url:[run.BROKEN,""]},previous,True)))
+    prep["status"]=["FAILED, no cache"]
+    check("lost source holds",bool(run.publication_hold_reason(prep,{},previous,False)))
+    prep["status"]=["fetched"];prep["entries"]=[]
+    check("intentional exclusion can empty playlist",not run.publication_hold_reason(prep,{},previous,True))
+    a=now.replace(second=0,microsecond=0)
+    b=a+dt.timedelta(minutes=13)
+    filler=guide.generic_programmes("fixed","Gap",a,b,align=False)
+    last=filler[-1].encode()
+    check("gap filler never overlaps next real program",guide.programme_interval(last)[1]==b)
+    def item(start,stop,title):
+        return f'<programme start="{start:%Y%m%d%H%M%S} +0000" stop="{stop:%Y%m%d%H%M%S} +0000" channel="x"><title>{title}</title></programme>'.encode()
+    one=item(a,b,"one")
+    two=item(b,b+dt.timedelta(minutes=10),"two")
+    check("guide order and dedup",guide.ordered_programmes([two,one,one])==[one,two])
+
+
+def test_local_epg_identity():
+    channels={
+        "KAAL-DT.us":guide.GuideChannel("KAAL-DT.us",["KAAL-DT"],""),
+        "KXVA-DT.us":guide.GuideChannel("KXVA-DT.us",["KXVA-DT"],""),
+        "KCTV-DT.us":guide.GuideChannel("KCTV-DT.us",["KCTV-DT"],""),
+        "WCIU-DT.us":guide.GuideChannel("WCIU-DT.us",["WCIU-DT"],""),
+        "WCIU-DT5.us":guide.GuideChannel("WCIU-DT5.us",["Story Television"],""),
+        "WSB-LD.us":guide.GuideChannel("WSB-LD.us",["WSB-LD"],""),
+    }
+    idx=guide.Index(channels)
+    def matches(tvg,name,cid):
+        hit=idx.match(tvg,name)
+        check("station "+name,(hit[0] if hit else None)==cid,str(hit))
+    matches("ABC.us@KAAL","ABC KAAL","KAAL-DT.us")
+    matches("Fox.us@KXVA","Fox 15 West Texas Abilene TX (KXVA)","KXVA-DT.us")
+    matches("MNT.us@KCTV","MNT KCTV",None)
+    matches("WCIUDT5.us","Story Television","WCIU-DT5.us")
+    matches("","Story Television",None) # no explicit local subchannel identity
+    matches("ABC.us@WSBTV","ABC WSB-TV",None)
+    check("malformed XMLTV zone rejected",guide.parse_time("20261205230000 +9959") is None)
+    a={"entries":[[0,'#EXTINF:-1,A',"http://a",[]],[0,'#EXTINF:-1,B',"http://b",[]]]}
+    b={"entries":list(reversed(a["entries"]))}
+    check("guide plan stable against source ordering",guide.plan_hash(a,[])==guide.plan_hash(b,[]))
+    check("West feed not a call sign",not guide.callsigns("ABC.us@West","ABC West"))
+
+
+def test_publication_integrity():
+    import validate_publication as vp
+    now=dt.datetime(2026,12,5,18,tzinfo=dt.timezone.utc)
+    stream="https://example.invalid/one"
+    cid=run.stable_id(stream)
+    expected="https://example.invalid/guide.gz"
+    with tempfile.TemporaryDirectory() as tmp:
+        d=Path(tmp);m=d/"ledger.m3u";g=d/"guide.gz"
+        good=f'#EXTM3U url-tvg="{expected}" x-tvg-url="{expected}"\n#EXTINF:-1 tvg-id="{cid}" group-title="News",Station\n{stream}\n'
+        m.write_text(good)
+        xml=f'<tv><channel id="{cid}"><display-name>Station</display-name></channel><programme channel="{cid}" start="20261205170000 +0000" stop="20261205190000 +0000"><title>News</title></programme></tv>'
+        g.write_bytes(gzip.compress(xml.encode()))
+        check("valid actual M3U/EPG pair",vp.validate(m,g,expected,now)["channels"]==1)
+        def reject(name):
+            try:vp.validate(m,g,expected,now)
+            except (ValueError,OSError,ET.ParseError,EOFError):check(name,True)
+            else:check(name,False)
+        m.write_text(good+good.split("\n",1)[1]);reject("duplicate stream/id rejected")
+        m.write_text(good.replace(cid,"wrong"));reject("wrong permanent ID rejected")
+        m.write_text(good);g.write_bytes(gzip.compress(xml.replace(cid,"wrong").encode()));reject("missing guide channel rejected")
+        g.write_bytes(gzip.compress(xml.replace("20261205190000","20261205175900").encode()));reject("expired guide rejected")
+        g.write_bytes(gzip.compress(xml.replace("</tv>",xml[xml.index("<programme"):xml.index("</tv>")]+"</tv>").encode()));reject("overlapping guide rejected")
+        g.write_bytes(gzip.compress(xml.encode())[:-8]);reject("truncated guide rejected")
+
+
+def test_input_safety():
+    import input_safety as safe
+    import io
+    for url in ("file:///etc/passwd","ftp://example.org/a","http://127.0.0.1/a","http://169.254.169.254/a","http://[::1]/","http://2130706433/a","http://0x7f000001/a","https://u:p@example.org/a","https://example.org/\n","http://localhost/a"):
+        check("reject unsafe URL",not safe.public_url(url))
+    check("public HTTPS accepted",safe.public_url("https://example.org/live.m3u8"))
+    check("public IPv4 accepted",safe.public_url("http://8.8.8.8/test"))
+    check("redact query", "secret" not in safe.redacted("https://example.org/a?token=secret"))
+    check("header injection rejected",not safe.safe_header("abc\r\nX: value"))
+    for name,fn in [
+        ("path traversal",lambda:safe.local_path(Path.cwd(),"../secret.m3u")),
+        ("oversized input",lambda:safe.read_limited(io.BytesIO(b"1234"),3)),
+        ("oversized decompressed XML",lambda:safe.BoundedXML(io.BytesIO(b"1234"),3).read()),
+    ]:
+        try:fn()
+        except ValueError:check(name,True)
+        else:check(name,False)
+    with tempfile.TemporaryDirectory() as tmp:
+        saved=(run.CACHE_DIR,run.fetch)
+        run.CACHE_DIR=Path(tmp)
+        def playlist(n):return "#EXTM3U\n"+"".join(f"#EXTINF:-1,Station {i}\nhttps://example.org/{i}\n" for i in range(n))
+        try:
+            run.fetch=lambda _:playlist(100)
+            check("source cache baseline",len(run.load_source("S","https://example.org/list")[0])==100)
+            run.fetch=lambda _:playlist(20)
+            for i in range(2):check("shrink quarantine "+str(i),len(run.load_source("S","https://example.org/list")[0])==100)
+            check("persistent shrink converges",len(run.load_source("S","https://example.org/list")[0])==20)
+        finally:run.CACHE_DIR,run.fetch=saved
+
+
+def test_direct_streams():
+    master="#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=1000000\nvideo.m3u8\n"
+    media="#EXTM3U\n#EXT-X-TARGETDURATION:6\n#EXT-X-MEDIA-SEQUENCE:100\n#EXTINF:6,\nhttps://example.org/100.ts\n#EXTINF:6,\nhttps://example.org/101.ts\n"
+    bundle="#EXTM3U\n#EXTINF:-1 group-title=\"News\",News\nhttps://example.org/live.m3u8\n"
+    url="https://example.org/HBO/playlist.m3u8"
+    check("master HLS recognized",run.is_hls_manifest(master))
+    check("media HLS recognized",run.is_hls_manifest(media))
+    check("channel bundle not HLS",not run.is_hls_manifest(bundle))
+    check("HLS segments not parsed as channels",run.parse(media)==[])
+    check("ordinary m3u8 channel list retained",len(run.parse(bundle))==1)
+    direct=run.load_source("STREAM: HBO",url)
+    check("explicit direct stream does not require fetching",direct[0][0].name=="HBO" and direct[0][0].url==url and len(direct[0])==1)
+    with tempfile.TemporaryDirectory() as tmp:
+        saved=(run.CACHE_DIR,run.fetch)
+        run.CACHE_DIR=Path(tmp)
+        try:
+            for body in (master,media):
+                run.fetch=lambda _,body=body:body
+                got=run.load_source("HBO",url)
+                check("automatic direct HLS",bool(got and len(got[0])==1 and got[0][0].url==url and got[0][0].name=="HBO"))
+            run.fetch=lambda _:bundle
+            got=run.load_source("Playlist","https://example.org/list.m3u8")
+            check("ordinary m3u8 list auto-detection",bool(got and got[0][0].name=="News"))
+        finally:run.CACHE_DIR,run.fetch=saved
+    check("invalid direct scheme rejected",run.load_source("STREAM: Test","file:///tmp/x.m3u8") is None)
+    tricky=run.Entry('#EXTINF:-1 tvg-id="original" group-title="News",Title group-title="literal", extra',"https://example.org/title")
+    check("quoted attribute text in name is not metadata",tricky.name=='Title group-title="literal", extra' and tricky.attr("group-title")=="News")
+    run.set_attr(tricky,"group-title","Movies")
+    check("title metadata-looking text preserved",tricky.name=='Title group-title="literal", extra' and tricky.attr("group-title")=="Movies")
+    dup=run.Entry('#EXTINF:-1 tvg-id="a" tvg-id="b",Station',"https://example.org/dup")
+    run.set_attr(dup,"tvg-id","c")
+    check("duplicate header attributes normalized",dup.extinf.count('tvg-id=')==1 and dup.attr("tvg-id")=="c")
+    saved=run.http_get
+    def mock_http(url,headers,limit):
+        if url.endswith("/master.m3u8"):
+            return b"#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=6000000\nhigh.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1500000\nlow.m3u8\n",url
+        if url.endswith("/high.m3u8"):raise TimeoutError("high rendition unavailable")
+        if url.endswith("/low.m3u8"):return b"#EXTM3U\n#EXT-X-TARGETDURATION:6\n#EXTINF:6,\nseg1.ts\n#EXTINF:6,\nseg2.ts\n",url
+        return b"segment",url
+    try:
+        run.http_get=mock_http
+        verdict,note,state=run.hls_speed(run.Entry("#EXTINF:-1,Adaptive","https://example.org/master.m3u8"))
+        check("adaptive fallback",verdict==run.ALIVE and "adaptive fallback" in note and state["url"].endswith("/low.m3u8"))
+    finally:run.http_get=saved
+
+
 def main() -> int:
     os.environ.pop("GITHUB_STEP_SUMMARY", None)  # keep test output out of the run summary
     os.environ["SYNC_WARNINGS"] = "0"  # test inputs are meant to be messy
     os.environ["EVENTS_OFFLINE"] = "1"
     for test in (test_playlist_parsing, test_sources_file, test_messy_sources_file, test_health_rules, test_matching, test_guide_build,
-                 test_lineup, test_categories, test_live_events):
+                 test_lineup, test_categories, test_live_events, test_stricter_classification_and_matching, test_central_time, test_resilience, test_local_epg_identity, test_publication_integrity, test_input_safety, test_direct_streams):
         try:
             test()
         except Exception as err:  # a crash is a failure too

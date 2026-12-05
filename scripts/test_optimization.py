@@ -135,7 +135,7 @@ def test_execute_full_reuse_incremental():
             work=Path("work");work.mkdir()
             prep={"sources":[["Test","local.m3u"]],"source_epg":{},"entries":[[0,f'#EXTINF:-1 tvg-id="{k[-1]}",Channel {k[-1].upper()}',k,[]] for k in keys]}
             (work/"prep.json").write_text(json.dumps(prep))
-            with patch.object(run,"load_health",return_value={}):
+            with patch.object(run,"load_health",return_value={}), patch.object(run,"CHECK_LINKS",True):
                 assert guide_sync.execute(work)
                 first=vp.validate(run.OUTPUT,guide.GUIDE_OUTPUT,strict=True)
                 assert first["channels"]==first["guide_channels"]==1

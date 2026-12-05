@@ -565,12 +565,37 @@ def test_local_epg_identity():
     check("West feed not a call sign",not guide.callsigns("ABC.us@West","ABC West"))
 
 
+def test_publication_integrity():
+    import validate_publication as vp
+    now=dt.datetime(2026,12,5,18,tzinfo=dt.timezone.utc)
+    stream="https://example.invalid/one"
+    cid=run.stable_id(stream)
+    expected="https://example.invalid/guide.gz"
+    with tempfile.TemporaryDirectory() as tmp:
+        d=Path(tmp);m=d/"ledger.m3u";g=d/"guide.gz"
+        good=f'#EXTM3U url-tvg="{expected}" x-tvg-url="{expected}"\n#EXTINF:-1 tvg-id="{cid}" group-title="News",Station\n{stream}\n'
+        m.write_text(good)
+        xml=f'<tv><channel id="{cid}"><display-name>Station</display-name></channel><programme channel="{cid}" start="20261205170000 +0000" stop="20261205190000 +0000"><title>News</title></programme></tv>'
+        g.write_bytes(gzip.compress(xml.encode()))
+        check("valid actual M3U/EPG pair",vp.validate(m,g,expected,now)["channels"]==1)
+        def reject(name):
+            try:vp.validate(m,g,expected,now)
+            except (ValueError,OSError,ET.ParseError,EOFError):check(name,True)
+            else:check(name,False)
+        m.write_text(good+good.split("\n",1)[1]);reject("duplicate stream/id rejected")
+        m.write_text(good.replace(cid,"wrong"));reject("wrong permanent ID rejected")
+        m.write_text(good);g.write_bytes(gzip.compress(xml.replace(cid,"wrong").encode()));reject("missing guide channel rejected")
+        g.write_bytes(gzip.compress(xml.replace("20261205190000","20261205175900").encode()));reject("expired guide rejected")
+        g.write_bytes(gzip.compress(xml.replace("</tv>",xml[xml.index("<programme"):xml.index("</tv>")]+"</tv>").encode()));reject("overlapping guide rejected")
+        g.write_bytes(gzip.compress(xml.encode())[:-8]);reject("truncated guide rejected")
+
+
 def main() -> int:
     os.environ.pop("GITHUB_STEP_SUMMARY", None)  # keep test output out of the run summary
     os.environ["SYNC_WARNINGS"] = "0"  # test inputs are meant to be messy
     os.environ["EVENTS_OFFLINE"] = "1"
     for test in (test_playlist_parsing, test_sources_file, test_messy_sources_file, test_health_rules, test_matching, test_guide_build,
-                 test_lineup, test_categories, test_live_events, test_stricter_classification_and_matching, test_central_time, test_resilience, test_local_epg_identity):
+                 test_lineup, test_categories, test_live_events, test_stricter_classification_and_matching, test_central_time, test_resilience, test_local_epg_identity, test_publication_integrity):
         try:
             test()
         except Exception as err:  # a crash is a failure too

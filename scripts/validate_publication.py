@@ -14,6 +14,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 import run
 import guide
+import input_safety
 
 def digest(path):
     h=hashlib.sha256()
@@ -40,7 +41,7 @@ def validate(playlist,epg,expected_url="",now=None,strict=True):
         key=e.url.split("|",1)[0]
         try: u=urlsplit(key)
         except ValueError: raise ValueError("Invalid stream URL") from None
-        if u.scheme not in ("http","https") or not u.hostname or not e.name or not e.attr("group-title"):
+        if not input_safety.public_url(key) or not e.name or not e.attr("group-title"):
             raise ValueError("Missing stream URL, name or category")
         cid=e.attr("tvg-id")
         if cid!=run.stable_id(key) or cid in ids or key in urls:
@@ -49,7 +50,8 @@ def validate(playlist,epg,expected_url="",now=None,strict=True):
     channel_ids=set(); programmes=Counter(); current=set(); actual=set()
     intervals={}; bad_intervals=0; overlap=0; root=None; total=0
     # A gzip CRC/truncation failure raises before the pair can be published.
-    with gzip.open(epg,"rb") as f:
+    if Path(epg).stat().st_size>run.MAX_OUTPUT_BYTES:raise ValueError("Guide exceeds safe output size")
+    with input_safety.BoundedXML(gzip.open(epg,"rb")) as f:
         for event,el in ET.iterparse(f,events=("start","end")):
             if event=="start":
                 if root is None:

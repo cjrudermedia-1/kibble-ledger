@@ -54,6 +54,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import run  # noqa: E402  (shares playlist parsing and settings)
 import events  # noqa: E402
 import taxonomy  # noqa: E402
+import input_safety  # noqa: E402
 
 GUIDE_OUTPUT = Path(os.getenv("GUIDE_OUTPUT", "ledger.xml.gz"))
 GUIDE_REFRESH_H = float(os.getenv("GUIDE_REFRESH_H", "6"))
@@ -196,18 +197,23 @@ class GuideChannel:
 
 def download(url: str, dest: Path) -> None:
     if "://" not in url:
-        src = (run.REPO_ROOT / url).resolve()
-        dest.write_bytes(src.read_bytes())
+        src = input_safety.local_path(run.REPO_ROOT,url)
+        with src.open("rb") as stream:
+            dest.write_bytes(input_safety.read_limited(stream,input_safety.EPG_LIMIT))
         return
     last: Exception | None = None
     for attempt in range(1, 4):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": run.USER_AGENT, "Accept": "*/*"})
-            with urllib.request.urlopen(req, timeout=DOWNLOAD_TIMEOUT) as resp, open(dest, "wb") as fh:
+            with input_safety.open_url(req, timeout=DOWNLOAD_TIMEOUT) as resp, open(dest, "wb") as fh:
+                deadline=time.monotonic()+DOWNLOAD_TIMEOUT*2
+                count=0
                 while True:
-                    chunk = resp.read(1 << 20)
-                    if not chunk:
-                        break
+                    chunk=resp.read1(1<<20)
+                    if not chunk:break
+                    count+=len(chunk)
+                    if count>input_safety.EPG_LIMIT or time.monotonic()>deadline:
+                        raise ValueError("EPG download exceeded size/time budget")
                     fh.write(chunk)
             return
         except Exception as err:  # network blips: wait and try again
@@ -220,7 +226,7 @@ def download(url: str, dest: Path) -> None:
 def open_xml(path: Path):
     with open(path, "rb") as fh:
         magic = fh.read(2)
-    return gzip.open(path, "rb") if magic == b"\x1f\x8b" else open(path, "rb")
+    return input_safety.BoundedXML(gzip.open(path,"rb") if magic==b"\x1f\x8b" else open(path,"rb"))
 
 
 def read_channels(path: Path) -> dict[str, GuideChannel]:
@@ -551,7 +557,7 @@ def is_due(prep: dict, epg_lines: list[tuple[str, str]], force: bool) -> bool:
         log("guide: channels or EPG list changed, rebuilding")
         return True
     age_h = (time.time() - meta.get("built", 0)) / 3600
-    if age_h >= GUIDE_REFRESH_H:
+    if age_h < 0 or age_h >= GUIDE_REFRESH_H or not MAP_FILE.exists() or not EVENTS_FILE.exists():
         return True
     log(f"guide: built {age_h:.1f}h ago, next rebuild after {GUIDE_REFRESH_H:g}h")
     return False

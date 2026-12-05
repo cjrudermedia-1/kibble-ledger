@@ -90,6 +90,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import categories  # noqa: E402  (same folder)
 import events  # noqa: E402
 import event_time  # noqa: E402
+import input_safety  # noqa: E402
 
 SOURCES_FILE = Path(os.getenv("SOURCES_FILE", "playlists.txt"))
 # A failing channel that played within this many hours stays listed under
@@ -187,7 +188,7 @@ class Entry:
                     headers["Origin"] = value
         if referrer:
             headers["Referer"] = referrer
-        return headers
+        return {k:v for k,v in headers.items() if input_safety.safe_header(v)}
 
     def render(self) -> str:
         return "\n".join([self.extinf, *self.options, self.url])
@@ -199,7 +200,7 @@ class Entry:
 
 
 def log(msg: str) -> None:
-    print(msg, file=sys.stderr, flush=True)
+    print(input_safety.redacted(msg), file=sys.stderr, flush=True)
 
 
 def warn(msg: str) -> None:
@@ -208,7 +209,7 @@ def warn(msg: str) -> None:
     log(msg)
     if os.getenv("GITHUB_ACTIONS") == "true" and os.getenv("SYNC_WARNINGS", "1") == "1":
         # stderr: the fetch step reads stdout for the stream count.
-        print(f"::warning::{msg}", file=sys.stderr, flush=True)
+        print(f"::warning::{input_safety.redacted(msg)}", file=sys.stderr, flush=True)
 
 
 def decode(data: bytes) -> str:
@@ -220,9 +221,10 @@ def decode(data: bytes) -> str:
 def fetch(url: str) -> str:
     # A source without a scheme is a path to a file in this repo.
     if "://" not in url:
-        path = (REPO_ROOT / url).resolve()
+        path = input_safety.local_path(REPO_ROOT,url)
         try:
-            text = decode(path.read_bytes())
+            with path.open("rb") as stream:
+                text = input_safety.decode_playlist(input_safety.read_limited(stream,input_safety.PLAYLIST_LIMIT))
         except OSError as err:
             raise RuntimeError(f"cannot read {url}: {err}") from err
         if "#EXTINF" not in text:
@@ -232,8 +234,8 @@ def fetch(url: str) -> str:
     for attempt in range(1, FETCH_RETRIES + 1):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "*/*"})
-            with urllib.request.urlopen(req, timeout=FETCH_TIMEOUT) as resp:
-                text = decode(resp.read())
+            with input_safety.open_url(req, timeout=FETCH_TIMEOUT) as resp:
+                text = input_safety.decode_playlist(input_safety.read_limited(resp,input_safety.PLAYLIST_LIMIT,time.monotonic()+FETCH_TIMEOUT*2))
             if "#EXTINF" not in text:
                 raise ValueError("response is not an M3U playlist")
             return text
@@ -361,8 +363,9 @@ def prune_cache(sources: list[tuple[str, str]]) -> None:
     if not CACHE_DIR.is_dir():
         return
     keep = {url_hash(u) for _, u in sources}
-    for path in CACHE_DIR.glob("*.m3u"):
-        if path.stem.rsplit("-", 1)[-1] not in keep:
+    for path in list(CACHE_DIR.glob("*.m3u"))+list(CACHE_DIR.glob("*.quarantine.json")):
+        stem=path.name.split(".quarantine.json")[0] if path.name.endswith(".quarantine.json") else path.stem
+        if stem.rsplit("-", 1)[-1] not in keep:
             path.unlink()
             log(f"removed old cache file {path.name}")
 
@@ -386,19 +389,42 @@ def parse(text: str) -> list[Entry]:
     return entries
 
 
+def usable_entries(text):
+    return [e for e in parse(text) if e.name and input_safety.public_url(e.url.split("|",1)[0])]
+
 def load_source(title: str, url: str) -> tuple[list[Entry], str, str] | None:
     """Return (entries, raw text, status) or None."""
     cache_file = CACHE_DIR / cache_name(title, url)
+    prior_cache=find_cache(title,url)
     try:
         text = fetch(url)
-        entries = parse(text)
+        entries = usable_entries(text)
         if not entries:
             raise RuntimeError(f"{url} returned no channels")
         CACHE_DIR.mkdir(parents=True, exist_ok=True)
+        # Quarantine large accidental truncations, but accept a persistent
+        # shrink after three observations so legitimate changes converge.
+        quarantine=cache_file.with_suffix(".quarantine.json")
+        if prior_cache and prior_cache.exists():
+            old_text=prior_cache.read_text(encoding="utf-8")
+            old_entries=usable_entries(old_text)
+            if len(old_entries)>=50 and len(entries)<len(old_entries)*0.5:
+                prior=events.load_json(quarantine)
+                count=(prior.get("observations") if isinstance(prior.get("observations"),int) else 0)+1
+                if not isinstance(prior.get("count"),int) or abs(prior.get("count",0)-len(entries))>max(5,len(entries)*0.15):
+                    count=1
+                quarantine.write_text(json.dumps({"observations":count,"count":len(entries)}),encoding="utf-8")
+                if count<3:
+                    warn(f"source {title}: unusually small download ({len(entries)} vs {len(old_entries)}); retained cached copy ({count}/3)")
+                    return old_entries,old_text,"FAILED, used cached copy (shrink quarantine)"
+                warn(f"source {title}: persistent shrink confirmed after three observations")
+        quarantine.unlink(missing_ok=True)
         for old in CACHE_DIR.glob(f"*-{url_hash(url)}.m3u"):
             if old != cache_file:
                 old.unlink()
-        cache_file.write_text(text, encoding="utf-8")
+        tmp=cache_file.with_suffix(".tmp")
+        tmp.write_text(text, encoding="utf-8")
+        tmp.replace(cache_file)
         log(f"fetched {title}: {len(entries)} channels")
         return entries, text, "fetched"
     except Exception as err:  # any download or parse problem: fall back to the last good copy
@@ -407,7 +433,8 @@ def load_source(title: str, url: str) -> tuple[list[Entry], str, str] | None:
             cached = find_cache(title, url)
             if cached is not None:
                 text = cached.read_text(encoding="utf-8")
-                entries = parse(text)
+                entries = usable_entries(text)
+                if not entries:raise ValueError("No usable cached streams")
                 warn(f"playlist '{title}' could not be downloaded; used its last good copy "
                      f"({len(entries)} channels)")
                 return entries, text, "FAILED, used cached copy"
@@ -493,13 +520,13 @@ def host_slot(url: str) -> threading.Semaphore:
 def check_http(entry: Entry) -> tuple[str, str]:
     """Fallback when FFmpeg is not installed."""
     url = entry.url.split("|", 1)[0]
-    if not url.startswith(("http://", "https://")):
-        return UNKNOWN, "not http"
+    if not input_safety.public_url(url):
+        return UNKNOWN, "unsafe or unsupported URL"
     headers = entry.headers()
     headers["Range"] = "bytes=0-2047"
     try:
         req = urllib.request.Request(url, headers=headers)
-        with urllib.request.urlopen(req, timeout=LINK_TIMEOUT) as resp:
+        with input_safety.open_url(req, timeout=LINK_TIMEOUT) as resp:
             ctype = resp.headers.get("Content-Type", "").lower()
             head = resp.read(2048).lstrip()[:200].lower()
         # A web page where a stream should be is an offline or error page.
@@ -545,9 +572,11 @@ def check_decode(entry: Entry, media_url: str | None = None) -> tuple[str, str]:
     variant, their start times differ, and the 4-second limit can end before
     the chosen picture starts ('nothing decoded' on streams that play)."""
     url = media_url or entry.url.split("|", 1)[0]
+    if not input_safety.public_url(url):return UNKNOWN,"unsafe or unsupported URL"
     headers = entry.headers()
     cmd = [FFMPEG, "-nostdin", "-hide_banner", "-v", "error",
-           "-rw_timeout", str(int(LINK_TIMEOUT * 1_000_000))]
+           "-rw_timeout", str(int(LINK_TIMEOUT * 1_000_000)),
+           "-protocol_whitelist", "http,https,tcp,tls,crypto,httpproxy"]
     if media_url:
         cmd += _hls_extra_opts()
     if url.startswith(("http://", "https://")):
@@ -596,7 +625,7 @@ def http_get(url: str, headers: dict[str, str], limit: int) -> tuple[bytes, str]
     3x LINK_TIMEOUT, so a server trickling data cannot hold a check open."""
     deadline = time.monotonic() + LINK_TIMEOUT * 3
     req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=LINK_TIMEOUT) as resp:
+    with input_safety.open_url(req, timeout=LINK_TIMEOUT) as resp:
         chunks: list[bytes] = []
         got = 0
         while got < limit:
@@ -1138,6 +1167,8 @@ def stage_fetch() -> dict | None:
                 skipped_dupes += 1
                 dupes_by[order] += 1
                 continue
+            # Retain only known player HTTP header directives from untrusted inputs.
+            entry.options=[x for x in entry.options if x.startswith(("#EXTVLCOPT:http-user-agent=","#EXTVLCOPT:http-referrer=","#EXTVLCOPT:http-origin=")) and input_safety.safe_header(x)]
             set_attr(entry, "group-title", category)
             orig_groups.append(source_group)
             decisions[stable_id(url_key)] = dict(decision, source_group=source_group, legacy_group=legacy_group)
@@ -1330,7 +1361,7 @@ def stage_check(prep: dict, shard: int = 0, shards: int = 1) -> dict[str, list[s
         if is_throttled(verdict, reason):
             throttled += 1  # not judged this run; keeps its last status
             continue
-        results[futures[fut].url.split("|", 1)[0]] = [verdict, reason]
+        results[futures[fut].url.split("|", 1)[0]] = [verdict, input_safety.redacted(reason)]
     if throttled:
         log(f"shard {shard + 1}/{shards}: {throttled} streams answered 'too many requests'; "
             f"they keep their last status")

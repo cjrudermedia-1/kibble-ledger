@@ -45,6 +45,7 @@ def main():
     fresh_methods={}
     programme_counts={}
     preview_coverage={}
+    pair_validation={}
     rules=run.read_exclusions()
     if args.refresh_guide:
         import guide as gd
@@ -60,6 +61,9 @@ def main():
             raw_entry=original.get(key,e)
             prep["entries"].append([source_order.get(key,0),raw_entry.extinf,e.url,raw_entry.options])
         fresh_methods=gd.build(prep,gd.read_epg_lines())
+        import validate_publication as vp
+        pair_validation=vp.validate(path,gd.GUIDE_OUTPUT,strict=True)
+        print("Actual generated guide and frozen playlist integrity:",json.dumps(pair_validation,sort_keys=True))
         guide=events.load_json(gd.MAP_FILE)
         listings=events.load_json(gd.EVENTS_FILE).get("channels",{})
         import gzip
@@ -123,7 +127,7 @@ def main():
                     "preserved_display_names":sum(not r["time_label_changed"] for r in rows),"preserved_stream_urls":len(entries),
                     "time_labels_changed":sum(r["time_label_changed"] for r in rows),
                     "remaining_eastern_labels":sum(bool(events.event_time.ONLY.search(r["new_channel"]) and __import__("re").search(r"\b(?:ET|EST|EDT)\b",r["new_channel"])) for r in rows),
-                    "fresh_epg_methods":fresh_methods,"preview_epg_coverage":preview_coverage,
+                    "fresh_epg_methods":fresh_methods,"preview_epg_coverage":preview_coverage,"pair_validation":pair_validation,
                     "new_exclusions_only":sum(r["new_exclusion"] and not (r["legacy_exclusion"] or r["source_exclusion"]) for r in rows),
                     "limitations":["Category preview, not a generated production playlist; no playback check.",
                                    "New EPG matches use current upstream listings; baseline lacks original provider IDs." if args.refresh_guide else "No fresh upstream EPG identity verification.",

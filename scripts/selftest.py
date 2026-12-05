@@ -590,12 +590,42 @@ def test_publication_integrity():
         g.write_bytes(gzip.compress(xml.encode())[:-8]);reject("truncated guide rejected")
 
 
+def test_input_safety():
+    import input_safety as safe
+    import io
+    for url in ("file:///etc/passwd","ftp://example.org/a","http://127.0.0.1/a","http://169.254.169.254/a","http://[::1]/","http://2130706433/a","http://0x7f000001/a","https://u:p@example.org/a","https://example.org/\n","http://localhost/a"):
+        check("reject unsafe URL",not safe.public_url(url))
+    check("public HTTPS accepted",safe.public_url("https://example.org/live.m3u8"))
+    check("public IPv4 accepted",safe.public_url("http://8.8.8.8/test"))
+    check("redact query", "secret" not in safe.redacted("https://example.org/a?token=secret"))
+    check("header injection rejected",not safe.safe_header("abc\r\nX: value"))
+    for name,fn in [
+        ("path traversal",lambda:safe.local_path(Path.cwd(),"../secret.m3u")),
+        ("oversized input",lambda:safe.read_limited(io.BytesIO(b"1234"),3)),
+        ("oversized decompressed XML",lambda:safe.BoundedXML(io.BytesIO(b"1234"),3).read()),
+    ]:
+        try:fn()
+        except ValueError:check(name,True)
+        else:check(name,False)
+    with tempfile.TemporaryDirectory() as tmp:
+        saved=(run.CACHE_DIR,run.fetch)
+        run.CACHE_DIR=Path(tmp)
+        def playlist(n):return "#EXTM3U\n"+"".join(f"#EXTINF:-1,Station {i}\nhttps://example.org/{i}\n" for i in range(n))
+        try:
+            run.fetch=lambda _:playlist(100)
+            check("source cache baseline",len(run.load_source("S","https://example.org/list")[0])==100)
+            run.fetch=lambda _:playlist(20)
+            for i in range(2):check("shrink quarantine "+str(i),len(run.load_source("S","https://example.org/list")[0])==100)
+            check("persistent shrink converges",len(run.load_source("S","https://example.org/list")[0])==20)
+        finally:run.CACHE_DIR,run.fetch=saved
+
+
 def main() -> int:
     os.environ.pop("GITHUB_STEP_SUMMARY", None)  # keep test output out of the run summary
     os.environ["SYNC_WARNINGS"] = "0"  # test inputs are meant to be messy
     os.environ["EVENTS_OFFLINE"] = "1"
     for test in (test_playlist_parsing, test_sources_file, test_messy_sources_file, test_health_rules, test_matching, test_guide_build,
-                 test_lineup, test_categories, test_live_events, test_stricter_classification_and_matching, test_central_time, test_resilience, test_local_epg_identity, test_publication_integrity):
+                 test_lineup, test_categories, test_live_events, test_stricter_classification_and_matching, test_central_time, test_resilience, test_local_epg_identity, test_publication_integrity, test_input_safety):
         try:
             test()
         except Exception as err:  # a crash is a failure too

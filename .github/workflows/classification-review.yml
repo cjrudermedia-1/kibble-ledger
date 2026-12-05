@@ -23,7 +23,10 @@ jobs:
       - name: Offline regression tests
         env:
           EVENTS_OFFLINE: "1"
-        run: python3 scripts/selftest.py
+        run: |
+          python3 scripts/selftest.py
+          bash -n scripts/publish_pair.sh
+          python3 scripts/test_atomic_publish.py
       - name: Before and after snapshot audit
         if: always()
         env:
@@ -70,3 +73,4 @@ jobs:
           python3 -m compileall -q scripts
           python3 scripts/selftest.py
           bash -n scripts/publish_pair.sh
+          python3 scripts/test_atomic_publish.py

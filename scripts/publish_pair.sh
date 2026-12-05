@@ -34,7 +34,7 @@ trap 'rm -rf "$saved"' EXIT
 cp -a .schedule "$saved/"
 cp ledger.m3u "$saved/"
 [ ! -d cache ] || cp -a cache "$saved/"
-for i in 1 2 3 4; do
+for ((i=1;i<=${PUBLISH_RETRIES:-4};i++)); do
   git fetch -q origin +refs/heads/main:refs/remotes/origin/main
   python3 scripts/publication_guard.py "$base" origin/main
   # Never overwrite a concurrent guide publication or claim an unverified guide.
@@ -46,7 +46,8 @@ for i in 1 2 3 4; do
   cp "$saved/ledger.m3u" .
   [ ! -d "$saved/cache" ] || cp -a "$saved/cache" .
   python3 scripts/run.py --stage lineup --work work
-  git add -A .schedule cache lineup.txt ledger.m3u
+  git add -A .schedule lineup.txt ledger.m3u
+  if [ -d cache ] || git ls-files cache | grep -q .; then git add -A cache; fi
   if ! git diff --cached --quiet; then
     git commit -q -m "sync $(date -u +'%Y-%m-%d %H:%M')"
   fi
@@ -55,7 +56,7 @@ for i in 1 2 3 4; do
     exit 0
   fi
   echo "::warning::Atomic push attempt $i failed; neither ref should have changed."
-  sleep $((i*3))
+  if [ "$i" -lt "${PUBLISH_RETRIES:-4}" ]; then sleep $((i*3)); fi
 done
 echo "::error::Atomic publication failed; previous pair retained."
 exit 1

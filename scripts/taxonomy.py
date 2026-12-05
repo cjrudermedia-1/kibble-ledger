@@ -102,7 +102,7 @@ def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id="")
     candidates = defaultdict(list)
     def add(cat, score, why):
         if cat:
-            candidates[MERGED_GROUPS.get(cat,cat)].append((score, why))
+            candidates[cat if cat=="TV Series" else MERGED_GROUPS.get(cat,cat)].append((score, why))
     comp = competition(clean)
     sport = sport_identity(clean)
     source_comp=competition(source_group)
@@ -118,7 +118,8 @@ def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id="")
         add(alias[0], SCORES["alias"], "canonical alias: " + alias[1])
     low = clean.casefold()
     db_cat=DB_CATEGORIES.get(tvg_id.split("@",1)[0].casefold()) if tvg_id else None
-    if db_cat and db_cat!="Adult":add(db_cat,87,"iptv-org US channel identity")
+    # Broad directory categories are fallback evidence, not a competing genre.
+    # In particular, "general" in the directory does not mean a national network.
     if re.search(r"\b(?:radio|fm radio|audio only)\b",low):add("Music",90,"radio/audio identity")
     # Require real station-like context, not any capitalized K/W word.
     call = re.search(r"(?<![A-Z0-9])([KW][A-Z]{2,3})(?:-?(?:TV|DT|LD|CD|LP|CA)\d*|(?=\s+\d{1,2}\b))", clean)
@@ -211,6 +212,11 @@ def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id="")
         score = min(99, best + (4 if len({r.split(":")[0] for _, r in evidence}) > 1 else 0))
         ranked.append((score, cat, "; ".join(r for _, r in evidence)))
     ranked.sort(key=lambda row: (-row[0], row[1]))
+    if ranked and ranked[0][1]=="TV Series":
+        more_specific=[x for x in ranked[1:] if x[1] not in ("Entertainment","General TV Networks","TV Series") and x[0]>=SCORES["provisional"] and ranked[0][0]-x[0]<=10]
+        if more_specific:
+            winner=more_specific[0]
+            ranked=[winner]+[x for x in ranked if x!=winner and x[1]!="TV Series"]
     score, cat, reason = ranked[0] if ranked else (0, "Other", "no reliable evidence")
     if ranked and len(ranked)>1 and score < 92 and score-ranked[1][0]<5:
         source_supported = [item for item in ranked if any(r.startswith("source group:") for _,r in candidates[item[1]]) and item[0]>=82 and score-item[0]<5]
@@ -223,6 +229,8 @@ def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id="")
             score, cat = min(score, 69), "Other"
     if score < SCORES["provisional"]:
         cat = "Other"
+    if cat=="Other" and db_cat and db_cat not in ("Adult","General TV Networks","Entertainment") and "competing category" not in reason:
+        cat,score,reason=db_cat,82,"exact IPTV-org US channel identity (fallback)"
     # A clear source sport label should never become an unrelated entertainment group.
     if explicit_event:
         score, cat, reason = (96 if comp else 85), "Sports - Events", "structured event feed; live status not asserted"
@@ -284,8 +292,11 @@ def local_display_name(name, decision):
     if not market or not state:return name
     n=norm(name); m=norm(market)
     # Already contains the region and state, or our prior migration.
-    if re.search(r"(?<!\w)"+re.escape(m)+r"(?!\w)",n) and re.search(r"(?<!\w)"+re.escape(state.lower())+r"(?!\w)",n):
+    market_forms={m,*[norm(x) for x in re.split(r"[-/]",market) if len(x.strip())>3]}
+    if m.endswith(" city"):market_forms.add(m[:-5])
+    has_market=any(re.search(r"(?<!\w)"+re.escape(x)+r"(?!\w)",n) for x in market_forms)
+    if has_market and re.search(r"(?<!\w)"+re.escape(state.lower())+r"(?!\w)",n):
         return name
-    if re.search(r"(?<!\w)"+re.escape(m)+r"(?!\w)",n):
+    if has_market:
         return name+" ("+state+")"
     return name+" ("+market+", "+state+")"

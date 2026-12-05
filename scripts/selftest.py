@@ -469,11 +469,15 @@ def test_stricter_classification_and_matching():
     for name,cid in zip(("CBS","CW","Fox","NBC"),locals):
         check("explicit affiliate "+name,local_idx.match(cid,name)==(cid,"id"))
     check("unrelated affiliate rejected",local_idx.match("WCBS-DT.us_locals1","Doctor Who Classic") is None)
-    east="Comedy.Central.(US).-.Eastern.Feed.us"
-    west="Comedy.Central.(US).-.Pacific.Feed.us"
+    east="Comedy.Central.HD.us2"
+    west="Comedy.Central.HD.(Pacific).us2"
     idx=guide.Index({x:guide.GuideChannel(x,[x],"") for x in (east,west)},"epgshare")
     check("explicit Comedy Central East mapping",idx.match("ComedyCentral.us@East","Comedy Central (United States)")== (east,"override"))
     check("no wrong west mapping",guide.Index({west:guide.GuideChannel(west,[west],"")},"epgshare").match("ComedyCentral.us@East","Comedy Central (United States)") is None)
+    pbs="PBS.Stream.us2"
+    check("PBS national stream identity",guide.Index({pbs:guide.GuideChannel(pbs,[pbs],"")},"epgshare").match("PBS.us@East","PBS")== (pbs,"override"))
+    check("do not relabel already located station",taxonomy.local_display_name("ABC 8 Dallas TX (WFAA)",{"category":"Local Stations","geography":{"market":"Dallas-Fort Worth","state":"TX"}})=="ABC 8 Dallas TX (WFAA)")
+    check("broad database metadata cannot displace specific genre",c.classify("Deal or No Deal","Series",tvg_id="DealorNoDeal.us@SD")["category"]=="Game Shows")
     check("provider namespace required",guide.Index({"5421f71da6af422839419cb3":guide.GuideChannel("5421f71da6af422839419cb3",["X"],"")},"roku").match("","Y","https://jmp2.uk/plu-5421f71da6af422839419cb3.m3u8") is None)
 
 

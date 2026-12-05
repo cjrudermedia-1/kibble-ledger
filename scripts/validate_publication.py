@@ -48,6 +48,10 @@ def validate(playlist,epg,expected_url="",now=None,strict=True):
             raise ValueError(f"Missing channel name for {cid or 'missing ID'}")
         if not e.attr("group-title"):
             raise ValueError(f"Missing channel category for {cid or 'missing ID'}")
+        if strict and (run.vod_reason(e) or e.attr("tvg-type")!="live" or not re.match(r"^#EXTINF:-1(?:\s|,)",e.extinf)):
+            raise ValueError(f"Non-live-TV entry for {cid}")
+        if strict and run.live_tv_group(e.attr("group-title"))!=e.attr("group-title"):
+            raise ValueError(f"Noncanonical live-TV group for {cid}")
         if cid!=run.stable_id(key) or cid in ids or key in urls:
             raise ValueError("Duplicate or inconsistent permanent channel identity")
         ids.add(cid); urls.add(key)

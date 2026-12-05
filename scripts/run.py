@@ -419,6 +419,44 @@ def parse(text: str) -> list[Entry]:
     return entries
 
 
+def vod_reason(entry: Entry) -> str:
+    """Ledger is live-TV only. Reject explicit VOD and standalone video files.
+    Do not confuse a linear movie channel, or its EPG genres, with VOD."""
+    end = name_start(entry.extinf)
+    attrs = [(k.casefold(), v.strip().casefold()) for k,v in ATTR_RE.findall(entry.extinf[:end])]
+    for k,v in attrs:
+        if k in ("tvg-type", "type", "media-type", "stream-type", "content-type") and v in (
+                "movie", "movies", "vod", "video", "series", "tvshow", "tvshows", "episode"):
+            return "explicit on-demand type"
+    path = urlsplit(entry.url.split("|",1)[0]).path.lower()
+    if re.search(r"\.(?:mp4|m4v|mkv|avi|mov|webm|wmv|flv|mpeg|mpg)$", path):
+        return "standalone video file"
+    if re.search(r"/(?:movie|series)/[^/]+/[^/]+/[^/]+$", path):
+        return "on-demand provider route"
+    return ""
+
+
+def live_tv_group(group: str) -> str:
+    if group == "Movies":
+        return "Movie Channels"
+    if group.startswith("Live: "):
+        return re.sub(r"\s+\(Unverified\)$", "", group, flags=re.I)
+    return group
+
+
+def normalize_live_tv(entry: Entry) -> None:
+    """Enforce TV playlist format at publication; keep names and URLs intact."""
+    end = name_start(entry.extinf)
+    if end < 0:
+        return
+    head, tail = entry.extinf[:end], entry.extinf[end:]
+    head = re.sub(r"^#EXTINF:\s*-?\d+(?:\.\d+)?", "#EXTINF:-1", head)
+    head = re.sub(r'\s+(?:tvg-type|media-type|stream-type|content-type|type)="[^"]*"', "", head, flags=re.I)
+    entry.extinf = head + tail
+    set_attr(entry, "tvg-type", "live")
+    set_attr(entry, "group-title", live_tv_group(entry.attr("group-title")))
+
+
 def usable_entries(text):
     return [e for e in parse(text) if e.name and input_safety.public_url(e.url.split("|",1)[0])]
 
@@ -956,6 +994,16 @@ def is_good(history: str) -> bool:
     return fails <= MAX_FAILS
 
 
+def health_metrics(history: str, reason: str = "") -> dict:
+    """Observed health and measured HLS delivery, never advertised quality.
+    Do not change channel order or identity based on a noisy single check."""
+    result = {"checks": len(history), "uptime_pct": round(100 * history.count("P") / len(history), 1)} if history else {}
+    measured = re.search(r"(\d+(?:\.\d+)?)x,\s+(\d+(?:\.\d+)?) Mbps,\s+start (\d+(?:\.\d+)?)s", reason)
+    if measured:
+        result.update(speed_ratio=float(measured[1]), download_mbps=float(measured[2]), startup_s=float(measured[3]))
+    return result
+
+
 def save_health(health: dict[str, dict]) -> None:
     body = json.dumps(dict(sorted(health.items())), indent=0, sort_keys=True) + "\n"
     if HEALTH_FILE.exists() and HEALTH_FILE.read_text(encoding="utf-8") == body:
@@ -1238,7 +1286,7 @@ def stage_fetch() -> dict | None:
     dupes_by = [0] * len(sources)
     status = ["FAILED, no cache"] * len(sources)
     found = [0] * len(sources)
-    skipped_dupes = skipped_labels = 0
+    skipped_dupes = skipped_labels = skipped_vod = skipped_tier = 0
 
     with ThreadPoolExecutor(max_workers=FETCH_WORKERS) as pool:
         loaded_all = list(pool.map(lambda src: load_source(*src), sources))
@@ -1259,6 +1307,14 @@ def stage_fetch() -> dict | None:
                     if one not in epg_urls:
                         epg_urls.append(one)
         for entry in entries:
+            if vod_reason(entry):
+                skipped_vod += 1
+                continue
+            # Nexonic's country list combines official and community sources.
+            # Official records are unmarked; community entries carry x-tier.
+            if title == "Nexonic Official US" and entry.attr("x-tier").casefold() not in ("", "official"):
+                skipped_tier += 1
+                continue
             if SKIP_LABELS and any(f"[{label}]" in entry.name.lower() for label in SKIP_LABELS):
                 skipped_labels += 1
                 continue
@@ -1273,6 +1329,7 @@ def stage_fetch() -> dict | None:
                           or is_excluded(rules, title, legacy_group, entry.name)
                           or is_excluded(rules, title, old_legacy_group, entry.name)
                           or is_excluded(rules, title, category, entry.name)
+                          or is_excluded(rules, title, live_tv_group(category), entry.name)
                           or (decision.get("language")=="es" and is_excluded(rules,title,"Spanish",entry.name))):
                 excluded_count += 1
                 continue
@@ -1300,6 +1357,7 @@ def stage_fetch() -> dict | None:
     log(f"{len(merged)} streams after removing {skipped_dupes} duplicates, {skipped_labels} by label, "
         f"{excluded_count} by lineup.txt ({len(rules)} rules), "
         f"{blocked_count} from {len(blocked_hosts)} blocked hosts")
+    log(f"live-TV source policy: excluded {skipped_vod} VOD entries and {skipped_tier} non-official Nexonic entries")
     sources_ok = sum(1 for st in status if not st.startswith("FAILED, no"))
     if sources_ok == 0:
         warn("every playlist failed to download; the current playlist was kept")
@@ -1533,7 +1591,7 @@ def refresh_publish_categories(prep):
         d.update(source_group=source_group,legacy_group=prior.get("legacy_group",""))
         source=prep["sources"][order][0]
         if rules and any(is_excluded(rules,source,group,entry.name) for group in
-            (source_group or NO_GROUP,prior.get("legacy_group",""),prep.get("legacy_history",{}).get(cid,""),prior.get("category",""),d["category"],"Spanish" if d.get("language")=="es" else "")):
+            (source_group or NO_GROUP,prior.get("legacy_group",""),prep.get("legacy_history",{}).get(cid,""),prior.get("category",""),d["category"],live_tv_group(d["category"]),"Spanish" if d.get("language")=="es" else "")):
             result["excluded"]=result.get("excluded",0)+1
             continue
         set_attr(entry,"group-title",d["category"])
@@ -1613,7 +1671,11 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
                     if now_ts - int(rec.get("ok", 0)) < KEEP_LISTED_H * 3600:
                         not_working.append(item)
                 if hist:
-                    new_health[key] = {k: rec[k] for k in ("h", "why", "ok") if k in rec}
+                    metrics = health_metrics(hist, reason if verdict == ALIVE else "")
+                    if verdict is None and isinstance(rec.get("metrics"),dict):
+                        metrics = rec["metrics"]
+                    rec["metrics"] = metrics
+                    new_health[key] = {k: rec[k] for k in ("h", "why", "ok", "metrics") if k in rec}
             save_health(new_health)
         merged = keep
         log(f"left out {sum(dead_counts)} streams")
@@ -1636,6 +1698,14 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
         if entry_group(e)=="Sports - Events":
             d=prep.get("decisions",{}).get(stable_id(e.url.split("|",1)[0]),{})
             set_attr(e,"group-title",events.taxonomy.event_group(e.name,d))
+
+    # Keep event verification independent of the shared category.
+    for _, entry in merged:
+        k = entry.url.split("|", 1)[0]
+        info = live.get(k)
+        if entry_group(entry).startswith("Live: "):
+            set_attr(entry, "x-event-status", (info or {}).get("status", "unverified"))
+        normalize_live_tv(entry)
 
     # Point each channel at its permanent id in the combined guide, and fill
     # missing logos from the guide.
@@ -1712,6 +1782,11 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
         if entry_group(e)=="Sports - Events":
             set_attr(e,"group-title",events.taxonomy.event_group(e.name,prep.get("decisions",{}).get(stable_id(k),{})))
         e.rename(events.taxonomy.local_display_name(e.name,prep.get("decisions",{}).get(stable_id(k),{})))
+        # Match the exact published group (including Movie Channels).
+        if k in published_by_key:
+            set_attr(e, "group-title", entry_group(published_by_key[k]))
+        else:
+            set_attr(e, "group-title", live_tv_group(entry_group(e)))
         grouped.setdefault((order, entry_group(e)), []).append(e)
     health_now = load_health() if CHECK_LINKS else {}
 
@@ -1730,6 +1805,8 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
             if rec.get("h", "").endswith("F"):
                 word = STATUS_WORDS.get(rec.get("why", "").split(":", 1)[0].strip(), "failed")
                 return f"OK: last check {word}"
+            if entry_group(e).startswith("Live: ") and (not info or info.get("status")=="unverified"):
+                return "OK: event status unverified"
             return "OK"
         if rec.get("h", "").endswith("P"):
             return "BAD: recovering"  # latest check passed; back in once its record is clean

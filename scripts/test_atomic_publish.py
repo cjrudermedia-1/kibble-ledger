@@ -30,7 +30,7 @@ def main():
         (repo/".gitignore").write_text("work/\nledger.xml.gz\n__pycache__/\n")
         url="https://example.invalid/one";cid=run.stable_id(url);expected="https://example.invalid/guide"
         def write_pair(title):
-            (repo/"ledger.m3u").write_text(f'#EXTM3U url-tvg="{expected}" x-tvg-url="{expected}"\n#EXTINF:-1 tvg-id="{cid}" group-title="News",{title}\n{url}\n')
+            (repo/"ledger.m3u").write_text(f'#EXTM3U url-tvg="{expected}" x-tvg-url="{expected}"\n#EXTINF:-1 tvg-type="live" tvg-id="{cid}" group-title="News",{title}\n{url}\n')
             now=dt.datetime.now(dt.timezone.utc)
             start=now-dt.timedelta(hours=2);stop=now+dt.timedelta(hours=24)
             xml=f'<tv><channel id="{cid}"><display-name>{title}</display-name></channel><programme channel="{cid}" start="{start:%Y%m%d%H%M%S} +0000" stop="{stop:%Y%m%d%H%M%S} +0000"><title>{title}</title></programme></tv>'

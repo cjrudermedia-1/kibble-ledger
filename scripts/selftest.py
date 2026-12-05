@@ -445,7 +445,8 @@ def test_stricter_classification_and_matching():
     local=c.classify("ABC KAAL")
     check("local station market",taxonomy.local_display_name("ABC KAAL",local)!="ABC KAAL",str(local))
     check("market name idempotent",taxonomy.local_display_name(taxonomy.local_display_name("ABC KAAL",local),local)==taxonomy.local_display_name("ABC KAAL",local))
-    check("unverified event group",taxonomy.event_group("[GER 2] Hertha Berlin vs Hannover 96").startswith("Live: Soccer - 2. Bundesliga") and "Unverified" in taxonomy.event_group("[GER 2] Hertha Berlin vs Hannover 96"))
+    check("merged unverified event group",taxonomy.event_group("[GER 2] Hertha Berlin vs Hannover 96")=="Live: Soccer - 2. Bundesliga")
+    check("ended event group distinct",taxonomy.event_group("[GER 2] Hertha Berlin vs Hannover 96",status="completed")=="Live: Soccer - 2. Bundesliga (Ended)")
     check("Austrian league distinct",taxonomy.competition("[AUT 1] Hartberg vs Grazer AK")[:2]==("Soccer","Austrian Bundesliga"))
     check("women's qualifier",taxonomy.competition("[Women World Cup Qualifications] Ireland W vs Poland W")[:2]==("Soccer","FIFA Women's World Cup Qualifying"))
     check("NBA Cup over incidental NBA",taxonomy.competition("[NBA Cup] Boston Celtics vs Detroit Pistons | NBA League Pass")[:2]==("Basketball","NBA Cup"))
@@ -600,7 +601,7 @@ def test_publication_integrity():
     expected="https://example.invalid/guide.gz"
     with tempfile.TemporaryDirectory() as tmp:
         d=Path(tmp);m=d/"ledger.m3u";g=d/"guide.gz"
-        good=f'#EXTM3U url-tvg="{expected}" x-tvg-url="{expected}"\n#EXTINF:-1 tvg-id="{cid}" group-title="News",Station\n{stream}\n'
+        good=f'#EXTM3U url-tvg="{expected}" x-tvg-url="{expected}"\n#EXTINF:-1 tvg-type="live" tvg-id="{cid}" group-title="News",Station\n{stream}\n'
         m.write_text(good)
         xml=f'<tv><channel id="{cid}"><display-name>Station</display-name></channel><programme channel="{cid}" start="20261205170000 +0000" stop="20261205190000 +0000"><title>News</title></programme></tv>'
         g.write_bytes(gzip.compress(xml.encode()))
@@ -663,6 +664,24 @@ def test_hls_freshness_and_media():
     check("network prefix not accepted", ev.corroborating_network("ESPN2", "", ["ESPN"]) == "")
 
 
+def test_live_tv_policy():
+    e=run.Entry('#EXTINF:0 tvg-type="live" group-title="Movies",HBO','https://example.org/live.m3u8')
+    check("linear movie channel remains",not run.vod_reason(e))
+    run.normalize_live_tv(e)
+    check("movie channel TV group",e.attr("group-title")=="Movie Channels")
+    check("explicit live and infinite duration",e.attr("tvg-type")=="live" and e.extinf.startswith("#EXTINF:-1 "))
+    check("channel identity retained",e.name=="HBO" and e.url=="https://example.org/live.m3u8")
+    for extinf,url in [('#EXTINF:-1 tvg-type="movies",Film','https://example.org/film.m3u8'),
+                        ('#EXTINF:0,Replay','https://example.org/file.mp4?x=1'),
+                        ('#EXTINF:-1,Series','https://example.org/series/user/pass/23')]:
+        check("VOD excluded "+extinf, bool(run.vod_reason(run.Entry(extinf,url))))
+    check("merged legacy event group",run.live_tv_group("Live: Soccer - LaLiga (Unverified)")=="Live: Soccer - LaLiga")
+    check("ended group preserved",run.live_tv_group("Live: Soccer (Ended)")=="Live: Soccer (Ended)")
+    metrics=run.health_metrics("PPFP","3.0x, 5.5 Mbps, start 1.2s")
+    check("observed health metrics",metrics=={"checks":4,"uptime_pct":75.0,"speed_ratio":3.0,"download_mbps":5.5,"startup_s":1.2})
+    check("no invented quality metrics",run.health_metrics("P","4 frames")=={"checks":1,"uptime_pct":100.0})
+
+
 def test_direct_streams():
     master="#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=1000000\nvideo.m3u8\n"
     media="#EXTM3U\n#EXT-X-TARGETDURATION:6\n#EXT-X-MEDIA-SEQUENCE:100\n#EXTINF:6,\nhttps://example.org/100.ts\n#EXTINF:6,\nhttps://example.org/101.ts\n"
@@ -714,7 +733,7 @@ def main() -> int:
     os.environ["SYNC_WARNINGS"] = "0"  # test inputs are meant to be messy
     os.environ["EVENTS_OFFLINE"] = "1"
     for test in (test_playlist_parsing, test_sources_file, test_messy_sources_file, test_health_rules, test_matching, test_guide_build,
-                 test_lineup, test_categories, test_live_events, test_stricter_classification_and_matching, test_central_time, test_resilience, test_local_epg_identity, test_publication_integrity, test_input_safety, test_direct_streams, test_hls_freshness_and_media):
+                 test_lineup, test_categories, test_live_events, test_stricter_classification_and_matching, test_central_time, test_resilience, test_local_epg_identity, test_publication_integrity, test_input_safety, test_direct_streams, test_hls_freshness_and_media, test_live_tv_policy):
         try:
             test()
         except Exception as err:  # a crash is a failure too

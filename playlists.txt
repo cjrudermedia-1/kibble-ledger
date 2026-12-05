@@ -4,8 +4,7 @@
 #   Stream:    STREAM: Channel Name | https://.../playlist.m3u8
 #              Ordinary Name | URL also detects HLS master/media automatically.
 #              Use explicit STREAM: for a stream that may be temporarily offline.
-#              Example (disabled until intentionally enabled):
-# STREAM: HBO | https://streaming.onnethn.com/HBO/playlist.m3u8
+#              Active individual streams are listed with the playlist sources.
 #   Guide:     EPG Any Name | https://...xml.gz   (label starts with EPG)
 #   Block:     # BLOCK | host.example.com   (drops that host's streams everywhere)
 # Put # at the start of a line to turn it off. A "# note" after a URL is fine.
@@ -24,6 +23,12 @@ Streameast       | https://raw.githubusercontent.com/1pmofficial/Portal/refs/hea
 Streaming-TV       | https://raw.githubusercontent.com/arfan-ivan/streaming-tv/refs/heads/main/streams/us_active.m3u
 The TV App       | https://raw.githubusercontent.com/1pmofficial/Portal/refs/heads/main/Playlist/thetvapp.m3u
 VT IP 392       | https://vt-ip.vodep39240327.workers.dev/playlist.m3u8
+
+STREAM: HBO | https://streaming.onnethn.com/HBO/playlist.m3u8
+Kilirushi US | https://raw.githubusercontent.com/kilirushi/iptv/refs/heads/master/us.m3u
+IPTV-org US pinned | https://raw.githubusercontent.com/iptv-org/iptv/889f759f0186affdb8cbaaed42661371e5b76cf0/streams/us.m3u
+PremiumTV USA | https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/b751648c9cc4dc070a22ca663cb311701242af60/categories/USA/United_States.m3u
+BuiCong OTT | https://raw.githubusercontent.com/BuiCong1403/BuiCong1403/refs/heads/main/ott.m3u
 
 # BLOCKED HOSTS:  BLOCK | host   (streams from these hosts are left out of every
 # playlist; a host also covers its subdomains; # to re-enable)
@@ -67,6 +72,8 @@ VT IP 392       | https://vt-ip.vodep39240327.workers.dev/playlist.m3u8
 
 EPG doms9         | https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/TV.xml
 EPG epg.pw US     | https://epg.pw/xmltv/epg_US.xml.gz
+EPG US1 National  | https://epgshare01.online/epgshare01/epg_ripper_US1.xml.gz
+EPG EPGTalk US    | https://raw.githubusercontent.com/acidjesuz/EPGTalk/master/US_guide.xml.gz
 EPG US2           | https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
 EPG US Sports     | https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz
 EPG US Locals     | https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz

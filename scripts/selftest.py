@@ -433,6 +433,13 @@ def test_stricter_classification_and_matching():
     }.items():
         got=c.classify(n)
         check("strict category "+n,got["category"]==expected,str(got))
+    for name,expected in [("ABC News Live","News"),("BBC Drama US","Drama"),("Don't Tell The Bride","Reality"),("WLNG Radio","Music"),("WSOC Now","Local Stations"),("HBO","Movies"),("Hero World Challenge [1:00 PM ET]","Sports - Events")]:
+        got=c.classify(name)
+        check("preferred taxonomy "+name,got["category"]==expected,str(got))
+    local=c.classify("ABC KAAL")
+    check("local station market",taxonomy.local_display_name("ABC KAAL",local)!="ABC KAAL",str(local))
+    check("market name idempotent",taxonomy.local_display_name(taxonomy.local_display_name("ABC KAAL",local),local)==taxonomy.local_display_name("ABC KAAL",local))
+    check("unverified event group",taxonomy.event_group("[GER 2] Hertha Berlin vs Hannover 96").startswith("Live: Soccer - 2. Bundesliga") and "Unverified" in taxonomy.event_group("[GER 2] Hertha Berlin vs Hannover 96"))
     check("Austrian league distinct",taxonomy.competition("[AUT 1] Hartberg vs Grazer AK")[:2]==("Soccer","Austrian Bundesliga"))
     check("women's qualifier",taxonomy.competition("[Women World Cup Qualifications] Ireland W vs Poland W")[:2]==("Soccer","FIFA Women's World Cup Qualifying"))
     check("NBA Cup over incidental NBA",taxonomy.competition("[NBA Cup] Boston Celtics vs Detroit Pistons | NBA League Pass")[:2]==("Basketball","NBA Cup"))

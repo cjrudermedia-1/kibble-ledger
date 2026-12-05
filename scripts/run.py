@@ -1220,7 +1220,8 @@ def stage_fetch() -> dict | None:
             if rules and (is_excluded(rules, title, source_group or NO_GROUP, entry.name)
                           or is_excluded(rules, title, legacy_group, entry.name)
                           or is_excluded(rules, title, old_legacy_group, entry.name)
-                          or is_excluded(rules, title, category, entry.name)):
+                          or is_excluded(rules, title, category, entry.name)
+                          or (decision.get("language")=="es" and is_excluded(rules,title,"Spanish",entry.name))):
                 excluded_count += 1
                 continue
             if blocked_hosts and is_blocked(url_key, blocked_hosts):
@@ -1318,7 +1319,7 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
                 recent=now<deadline+dt_minutes(events.KEEP_DAYS*24*60)
                 if (prev.get("feed") or events.is_event_feed(e.name)) and good and not failed and recent and prior_status!="canceled":
                     include,ev=True,dict(prev,status="completed" if ended else "unverified",
-                                         label="Sports - Events")
+                                         label=events.taxonomy.event_group(e.name,decision,"completed" if ended else "unverified"))
         if not include:
             # Not live: label a past game or event airing now as a replay.
             continue  # replays are labelled in the guide, not in channel names
@@ -1332,7 +1333,7 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
         info = {"label": ev["label"], "start": ev["start"], "stop": ev.get("stop", ""), "title": title,
                 "base": base, "name": f"{base} | {tag}" if tag else base, "when": when,
                 "early": early, "feed": bool((prev or {}).get("feed") or early or events.is_event_feed(e.name)),
-                "verified": True, "confidence": ev.get("confidence",95), "method": ev.get("method","retained verified event"),
+                "verified": ev.get("status") not in ("unverified","completed"), "confidence": ev.get("confidence",95), "method": ev.get("method","retained verified event"),
                 "event_id": ev.get("event_id",""), "status": "completed" if ended else ev.get("status","unverified")}
         state[key] = {k: info[k] for k in ("label", "start", "stop", "title", "base", "feed", "verified", "confidence", "method", "event_id", "status")}
         live[key] = info
@@ -1470,7 +1471,7 @@ def refresh_publish_categories(prep):
         d.update(source_group=source_group,legacy_group=prior.get("legacy_group",""))
         source=prep["sources"][order][0]
         if rules and any(is_excluded(rules,source,group,entry.name) for group in
-            (source_group or NO_GROUP,prior.get("legacy_group",""),prep.get("legacy_history",{}).get(cid,""),prior.get("category",""),d["category"])):
+            (source_group or NO_GROUP,prior.get("legacy_group",""),prep.get("legacy_history",{}).get(cid,""),prior.get("category",""),d["category"],"Spanish" if d.get("language")=="es" else "")):
             result["excluded"]=result.get("excluded",0)+1
             continue
         set_attr(entry,"group-title",d["category"])
@@ -1567,6 +1568,13 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
             merged.append((order, e))
             nw_keys.add(k)
 
+    # Dedicated event feeds are organized by sport/competition even when their
+    # current live status is unverified. Never label them LIVE NOW without evidence.
+    for _,e in merged:
+        if entry_group(e)=="Sports - Events":
+            d=prep.get("decisions",{}).get(stable_id(e.url.split("|",1)[0]),{})
+            set_attr(e,"group-title",events.taxonomy.event_group(e.name,d))
+
     # Point each channel at its permanent id in the combined guide, and fill
     # missing logos from the guide.
     guide_url = os.getenv("GUIDE_URL", "")
@@ -1605,7 +1613,9 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
         old_entry = previous.get(stable_id(key))
         duplicate=seen_names.get((base_group.get(key,""),e.name.casefold()),0)>1
         e.rename(retained_display_name(e,old_entry,sources[order][0],duplicate,live.get(key)))
-        e.rename(normalized_channel_name(e,live.get(key),prep.get("decisions",{}).get(stable_id(key),{})))
+        d=prep.get("decisions",{}).get(stable_id(key),{})
+        e.rename(normalized_channel_name(e,live.get(key),d))
+        e.rename(events.taxonomy.local_display_name(e.name,d))
     merged.sort(key=lambda item: (categories.sort_key(entry_group(item[1])),
                                   categories.name_key(item[1].name), item[0]))
     kept = [0] * len(sources)
@@ -1637,6 +1647,9 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
             set_attr(e, "group-title", info["label"])
         elif k in nw_keys:
             set_attr(e, "group-title", categories.NOT_WORKING)
+        if entry_group(e)=="Sports - Events":
+            set_attr(e,"group-title",events.taxonomy.event_group(e.name,prep.get("decisions",{}).get(stable_id(k),{})))
+        e.rename(events.taxonomy.local_display_name(e.name,prep.get("decisions",{}).get(stable_id(k),{})))
         grouped.setdefault((order, entry_group(e)), []).append(e)
     health_now = load_health() if CHECK_LINKS else {}
 

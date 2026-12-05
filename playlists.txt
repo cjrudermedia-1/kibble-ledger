@@ -1,6 +1,11 @@
 # CONTROL CENTER. Saving this file starts a sync (about 4 minutes).
-# Three kinds of lines, each "Label | value":
+# Four kinds of lines, each "Label | value":
 #   Playlist:  Any Name | https://...m3u   (or sources/file.m3u)
+#   Stream:    STREAM: Channel Name | https://.../playlist.m3u8
+#              Ordinary Name | URL also detects HLS master/media automatically.
+#              Use explicit STREAM: for a stream that may be temporarily offline.
+#              Example (disabled until intentionally enabled):
+# STREAM: HBO | https://streaming.onnethn.com/HBO/playlist.m3u8
 #   Guide:     EPG Any Name | https://...xml.gz   (label starts with EPG)
 #   Block:     # BLOCK | host.example.com   (drops that host's streams everywhere)
 # Put # at the start of a line to turn it off. A "# note" after a URL is fine.

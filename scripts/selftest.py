@@ -620,12 +620,39 @@ def test_input_safety():
         finally:run.CACHE_DIR,run.fetch=saved
 
 
+def test_direct_streams():
+    master="#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=1000000\nvideo.m3u8\n"
+    media="#EXTM3U\n#EXT-X-TARGETDURATION:6\n#EXT-X-MEDIA-SEQUENCE:100\n#EXTINF:6,\nhttps://example.org/100.ts\n#EXTINF:6,\nhttps://example.org/101.ts\n"
+    bundle="#EXTM3U\n#EXTINF:-1 group-title=\"News\",News\nhttps://example.org/live.m3u8\n"
+    url="https://example.org/HBO/playlist.m3u8"
+    check("master HLS recognized",run.is_hls_manifest(master))
+    check("media HLS recognized",run.is_hls_manifest(media))
+    check("channel bundle not HLS",not run.is_hls_manifest(bundle))
+    check("HLS segments not parsed as channels",run.parse(media)==[])
+    check("ordinary m3u8 channel list retained",len(run.parse(bundle))==1)
+    direct=run.load_source("STREAM: HBO",url)
+    check("explicit direct stream does not require fetching",direct[0][0].name=="HBO" and direct[0][0].url==url and len(direct[0])==1)
+    with tempfile.TemporaryDirectory() as tmp:
+        saved=(run.CACHE_DIR,run.fetch)
+        run.CACHE_DIR=Path(tmp)
+        try:
+            for body in (master,media):
+                run.fetch=lambda _,body=body:body
+                got=run.load_source("HBO",url)
+                check("automatic direct HLS",bool(got and len(got[0])==1 and got[0][0].url==url and got[0][0].name=="HBO"))
+            run.fetch=lambda _:bundle
+            got=run.load_source("Playlist","https://example.org/list.m3u8")
+            check("ordinary m3u8 list auto-detection",bool(got and got[0][0].name=="News"))
+        finally:run.CACHE_DIR,run.fetch=saved
+    check("invalid direct scheme rejected",run.load_source("STREAM: Test","file:///tmp/x.m3u8") is None)
+
+
 def main() -> int:
     os.environ.pop("GITHUB_STEP_SUMMARY", None)  # keep test output out of the run summary
     os.environ["SYNC_WARNINGS"] = "0"  # test inputs are meant to be messy
     os.environ["EVENTS_OFFLINE"] = "1"
     for test in (test_playlist_parsing, test_sources_file, test_messy_sources_file, test_health_rules, test_matching, test_guide_build,
-                 test_lineup, test_categories, test_live_events, test_stricter_classification_and_matching, test_central_time, test_resilience, test_local_epg_identity, test_publication_integrity, test_input_safety):
+                 test_lineup, test_categories, test_live_events, test_stricter_classification_and_matching, test_central_time, test_resilience, test_local_epg_identity, test_publication_integrity, test_input_safety, test_direct_streams):
         try:
             test()
         except Exception as err:  # a crash is a failure too

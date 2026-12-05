@@ -41,9 +41,13 @@ def validate(playlist,epg,expected_url="",now=None,strict=True):
         key=e.url.split("|",1)[0]
         try: u=urlsplit(key)
         except ValueError: raise ValueError("Invalid stream URL") from None
-        if not input_safety.public_url(key) or not e.name or not e.attr("group-title"):
-            raise ValueError("Missing stream URL, name or category")
         cid=e.attr("tvg-id")
+        if not input_safety.public_url(key):
+            raise ValueError(f"Unsafe or unsupported stream URL for {cid or 'missing ID'}")
+        if not e.name:
+            raise ValueError(f"Missing channel name for {cid or 'missing ID'}")
+        if not e.attr("group-title"):
+            raise ValueError(f"Missing channel category for {cid or 'missing ID'}")
         if cid!=run.stable_id(key) or cid in ids or key in urls:
             raise ValueError("Duplicate or inconsistent permanent channel identity")
         ids.add(cid); urls.add(key)

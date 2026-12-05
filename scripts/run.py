@@ -171,7 +171,9 @@ class Entry:
         headers = {"User-Agent": self.attr("http-user-agent") or USER_AGENT}
         referrer = self.attr("http-referrer")
         for opt in self.options:
-            if opt.startswith("#EXTVLCOPT:http-referrer="):
+            if opt.startswith("#EXTVLCOPT:http-origin="):
+                headers["Origin"] = opt.split("=",1)[1]
+            elif opt.startswith("#EXTVLCOPT:http-referrer="):
                 referrer = opt.split("=", 1)[1]
             elif opt.startswith("#EXTVLCOPT:http-user-agent="):
                 headers["User-Agent"] = opt.split("=", 1)[1]
@@ -216,6 +218,26 @@ def decode(data: bytes) -> str:
     return input_safety.decode_playlist(data)
 
 
+def is_hls_manifest(text):
+    """HLS master/media playlists describe one stream, not separate TV channels."""
+    lines=text.lstrip("\ufeff \t\r\n").splitlines()
+    return bool(lines and lines[0].strip()=="#EXTM3U" and any(
+        re.match(r"^#EXT-X-(?:STREAM-INF|I-FRAME-STREAM-INF|TARGETDURATION|MEDIA-SEQUENCE|PART-INF|PART|MAP|PLAYLIST-TYPE|ENDLIST)(?::|$)",line.strip())
+        for line in lines[1:]))
+
+def is_playlist(text):
+    return text.lstrip("\ufeff \t\r\n").startswith("#EXTM3U") and ("#EXTINF:" in text or is_hls_manifest(text))
+
+def direct_stream(title,url):
+    """Synthetic one-channel M3U; keep the original manifest URL and stable ID."""
+    label=re.sub(r"^STREAM\s*:\s*","",title,flags=re.I).strip()
+    if not label or not input_safety.public_url(url.split("|",1)[0]):
+        raise ValueError("Direct stream requires a name and a public HTTP(S) URL")
+    if not input_safety.safe_header(label):
+        raise ValueError("Invalid direct stream name")
+    entry=Entry("#EXTINF:-1,"+label,url)
+    return [entry], "#EXTM3U\n"+entry.render()+"\n", "direct stream"
+
 def fetch(url: str) -> str:
     # A source without a scheme is a path to a file in this repo.
     if "://" not in url:
@@ -225,7 +247,7 @@ def fetch(url: str) -> str:
                 text = input_safety.decode_playlist(input_safety.read_limited(stream,input_safety.PLAYLIST_LIMIT))
         except OSError as err:
             raise RuntimeError(f"cannot read {url}: {err}") from err
-        if "#EXTINF" not in text:
+        if not is_playlist(text):
             raise RuntimeError(f"{url} is not an M3U playlist")
         return text
     last_err: Exception | None = None
@@ -234,7 +256,7 @@ def fetch(url: str) -> str:
             req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "*/*"})
             with input_safety.open_url(req, timeout=FETCH_TIMEOUT) as resp:
                 text = input_safety.decode_playlist(input_safety.read_limited(resp,input_safety.PLAYLIST_LIMIT,time.monotonic()+FETCH_TIMEOUT*2))
-            if "#EXTINF" not in text:
+            if not is_playlist(text):
                 raise ValueError("response is not an M3U playlist")
             return text
         except (urllib.error.URLError, TimeoutError, ValueError, OSError, EOFError) as err:
@@ -369,6 +391,8 @@ def prune_cache(sources: list[tuple[str, str]]) -> None:
 
 
 def parse(text: str) -> list[Entry]:
+    if is_hls_manifest(text):
+        return []  # never turn transient media segments into channels
     entries: list[Entry] = []
     current: Entry | None = None
     for raw in text.splitlines():
@@ -392,11 +416,21 @@ def usable_entries(text):
 
 def load_source(title: str, url: str) -> tuple[list[Entry], str, str] | None:
     """Return (entries, raw text, status) or None."""
+    if re.match(r"^STREAM\s*:",title,re.I):
+        try:
+            return direct_stream(title,url)
+        except ValueError as err:
+            warn(str(err));return None
     cache_file = CACHE_DIR / cache_name(title, url)
     prior_cache=find_cache(title,url)
     try:
         text = fetch(url)
-        entries = usable_entries(text)
+        if is_hls_manifest(text):
+            if "://" not in url:
+                raise ValueError("Local HLS manifests cannot be used as public stream URLs")
+            entries,text,_=direct_stream(title,url)
+        else:
+            entries = usable_entries(text)
         if not entries:
             raise RuntimeError(f"{url} returned no channels")
         CACHE_DIR.mkdir(parents=True, exist_ok=True)
@@ -662,7 +696,10 @@ def hls_speed(entry: Entry) -> tuple[str, str, dict | None]:
     body, base = http_get(url, headers, 512_000)
     text = decode(body)
     if not text.lstrip().startswith("#EXTM3U"):
-        return ALIVE, "not HLS", None
+        head=body.lstrip()[:256].lower()
+        if head.startswith((b"<!doctype",b"<html",b"{",b"[")):
+            return UNKNOWN,"non-media response",None
+        return ALIVE, "not HLS; decode check required", None
     if "#EXT-X-STREAM-INF" in text:
         variants: list[tuple[int, str]] = []
         lines = text.splitlines()
@@ -679,11 +716,13 @@ def hls_speed(entry: Entry) -> tuple[str, str, dict | None]:
         text = decode(body)
     else:
         media_url = url
-    if "#EXT-X-BYTERANGE" in text:
-        return ALIVE, "byte-range HLS", None
+    if "#EXT-X-BYTERANGE" in text or "#EXT-X-PART:" in text:
+        # FFmpeg decodes byte-range / low-latency HLS directly; a partial range
+        # or incomplete low-latency segment is not an ordinary speed sample.
+        return ALIVE, "specialized HLS; decode check required", None
     segs = media_segments(text, base)
     if not segs:
-        return DEAD, "playlist has no segments", None
+        return UNKNOWN, "playlist has no complete segments yet", None
     td = TD_RE.search(text)
     target = float(td.group(1)) if td else max(d for d, _ in segs)
 

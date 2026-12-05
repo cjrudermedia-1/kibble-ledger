@@ -490,6 +490,9 @@ def ordered_programmes(rows):
     for raw in rows:
         start,stop=programme_interval(raw)
         if start and stop and stop>start:
+            title=TITLE_RE.search(raw)
+            if not title or not escape_back(title.group(1).decode("utf-8","replace")).strip():
+                continue  # generic interval filler handles missing programme titles
             valid.append((start,stop,raw))
     valid.sort(key=lambda x:(x[0],x[1],x[2]))
     out=[]; last=None

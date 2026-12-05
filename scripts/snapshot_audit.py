@@ -62,7 +62,18 @@ def main():
             prep["entries"].append([source_order.get(key,0),raw_entry.extinf,e.url,raw_entry.options])
         fresh_methods=gd.build(prep,gd.read_epg_lines())
         import validate_publication as vp
-        pair_validation=vp.validate(path,gd.GUIDE_OUTPUT,strict=True)
+        # The frozen source can predate stricter URL hygiene. Validate the actual
+        # proposed candidate, keeping any rejected legacy entries in the audit.
+        candidate=directory/"candidate.m3u"
+        candidate_entries=[e for e in entries if run.input_safety.public_url(e.url.split("|",1)[0]) and e.name and e.attr("group-title")]
+        rejected=[e.attr("tvg-id") for e in entries if e not in candidate_entries]
+        if rejected:
+            print("Legacy entries rejected by publication hygiene:",json.dumps(rejected))
+        header=raw.decode("utf-8-sig").splitlines()[0]
+        candidate.write_text(header+"\n"+"\n".join(e.render() for e in candidate_entries)+"\n",encoding="utf-8")
+        pair_validation=vp.validate(candidate,gd.GUIDE_OUTPUT,strict=True)
+        pair_validation["legacy_entries_rejected"]=len(rejected)
+        candidate.unlink()
         print("Actual generated guide and frozen playlist integrity:",json.dumps(pair_validation,sort_keys=True))
         guide=events.load_json(gd.MAP_FILE)
         listings=events.load_json(gd.EVENTS_FILE).get("channels",{})

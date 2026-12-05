@@ -150,6 +150,14 @@ def broadcast_networks(comp: dict) -> list[str]:
     return list(names.values())
 
 
+def corroborating_network(channel: str, tvg_name: str, networks: list[str]) -> str:
+    """Exact normalized network identity only; never infer playback from a label."""
+    def clean(value):
+        return re.sub(r"[^a-z0-9]+", "", re.sub(r"\s*\((?:\d{3,4}p|HD|FHD|UHD|4K)\)\s*$", "", value, flags=re.I).casefold())
+    candidates = {clean(channel), clean(tvg_name)} - {""}
+    return next((n for n in networks if isinstance(n, str) and clean(n) in candidates), "")
+
+
 def _espn_one(sport: str, league: str, day: str) -> list[dict]:
     url = ESPN_URL.format(sport=sport, league=league, day=day)
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})

@@ -65,6 +65,8 @@ Stages (for splitting checks across parallel GitHub jobs):
 from __future__ import annotations
 
 import gzip
+import datetime as dt
+import math
 import hashlib
 import argparse
 import fnmatch
@@ -694,6 +696,50 @@ def media_segments(text: str, base: str) -> list[tuple[float, str]]:
     return segs
 
 
+def live_edge_age(text: str, now: dt.datetime | None = None) -> float | None:
+    """Age of the end of the newest complete segment, using RFC 8216 PDT.
+    No absolute clock evidence means abstain; discontinuities need a new anchor."""
+    if "#EXT-X-ENDLIST" in text:
+        return None
+    cursor = end = duration = None
+    for raw in text.splitlines():
+        line = raw.strip()
+        if line.startswith("#EXT-X-PROGRAM-DATE-TIME:"):
+            try:
+                cursor = dt.datetime.fromisoformat(line.split(":", 1)[1].strip().replace("Z", "+00:00"))
+                if cursor.tzinfo is None:
+                    cursor = None
+            except ValueError:
+                cursor = None
+            end = None
+        elif line == "#EXT-X-DISCONTINUITY":
+            cursor = end = None
+        elif line.startswith("#EXTINF:"):
+            try:
+                duration = float(line.split(":", 1)[1].split(",", 1)[0])
+                if not math.isfinite(duration) or duration <= 0:
+                    duration = None
+            except ValueError:
+                duration = None
+        elif line and not line.startswith("#"):
+            if cursor is not None and duration is not None:
+                cursor += dt.timedelta(seconds=duration)
+                end = cursor
+            else:
+                cursor = end = None
+            duration = None
+    return ((now or dt.datetime.now(dt.timezone.utc)) - end).total_seconds() if end else None
+
+
+def obvious_non_media(data: bytes) -> bool:
+    """Reject plain images and HTML error bodies, not unfamiliar binary formats."""
+    head = data[:512]
+    lower = head.lstrip().lower()
+    return (head.startswith((b"\x89PNG\r\n\x1a\n", b"\xff\xd8\xff", b"GIF87a", b"GIF89a"))
+            or (head[:4] == b"RIFF" and head[8:12] == b"WEBP")
+            or lower.startswith((b"<!doctype html", b"<html", b"<svg", b"<?xml")))
+
+
 def hls_speed(entry: Entry) -> tuple[str, str, dict | None]:
     """Startup time and download speed for the highest-quality variant.
     Returns (verdict, reason, state for the frozen check or None)."""
@@ -708,24 +754,23 @@ def hls_speed(entry: Entry) -> tuple[str, str, dict | None]:
             return UNKNOWN,"non-media response",None
         return ALIVE, "not HLS; decode check required", None
     if "#EXT-X-STREAM-INF" in text:
-        variants: list[tuple[int, str]] = []
+        variants: list[tuple[int, int, str]] = []
         lines = text.splitlines()
         for i, line in enumerate(lines):
             if line.startswith("#EXT-X-STREAM-INF"):
-                bw = BW_RE.search(line)
+                bw = re.search(r"(?:[:,])BANDWIDTH=(\d+)", line)
+                res = re.search(r"(?:[:,])RESOLUTION=\d+x(\d+)", line)
                 nxt = next((l.strip() for l in lines[i + 1:] if l.strip() and not l.startswith("#")), "")
                 if nxt:
-                    variants.append((int(bw.group(1)) if bw else 0, urljoin(base, nxt)))
+                    variants.append((int(res.group(1)) if res else 0, int(bw.group(1)) if bw else 0, urljoin(base, nxt)))
         if not variants:
             return DEAD, "master playlist has no variants", None
         ranked=sorted(set(variants),reverse=True)
-        # Try at most two distinct variants. A broken high-bitrate rendition
-        # is not proof that the adaptive stream is entirely unavailable.
-        choices=[ranked[0]]
-        if len(ranked)>1:
-            choices.append(ranked[len(ranked)//2])
+        # Prefer higher resolution, but only accept a measured playable variant.
+        # Bound the work: high, middle, then lowest distinct rendition.
+        choices = list(dict.fromkeys([ranked[0], ranked[len(ranked)//2], ranked[-1]]))
         outcomes=[]
-        for _,media_url in choices:
+        for _,_,media_url in choices:
             try:
                 variant_start=time.monotonic()
                 body, media_base=http_get(media_url,headers,2_000_000)
@@ -735,7 +780,7 @@ def hls_speed(entry: Entry) -> tuple[str, str, dict | None]:
                 outcome=probe_media(variant_text,media_base,media_url,headers,variant_start)
                 if outcome[0]==ALIVE:
                     verdict,note,state=outcome
-                    if media_url!=choices[0][1]:note+=" (adaptive fallback)"
+                    if media_url!=choices[0][2]:note+=" (adaptive fallback)"
                     return verdict,note,state
                 outcomes.append(outcome)
             except (urllib.error.URLError,TimeoutError,ValueError,OSError) as err:
@@ -744,6 +789,10 @@ def hls_speed(entry: Entry) -> tuple[str, str, dict | None]:
     return probe_media(text,base,url,headers,t0)
 
 def probe_media(text,base,media_url,headers,t0):
+    edge_age = live_edge_age(text)
+    max_age = float(os.getenv("HLS_MAX_EDGE_AGE", "900"))
+    if max_age > 0 and edge_age is not None and edge_age > max_age:
+        return FROZEN, f"live edge {edge_age:.0f}s old (limit {max_age:g}s)", None
     if "#EXT-X-BYTERANGE" in text or "#EXT-X-PART:" in text:
         # FFmpeg decodes byte-range / low-latency HLS directly; a partial range
         # or incomplete low-latency segment is not an ordinary speed sample.
@@ -768,6 +817,8 @@ def probe_media(text,base,media_url,headers,t0):
             startup = time.monotonic() - t0
         if not data:
             return UNKNOWN, "empty segment", None
+        if obvious_non_media(data):
+            return BROKEN, "image or HTML instead of media segment", None
         total_dur += dur
         total_dl += dl
         total_bytes += len(data)
@@ -783,7 +834,8 @@ def probe_media(text,base,media_url,headers,t0):
     state = {"t0": t0, "url": media_url, "headers": headers, "target": target,
              "seq": int(seq.group(1)) if seq else None, "last": segs[-1][1],
              "live": "#EXT-X-ENDLIST" not in text}
-    return ALIVE, f"{speed:.1f}x, {mbps:.1f} Mbps, start {startup:.1f}s", state
+    edge_note = f", live edge {edge_age:.0f}s" if edge_age is not None and edge_age >= 0 else ""
+    return ALIVE, f"{speed:.1f}x, {mbps:.1f} Mbps, start {startup:.1f}s" + edge_note, state
 
 
 def frozen_check(state: dict) -> tuple[str, str]:
@@ -1336,7 +1388,8 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
                 "verified": ev.get("status") not in ("unverified","completed"), "confidence": ev.get("confidence",95), "method": ev.get("method","retained verified event"),
                 "event_id": ev.get("event_id",""), "status": "completed" if ended else ev.get("status","unverified"),
                 "broadcast_networks": ev.get("broadcast_networks",[]) if ev.get("status") not in ("unverified","completed") and not ended else []}
-        state[key] = {k: info[k] for k in ("label", "start", "stop", "title", "base", "feed", "verified", "confidence", "method", "event_id", "status", "broadcast_networks")}
+        info["broadcast_match"] = events.corroborating_network(e.name, e.attr("tvg-name"), info["broadcast_networks"])
+        state[key] = {k: info[k] for k in ("label", "start", "stop", "title", "base", "feed", "verified", "confidence", "method", "event_id", "status", "broadcast_networks", "broadcast_match")}
         live[key] = info
     # Apply to the playlist list.
     # Channel names never change (TiviMate recordings and favorites follow
@@ -1352,6 +1405,14 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
             merged.append((order, e))
     events.STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
     events.STATE_FILE.write_text(json.dumps(state, indent=0, sort_keys=True) + "\n", encoding="utf-8")
+    # Count multiple feeds for the same verified event without removing working
+    # alternatives or altering stable channel identities.
+    event_counts = {}
+    for info in live.values():
+        if info["verified"] and info["event_id"]:
+            identity = (info["label"], info["event_id"], info["start"])
+            event_counts[identity] = event_counts.get(identity, 0) + 1
+    log(f"live events: {sum(n > 1 for n in event_counts.values())} verified events have multiple feeds")
     n_live = sum(1 for i in live.values() if i["label"].startswith("Live:"))
     log(f"live events: {n_live} channels in Live categories "
         f"({sum(1 for i in live.values() if i['early'])} added before their feed is up), "

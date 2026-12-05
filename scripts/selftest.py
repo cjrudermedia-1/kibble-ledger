@@ -647,6 +647,22 @@ def test_input_safety():
         finally:run.CACHE_DIR,run.fetch=saved
 
 
+def test_hls_freshness_and_media():
+    import datetime as dt
+    import events as ev
+    now = dt.datetime(2026, 12, 5, 21, 0, tzinfo=dt.timezone.utc)
+    playlist = "#EXTM3U\n#EXT-X-PROGRAM-DATE-TIME:2026-12-05T20:59:40Z\n#EXTINF:5,\na.ts\n#EXTINF:5,\nb.ts\n"
+    check("PDT extrapolates through complete segments", run.live_edge_age(playlist, now) == 10)
+    check("no timestamps abstain", run.live_edge_age("#EXTM3U\n#EXTINF:5,\na.ts\n", now) is None)
+    check("VOD freshness exempt", run.live_edge_age(playlist+"#EXT-X-ENDLIST\n", now) is None)
+    check("discontinuity without new anchor abstains", run.live_edge_age(playlist+"#EXT-X-DISCONTINUITY\n#EXTINF:5,\nc.ts\n", now) is None)
+    check("plain PNG placeholder detected", run.obvious_non_media(b"\x89PNG\r\n\x1a\nxyz"))
+    check("HTML error body detected", run.obvious_non_media(b"  <!DOCTYPE html><html>"))
+    check("binary media allowed", not run.obvious_non_media(b"\x47"+b"\x00"*187))
+    check("exact network corroboration", ev.corroborating_network("ESPN (720p)", "", ["ESPN2", "ESPN"]) == "ESPN")
+    check("network prefix not accepted", ev.corroborating_network("ESPN2", "", ["ESPN"]) == "")
+
+
 def test_direct_streams():
     master="#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=1000000\nvideo.m3u8\n"
     media="#EXTM3U\n#EXT-X-TARGETDURATION:6\n#EXT-X-MEDIA-SEQUENCE:100\n#EXTINF:6,\nhttps://example.org/100.ts\n#EXTINF:6,\nhttps://example.org/101.ts\n"
@@ -698,7 +714,7 @@ def main() -> int:
     os.environ["SYNC_WARNINGS"] = "0"  # test inputs are meant to be messy
     os.environ["EVENTS_OFFLINE"] = "1"
     for test in (test_playlist_parsing, test_sources_file, test_messy_sources_file, test_health_rules, test_matching, test_guide_build,
-                 test_lineup, test_categories, test_live_events, test_stricter_classification_and_matching, test_central_time, test_resilience, test_local_epg_identity, test_publication_integrity, test_input_safety, test_direct_streams):
+                 test_lineup, test_categories, test_live_events, test_stricter_classification_and_matching, test_central_time, test_resilience, test_local_epg_identity, test_publication_integrity, test_input_safety, test_direct_streams, test_hls_freshness_and_media):
         try:
             test()
         except Exception as err:  # a crash is a failure too

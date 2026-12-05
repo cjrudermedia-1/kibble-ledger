@@ -801,6 +801,12 @@ def hls_speed(entry: Entry) -> tuple[str, str, dict | None]:
     headers = entry.headers()
     t0 = time.monotonic()
     body, base = http_get(url, headers, 512_000)
+    if vod_reason(Entry(entry.extinf,base)):
+        return VOD, "redirected to an on-demand media URL", None
+    # A standalone MP4/MOV response begins with a file-type box; HLS
+    # fragmented media is fetched only at segment URLs, never here.
+    if len(body)>=12 and body[4:8]==b"ftyp":
+        return VOD, "standalone MP4 media response", None
     text = decode(body)
     if not text.lstrip().startswith("#EXTM3U"):
         head=body.lstrip()[:256].lower()
@@ -1435,6 +1441,12 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
         prev = old_state.get(key)
         if prev and not prev.get("verified") and not (prev.get("status") == "completed" and prev.get("feed") and prev.get("confidence",0)>=95):
             prev = None  # invalidate pre-v2, potentially cross-sport state
+        # Reused event URLs cannot inherit the former game's status. Use the
+        # provider's current title, not a previously retained display name.
+        if prev and events.taxonomy.MATCHUP.search(e.name) and prev.get("base"):
+            norm=events.taxonomy.norm
+            if norm(events.taxonomy.plain_name(events.central_label(e.name,now))) != norm(events.taxonomy.plain_name(events.central_label(prev["base"],now))):
+                prev=None
         decision = prep.get("decisions",{}).get(stable_id(key),{})
         ev = events.find_event(e.name, listings.get(key), sched, now, decision.get("source_group",""))
         include = ended = False
@@ -1647,7 +1659,7 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
     merged = prep_entries(prep)
     # A definitive VOD result cannot ride the normal one-failure allowance,
     # the recordings grace period, or the early-event insertion path.
-    prior_health = load_health() if CHECK_LINKS else {}
+    prior_health = load_health()
     quarantine = {k for k,r in prior_health.items() if r.get("vod") and (results.get(k) or [None])[0] != ALIVE}
     quarantine.update(k for k,v in results.items() if v and v[0] == VOD)
     prep["vod_quarantine"] = sorted(quarantine)
@@ -1723,8 +1735,9 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
                         metrics = rec["metrics"]
                     rec["metrics"] = metrics
                     new_health[key] = {k: rec[k] for k in ("h", "why", "ok", "metrics") if k in rec}
-            for key in quarantine:
-                if key in {u.split("|",1)[0] for _,_,u,_ in prep["entries"]}:
+            current_keys={u.split("|",1)[0] for _,_,u,_ in prep["entries"]}
+            for key in quarantine & current_keys:
+                if key in current_keys:
                     new_health[key] = {"h":"F","why":"vod: finite HLS manifest","vod":True}
             save_health(new_health)
         merged = keep
@@ -1755,6 +1768,7 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
         info = live.get(k)
         if entry_group(entry).startswith("Live: "):
             set_attr(entry, "x-event-status", (info or {}).get("status", "unverified"))
+            set_attr(entry, "x-playback-status", "pending" if (info or {}).get("early") else "available")
         if entry_group(entry) == "Sports - Completed Events" or entry_group(entry).endswith(" (Ended)"):
             set_attr(entry, "x-event-status", "completed")
         normalize_live_tv(entry)

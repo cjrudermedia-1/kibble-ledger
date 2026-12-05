@@ -44,6 +44,13 @@ def main():
             assert run.stage_publish(prep,results)==0
             assert {e.url:e.attr("tvg-id") for e in run.parse(run.OUTPUT.read_text())}=={url:run.stable_id(url) for url in (direct,news)}
             assert "Religious" in run.LINEUP_FILE.read_text()
+            assert run.stage_publish(prep,{direct:[run.VOD,"finite HLS"],news:[run.ALIVE,"fixture"]})==0
+            assert {e.url for e in run.parse(run.OUTPUT.read_text())}=={news}
+            assert run.load_health()[direct]["vod"] is True
+            assert run.stage_publish(prep,{news:[run.ALIVE,"fixture"]})==0
+            assert {e.url for e in run.parse(run.OUTPUT.read_text())}=={news}
+            assert run.stage_publish(prep,results)==0
+            assert {e.url for e in run.parse(run.OUTPUT.read_text())}=={direct,news}
             print("Direct stream, duplicate filtering, exclusions, guide generation, production candidate and stable ID integration passed.")
         finally:os.chdir(old)
 if __name__=="__main__":main()

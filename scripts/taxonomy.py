@@ -281,6 +281,10 @@ def event_group(name,decision=None,status="unverified"):
             if re.search(r"(?<!\w)"+re.escape(phrase)+r"(?!\w)",key):
                 sport,league=pair;break
     sport=sport or sport_identity(name)
+    # NFL asserted only by a provider folder is not enough to assign an
+    # uncorroborated matchup to the professional league.
+    if (sport,league)==("Football","NFL") and not comp:
+        league=""
     label="Live: "+(sport or "Unclassified Events")
     if league:label+=" - "+league
     if status=="completed":

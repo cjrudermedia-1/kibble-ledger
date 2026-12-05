@@ -685,6 +685,18 @@ def test_live_tv_policy():
     check("VOD playlist type rejected",run.finite_manifest("#EXTM3U\n#EXT-X-PLAYLIST-TYPE:VOD\n"))
     check("live EVENT manifest permitted",not run.finite_manifest("#EXTM3U\n#EXT-X-PLAYLIST-TYPE:EVENT\n"))
     check("VOD always a failure",run.is_failure(run.VOD))
+    import events as ev
+    now=ev.utcnow()
+    key="Basketball|NBA"
+    days=[(key,"20261205"),(key,"20261206")]
+    old_stamp=(now-dt.timedelta(hours=2)).isoformat()
+    old={"scoreboard_days":{key+"|20261206":{"fetched":old_stamp,"games":[{"event_id":"old","start":"2026-12-06T03:00:00Z"}]}}}
+    data=ev.merge_scoreboard_days(old,{key+"|20261205":[]},days,now)
+    check("partially failed schedule retains actual per-event age",len(data["leagues"][key])==1 and data["leagues"][key][0]["_verified_at"]==old_stamp)
+    old["scoreboard_days"][key+"|20261206"]["fetched"]=(now-dt.timedelta(hours=ev.ESPN_MAX_AGE_H+1)).isoformat()
+    data=ev.merge_scoreboard_days(old,{key+"|20261205":[]},days,now)
+    check("expired failed date not revived",not data["leagues"][key])
+    check("group-only NFL unverified falls back to football",taxonomy.event_group("Toledo vs Buffalo - Dec 05 (11:00 AM CT)",{"sport":"Football","competition":"NFL","source_group":"NFL"})=="Live: Football")
     check("Chile league alias",taxonomy.competition("[Chile Liga de Primera] Palestino vs Everton")[:2]==("Soccer","Chile Primera División"))
     check("Spanish Segunda alias",taxonomy.competition("[Spanish Segunda Liga] Tenerife vs Eldense")[:2]==("Soccer","LaLiga 2"))
     check("Serie A misspelling",taxonomy.competition("[Seria A] Napoli vs Lecce")[:2]==("Soccer","Serie A"))

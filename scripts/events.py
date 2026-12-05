@@ -199,49 +199,66 @@ def _espn_one(sport: str, league: str, day: str) -> list[dict]:
     return out
 
 
+def merge_scoreboard_days(previous, observed, jobs, now):
+    """A failed date must not erase good data or renew the freshness of stale data."""
+    prior = previous.get("scoreboard_days") or {}
+    days = {}
+    result = {}
+    stamps = {}
+    for key, day in jobs:
+        slot = key + "|" + day
+        if slot in observed:
+            record = {"fetched": now.isoformat(), "games": observed[slot]}
+        else:
+            record = prior.get(slot)
+            # Migrate the old league cache without renewing its age.
+            if record is None:
+                stamp = (previous.get("league_fetched") or {}).get(key) or previous.get("fetched")
+                games = [g for g in (previous.get("leagues") or {}).get(key,[])
+                         if (parse_iso(g.get("start","")) or now).strftime("%Y%m%d")==day]
+                record = {"fetched":stamp,"games":games} if stamp else None
+        if not record:
+            continue
+        stamp = parse_iso(record.get("fetched") or "")
+        if not stamp or not dt.timedelta(minutes=-5)<=now-stamp<=dt.timedelta(hours=ESPN_MAX_AGE_H):
+            continue
+        days[slot] = record
+        stamps[key] = max(stamps.get(key,""),stamp.isoformat())
+        result.setdefault(key,{})
+        for g in record.get("games") or []:
+            ident = (g.get("event_id") or g.get("name",""),g.get("start",""))
+            old = result[key].get(ident)
+            if old is None or old["_verified_at"] < stamp.isoformat():
+                result[key][ident] = dict(g,_verified_at=stamp.isoformat())
+    return {"fetched":now.isoformat(),"league_fetched":stamps,
+            "scoreboard_days":days,"leagues":{k:list(v.values()) for k,v in result.items()}}
+
+
 def refresh_espn(path: Path = ESPN_FILE) -> dict:
-    """Download today's and tomorrow's schedules. Keeps the old file on failure."""
-    if os.getenv("EVENTS_OFFLINE") == "1":  # self-test: no network
+    """Refresh date-level ESPN snapshots; preserve bounded last-known evidence."""
+    if os.getenv("EVENTS_OFFLINE") == "1":
         return load_json(path)
     now = utcnow()
-    days = sorted({(now + dt.timedelta(hours=h)).strftime("%Y%m%d") for h in (-6, 0, 12, 24)})
-    jobs = [(s, l, sp, lg, d) for s, l, sp, lg, _ in LEAGUES for d in days]
-    result: dict[str, list] = {}
-    ok = 0
-
+    days = sorted({(now + dt.timedelta(hours=h)).strftime("%Y%m%d") for h in (-8, 0, 12, 24)})
+    jobs = [(s,l,sp,lg,d) for s,l,sp,lg,_ in LEAGUES for d in days]
+    observed = {}
     def one(job):
-        s, l, sp, lg, d = job
+        s,l,sp,lg,d = job
         try:
-            return job, _espn_one(s, l, d)
-        except Exception as err:  # one league failing is fine
-            return job, err
-
+            return sp+"|"+lg+"|"+d,_espn_one(s,l,d)
+        except Exception:
+            return sp+"|"+lg+"|"+d,None
     with ThreadPoolExecutor(max_workers=12) as pool:
-        for (s, l, sp, lg, d), res in pool.map(one, jobs):
-            if isinstance(res, Exception):
-                continue
-            ok += 1
-            key = f"{sp}|{lg}"
-            seen = {e["name"] + e["start"] for e in result.get(key, [])}
-            result.setdefault(key, []).extend(e for e in res if e["name"] + e["start"] not in seen)
-    if ok == 0:
-        log("events: ESPN schedules unreachable; using the last saved copy")
-        return load_json(path)
-    old=load_json(path)
-    stamps={key:now.isoformat() for key in result}
-    # Preserve entirely failed league feeds only until their own freshness limit.
-    for key,games in (old.get("leagues") or {}).items():
-        stamp=parse_iso((old.get("league_fetched") or {}).get(key,"")) or parse_iso(old.get("fetched",""))
-        if key not in result and stamp and now-stamp<=dt.timedelta(hours=ESPN_MAX_AGE_H):
-            result[key]=games
-            stamps[key]=stamp.isoformat()
-    data = {"fetched": now.isoformat(), "league_fetched":stamps,"leagues": result}
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, separators=(",", ":")) + "\n", encoding="utf-8")
-    log(f"events: ESPN {sum(len(v) for v in result.values())} games in {len(result)} leagues "
-        f"({ok}/{len(jobs)} feeds)")
+        for slot, games in pool.map(one,jobs):
+            if games is not None:
+                observed[slot]=games
+    data=merge_scoreboard_days(load_json(path),observed,[(sp+"|"+lg,d) for _,_,sp,lg,d in jobs],now)
+    path.parent.mkdir(parents=True,exist_ok=True)
+    tmp=path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(data,separators=(",",":"))+"\n",encoding="utf-8")
+    tmp.replace(path)
+    log(f"events: ESPN {sum(len(v) for v in data['leagues'].values())} games in {len(data['leagues'])} leagues ({len(observed)}/{len(jobs)} date requests)")
     return data
-
 
 def load_json(path: Path) -> dict:
     try:
@@ -312,7 +329,7 @@ class Schedule:
                 continue
             sport, league = key.split("|",1)
             for g in games:
-                stamp=parse_iso(self.league_fetched.get(key,"")) or self.fetched
+                stamp=parse_iso(g.get("_verified_at","")) or parse_iso(self.league_fetched.get(key,"")) or self.fetched
                 g=dict(g,_verified_at=stamp.isoformat()) if stamp else g
                 start = parse_iso(g.get("start",""))
                 if not start:
@@ -543,6 +560,8 @@ def completed_match(name, sched, now, source_group=""):
     sport,league = comp[:2] if comp else (sport_from_text(name),"")
     match = sched.match(name,_explicit_time(name,now),sport,league,
                         now-dt.timedelta(hours=MAX_EVENT_HOURS),now)
+    if not match and not taxonomy.competition(name) and (sport,league)==("Football","NFL"):
+        match=sched.match(name,_explicit_time(name,now),"Football","College Football",now-dt.timedelta(hours=MAX_EVENT_HOURS),now)
     return match if match and _event_status(match[3],match[2],now)=="completed" else None
 
 

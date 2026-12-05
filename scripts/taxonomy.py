@@ -96,6 +96,30 @@ def is_event_name(name):
 def sport_category(sport):
     return "Sports - " + SPORT_GROUP.get(sport, sport) if sport else "Sports - Events"
 
+LOCAL_MARKET_GROUPS = CONFIG.get("local_market_groups", {})
+LOCAL_GROUPS = {"Local Stations", *("Local Stations - "+m for m in LOCAL_MARKET_GROUPS)}
+
+def local_market(name, tvg_id="", category=""):
+    """DMA assignment based on station identity, never a team/city substring."""
+    clean=plain_name(name).replace("ⓧ","").strip()
+    if MATCHUP.search(clean) or re.search(r"\b(?:chiefs|royals|sporting kansas city|wichita state|fanduel|sports network)\b",clean,re.I):
+        return "", ""
+    prefix=re.match(r"^(KS|MO)\s*\|\s*(Kansas City|Wichita|Hutchinson)\s*\|\s*(.+)$",clean,re.I)
+    network=r"(?:ABC|CBS|NBC|FOX|PBS|CW|THE CW|MY|MNT|IND|ION|TELEMUNDO|UNIVISION|UNIMAS)"
+    explicit=re.search(r"^"+network+r"\s+(?:\(United States\)\s+)?([KW][A-Z]{3})(?=\b|[-])",prefix[3] if prefix else clean,re.I)
+    compact=re.fullmatch(network+r"([KW][A-Z]{3})(?:-?(?:TV|DT|LD|CD)\d*)?\.us(?:_locals\d+)?",tvg_id,re.I)
+    explicit_id=re.match(r"^([KW][A-Z]{3})(?:-?(?:TV|DT|LD|CD)\d*)?\.us(?:_locals\d+)?$",tvg_id,re.I)
+    signs={m[1].upper() for m in (explicit,compact,explicit_id) if m}
+    if category=="Local Stations":
+        signs.update(re.findall(r"(?<![A-Za-z0-9])([KW][A-Z]{3})(?=\b|[-])",clean))
+        signs.update(re.findall(r"@([KW][A-Z]{3})(?:TV|DT|LD|CD)?\b",tvg_id,re.I))
+    matches=[(market,cs) for market,stations in LOCAL_MARKET_GROUPS.items() for cs in signs if cs in stations]
+    if len(set(matches))!=1:return "", ""
+    market,cs=matches[0]
+    if prefix and (prefix[2].casefold()=="kansas city")!=(market=="Kansas City"):return "", ""
+    if not prefix and category!="Local Stations" and not explicit:return "", ""
+    return market,cs
+
 def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id=""):
     clean = plain_name(name)
     key = norm(clean)
@@ -157,7 +181,9 @@ def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id="")
     elif not explicit_event and sport and not alias:
         add(sport_category(sport), 87 if comp else 79, "sport/competition name")
     if legacy:
-        for part in re.split(r"[;,/]", source_group.casefold()):
+        full_group=source_group.casefold().strip()
+        parts=[full_group] if full_group in CONFIG["source_group_overrides"] else re.split(r"[;,/]", full_group)
+        for part in parts:
             part = " ".join(part.split())
             mapped = CONFIG["source_group_overrides"].get(part, legacy.GROUP_MAP.get(part))
             if not mapped:
@@ -254,6 +280,14 @@ def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id="")
         cat, score, reason = override['category'], 100, 'approved override: ' + override.get('reason','configured')
         geography.update(override.get('geography',{}))
     cat=MERGED_GROUPS.get(cat,cat)
+    market,market_call=local_market(name,tvg_id,cat)
+    if market and not explicit_event and not override and cat not in ("Religious","Shopping","Spanish","LGBTQ+","International","Black Entertainment"):
+        cat="Local Stations - "+market
+        score,reason=98,"explicit local market station: "+market_call
+        geography.update(CONFIG["local_markets"].get(market_call.lower(),{}))
+        geography.update(call_sign=market_call,country="US",dma=market)
+        geography.setdefault("market",market)
+        geography.setdefault("state","MO" if market=="Kansas City" else "KS")
     language = "es" if cat=="Spanish" or spanish_identity else ""
     if cat=="Local Stations" and not geography.get("market"):
         # Match a single known call sign, including bare and compact forms.
@@ -294,7 +328,7 @@ def event_group(name,decision=None,status="unverified"):
     return label if sport else "Sports - Unclassified Events"
 
 def local_display_name(name, decision):
-    if decision.get("category")!="Local Stations":return name
+    if decision.get("category") not in LOCAL_GROUPS:return name
     geo=decision.get("geography") or {}
     market,state=geo.get("market",""),geo.get("state","")
     if not market or not state:return name
@@ -303,6 +337,7 @@ def local_display_name(name, decision):
     market_forms={m,*[norm(x) for x in re.split(r"[-/]",market) if len(x.strip())>3]}
     if m.endswith(" city"):market_forms.add(m[:-5])
     has_market=any(re.search(r"(?<!\w)"+re.escape(x)+r"(?!\w)",n) for x in market_forms)
+    if re.match(r"^(?:KS|MO)\s*\|\s*(?:Kansas City|Wichita|Hutchinson)\s*\|",name,re.I):return name
     if has_market and re.search(r"(?<!\w)"+re.escape(state.lower())+r"(?!\w)",n):
         return name
     if has_market:

@@ -57,13 +57,13 @@ env:
   MATCHING: "balanced"
   # Streams per parallel check job, and the most jobs to run at once.
   STREAMS_PER_SHARD: "150"
-  MAX_SHARDS: "10"
+  MAX_SHARDS: "20"
 
 jobs:
   fetch:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 12
     outputs:
       proceed: ${{ steps.plan.outputs.proceed || 'false' }}
       shards: ${{ steps.plan.outputs.shards }}
@@ -190,7 +190,7 @@ jobs:
     needs: fetch
     if: needs.fetch.result == 'success' && needs.fetch.outputs.proceed == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     outputs:
       built: ${{ steps.build.outputs.built }}
     steps:

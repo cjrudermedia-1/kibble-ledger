@@ -13065,6 +13065,11 @@
       "country": "US",
       "market": "Los Angeles",
       "state": "CA"
+    },
+    "ksas": {
+      "country": "US",
+      "market": "Wichita",
+      "state": "KS"
     }
   },
   "source_group_overrides": {
@@ -13085,7 +13090,45 @@
     "local stations": "Local Stations",
     "public access": "Government & Public Access",
     "live events": "Sports - Events",
-    "ncaa men": "Sports - Events"
+    "ncaa men": "Sports - Events",
+    "en - entertainment": "Entertainment",
+    "en - entertainment uk": "Entertainment",
+    "en - news": "News",
+    "en - sports": "Sports",
+    "en - kids & family": "Kids",
+    "en - movies": "Movies",
+    "en - movie cinema uk-us": "Movies",
+    "en - 24/7 movies": "Movies",
+    "en - 24/7": "TV Series",
+    "en - sports auto": "Sports - Racing & Motorsports",
+    "en - sports fight": "Sports - Boxing & Combat",
+    "en - sports mlb": "Sports - Baseball",
+    "en - sports nba/wnba": "Sports - Basketball",
+    "en - sports nfl": "Sports - Football",
+    "en - sports nhl": "Sports - Hockey",
+    "en - sports efl uk": "Sports - Soccer",
+    "en - sports uk": "Sports - General Networks",
+    "en - local uk bbc": "Local Stations",
+    "kids & family": "Kids",
+    "classics": "Classic TV",
+    "daytime tv & games": "Game Shows",
+    "true crime": "True Crime & Justice",
+    "food": "Food & Cooking",
+    "bingeworthy": "TV Series",
+    "adrenaline & sci-fi": "Sci-Fi & Fantasy",
+    "reality": "Reality",
+    "music (all lang)": "Music",
+    "fast dancetv": "Music",
+    "religion (all lang)": "Religious",
+    "religion (epg)": "Religious",
+    "en español": "Spanish",
+    "live events - other": "Sports - Events",
+    "en - local abc": "Local Stations",
+    "en - local cbs": "Local Stations",
+    "en - local fox": "Local Stations",
+    "en - local nbc": "Local Stations",
+    "en - local cw/ind": "Local Stations",
+    "en - local fox/my": "Local Stations"
   },
   "confidence": {
     "alias": 98,
@@ -13446,6 +13489,48 @@
       "call_sign": "WFXT",
       "source_id": "WFXT-DT.us_locals1",
       "market": "Boston, MA"
+    }
+  },
+  "local_market_groups": {
+    "Kansas City": [
+      "KCTV",
+      "KMBC",
+      "WDAF",
+      "KSHB",
+      "KCWE",
+      "KCPT",
+      "KSMO",
+      "KGKC",
+      "KPXE",
+      "KMCI",
+      "KCKS",
+      "KTAJ"
+    ],
+    "Wichita": [
+      "KAKE",
+      "KWCH",
+      "KSAS",
+      "KSNW",
+      "KSCW",
+      "KPTS",
+      "KMTW",
+      "KOOD",
+      "KCTU",
+      "KAGW",
+      "KSNL",
+      "KHDS"
+    ]
+  },
+  "source_fallbacks": {
+    "https://raw.githubusercontent.com/demonlive-SAS/livedemon/main/combined_playlist.m3u": {
+      "urls": [
+        "https://raw.githubusercontent.com/demonlive-SAS/Private-m3u-2/05bc71fb5535199b022ad699d5cc8beb608874ba/Playlists/300rip-wo-events.m3u8",
+        "https://raw.githubusercontent.com/demonlive-SAS/Private-m3u-2/05bc71fb5535199b022ad699d5cc8beb608874ba/Playlists/rocket300.m3u8",
+        "https://raw.githubusercontent.com/demonlive-SAS/Private-m3u-2/05bc71fb5535199b022ad699d5cc8beb608874ba/Playlists/pxm.m3u8",
+        "https://raw.githubusercontent.com/demonlive-SAS/Private-m3u-2/05bc71fb5535199b022ad699d5cc8beb608874ba/Playlists/s247.m3u",
+        "https://raw.githubusercontent.com/demonlive-SAS/Private-m3u-2/05bc71fb5535199b022ad699d5cc8beb608874ba/Playlists/direct.m3u8"
+      ],
+      "epg": "https://raw.githubusercontent.com/demonlive-SAS/epg-light/main/epgs/light-epg.xml.gz"
     }
   }
 }

@@ -475,6 +475,55 @@ def normalize_live_tv(entry: Entry) -> None:
 def usable_entries(text):
     return [e for e in parse(text) if e.name and input_safety.public_url(e.url.split("|",1)[0])]
 
+def fallback_source(title, url, cached_text=""):
+    """Supplement last-good primary data with checked immutable public files.
+    Never overwrite the primary cache with a partial recovery catalog."""
+    rule=events.taxonomy.CONFIG.get("source_fallbacks",{}).get(url)
+    if not rule:return None
+    urls=rule.get("urls",[])
+    def get(one):
+        try:
+            raw=fetch(one)
+            if is_hls_manifest(raw):return ""
+            return raw if usable_entries(raw) else ""
+        except Exception as err:
+            warn(f"backup file for {title} unavailable: {input_safety.redacted(err)}")
+            return ""
+    with ThreadPoolExecutor(max_workers=min(5,max(1,len(urls)))) as pool:
+        raws=list(pool.map(get,urls))
+    guides=[]
+    if rule.get("epg"):guides.append(rule["epg"])
+    entries=[];seen=set();available=0
+    for raw in [cached_text]+raws:
+        if not raw:continue
+        if raw is not cached_text:available+=1
+        for line in raw.splitlines()[:5]:
+            if line.startswith("#EXTM3U"):
+                for value in EPG_RE.findall(line):
+                    for g in value.split(","):
+                        g=g.strip()
+                        if g and input_safety.public_url(g) and g not in guides:guides.append(g)
+        for entry in usable_entries(raw):
+            key=entry.url.split("|",1)[0]
+            if key in seen:continue
+            seen.add(key);entries.append(entry)
+    if not entries:return None
+    text='#EXTM3U'+(' x-tvg-url="'+','.join(guides)+'"' if guides else '')+'\n'+'\n'.join(e.render() for e in entries)+'\n'
+    if len(text.encode("utf-8"))>input_safety.PLAYLIST_LIMIT:
+        if cached_text:return usable_entries(cached_text),cached_text,"FAILED, used cached copy (backup exceeds limit)"
+        return None
+    warn(f"playlist {title}: primary unavailable; {available}/{len(urls)} backup files, {len(entries)} unique recovery candidates; cached primary preserved")
+    return entries,text,f"FAILED, used {'cached copy + ' if cached_text else ''}pinned backup ({available}/{len(urls)} files)"
+
+
+def source_policy_reason(title, entry):
+    """Provider-specific bad-catalog flags, in addition to global VOD rules."""
+    if title!="LiveDemon":return ""
+    group=entry.attr("group-title").strip().casefold()
+    if group.startswith("z - "):return "provider offline/wrong-info group"
+    return ""
+
+
 def load_source(title: str, url: str) -> tuple[list[Entry], str, str] | None:
     """Return (entries, raw text, status) or None."""
     if re.match(r"^STREAM\s*:",title,re.I):
@@ -487,6 +536,7 @@ def load_source(title: str, url: str) -> tuple[list[Entry], str, str] | None:
     try:
         text = fetch(url)
         if is_hls_manifest(text):
+            if url in events.taxonomy.CONFIG.get("source_fallbacks",{}):raise ValueError("Expected a channel catalog, not HLS")
             if "://" not in url:
                 raise ValueError("Local HLS manifests cannot be used as public stream URLs")
             entries,text,_=direct_stream(title,url)
@@ -528,11 +578,15 @@ def load_source(title: str, url: str) -> tuple[list[Entry], str, str] | None:
                 text = cached.read_text(encoding="utf-8")
                 entries = usable_entries(text)
                 if not entries:raise ValueError("No usable cached streams")
+                recovered=fallback_source(title,url,text)
+                if recovered:return recovered
                 warn(f"playlist '{title}' could not be downloaded; used its last good copy "
                      f"({len(entries)} channels)")
                 return entries, text, "FAILED, used cached copy"
         except Exception as err2:
             log(f"cached copy for {title} unreadable: {err2}")
+        recovered=fallback_source(title,url)
+        if recovered:return recovered
         warn(f"playlist '{title}' could not be downloaded and has no saved copy; skipped this run")
         return None
 
@@ -1252,6 +1306,10 @@ def is_excluded(rules, playlist: str, group: str, name: str) -> bool:
     pl, gr, nm = (" ".join(v.split()).lower() for v in (playlist, group, name))
     # Combined groups like "General;Religious" also match each part.
     parts = [gr] + [g.strip() for g in gr.split(";") if g.strip()]
+    if gr.startswith("local stations - "):parts.append("local stations")
+    if gr.startswith("es - ") or gr=="en español":parts.append("spanish")
+    if gr.startswith("religion ("):parts.append("religious")
+    if re.match(r"^(?:por|de|fr|du|hin)\s*-",gr):parts.append("international")
     for rp, rg, rc in rules:
         if (_match(rp, pl) and any(_match(rg, g) for g in parts)
                 and (rc is None or _match(rc, nm))):
@@ -1341,6 +1399,9 @@ def stage_fetch() -> dict | None:
                     if one not in epg_urls:
                         epg_urls.append(one)
         for entry in entries:
+            if source_policy_reason(title,entry):
+                skipped_labels += 1
+                continue
             if vod_reason(entry):
                 skipped_vod += 1
                 continue
@@ -1584,6 +1645,10 @@ def stage_check(prep: dict, shard: int = 0, shards: int = 1) -> dict[str, list[s
             f"checked this run; they keep their last status")
         return {}
     random.shuffle(mine)  # spread hosts over time
+    # Preserve established playback coverage before testing new candidates.
+    # Within each tier the randomized order still spreads host requests.
+    previous_keys={e.url.split("|",1)[0] for e in parse(OUTPUT.read_text(encoding="utf-8"))} if OUTPUT.exists() else set()
+    mine.sort(key=lambda e: (e.url.split("|",1)[0] not in previous_keys, not e.attr("group-title").startswith("Local Stations - ")))
     log(f"shard {shard + 1}/{shards}: checking {len(mine)} of {len(merged)} streams with "
         f"{'FFmpeg' if FFMPEG else 'HTTP only (FFmpeg not found)'}{', strict' if STRICT else ''}")
     t0 = time.monotonic()
@@ -1688,15 +1753,15 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
             note = f"{unchecked} streams were not checked this run."
         log("check results: " + ", ".join(f"{n} {v}" for v, n in reasons.items()))
         health = load_health()
-        if merged and verdicts.count(DEAD) > len(merged) * MAX_DEAD_RATIO:
+        if not previous and merged and verdicts.count(DEAD) > len(merged) * MAX_DEAD_RATIO:
             msg = (f"{verdicts.count(DEAD)} of {len(merged)} streams looked dead, which points to a "
                    f"network problem on the runner. Kept the previous playlist.")
             log(msg)
             if OUTPUT.exists():
                 write_summary([], 0, msg, reasons)
                 return 2
-            note = (note + " " + msg + " No previous playlist, so streams were published unchecked.").strip()
-            keep = list(merged)
+            warn("No previous playlist and widespread failures; refusing unchecked publication.")
+            return 2
         else:
             new_health: dict[str, dict] = {}
             keep = []

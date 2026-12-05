@@ -66,7 +66,7 @@ MAP_FILE = Path(os.getenv("EPG_MAP_FILE", ".schedule/epg-map.json"))
 META_FILE = Path(os.getenv("GUIDE_META_FILE", ".schedule/guide-meta.json"))
 DOWNLOAD_TIMEOUT = 120
 # Bump when the guide format changes, so the next run rebuilds it.
-GUIDE_FORMAT = 10  # bump to force one rebuild after a format change (5: LIVE/REPLAY title tags)
+GUIDE_FORMAT = 11  # bump to force one rebuild after a format change (5: LIVE/REPLAY title tags)
 FUZZY_CUTOFF = {"strict": 1.01, "balanced": 0.97, "aggressive": 0.97}.get(MATCHING, 0.97)
 USE_CALLSIGN = MATCHING != "strict"
 
@@ -119,6 +119,13 @@ def callsigns(*texts: str) -> set[str]:
     for text in texts:
         if not text:
             continue
+        text=text.replace("ⓧ","").strip()
+        prefix=re.match(r"^[A-Z]{2}\s*\|\s*[^|]+\|\s*(.+)$",text)
+        if prefix:text=prefix[1].strip()
+        compact=re.fullmatch(r"(?:ABC|CBS|NBC|FOX|PBS|CW|MY|MNT|IND|ION|TELEMUNDO|UNIVISION|UNIMAS)([KW][A-Z]{3})(?:-?(?:TV|DT|LD|CD)\d*)?\.us(?:_locals\d+)?",text,re.I)
+        if compact:out.add(compact[1].upper())
+        station=re.match(r"^(?:ABC|CBS|NBC|FOX|PBS|CW|MY|MNT|IND|ION|TELEMUNDO|UNIVISION|UNIMAS)\s+([KW][A-Z]{3})(?:-?(?:TV|DT|LD|CD)\d*)?(?:\s+HD[12])?$",text,re.I)
+        if station:out.add(station[1].upper())
         for m in re.finditer(r"@([KW][A-Z]{3})(?:TV|DT|LD|CD)\b",text,re.I):
             out.add(m.group(1).upper())
         # IPTV-org network feeds often use ABC.us@KAAL (without TV/DT).
@@ -146,10 +153,11 @@ def station_service(*texts):
 def network_signature(*texts):
     out=set()
     for text in texts:
-        m=re.search(r"^(ABC|CBS|NBC|FOX|PBS|MNT|THE\s?CW|CW|UNIVISION|UNIMAS|TELEMUNDO|MEGA\s?TV)(?=\.|\s|$)",text,re.I)
+        text=re.sub(r"^[A-Z]{2}\s*\|\s*[^|]+\|\s*","",text).replace("ⓧ","").strip()
+        m=re.search(r"^(ABC|CBS|NBC|FOX|PBS|MNT|MY|THE\s?CW|CW|UNIVISION|UNIMAS|TELEMUNDO|MEGA\s?TV)(?=\.|\s|$|[KW][A-Z]{3}\.us)",text,re.I)
         if m:
             n=m[1].upper().replace(" ","")
-            out.add("CW" if n=="THECW" else n)
+            out.add("CW" if n=="THECW" else "MNT" if n=="MY" else n)
     return out
 
 def feed_signature(*texts):
@@ -350,6 +358,13 @@ class Index:
         b=[cid]+ch.names
         source_calls,target_calls=callsigns(*a),callsigns(*b)
         source_sub,target_sub=subchannel_signature(*a),subchannel_signature(*b)
+        # KSAS MyNetworkTV is 24.2, not its FOX main service. An upstream
+        # main-station ID on that listing is not evidence of the subchannel.
+        if source_calls=={"KSAS"} and "MNT" in network_signature(name) and not source_sub:
+            return False
+        if source_calls=={"KSCW"} and network_signature(name)=={"CW"}:
+            # Some provider compact IDs incorrectly prefix KSCW with FOX.
+            a=[re.sub(r"^FOX(?=KSCW\.us$)","CW",tvg_id,flags=re.I),name]
         # A national/FAST brand cannot inherit a local affiliate's guide. An
         # explicit matching digital subchannel is allowed, not the main station.
         if identity and identity[0] not in ("Local Stations","Local News") and target_calls:

@@ -729,6 +729,40 @@ def test_live_tv_policy():
     check("no invented quality metrics",run.health_metrics("P","4 frames")=={"checks":1,"uptime_pct":100.0})
 
 
+def test_livedemon_policy():
+    import taxonomy
+    import guide
+    import categories
+    from unittest.mock import patch
+    assert categories.classify("MO | Kansas City | ABC KMBC","EN - Local ABC",tvg_id="ABCKMBC.us")["category"]=="Local Stations - Kansas City"
+    assert categories.classify("KS | Hutchinson | CBS KWCH","EN - Local CBS",tvg_id="CBSKWCH.us")["category"]=="Local Stations - Wichita"
+    assert categories.classify("KS | Wichita | PBS KPTSⓧ","EN - Kids & Family",tvg_id="PBSKPTS.us")["category"]=="Local Stations - Wichita"
+    assert taxonomy.local_market("TX | Wichita Falls | NBC KFDX","NBCKFDX.us","Local Stations")==("","")
+    assert taxonomy.local_market("NFL: Kansas City Chiefs","KansasCityChiefs.nfl","Sports - Football")==("","")
+    assert taxonomy.local_market("FanDuel Sports Network Kansas City","","Sports - Regional Networks")==("","")
+    assert run.is_excluded([("*","local stations",None)],"LiveDemon","Local Stations - Wichita","Station")
+    assert run.is_excluded([("*","spanish",None)],"LiveDemon","ES - Local","Station")
+    assert run.source_policy_reason("LiveDemon",run.Entry('#EXTINF:-1 group-title="Z - Offline Streams",Station',"https://example.org/a"))
+    assert not run.source_policy_reason("Other",run.Entry('#EXTINF:-1 group-title="Z - Offline Streams",Station',"https://example.org/a"))
+    cid="KMBC-DT.us_locals1"
+    idx=guide.Index({cid:guide.GuideChannel(cid,["ABC KMBC"],"")})
+    assert idx.match("ABCKMBC.us","MO | Kansas City | ABC KMBC")== (cid,"call sign")
+    k="KSAS-DT.us_locals1"
+    assert guide.Index({k:guide.GuideChannel(k,["FOX KSAS"],"")}).match(k,"KS | Wichita | MY KSAS") is None
+    cw="KSCW-DT.us_locals1"
+    assert guide.Index({cw:guide.GuideChannel(cw,["CW KSCW"],"")}).match("FOXKSCW.us","KS | Wichita | CW KSCW")== (cw,"call sign")
+    url=next(iter(taxonomy.CONFIG["source_fallbacks"]))
+    cached='#EXTM3U\n#EXTINF:-1,Original\nhttps://example.org/a\n'
+    backup='#EXTM3U\n#EXTINF:-1,Duplicate\nhttps://example.org/a\n#EXTINF:-1,Backup\nhttps://example.org/b\n'
+    with patch.object(run,"fetch",return_value=backup):
+        entries,raw,status=run.fallback_source("LiveDemon",url,cached)
+        assert len(entries)==2 and entries[0].name=="Original" and "pinned backup" in status and "x-tvg-url" in raw
+    with patch.object(run,"fetch",side_effect=RuntimeError("offline")):
+        assert run.fallback_source("LiveDemon",url) is None
+        assert len(run.fallback_source("LiveDemon",url,cached)[0])==1
+    print("LiveDemon: market identities, source exclusions, EPG matching and failover passed")
+
+
 def test_direct_streams():
     master="#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=1000000\nvideo.m3u8\n"
     media="#EXTM3U\n#EXT-X-TARGETDURATION:6\n#EXT-X-MEDIA-SEQUENCE:100\n#EXTINF:6,\nhttps://example.org/100.ts\n#EXTINF:6,\nhttps://example.org/101.ts\n"
@@ -780,7 +814,7 @@ def main() -> int:
     os.environ["SYNC_WARNINGS"] = "0"  # test inputs are meant to be messy
     os.environ["EVENTS_OFFLINE"] = "1"
     for test in (test_playlist_parsing, test_sources_file, test_messy_sources_file, test_health_rules, test_matching, test_guide_build,
-                 test_lineup, test_categories, test_live_events, test_stricter_classification_and_matching, test_central_time, test_resilience, test_local_epg_identity, test_publication_integrity, test_input_safety, test_direct_streams, test_hls_freshness_and_media, test_live_tv_policy):
+                 test_lineup, test_categories, test_live_events, test_stricter_classification_and_matching, test_central_time, test_resilience, test_local_epg_identity, test_publication_integrity, test_input_safety, test_direct_streams, test_hls_freshness_and_media, test_live_tv_policy, test_livedemon_policy):
         try:
             test()
         except Exception as err:  # a crash is a failure too

@@ -102,6 +102,8 @@ def main():
         if not args.refresh_guide and not info.get("verified"):
             info=dict(info,method="legacy map: needs upstream revalidation",confidence=0,verified=False)
         r=audit.row(e,old,new,d,info,ev or {})
+        proposed=run.normalized_channel_name(e,ev,d,asof)
+        r.update(old_channel=e.name,new_channel=proposed,time_label_changed=proposed!=e.name)
         source=sources[source_order[key]][0] if key in source_order else e.attr("source")
         r["source_exclusion"]=bool(run.is_excluded(rules,source,group,n))
         r["legacy_exclusion"]=bool(run.is_excluded(rules,source,d["legacy_group"],n))
@@ -118,7 +120,9 @@ def main():
                     "snapshot_entries":len(entries),"unique_ids":len(set(ids)),
                     "stable_id_mismatches":sum(e.attr("tvg-id")!=run.stable_id(e.url.split("|",1)[0]) for e in entries),
                     "cached_source_matches":sum(e.url.split("|",1)[0] in original for e in entries),
-                    "preserved_display_names":len(entries),"preserved_stream_urls":len(entries),
+                    "preserved_display_names":sum(not r["time_label_changed"] for r in rows),"preserved_stream_urls":len(entries),
+                    "time_labels_changed":sum(r["time_label_changed"] for r in rows),
+                    "remaining_eastern_labels":sum(bool(events.event_time.ONLY.search(r["new_channel"]) and __import__("re").search(r"\b(?:ET|EST|EDT)\b",r["new_channel"])) for r in rows),
                     "fresh_epg_methods":fresh_methods,"preview_epg_coverage":preview_coverage,
                     "new_exclusions_only":sum(r["new_exclusion"] and not (r["legacy_exclusion"] or r["source_exclusion"]) for r in rows),
                     "limitations":["Category preview, not a generated production playlist; no playback check.",

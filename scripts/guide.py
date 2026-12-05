@@ -64,7 +64,7 @@ MAP_FILE = Path(os.getenv("EPG_MAP_FILE", ".schedule/epg-map.json"))
 META_FILE = Path(os.getenv("GUIDE_META_FILE", ".schedule/guide-meta.json"))
 DOWNLOAD_TIMEOUT = 120
 # Bump when the guide format changes, so the next run rebuilds it.
-GUIDE_FORMAT = 6  # bump to force one rebuild after a format change (5: LIVE/REPLAY title tags)
+GUIDE_FORMAT = 7  # bump to force one rebuild after a format change (5: LIVE/REPLAY title tags)
 FUZZY_CUTOFF = {"strict": 1.01, "balanced": 0.97, "aggressive": 0.97}.get(MATCHING, 0.97)
 USE_CALLSIGN = MATCHING != "strict"
 
@@ -381,31 +381,24 @@ SPORTY_RE = re.compile(r"sport|football|basketball|baseball|hockey|soccer|golf|t
 
 
 def tag_title(raw: bytes, channel: str, sched) -> bytes:
-    """Prefix sports listings with 'LIVE: ' or 'REPLAY: ' (see events.classify_listing).
-    TiviMate shows the programme title on the info bar and names recordings after it."""
-    if sched is None:
-        return raw
+    """Normalize sports title clocks; keep XMLTV timestamps unchanged."""
     try:
-        mt = TITLE_RE.search(raw)
-        ms = re.search(rb'start="([^"]+)"', raw)
-        if not mt or not ms:
-            return raw
-        title = escape_back(mt.group(1).decode("utf-8", "replace"))
-        if title.upper().startswith(("LIVE:", "REPLAY:")):
-            return raw
-        start = parse_time(ms.group(1).decode())
-        if not start:
-            return raw
-        cats = [escape_back(c.decode("utf-8", "replace")) for c in CATEGORY_RE.findall(raw)][:4]
-        kind = events.classify_listing(title, cats, b"<live" in raw, start, channel, sched,
-                                       dt.datetime.now(dt.timezone.utc))
-        if not kind:
-            return raw
-        prefix = b"LIVE: " if kind == "live" else b"REPLAY: "
-        return raw[:mt.start(1)] + prefix + raw[mt.start(1):]
-    except Exception:
+        mt=TITLE_RE.search(raw)
+        ms=re.search(rb'start="([^"]+)"',raw)
+        if not mt or not ms: return raw
+        original=escape_back(mt.group(1).decode("utf-8","replace"))
+        start=parse_time(ms.group(1).decode())
+        if not start: return raw
+        cats=[escape_back(c.decode("utf-8","replace")) for c in CATEGORY_RE.findall(raw)][:4]
+        sporty=bool(events.sport_from_text(" ".join([original,channel]+cats)) or any(events.SPORTY_CAT_RE.search(c) for c in cats) or events.is_event_feed(channel))
+        title=events.central_label(original,start,True) if sporty else original
+        if sched is not None and not title.upper().startswith(("LIVE:","REPLAY:")):
+            kind=events.classify_listing(original,cats,b"<live" in raw,start,channel,sched,events.utcnow())
+            if kind: title=("LIVE: " if kind=="live" else "REPLAY: ")+title
+        if title==original: return raw
+        return raw[:mt.start(1)]+escape(title).encode("utf-8")+raw[mt.end(1):]
+    except (ValueError,TypeError,AttributeError,UnicodeError):
         return raw
-
 
 def live_listings(rows: list[bytes], hours: int = 30) -> list:
     """Upcoming listings that could be live games/events, for scripts/events.py:
@@ -478,6 +471,7 @@ def plan_hash(prep: dict, epg_lines: list[tuple[str, str]]) -> str:
     for label, url in epg_lines:
         h.update(f"{label}|{url}".encode())
     h.update(f"{GENERIC_BLOCK_MIN}|{MATCHING}|{GUIDE_DAYS}|{GUIDE_FORMAT}".encode())
+    h.update(json.dumps(taxonomy.CONFIG,sort_keys=True).encode())
     return h.hexdigest()[:16]
 
 
@@ -638,11 +632,14 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
         bodies: list[str] = []
         for c in chans:
             oid = run.stable_id(c["key"])
+            display = run.normalized_channel_name(c["entry"],decision=prep.get("decisions",{}).get(oid,{}),reference=now)
             hit = result.get(c["key"])
             if hit:
                 url, cid, method = hit
                 meta = channel_meta[(url, cid)]
-                names = [c["name"]] + [n for n in meta.names if n != c["name"]][:2]
+                names = [display] + [n for n in meta.names if n != c["name"] and n!=display][:2]
+                if display!=c["name"]:
+                    names=[display]+[events.central_label(n,now) for n in names[1:]]
                 out.write(f"<channel id={quoteattr(oid)}>")
                 for dn in names:
                     out.write(f"<display-name>{escape(dn)}</display-name>")
@@ -659,7 +656,7 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
                         last_stop = stop
                 # Fill any gap after the listings end with generic blocks.
                 if last_stop < win_end:
-                    bodies.extend(generic_programmes(oid, c["name"], last_stop, win_end, align=False))
+                    bodies.extend(generic_programmes(oid, display, last_stop, win_end, align=False))
                 genre_count: dict[str, int] = {}
                 for raw in rows:
                     if b"No listings available for this channel" in raw:
@@ -684,8 +681,8 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
                                      "confidence":MATCH_CONFIDENCE[method],"verified":MATCH_CONFIDENCE[method]>=90,
                                      "genre_minutes":genre_count,"genres":top}
             else:
-                out.write(f"<channel id={quoteattr(oid)}><display-name>{escape(c['name'])}</display-name></channel>\n")
-                bodies.extend(generic_programmes(oid, c["name"], win_start, win_end))
+                out.write(f"<channel id={quoteattr(oid)}><display-name>{escape(display)}</display-name></channel>\n")
+                bodies.extend(generic_programmes(oid, display, win_start, win_end))
                 epg_map[c["key"]] = {"method":"generic","confidence":0,"verified":False}
                 label = "generic guide"
                 generic_names.append(f"[{sources[c['order']][0]}] {c['name']}")

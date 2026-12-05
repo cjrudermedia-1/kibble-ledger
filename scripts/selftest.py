@@ -461,12 +461,51 @@ def test_stricter_classification_and_matching():
 
 
 
+def test_central_time():
+    import event_time as ct
+    import events as ev
+    winter=dt.datetime(2026,12,5,18,tzinfo=dt.timezone.utc)
+    summer=dt.datetime(2026,7,5,18,tzinfo=dt.timezone.utc)
+    cases=[
+        ("Celtics vs Pistons - Dec 05 (7:30 PM EST) EST",winter,"Celtics vs Pistons - Dec 05 (6:30 PM CT)"),
+        ("Game - Jul 05 (7:30 PM EST) EST",summer,"Game - Jul 05 (6:30 PM CT)"),
+        ("Game 1:00 PM ET Dec 5 (Source 1)",winter,"Game 12:00 PM CT Dec 5 (Source 1)"),
+        ("Game [2:00 PM ET]",winter,"Game [1:00 PM CT]"),
+        ("Next game: Team at Team at 12/06/2026 08:20 PM EST",winter,"Next game: Team at Team at 12/06/2026 7:20 PM CT"),
+        ("Game Dec 05 (12:15 AM ET)",winter,"Game Dec 04 (11:15 PM CT)"),
+        ("Game Jul 5 7:30 PM PDT",summer,"Game Jul 5 9:30 PM CT"),
+        ("Game Jul 5 7:30 PM CT",summer,"Game Jul 5 7:30 PM CT"),
+        ("Game Jul 5 7 PM ET",summer,"Game Jul 5 6:00 PM CT"),
+    ]
+    for name,ref,expected in cases:
+        got,count,unresolved=ct.normalize(name,ref)
+        check("CT "+name,got==expected and unresolved==0,str((got,expected)))
+        check("CT idempotent "+name,ct.normalize(got,ref)[0]==got)
+    spring=dt.datetime(2026,3,8,12,tzinfo=dt.timezone.utc)
+    fall=dt.datetime(2026,11,1,12,tzinfo=dt.timezone.utc)
+    check("nonexistent spring clock abstains",ct.normalize("Mar 8 2:30 AM ET",spring)[2]==1)
+    check("ambiguous fall clock abstains",ct.normalize("Nov 1 1:30 AM ET",fall)[2]==1)
+    check("fall EDT earlier instant",ct.explicit_time("Nov 1 1:30 AM EDT",fall)==dt.datetime(2026,11,1,5,30,tzinfo=dt.timezone.utc))
+    check("fall EST later instant",ct.explicit_time("Nov 1 1:30 AM EST",fall)==dt.datetime(2026,11,1,6,30,tzinfo=dt.timezone.utc))
+    check("winter UTC",ev.time_tag("2026-12-05T23:00:00Z")=="5:00 PM CT")
+    check("summer UTC",ev.time_tag("2026-07-05T23:00:00Z")=="6:00 PM CT")
+    entry=run.Entry('#EXTINF:-1 tvg-id="fixed" group-title="Sports - Events",Game Dec 5 7:30 PM ET',"http://example.invalid/1")
+    old=entry.attr("tvg-id")
+    entry.rename(run.normalized_channel_name(entry,reference=winter))
+    check("time-only migration keeps id and URL",entry.name=="Game Dec 5 6:30 PM CT" and entry.attr("tvg-id")==old and entry.url=="http://example.invalid/1")
+    nonsports=run.Entry('#EXTINF:-1 group-title="News",News at 7:30 PM ET',"http://example.invalid/2")
+    check("non-sports name unchanged",run.normalized_channel_name(nonsports,reference=winter)==nonsports.name)
+    raw=b'<programme start="20261205230000 +0000" stop="20261206010000 +0000" channel="fixed"><title>LIVE: NBA Game Dec 5 7:30 PM ET</title><category>Basketball</category></programme>'
+    got=guide.tag_title(raw,"NBA",None)
+    check("EPG label only changes, not UTC interval",b"Dec 5 6:30 PM CT" in got and b'start="20261205230000 +0000"' in got and b'stop="20261206010000 +0000"' in got)
+
+
 def main() -> int:
     os.environ.pop("GITHUB_STEP_SUMMARY", None)  # keep test output out of the run summary
     os.environ["SYNC_WARNINGS"] = "0"  # test inputs are meant to be messy
     os.environ["EVENTS_OFFLINE"] = "1"
     for test in (test_playlist_parsing, test_sources_file, test_messy_sources_file, test_health_rules, test_matching, test_guide_build,
-                 test_lineup, test_categories, test_live_events, test_stricter_classification_and_matching):
+                 test_lineup, test_categories, test_live_events, test_stricter_classification_and_matching, test_central_time):
         try:
             test()
         except Exception as err:  # a crash is a failure too

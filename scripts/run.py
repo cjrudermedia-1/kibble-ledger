@@ -89,6 +89,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import categories  # noqa: E402  (same folder)
 import events  # noqa: E402
+import event_time  # noqa: E402
 
 SOURCES_FILE = Path(os.getenv("SOURCES_FILE", "playlists.txt"))
 # A failing channel that played within this many hours stays listed under
@@ -1223,7 +1224,7 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
         started = ev.get("status") == "in_progress"
         head = "ENDED" if ended else "LIVE NOW" if started else "DELAYED" if ev.get("status") == "delayed" else when
         tag = f"{head}: {title}" if title else head
-        base = prev.get("base") if prev and prev.get("base") else e.name
+        base = events.central_label(e.name, events.parse_iso(ev["start"]) or now, True)
         info = {"label": ev["label"], "start": ev["start"], "stop": ev.get("stop", ""), "title": title,
                 "base": base, "name": f"{base} | {tag}" if tag else base, "when": when,
                 "early": early, "feed": bool((prev or {}).get("feed") or early or events.is_event_feed(e.name)),
@@ -1251,6 +1252,18 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
         f"{len(live) - n_live} labelled REPLAY")
     return live
 
+
+def normalized_channel_name(entry, info=None, decision=None, reference=None):
+    """Only explicit sports/event clocks change; all other published names are stable."""
+    info=info or {}
+    decision=decision or {}
+    group=entry_group(entry)
+    if not (group.startswith(("Live:","Sports")) or decision.get("sport") or
+            str(decision.get("category","")).startswith("Sports") or events.is_event_feed(entry.name)
+            or (events.MATCHUP_RE.search(entry.name) and event_time.explicit_time(entry.name,reference or events.utcnow()))):
+        return entry.name
+    start=events.parse_iso(info.get("start",""))
+    return events.central_label(entry.name,start or reference or events.utcnow(),bool(start))
 
 def dt_minutes(m: float):
     import datetime as _dt
@@ -1424,6 +1437,7 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
             e.rename(old_entry.name)
         elif seen_names.get((base_group.get(key, ""), e.name.casefold()), 0) > 1:
             e.rename(f"{e.name} ({sources[order][0]})")
+        e.rename(normalized_channel_name(e,live.get(key),prep.get("decisions",{}).get(stable_id(key),{})))
     merged.sort(key=lambda item: (categories.sort_key(entry_group(item[1])),
                                   categories.name_key(item[1].name), item[0]))
     kept = [0] * len(sources)
@@ -1441,11 +1455,16 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
     rows = [(t, status[i], found[i], kept[i], dead_counts[i]) for i, (t, _) in enumerate(sources)]
 
     # Lineup listing: every non-excluded channel, grouped, with how many are playing.
-    playing_keys = {e.url.split("|", 1)[0] for _, e in merged}
+    published_by_key = {e.url.split("|", 1)[0]:e for _,e in merged}
+    playing_keys = set(published_by_key)
     grouped: dict[tuple[int, str], list[Entry]] = {}
     for order, e in prep_entries(prep):
         k = e.url.split("|", 1)[0]
         info = live.get(k)
+        if k in published_by_key:
+            e.rename(published_by_key[k].name)
+        else:
+            e.rename(normalized_channel_name(e,info,prep.get("decisions",{}).get(stable_id(k),{})))
         if info and info["label"]:
             set_attr(e, "group-title", info["label"])
         elif k in nw_keys:

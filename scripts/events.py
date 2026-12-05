@@ -29,6 +29,7 @@ import re
 import sys
 import unicodedata
 import taxonomy
+import event_time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -103,13 +104,7 @@ SPORT_WORDS = [
 SPORT_RES = [(sport, re.compile(rx, re.I)) for sport, rx in SPORT_WORDS]
 MATCHUP_RE = re.compile(r"\b(vs\.?|v\.?|versus|at|@)\s", re.I)
 NOT_24_7_RE = re.compile(r"\[\s*not 24/7\s*\]", re.I)
-CT = None
-try:
-    from zoneinfo import ZoneInfo
-    CT = ZoneInfo("America/Chicago")
-except Exception:
-    CT = dt.timezone(dt.timedelta(hours=-6))
-
+CT = event_time.CT
 
 def log(msg: str) -> None:
     print(msg, file=sys.stderr, flush=True)
@@ -364,43 +359,17 @@ def is_live_listing(title: str, cats: list[str], live_flag: bool, channel: str) 
     event = MATCHUP_RE.search(title) or (taxonomy.competition(title) and NONTEAM_EVENT_RE.search(title))
     return bool(live_flag and sporty and event)
 
-def _explicit_time(text, now):
-    """Parse dates/times with named US timezone, never use placeholder block time."""
-    zones = {"ET":"America/New_York","EST":"America/New_York","EDT":"America/New_York",
-             "CT":"America/Chicago","CST":"America/Chicago","CDT":"America/Chicago",
-             "PT":"America/Los_Angeles","PST":"America/Los_Angeles","PDT":"America/Los_Angeles",
-             "MT":"America/Denver","MST":"America/Denver","MDT":"America/Denver"}
-    m = re.search(r"(\d{1,2}/\d{1,2}/\d{4})\s+(?:at\s+)?(\d{1,2}:\d{2}\s*[AP]M)\s*(ET|EST|EDT|CT|CST|CDT|PT|PST|PDT|MT|MST|MDT)\b",text,re.I)
-    fmt = "%m/%d/%Y %I:%M %p"
-    if not m:
-        m = re.search(r"([A-Za-z]{3}\s+\d{1,2})\s*(?:\(|[-,]\s*)?(\d{1,2}:\d{2}\s*[AP]M)\s*(ET|EST|EDT|CT|CST|CDT|PT|PST|PDT|MT|MST|MDT)\b",text,re.I)
-        fmt = "%b %d %Y %I:%M %p"
-    if not m:
-        # Source labels often put time before date.
-        rev = re.search(r"(\d{1,2}:\d{2}\s*[AP]M)\s*(ET|EST|EDT|CT|CST|CDT|PT|PST|PDT|MT|MST|MDT)\s*([A-Za-z]{3}\s+\d{1,2})",text,re.I)
-        if not rev:
-            return None
-        date,clock,zone = rev.group(3),rev.group(1),rev.group(2)
-        fmt = "%b %d %Y %I:%M %p"
-    else:
-        date,clock,zone = m.groups()
-    try:
-        from zoneinfo import ZoneInfo
-        local = now.astimezone(ZoneInfo(zones[zone.upper()]))
-        if "%Y" in fmt and "%b" in fmt:
-            date += " "+str(local.year)
-        value = dt.datetime.strptime(date+" "+clock.upper(),fmt).replace(tzinfo=local.tzinfo)
-        if "%b" in fmt and abs((value-local).days)>180:
-            value=value.replace(year=value.year+(1 if value<local else -1))
-        return value.astimezone(dt.timezone.utc)
-    except (ValueError,KeyError,ImportError):
-        return None
+def _explicit_time(text, now, dated_only=False):
+    return event_time.explicit_time(text, now, dated_only=dated_only)
+
+def central_label(text, reference=None, trusted=False):
+    return event_time.normalize(text, reference or utcnow(), trusted=trusted)[0]
 
 def _event_status(g, start, now):
+    if STATUS_BAD.search(g.get("status_detail","")):
+        return "canceled"
     if g.get("completed") or g.get("state") == "post":
         return "completed"
-    if STATUS_BAD.search(g.get("status_detail","")):
-        return "unverified"
     if re.search(r"\bdelay",g.get("status_detail",""),re.I):
         return "delayed"
     if g.get("state") == "in":
@@ -411,7 +380,7 @@ def _event_status(g, start, now):
 
 def _result(sp,lg,start,stop,title,status,confidence,method,g=None):
     return {"label":label(sp,lg),"start":start.isoformat(),"stop":stop.isoformat() if stop else "",
-            "title":title,"status":status,"confidence":confidence,"method":method,
+            "title":central_label(title,start,True),"status":status,"confidence":confidence,"method":method,
             "event_id":(g or {}).get("event_id",""),"verified":True}
 
 def find_event(name: str, listings: list, sched: Schedule, now: dt.datetime, source_group="") -> dict | None:
@@ -425,10 +394,10 @@ def find_event(name: str, listings: list, sched: Schedule, now: dt.datetime, sou
     channel_comp = channel_comp or source_comp
     sport_hint = channel_comp[0] if channel_comp else sport_from_text(name)
     league_hint = channel_comp[1] if channel_comp else ""
-    event_time = _explicit_time(name,now)
+    named_time = _explicit_time(name,now)
     # Dedicated event feeds may be promoted on exact schedule corroboration.
-    if taxonomy.is_event_name(name) or MATCHUP_RE.search(name) or (channel_comp and NONTEAM_EVENT_RE.search(name)):
-        g = sched.match(name,event_time,sport_hint,league_hint,earliest,horizon)
+    if not NOT_LIVE_RE.search(name) and not past_year(name,now) and (taxonomy.is_event_name(name) or MATCHUP_RE.search(name) or (channel_comp and NONTEAM_EVENT_RE.search(name))):
+        g = sched.match(name,named_time,sport_hint,league_hint,earliest,horizon)
         if g:
             status = _event_status(g[3],g[2],now)
             if status in ("upcoming","in_progress","delayed") and g[2]<=horizon:
@@ -453,7 +422,7 @@ def find_event(name: str, listings: list, sched: Schedule, now: dt.datetime, sou
         if next_game:
             if not is_event_feed(name):
                 continue
-            embedded = _explicit_time(title,now)
+            embedded = _explicit_time(title,now,dated_only=True)
             if not embedded or not (earliest<=embedded<=horizon):
                 continue
             start,stop = embedded,None
@@ -527,7 +496,7 @@ def time_tag(start_iso: str) -> str:
     if not t:
         return ""
     local = t.astimezone(CT)
-    return local.strftime("%-I:%M %p CT")
+    return event_time.time_label(t)
 
 
 def is_event_feed(name: str) -> bool:

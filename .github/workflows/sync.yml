@@ -1,4 +1,5 @@
 name: sync
+run-name: sync (${{ github.event.inputs.trigger || github.event_name }})
 
 # Runs a lightweight check every 30 minutes and a comprehensive sync hourly.
 # Two timers, so one missing a beat does not matter:
@@ -44,7 +45,7 @@ env:
   WINDOW: "6"
   MAX_FAILS: "1"
   RETRY_FAILURES: "1"
-  PER_HOST: "4"  # at most four shards per hostname, max 16 concurrent probes
+  PER_HOST: "8"  # at most four shards per hostname, max 32 concurrent probes
   COMPACT_GUIDE: "1"
   LINK_WORKERS: "48"
   LINK_BUDGET: "1200"

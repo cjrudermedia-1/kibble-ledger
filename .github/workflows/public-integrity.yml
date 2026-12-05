@@ -45,4 +45,10 @@ jobs:
             count=$(gh api "repos/$GH_REPO/actions/workflows/sync.yml/runs?status=$status&per_page=1" --jq .total_count)
             if [ "$count" -gt 0 ]; then echo "Sync already active ($status); no recovery dispatch."; exit 0; fi
           done
+          # Avoid a recovery loop during a persistent upstream outage.
+          last=$(gh api "repos/$GH_REPO/actions/workflows/sync.yml/runs?event=workflow_dispatch&per_page=30" --jq '[.workflow_runs[] | select(.display_title=="sync (recovery)") | .created_at] | max // empty')
+          if [ -n "$last" ]; then
+            age=$(( $(date +%s) - $(date -d "$last" +%s) ))
+            if [ "$age" -ge 0 ] && [ "$age" -lt 3600 ]; then echo "Recovery already requested in the last hour."; exit 0; fi
+          fi
           gh workflow run sync.yml --repo "$GH_REPO" --ref main -f trigger=recovery

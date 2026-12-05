@@ -146,7 +146,7 @@ def update_programme(el,wanted):
         changed=True
     return changed
 
-def overlay(playlist, epg, prune=False, reserve=()):
+def overlay(playlist, epg, prune=False, reserve=(), present=None):
     enabled,entries=plan(playlist)
     wanted_ids={e.attr('tvg-id') for e in run.parse(Path(playlist).read_text(encoding='utf-8-sig'))}|set(reserve) if prune else None
     path=Path(epg)
@@ -179,6 +179,8 @@ def overlay(playlist, epg, prune=False, reserve=()):
                             el.clear()
                             depth-=1
                             continue
+                    if el.tag=="channel" and present is not None:
+                        present.add(el.get("id",""))
                     if el.tag=="programme":
                         wanted=expected(el,entries)
                         if wanted:
@@ -211,10 +213,10 @@ def main():
     planpath=Path(a.reserve_plan) if a.reserve_plan else None
     inventory=json.loads(planpath.read_text()) if planpath and planpath.is_file() else {}
     reserve={run.stable_id(k) for k in inventory.get("reserve",[])}
-    report=overlay(a.playlist,a.guide,prune=a.prune,reserve=reserve)
+    present=set()
+    report=overlay(a.playlist,a.guide,prune=a.prune,reserve=reserve,present=present)
     if a.prune and inventory:
-        listed={e.attr("tvg-id") for e in run.parse(Path(a.playlist).read_text(encoding="utf-8-sig"))}|reserve
-        inventory["emitted"]=[k for k in inventory.get("emitted",[]) if run.stable_id(k) in listed]
+        inventory["emitted"]=[k for k in inventory.get("emitted",[]) if run.stable_id(k) in present]
         planpath.write_text(json.dumps(inventory,sort_keys=True,separators=(",",":"))+"\n")
     print(json.dumps(report),file=sys.stderr)
     if report["unmatched_channels"]:

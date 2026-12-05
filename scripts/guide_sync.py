@@ -107,6 +107,7 @@ def execute(work):
     old_ok=oldpath.is_file() and validate_publication.digest(oldpath)==manifest.get("guide_sha256")
     oldmap=events.load_json(guide.MAP_FILE);oldmeta=events.load_json(guide.META_FILE)
     oldevents=events.load_json(guide.EVENTS_FILE)
+    if oldevents.get("format")!=2 or not isinstance(oldevents.get("channels"),dict):old_ok=False
     oldplan=events.load_json(PLAN)
     selected=scope(prep,read_results(work),previous,run.load_health())
     if not selected:raise ValueError("No candidate guide scope")

@@ -68,10 +68,20 @@ def test_schedule():
 def test_source_cache():
     with tempfile.TemporaryDirectory() as temp, patch.dict(os.environ,{"EPG_SOURCE_CACHE":temp}):
         d=Path(temp);url="https://example.invalid/guide";target=d/"target"
-        def fetch(url,p):p.write_bytes(b"fixture")
-        assert guide_cache.obtain(url,target,fetch)=="fresh"
-        guide_cache.remember(url,target,"fresh")
-        assert guide_cache.obtain(url,target,lambda *_: (_ for _ in ()).throw(RuntimeError("offline")))=="cached"
+        def fetch(url,p,conditional=None):p.write_bytes(b"fixture");return {"ETag":'"fixture"'}
+        result=guide_cache.obtain(url,target,fetch)
+        assert result["kind"]=="fresh"
+        guide_cache.remember(url,target,result)
+        assert guide_cache.obtain(url,target,lambda *a,**k: (_ for _ in ()).throw(RuntimeError("offline")))=="cached"
+        blob,record=guide_cache.paths(url)
+        data=guide_cache.meta(record);data["fetched"]=time.time()-guide_cache.FRESH-1
+        guide_cache.write_meta(record,data)
+        def unchanged(url,p,conditional=None):
+            assert conditional=={"If-None-Match":'"fixture"'}
+            return {"not_modified":True}
+        result=guide_cache.obtain(url,target,unchanged)
+        assert result["kind"]=="revalidated" and target.read_bytes()==b"fixture"
+        guide_cache.remember(url,target,result)
         guide_cache.reject(url,"cached")
         try:guide_cache.obtain(url,target,fetch)
         except RuntimeError:pass
@@ -103,6 +113,46 @@ def test_scoped_build():
             run.REPO_ROOT,guide.GUIDE_OUTPUT,guide.MAP_FILE,guide.EVENTS_FILE,guide.META_FILE=saved
             os.chdir(old)
 
+def test_execute_full_reuse_incremental():
+    import json
+    import shutil
+    import validate_publication as vp
+    with tempfile.TemporaryDirectory() as tmp:
+        root=Path(tmp);old=os.getcwd();os.chdir(root)
+        saved=(run.REPO_ROOT,run.SOURCES_FILE,run.OUTPUT,guide.GUIDE_OUTPUT,guide.MAP_FILE,guide.EVENTS_FILE,guide.META_FILE)
+        try:
+            run.REPO_ROOT=root;run.SOURCES_FILE=Path("playlists.txt");run.OUTPUT=Path("ledger.m3u")
+            guide.GUIDE_OUTPUT=Path("ledger.xml.gz");guide.MAP_FILE=Path(".schedule/epg-map.json");guide.EVENTS_FILE=Path(".schedule/events.json");guide.META_FILE=Path(".schedule/guide-meta.json")
+            now=dt.datetime.now(dt.timezone.utc);a=now-dt.timedelta(hours=1);b=now+dt.timedelta(hours=12)
+            keys=["https://example.invalid/a","https://example.invalid/b"]
+            def entry(k):
+                return f'#EXTINF:-1 tvg-type="live" group-title="News" tvg-id="{run.stable_id(k)}",Channel {k[-1].upper()}\n{k}\n'
+            def xml(k):
+                c=k[-1];return f'<channel id="{c}"><display-name>Channel {c.upper()}</display-name></channel><programme channel="{c}" start="{a:%Y%m%d%H%M%S} +0000" stop="{b:%Y%m%d%H%M%S} +0000"><title>Actual News</title></programme>'
+            Path("local.xml").write_text("<tv>"+"".join(xml(k) for k in keys)+"</tv>")
+            run.SOURCES_FILE.write_text("EPG Fixture | local.xml\n")
+            run.OUTPUT.write_text("#EXTM3U\n"+entry(keys[0]))
+            work=Path("work");work.mkdir()
+            prep={"sources":[["Test","local.m3u"]],"source_epg":{},"entries":[[0,f'#EXTINF:-1 tvg-id="{k[-1]}",Channel {k[-1].upper()}',k,[]] for k in keys]}
+            (work/"prep.json").write_text(json.dumps(prep))
+            with patch.object(run,"load_health",return_value={}):
+                assert guide_sync.execute(work)
+                first=vp.validate(run.OUTPUT,guide.GUIDE_OUTPUT,strict=True)
+                assert first["channels"]==first["guide_channels"]==1
+                shutil.copyfile(guide.GUIDE_OUTPUT,work/"previous-guide.xml.gz")
+                Path(".schedule/publication.json").write_text(json.dumps({"guide_sha256":vp.digest(guide.GUIDE_OUTPUT)}))
+                (work/"guide-built").unlink()
+                assert not guide_sync.execute(work)
+                (work/"results-0.json").write_text(json.dumps({keys[1]:[run.ALIVE,"fixture"]}))
+                assert guide_sync.execute(work)
+                run.OUTPUT.write_text("#EXTM3U\n"+"".join(entry(k) for k in keys))
+                second=vp.validate(run.OUTPUT,guide.GUIDE_OUTPUT,strict=True)
+                assert second["channels"]==second["guide_channels"]==2 and second["current_real_guide_channels"]==2
+                assert json.loads(guide.META_FILE.read_text()).get("incremental_at")
+        finally:
+            run.REPO_ROOT,run.SOURCES_FILE,run.OUTPUT,guide.GUIDE_OUTPUT,guide.MAP_FILE,guide.EVENTS_FILE,guide.META_FILE=saved
+            os.chdir(old)
+
 if __name__=="__main__":
-    test_prune();test_fuzzy();test_incremental();test_schedule();test_source_cache();test_scoped_build()
+    test_prune();test_fuzzy();test_incremental();test_schedule();test_source_cache();test_scoped_build();test_execute_full_reuse_incremental()
     print("Guide scope, idempotence, matching and time cache tests passed.")

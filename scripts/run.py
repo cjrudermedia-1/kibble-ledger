@@ -660,7 +660,7 @@ _decode_slots = threading.Semaphore(DECODE_SLOTS)
 
 
 def host_slot(url: str) -> threading.Semaphore:
-    host = urlsplit(url).netloc.lower() or "local"
+    host = sync_policy.host(url)
     with _host_guard:
         if host not in _host_locks:
             _host_locks[host] = threading.Semaphore(PER_HOST)

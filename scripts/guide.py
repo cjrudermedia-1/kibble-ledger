@@ -48,6 +48,7 @@ import tempfile
 from concurrent.futures import ThreadPoolExecutor
 import time
 import urllib.request
+import urllib.error
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from xml.sax.saxutils import escape, quoteattr
@@ -213,16 +214,19 @@ class GuideChannel:
         self.west = any(WEST_RE.search(n) for n in names + [cid])
 
 
-def download(url: str, dest: Path) -> None:
+def download(url: str, dest: Path, conditional=None) -> dict:
     if "://" not in url:
         src = input_safety.local_path(run.REPO_ROOT,url)
         with src.open("rb") as stream:
             dest.write_bytes(input_safety.read_limited(stream,input_safety.EPG_LIMIT))
-        return
+        return {}
     last: Exception | None = None
     for attempt in range(1, 4):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": run.USER_AGENT, "Accept": "*/*"})
+            headers={"User-Agent":run.USER_AGENT,"Accept":"*/*"}
+            for key,value in (conditional or {}).items():
+                if key in ("If-None-Match","If-Modified-Since") and input_safety.safe_header(value):headers[key]=value
+            req = urllib.request.Request(url, headers=headers)
             with input_safety.open_url(req, timeout=DOWNLOAD_TIMEOUT) as resp, open(dest, "wb") as fh:
                 deadline=time.monotonic()+DOWNLOAD_TIMEOUT*2
                 count=0
@@ -233,7 +237,13 @@ def download(url: str, dest: Path) -> None:
                     if count>input_safety.EPG_LIMIT or time.monotonic()>deadline:
                         raise ValueError("EPG download exceeded size/time budget")
                     fh.write(chunk)
-            return
+                validators={k:resp.headers.get(k,"") for k in ("ETag","Last-Modified")}
+            return {k:v for k,v in validators.items() if v and input_safety.safe_header(v)}
+        except urllib.error.HTTPError as err:
+            if err.code==304 and conditional:return {"not_modified":True}
+            last=err
+            log(f"guide: download attempt {attempt}/3 failed for {url}: HTTP {err.code}")
+            time.sleep(5*attempt)
         except Exception as err:  # network blips: wait and try again
             last = err
             log(f"guide: download attempt {attempt}/3 failed for {url}: {err}")

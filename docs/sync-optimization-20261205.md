@@ -9,7 +9,7 @@ Baseline (Sync #245, 2026-12-05): 23,275 candidates, 13,390 published,
   choose a full cycle roughly hourly. Manual/push/recovery always run full.
   Lightweight cycles still fetch catalogs for fresh event discovery and editorial
   exclusions, but probe published streams and event feeds only.
-- Bounded per-host probe sharding (four shards, four in-flight per shard),
+- Bounded per-host probe sharding (four shards, eight in-flight per shard),
   round-robin queues, no immediate HTTP 429 retry, persisted adaptive cooldown.
   Established playback gates and permanent IDs are unchanged. Candidate retries
   back off up to 12 hours (24 hours for confirmed VOD). These are hostname-level,
@@ -22,10 +22,10 @@ Baseline (Sync #245, 2026-12-05): 23,275 candidates, 13,390 published,
   change or missing/invalid state forces full refresh.
 - Validated source-cache data are disposable, size bounded, and reused up to
   90 minutes, with bounded stale fallback and malformed-source cooldown. Cache
-  misses do not prevent rebuilding. Cache does not implement conditional HTTP
-  ETag/Last-Modified requests yet; it uses TTL and reparsing for validation.
+  misses do not prevent rebuilding. Expired cache entries use conditional HTTP
+  ETag/Last-Modified requests when supported and are reparsed for validation.
 - Strict public integrity check every 15 minutes; repeated failures may dispatch
-  recovery only if no active/pending sync is found. Existing atomic publication,
+  recovery only if no active/pending sync is found, with a one-hour recovery cooldown. Existing atomic publication,
   backup guide, hash manifest and stale-revision guard remain mandatory.
 - Size warnings at 50/75 MiB; hard 95 MiB gate remains.
 

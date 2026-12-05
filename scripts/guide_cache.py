@@ -41,7 +41,16 @@ def obtain(url,dest,download):
             shutil.copyfile(blob,dest);return "cached"
         raise RuntimeError("EPG source in temporary validation cooldown")
     try:
-        download(url,dest);return "fresh"
+        conditional={}
+        if blob and blob.is_file():
+            for key,header in (("ETag","If-None-Match"),("Last-Modified","If-Modified-Since")):
+                if isinstance(data.get(key),str) and data[key]:conditional[header]=data[key]
+        response=download(url,dest,conditional=conditional) or {}
+        if response.get("not_modified"):
+            if not blob or not blob.is_file():raise ValueError("304 without cached guide")
+            shutil.copyfile(blob,dest)
+            return {"kind":"revalidated","validators":{k:data[k] for k in ("ETag","Last-Modified") if k in data}}
+        return {"kind":"fresh","validators":{k:response[k] for k in ("ETag","Last-Modified") if k in response}}
     except Exception:
         if blob and valid(blob,data,STALE):
             shutil.copyfile(blob,dest);return "cached"
@@ -65,13 +74,14 @@ def trim(root):
 
 def remember(url,source,kind):
     blob,record=paths(url)
-    if not blob or kind!="fresh":return
+    if not blob or not isinstance(kind,dict) or kind.get("kind") not in ("fresh","revalidated"):return
     try:
         if source.stat().st_size>LIMIT:return
         blob.parent.mkdir(parents=True,exist_ok=True)
-        tmp=blob.with_suffix(".download")
-        shutil.copyfile(source,tmp);tmp.replace(blob)
-        write_meta(record,{"fetched":time.time()})
+        if kind.get("kind")=="fresh":
+            tmp=blob.with_suffix(".download")
+            shutil.copyfile(source,tmp);tmp.replace(blob)
+        write_meta(record,{"fetched":time.time(),**kind.get("validators",{})})
         trim(blob.parent)
     except OSError:
         pass  # caching is optional, never blocks guide production
@@ -81,7 +91,7 @@ def reject(url,kind):
     if not blob:return
     try:
         data=meta(record)
-        if kind=="cached":
+        if kind=="cached" or (isinstance(kind,dict) and kind.get("kind")=="revalidated"):
             blob.unlink(missing_ok=True);data={}
         data["retry_after"]=time.time()+COOLDOWN
         write_meta(record,data)

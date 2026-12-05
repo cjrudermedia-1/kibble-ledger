@@ -50,10 +50,10 @@ jobs:
         with:
           ref: ${{ github.event.pull_request.head.sha }}
           persist-credentials: false
-      - name: Read-only upstream guide preview
+      - name: Read-only upstream guide preview and timing
         env:
           EVENTS_OFFLINE: "1"
-        run: python3 scripts/snapshot_audit.py --refresh-guide --out work/guide-preview
+        run: time python3 scripts/snapshot_audit.py --refresh-guide --out work/guide-preview
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         if: always()
         with:

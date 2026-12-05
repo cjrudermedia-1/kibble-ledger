@@ -2,6 +2,9 @@
 import datetime as dt
 import gzip
 import tempfile
+import os
+import time
+from unittest.mock import patch
 import xml.etree.ElementTree as ET
 from pathlib import Path
 import event_epg
@@ -62,6 +65,44 @@ def test_schedule():
     assert len({sync_policy.shard("https://example.invalid/"+str(i),20) for i in range(1000)})<=4
     assert sync_policy.throttle({},now,True)["retry_at"]==now+900
 
+def test_source_cache():
+    with tempfile.TemporaryDirectory() as temp, patch.dict(os.environ,{"EPG_SOURCE_CACHE":temp}):
+        d=Path(temp);url="https://example.invalid/guide";target=d/"target"
+        def fetch(url,p):p.write_bytes(b"fixture")
+        assert guide_cache.obtain(url,target,fetch)=="fresh"
+        guide_cache.remember(url,target,"fresh")
+        assert guide_cache.obtain(url,target,lambda *_: (_ for _ in ()).throw(RuntimeError("offline")))=="cached"
+        guide_cache.reject(url,"cached")
+        try:guide_cache.obtain(url,target,fetch)
+        except RuntimeError:pass
+        else:raise AssertionError("Malformed source did not cool down")
+
+def test_scoped_build():
+    with tempfile.TemporaryDirectory() as tmp:
+        root=Path(tmp);old=os.getcwd();os.chdir(root)
+        saved=(run.REPO_ROOT,guide.GUIDE_OUTPUT,guide.MAP_FILE,guide.EVENTS_FILE,guide.META_FILE)
+        try:
+            run.REPO_ROOT=root
+            guide.GUIDE_OUTPUT=Path("out.gz");guide.MAP_FILE=Path("map.json");guide.EVENTS_FILE=Path("events.json");guide.META_FILE=Path("meta.json")
+            now=dt.datetime.now(dt.timezone.utc)
+            a=now-dt.timedelta(hours=1);b=now+dt.timedelta(hours=4)
+            source='<tv><channel id="a"><display-name>Channel A</display-name></channel><programme channel="a" start="'+a.strftime("%Y%m%d%H%M%S")+' +0000" stop="'+b.strftime("%Y%m%d%H%M%S")+' +0000"><title>Fixture</title></programme></tv>'
+            Path("local.xml").write_text(source)
+            entries=[[0,'#EXTINF:-1 tvg-id="a",Channel A',f'https://example.invalid/{i}',[]] for i in range(120)]
+            prep={"sources":[["Test","local.m3u"]],"source_epg":{},"entries":entries}
+            epg=[("EPG Fixture","local.xml")]
+            st=time.monotonic();guide.build(prep,epg);full=time.monotonic()-st;full_size=guide.GUIDE_OUTPUT.stat().st_size
+            keep={r[2] for r in entries[:20]}
+            st=time.monotonic();guide.build(prep,epg,emit_keys=keep);scoped=time.monotonic()-st;scoped_size=guide.GUIDE_OUTPUT.stat().st_size
+            xml=ET.fromstring(gzip.decompress(guide.GUIDE_OUTPUT.read_bytes()))
+            assert {x.get("id") for x in xml.findall("channel")}=={run.stable_id(k) for k in keep}
+            assert len(__import__("json").loads(guide.MAP_FILE.read_text()))==120
+            assert scoped_size<full_size
+            print(f"Synthetic benchmark: 120 candidates, 20 emitted; full {full:.3f}s/{full_size} bytes; scoped {scoped:.3f}s/{scoped_size} bytes")
+        finally:
+            run.REPO_ROOT,guide.GUIDE_OUTPUT,guide.MAP_FILE,guide.EVENTS_FILE,guide.META_FILE=saved
+            os.chdir(old)
+
 if __name__=="__main__":
-    test_prune();test_fuzzy();test_incremental();test_schedule()
+    test_prune();test_fuzzy();test_incremental();test_schedule();test_source_cache();test_scoped_build()
     print("Guide scope, idempotence, matching and time cache tests passed.")

@@ -11,7 +11,7 @@ def select_mode(timed,last_full,now):
 def due(key,entry,record,published,mode,event,now):
     if published or event:
         # Priority coverage is deliberately not deferred by long dead-stream backoff.
-        return now>=min(float(record.get("retry_at",0)),now+1)
+        return now>=float(record.get("retry_at",0))
     if mode=="light":return False
     if now<float(record.get("retry_at",0)):return False
     checked=float(record.get("checked",0))

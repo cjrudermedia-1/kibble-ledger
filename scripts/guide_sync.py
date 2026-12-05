@@ -110,6 +110,8 @@ def execute(work):
     oldplan=events.load_json(PLAN)
     selected=scope(prep,read_results(work),previous,run.load_health())
     if not selected:raise ValueError("No candidate guide scope")
+    # The guide plan and public guide must refer to the same validated pair.
+    # A missing/invalid cache or expired evidence causes a full rebuild.
     inventory=set(oldplan.get("emitted",[])) if old_ok and "emitted" in oldplan else previous
     mode,affected=choose_mode(oldplan if old_ok else {},gh,records,selected,inventory,oldmap,oldmeta,time.time())
     # A priority network's missing real coverage must be retried promptly.

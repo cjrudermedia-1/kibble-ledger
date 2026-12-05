@@ -66,7 +66,10 @@ def validate(playlist,epg,expected_url="",now=None,strict=True,qa_path=None):
     priority_ids={e.attr("tvg-id"):e for e in entries if e.attr("group-title")=="General TV Networks" and run.events.taxonomy.norm(run.events.taxonomy.plain_name(e.name)) in ("cw","fox")}
     intervals={}; bad_intervals=0; overlap=0; root=None; total=0
     # A gzip CRC/truncation failure raises before the pair can be published.
-    if Path(epg).stat().st_size>run.MAX_OUTPUT_BYTES:raise ValueError("Guide exceeds safe output size")
+    guide_bytes=Path(epg).stat().st_size
+    if guide_bytes>run.MAX_OUTPUT_BYTES:raise ValueError("Guide exceeds safe output size")
+    if guide_bytes>=75*1024*1024:print("::warning::Guide exceeds 75 MiB; scope and compression require attention",file=sys.stderr)
+    elif guide_bytes>=50*1024*1024:print("::warning::Guide exceeds 50 MiB monitoring threshold",file=sys.stderr)
     with input_safety.BoundedXML(gzip.open(epg,"rb")) as f:
         for event,el in ET.iterparse(f,events=("start","end")):
             if event=="start":
@@ -138,7 +141,7 @@ def validate(playlist,epg,expected_url="",now=None,strict=True,qa_path=None):
         for row in priority:
             if not row["current_real"] or not row["guide_verified"]:
                 print(f"::warning::Priority network {row['name']} has no verified current real listing; next guide refresh retries.",file=sys.stderr)
-    return {"channels":len(ids),"guide_channels":len(channel_ids),"real_guide_channels":len(ids&actual),
+    return {"channels":len(ids),"guide_channels":len(channel_ids),"guide_bytes":guide_bytes,"real_guide_channels":len(ids&actual),
             "current_real_guide_channels":len(current_real),"current_generic_guide_channels":len(ids-current_real),
             "priority_networks":priority,
             "current_guide_channels":len(ids&current),"programmes":total,"invalid_intervals":bad_intervals,

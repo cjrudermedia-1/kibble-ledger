@@ -106,6 +106,7 @@ LINK_BUDGET = float(os.getenv("LINK_BUDGET", "1200"))
 DEDUPE_BY_ID = os.getenv("DEDUPE_BY_ID", "0") == "1"
 SKIP_LABELS = [s.strip().lower() for s in os.getenv("SKIP_LABELS", "").split(",") if s.strip()]
 MAX_DEAD_RATIO = float(os.getenv("MAX_DEAD_RATIO", "0.5"))
+MIN_CHECK_COVERAGE = float(os.getenv("MIN_CHECK_COVERAGE", "0.5"))
 STRICT = os.getenv("STRICT", "1") == "1"
 MIN_SPEED = float(os.getenv("MIN_SPEED", "2.0"))
 MAX_STARTUP = float(os.getenv("MAX_STARTUP", "8"))
@@ -1182,7 +1183,7 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
     now = events.utcnow()
     sched = events.Schedule(events.refresh_espn())
     listing_data = events.load_json(events.GUIDE_EVENTS_FILE)
-    listings = listing_data.get("channels", {}) if listing_data.get("format") == 2 else {}
+    listings = events.guide_listings(listing_data,now)
     old_state = events.load_json(events.STATE_FILE)
     state: dict[str, dict] = {}
     keep_keys = {e.url.split("|", 1)[0] for _, e in merged}
@@ -1210,11 +1211,18 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
             # Event-only feeds stay until their stream fails or KEEP_DAYS after
             # the event, whichever comes first; always-on channels leave once
             # the guide shows no live event.
-            end = events.parse_iso(prev.get("stop", "")) or events.parse_iso(prev.get("start", "")) or now
-            recent = now - end < dt_minutes(events.KEEP_DAYS * 24 * 60)
-            if (prev.get("feed") or events.is_event_feed(e.name)) and not failed and recent:
-                include, ev = True, prev
-                ended = end <= now and bool(prev.get("stop"))
+            start=events.parse_iso(prev.get("start",""))
+            stop=events.parse_iso(prev.get("stop",""))
+            prior_status=sched.prior_status(prev,now)
+            if start:
+                deadline=stop or start+dt_minutes(events.MAX_EVENT_HOURS*60)
+                ended=prior_status=="completed" or bool(stop and stop<=now)
+                # Missing fresh evidence never asserts LIVE NOW. Retain a playable
+                # dedicated feed in Sports - Events, bounded by the existing retention.
+                recent=now<deadline+dt_minutes(events.KEEP_DAYS*24*60)
+                if (prev.get("feed") or events.is_event_feed(e.name)) and good and not failed and recent and prior_status!="canceled":
+                    include,ev=True,dict(prev,status="completed" if ended else "unverified",
+                                         label="Sports - Events")
         if not include:
             # Not live: label a past game or event airing now as a replay.
             continue  # replays are labelled in the guide, not in channel names
@@ -1222,7 +1230,7 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
         when = events.time_tag(ev["start"])
         title = ev.get("title") or ""
         started = ev.get("status") == "in_progress"
-        head = "ENDED" if ended else "LIVE NOW" if started else "DELAYED" if ev.get("status") == "delayed" else when
+        head = "ENDED" if ended else "LIVE NOW" if started else "DELAYED" if ev.get("status") == "delayed" else "UNVERIFIED" if ev.get("status") == "unverified" else when
         tag = f"{head}: {title}" if title else head
         base = events.central_label(e.name, events.parse_iso(ev["start"]) or now, True)
         info = {"label": ev["label"], "start": ev["start"], "stop": ev.get("stop", ""), "title": title,
@@ -1246,10 +1254,10 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
             merged.append((order, e))
     events.STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
     events.STATE_FILE.write_text(json.dumps(state, indent=0, sort_keys=True) + "\n", encoding="utf-8")
-    n_live = sum(1 for i in live.values() if i["label"])
+    n_live = sum(1 for i in live.values() if i["label"].startswith("Live:"))
     log(f"live events: {n_live} channels in Live categories "
         f"({sum(1 for i in live.values() if i['early'])} added before their feed is up), "
-        f"{len(live) - n_live} labelled REPLAY")
+        f"{len(live) - n_live} retained outside Live")
     return live
 
 
@@ -1260,7 +1268,7 @@ def normalized_channel_name(entry, info=None, decision=None, reference=None):
     group=entry_group(entry)
     if not (group.startswith(("Live:","Sports")) or decision.get("sport") or
             str(decision.get("category","")).startswith("Sports") or events.is_event_feed(entry.name)
-            or (events.MATCHUP_RE.search(entry.name) and event_time.explicit_time(entry.name,reference or events.utcnow()))):
+            or (events.taxonomy.MATCHUP.search(entry.name) and event_time.explicit_time(entry.name,reference or events.utcnow()))):
         return entry.name
     start=events.parse_iso(info.get("start",""))
     return events.central_label(entry.name,start or reference or events.utcnow(),bool(start))
@@ -1314,11 +1322,35 @@ def stage_check(prep: dict, shard: int = 0, shards: int = 1) -> dict[str, list[s
     return results
 
 
+def publication_hold_reason(prep, results, previous, check_links):
+    """Fail closed on upstream/check outages, not intentional exclusions."""
+    if not previous:
+        return ""
+    failed_sources={s[0] for s,status in zip(prep.get("sources",[]),prep.get("status",[])) if status.startswith("FAILED, no")}
+    if failed_sources and any(e.attr("source") in failed_sources for e in previous.values()):
+        return "Previously published source has no usable download or cache."
+    if not check_links or not prep.get("entries"):
+        return ""
+    current={u.split("|",1)[0] for _,_,u,_ in prep["entries"]}
+    protected={e.url.split("|",1)[0] for e in previous.values() if e.attr("group-title")!="Not Working" and not events.is_event_feed(e.name)} & current
+    checked={key for key in protected if key in results and results[key] and not is_throttled(*results[key])}
+    if protected and len(checked)/len(protected)<MIN_CHECK_COVERAGE:
+        return f"Only {len(checked)}/{len(protected)} previously working streams checked; hold previous publication."
+    if checked and sum(is_failure(results[key][0]) for key in checked)/len(checked)>MAX_DEAD_RATIO:
+        return "Widespread failures among previously working streams; hold previous publication."
+    return ""
+
 def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
     sources = [tuple(s) for s in prep["sources"]]
     prune_cache(sources)
     status, found, epg_urls = prep["status"], prep["found"], prep["epg"]
     merged = prep_entries(prep)
+    previous = {e.attr("tvg-id"): e for e in parse(OUTPUT.read_text(encoding="utf-8"))} if OUTPUT.exists() else {}
+    hold=publication_hold_reason(prep,results,previous,CHECK_LINKS)
+    if hold:
+        warn(hold)
+        write_summary([],len(previous),hold)
+        return 2
     sources_ok = sum(1 for st in status if not st.startswith("FAILED, no"))
     dead_counts = [0] * len(sources)
     not_working: list = []  # recently played but failing: listed under "Not Working"
@@ -1341,7 +1373,7 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
             log(msg)
             if OUTPUT.exists():
                 write_summary([], 0, msg, reasons)
-                return 0
+                return 2
             note = (note + " " + msg + " No previous playlist, so streams were published unchecked.").strip()
             keep = list(merged)
         else:
@@ -1429,7 +1461,6 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
         k = (prep.get('legacy_groups', {}).get(stable_id(e.url.split('|', 1)[0]), entry_group(e)), e.name.casefold())
         seen_names[k] = seen_names.get(k, 0) + 1
         base_group[e.url.split("|", 1)[0]] = k[0]
-    previous = {e.attr('tvg-id'): e for e in parse(OUTPUT.read_text(encoding='utf-8'))} if OUTPUT.exists() else {}
     for order, e in merged:
         key = e.url.split("|", 1)[0]
         old_entry = previous.get(stable_id(key))
@@ -1514,22 +1545,18 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
                                    for i in range(len(sources))],
                              not_working=len(nw_keys))
     payload = {"groups": lineup, "summary": summary}
-    Path(os.getenv("LINEUP_WORK", "work/lineup.json")).parent.mkdir(parents=True, exist_ok=True)
-    Path(os.getenv("LINEUP_WORK", "work/lineup.json")).write_text(json.dumps(payload), encoding="utf-8")
-    write_lineup(payload)
-
     nothing_listed = not prep["entries"]  # everything excluded on purpose
     if not merged and not nothing_listed and OUTPUT.exists() and OUTPUT.read_text(encoding="utf-8").count("#EXTINF"):
         msg = "No streams passed this run. Kept the previous playlist instead of publishing an empty one."
         warn(msg)
         write_summary(rows, 0, msg, reasons)
-        return 0
+        return 2
     size = len(content.encode("utf-8"))
     if size > MAX_OUTPUT_BYTES:
         msg = f"Output would be {size // (1024 * 1024)} MB, over GitHub's 100 MB file limit. Kept the old file."
         warn(msg)
         write_summary([], len(merged), msg)
-        return 0
+        return 2
     old = OUTPUT.read_text(encoding="utf-8") if OUTPUT.exists() else ""
     recording_safety_check(old, merged, sources)
     import audit
@@ -1537,6 +1564,9 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
     if "legacy_history" in prep:
         Path(".schedule").mkdir(exist_ok=True)
         Path(".schedule/classification-legacy.json").write_text(json.dumps(prep["legacy_history"],sort_keys=True)+"\n",encoding="utf-8")
+    Path(os.getenv("LINEUP_WORK", "work/lineup.json")).parent.mkdir(parents=True, exist_ok=True)
+    Path(os.getenv("LINEUP_WORK", "work/lineup.json")).write_text(json.dumps(payload), encoding="utf-8")
+    write_lineup(payload)
     if old == content:
         log(f"no changes ({len(merged)} channels)")
         note = (note + " No changes since the last run.").strip()

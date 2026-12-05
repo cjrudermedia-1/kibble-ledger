@@ -429,8 +429,29 @@ def escape_back(text: str) -> str:
             .replace("&apos;", "'").replace("&amp;", "&"))
 
 
+def programme_interval(raw):
+    a=re.search(rb'start="([^"]+)"',raw)
+    b=re.search(rb'stop="([^"]+)"',raw)
+    return (parse_time(a.group(1).decode()) if a else None,parse_time(b.group(1).decode()) if b else None)
+
+def ordered_programmes(rows):
+    """Sort valid intervals; reject duplicates and overlaps, never shift real times."""
+    valid=[]
+    for raw in rows:
+        start,stop=programme_interval(raw)
+        if start and stop and stop>start:
+            valid.append((start,stop,raw))
+    valid.sort(key=lambda x:(x[0],x[1],x[2]))
+    out=[]; last=None
+    for start,stop,raw in valid:
+        if last is not None and start<last:
+            continue
+        out.append(raw); last=stop
+    return out
+
 def generic_programmes(out_id: str, title: str, start: dt.datetime, end: dt.datetime,
                        align: bool = True) -> list[str]:
+    if end<=start: return []
     block = dt.timedelta(minutes=GENERIC_BLOCK_MIN)
     epoch = dt.datetime(2000, 1, 1, tzinfo=dt.timezone.utc)
     # Align blocks to the clock (on the hour for 60-minute blocks). When
@@ -438,7 +459,7 @@ def generic_programmes(out_id: str, title: str, start: dt.datetime, end: dt.date
     t = epoch + ((start - epoch) // block) * block if align else start
     rows = []
     while t < end:
-        stop = epoch + ((t - epoch) // block + 1) * block
+        stop = min(end,epoch + ((t - epoch) // block + 1) * block)
         rows.append(
             f'<programme start="{t:%Y%m%d%H%M%S} +0000" stop="{stop:%Y%m%d%H%M%S} +0000" '
             f'channel={quoteattr(out_id)}><title lang="en">{escape(title)}</title>'
@@ -614,6 +635,9 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
             if not conflict and MATCH_CONFIDENCE[method]>=85:
                 result[c["key"]] = (url,cid,method)
 
+    # Do not replace a functioning guide with all placeholders during an outage.
+    if all_urls and chans and not result:
+        raise RuntimeError("No usable upstream EPG matches; keeping last published guide")
     # Write the combined guide. Every channel gets its permanent id; channels
     # that share a guide entry each get their own copy of the listings.
     epg_map: dict[str, dict] = {}
@@ -646,14 +670,14 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
                 if meta.icon:
                     out.write(f"<icon src={quoteattr(meta.icon)}/>")
                 out.write("</channel>\n")
-                rows = programmes[(url, cid)]
+                rows = ordered_programmes(programmes[(url, cid)])
                 last_stop = win_start
                 for raw in rows:
+                    start,stop=programme_interval(raw)
+                    if start>last_stop:
+                        bodies.extend(generic_programmes(oid,display,last_stop,min(start,win_end),align=False))
                     bodies.append(_retarget(tag_title(raw, c["name"], sched), oid))
-                    m = re.search(rb'stop="([^"]+)"', raw)
-                    stop = parse_time(m.group(1).decode()) if m else None
-                    if stop and stop > last_stop:
-                        last_stop = stop
+                    last_stop=max(last_stop,stop)
                 # Fill any gap after the listings end with generic blocks.
                 if last_stop < win_end:
                     bodies.extend(generic_programmes(oid, display, last_stop, win_end, align=False))
@@ -696,7 +720,7 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
     MAP_FILE.parent.mkdir(parents=True, exist_ok=True)
     MAP_FILE.write_text(json.dumps(epg_map, indent=0, sort_keys=True) + "\n", encoding="utf-8")
     EVENTS_FILE.parent.mkdir(parents=True, exist_ok=True)
-    EVENTS_FILE.write_text(json.dumps({"format":2,"channels":events_out}, separators=(",", ":"), sort_keys=True) + "\n", encoding="utf-8")
+    EVENTS_FILE.write_text(json.dumps({"format":2,"built":now.isoformat(),"channels":events_out}, separators=(",", ":"), sort_keys=True) + "\n", encoding="utf-8")
     log(f"guide: {sum(len(v) for v in events_out.values())} upcoming sports/live listings "
         f"on {len(events_out)} channels saved for live events")
     META_FILE.write_text(json.dumps({"built": int(time.time()), "plan": plan_hash(prep, epg_lines),

@@ -38,6 +38,8 @@ LEAD_HOURS = float(os.getenv("LIVE_LEAD_HOURS", "12"))
 KEEP_DAYS = float(os.getenv("LIVE_KEEP_DAYS", "3"))
 START_GRACE_MIN = float(os.getenv("LIVE_START_GRACE_MIN", "45"))
 MAX_EVENT_HOURS = float(os.getenv("LIVE_MAX_EVENT_HOURS", "8"))  # safety cap without an end time
+GUIDE_MAX_AGE_H = float(os.getenv("LIVE_GUIDE_MAX_AGE_H", "8"))
+ESPN_MAX_AGE_H = float(os.getenv("LIVE_SCHEDULE_MAX_AGE_H", "6"))
 ESPN_FILE = Path(os.getenv("ESPN_FILE", ".schedule/espn.json"))
 STATE_FILE = Path(os.getenv("LIVE_STATE_FILE", ".schedule/live.json"))
 GUIDE_EVENTS_FILE = Path(os.getenv("GUIDE_EVENTS_FILE", ".schedule/events.json"))
@@ -179,7 +181,15 @@ def refresh_espn(path: Path = ESPN_FILE) -> dict:
     if ok == 0:
         log("events: ESPN schedules unreachable; using the last saved copy")
         return load_json(path)
-    data = {"fetched": now.isoformat(), "leagues": result}
+    old=load_json(path)
+    stamps={key:now.isoformat() for key in result}
+    # Preserve entirely failed league feeds only until their own freshness limit.
+    for key,games in (old.get("leagues") or {}).items():
+        stamp=parse_iso((old.get("league_fetched") or {}).get(key,"")) or parse_iso(old.get("fetched",""))
+        if key not in result and stamp and now-stamp<=dt.timedelta(hours=ESPN_MAX_AGE_H):
+            result[key]=games
+            stamps[key]=stamp.isoformat()
+    data = {"fetched": now.isoformat(), "league_fetched":stamps,"leagues": result}
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data, separators=(",", ":")) + "\n", encoding="utf-8")
     log(f"events: ESPN {sum(len(v) for v in result.values())} games in {len(result)} leagues "
@@ -189,9 +199,16 @@ def refresh_espn(path: Path = ESPN_FILE) -> dict:
 
 def load_json(path: Path) -> dict:
     try:
-        return json.loads(path.read_text(encoding="utf-8"))
+        data=json.loads(path.read_text(encoding="utf-8"))
+        return data if isinstance(data,dict) else {}
     except (OSError, ValueError):
         return {}
+
+def guide_listings(data,now):
+    built=parse_iso(data.get("built",""))
+    if data.get("format")!=2 or not built or not (dt.timedelta(minutes=-5)<=now-built<=dt.timedelta(hours=GUIDE_MAX_AGE_H)):
+        return {}
+    return data.get("channels",{}) if isinstance(data.get("channels"),dict) else {}
 
 
 # ------------------------------------------------------------------ matching
@@ -243,11 +260,14 @@ class Schedule:
         self.games = []
         self.nonteam = []
         self.fetched = parse_iso(espn.get("fetched",""))
+        self.league_fetched=espn.get("league_fetched") or {}
         for key, games in (espn.get("leagues") or {}).items():
             if "|" not in key:
                 continue
             sport, league = key.split("|",1)
             for g in games:
+                stamp=parse_iso(self.league_fetched.get(key,"")) or self.fetched
+                g=dict(g,_verified_at=stamp.isoformat()) if stamp else g
                 start = parse_iso(g.get("start",""))
                 if not start:
                     continue
@@ -257,8 +277,21 @@ class Schedule:
                 else:
                     self.nonteam.append((sport,league,start,g))
 
+    def fresh(self,g,now=None):
+        stamp=parse_iso(g.get("_verified_at","")) or self.fetched
+        return not stamp or dt.timedelta(minutes=-5)<=(now or utcnow())-stamp<=dt.timedelta(hours=ESPN_MAX_AGE_H)
+
+    def prior_status(self,prior,now):
+        start=parse_iso(prior.get("start",""))
+        if not start or not prior.get("event_id"): return ""
+        candidates=[]
+        for sp,lg,t,g in [(a,b,c,d) for a,b,c,d,_ in self.games]+self.nonteam:
+            if g.get("event_id")==prior["event_id"] and self.fresh(g,now) and abs((t-start).total_seconds())<=3600:
+                candidates.append(g)
+        return _event_status(candidates[0],start,now) if len(candidates)==1 else ""
+
     def match(self, text, near=None, sport="", league="", earliest=None, latest=None):
-        if self.fetched and utcnow() - self.fetched > dt.timedelta(hours=6):
+        if self.fetched and utcnow() - self.fetched > dt.timedelta(hours=ESPN_MAX_AGE_H):
             return None
         explicit = taxonomy.competition(text)
         if explicit:
@@ -271,6 +304,7 @@ class Schedule:
         halves=[" "+_norm(s)+" " for s in segments] if len(segments)==2 else []
         matches = []
         for sp,lg,start,g,sides in self.games:
+            if not self.fresh(g):continue
             if sport and sp != sport or not _compatible_league(league,lg):
                 continue
             if earliest and start < earliest or latest and start > latest:
@@ -301,6 +335,7 @@ class Schedule:
             # event title, rather than a generic "Formula 1" or "PGA Tour" label.
             key = _norm(text)
             for sp,lg,start,g in self.nonteam:
+                if not self.fresh(g):continue
                 if sp != sport or not _compatible_league(league,lg):
                     continue
                 if earliest and start < earliest or latest and start > latest:

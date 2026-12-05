@@ -366,7 +366,7 @@ def test_live_events() -> None:
         try:
             a = 'http://a/1.m3u8'
             b = 'http://b/2.m3u8'
-            ev.GUIDE_EVENTS_FILE.write_text(json.dumps({"format":2,"channels":{b:lst}}), encoding="utf-8")
+            ev.GUIDE_EVENTS_FILE.write_text(json.dumps({"format":2,"built":now.isoformat(),"channels":{b:lst}}), encoding="utf-8")
             prep = {"entries": [[0, '#EXTINF:-1 group-title="Sports",Always On', a, []],
                                 [0, '#EXTINF:-1 group-title="Sports",Big 12 Studios [Not 24/7]', b, []]]}
             merged = [(0, run.Entry(extinf=prep["entries"][0][1], url=a))]
@@ -500,12 +500,44 @@ def test_central_time():
     check("EPG label only changes, not UTC interval",b"Dec 5 6:30 PM CT" in got and b'start="20261205230000 +0000"' in got and b'stop="20261206010000 +0000"' in got)
 
 
+def test_resilience():
+    import events as ev
+    now=ev.utcnow()
+    check("fresh guide accepted",ev.guide_listings({"format":2,"built":now.isoformat(),"channels":{"x":[]}},now)=={"x":[]})
+    check("stale guide ignored",ev.guide_listings({"format":2,"built":(now-dt.timedelta(hours=24)).isoformat(),"channels":{"x":[]}},now)=={})
+    check("invalid guide cache ignored",ev.guide_listings({"format":2,"channels":{"x":[]}},now)=={})
+    g={"start":now.isoformat(),"name":"Pacers at Cavaliers","teams":[["Pacers"],["Cavaliers"]],"state":"in","event_id":"42"}
+    schedule=ev.Schedule({"fetched":now.isoformat(),"league_fetched":{"Basketball|NBA":(now-dt.timedelta(hours=12)).isoformat()},"leagues":{"Basketball|NBA":[g]}})
+    check("stale individual league cannot match",schedule.match("Pacers at Cavaliers",now) is None)
+    source="Source"
+    entry=run.Entry('#EXTINF:-1 source="Source" group-title="News" tvg-id="fixed",News',"https://example.invalid/news")
+    previous={"fixed":entry}
+    prep={"sources":[[source,"https://example.invalid/list"]],"status":["fetched"],"entries":[[0,entry.extinf,entry.url,[]]]}
+    check("empty check results hold",bool(run.publication_hold_reason(prep,{},previous,True)))
+    check("success permits publish",not run.publication_hold_reason(prep,{entry.url:[run.ALIVE,""]},previous,True))
+    check("mass failure holds",bool(run.publication_hold_reason(prep,{entry.url:[run.BROKEN,""]},previous,True)))
+    prep["status"]=["FAILED, no cache"]
+    check("lost source holds",bool(run.publication_hold_reason(prep,{},previous,False)))
+    prep["status"]=["fetched"];prep["entries"]=[]
+    check("intentional exclusion can empty playlist",not run.publication_hold_reason(prep,{},previous,True))
+    a=now.replace(second=0,microsecond=0)
+    b=a+dt.timedelta(minutes=13)
+    filler=guide.generic_programmes("fixed","Gap",a,b,align=False)
+    last=filler[-1].encode()
+    check("gap filler never overlaps next real program",guide.programme_interval(last)[1]==b)
+    def item(start,stop,title):
+        return f'<programme start="{start:%Y%m%d%H%M%S} +0000" stop="{stop:%Y%m%d%H%M%S} +0000" channel="x"><title>{title}</title></programme>'.encode()
+    one=item(a,b,"one")
+    two=item(b,b+dt.timedelta(minutes=10),"two")
+    check("guide order and dedup",guide.ordered_programmes([two,one,one])==[one,two])
+
+
 def main() -> int:
     os.environ.pop("GITHUB_STEP_SUMMARY", None)  # keep test output out of the run summary
     os.environ["SYNC_WARNINGS"] = "0"  # test inputs are meant to be messy
     os.environ["EVENTS_OFFLINE"] = "1"
     for test in (test_playlist_parsing, test_sources_file, test_messy_sources_file, test_health_rules, test_matching, test_guide_build,
-                 test_lineup, test_categories, test_live_events, test_stricter_classification_and_matching, test_central_time):
+                 test_lineup, test_categories, test_live_events, test_stricter_classification_and_matching, test_central_time, test_resilience):
         try:
             test()
         except Exception as err:  # a crash is a failure too

@@ -53,6 +53,7 @@ from xml.sax.saxutils import escape, quoteattr
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import run  # noqa: E402  (shares playlist parsing and settings)
 import events  # noqa: E402
+import taxonomy  # noqa: E402
 
 GUIDE_OUTPUT = Path(os.getenv("GUIDE_OUTPUT", "ledger.xml.gz"))
 GUIDE_REFRESH_H = float(os.getenv("GUIDE_REFRESH_H", "6"))
@@ -63,8 +64,8 @@ MAP_FILE = Path(os.getenv("EPG_MAP_FILE", ".schedule/epg-map.json"))
 META_FILE = Path(os.getenv("GUIDE_META_FILE", ".schedule/guide-meta.json"))
 DOWNLOAD_TIMEOUT = 120
 # Bump when the guide format changes, so the next run rebuilds it.
-GUIDE_FORMAT = 5  # bump to force one rebuild after a format change (5: LIVE/REPLAY title tags)
-FUZZY_CUTOFF = {"strict": 1.01, "balanced": 0.92, "aggressive": 0.82}.get(MATCHING, 0.92)
+GUIDE_FORMAT = 6  # bump to force one rebuild after a format change (5: LIVE/REPLAY title tags)
+FUZZY_CUTOFF = {"strict": 1.01, "balanced": 0.97, "aggressive": 0.97}.get(MATCHING, 0.97)
 USE_CALLSIGN = MATCHING != "strict"
 
 log = run.log
@@ -72,9 +73,8 @@ log = run.log
 # ------------------------------------------------------------ name cleanup
 
 NOISE_WORDS = {
-    "hd", "fhd", "uhd", "sd", "4k", "8k", "hevc", "h265", "east", "eastern", "feed", "tv",
-    "channel", "network", "the", "us", "usa", "united", "states", "live", "official",
-    "geo", "blocked", "not", "24", "7",
+    "hd", "fhd", "uhd", "sd", "4k", "8k", "hevc", "h265", "feed", "the", "official",
+    "geo", "blocked",
 }
 SUFFIX_RE = re.compile(r"\.(us\d*|us_[a-z]+\d*|[a-z]{2}\d*)$", re.I)       # .us2, .us_locals1
 TAGS_RE = re.compile(r"\[[^\]]*\]|\([^)]*\d{3,4}p[^)]*\)|\(\s*\d{3,4}p\s*\)", re.I)
@@ -86,6 +86,9 @@ WEST_RE = re.compile(r"\b(pacific|west)\b", re.I)
 def clean_name(text: str) -> str:
     t = SUFFIX_RE.sub("", text.strip())
     t = TAGS_RE.sub(" ", t)
+    t = taxonomy.plain_name(t)
+    t = re.sub(r"\b(?:pacific|western)\b", "west", t, flags=re.I)
+    t = re.sub(r"\beastern\b", "east", t, flags=re.I)
     t = t.replace("&", " and ").replace("+", " plus ")
     t = re.sub(r"[._\-/:,'!()]", " ", t).lower()
     words = [w for w in re.split(r"\s+", t) if w and w not in NOISE_WORDS]
@@ -110,22 +113,52 @@ def name_keys(text: str) -> set[str]:
 
 
 def callsigns(*texts: str) -> set[str]:
-    out: set[str] = set()
+    out = set()
     for text in texts:
         if not text:
             continue
-        # iptv-org ids look like ABC.us@KTRKTV
-        if "@" in text:
-            feed = text.split("@", 1)[1]
-            m = re.match(r"([KW][A-Z]{3})", feed)
-            if m:
+        for m in re.finditer(r"@([KW][A-Z]{3})(?:TV|DT|LD|CD)\b",text,re.I):
+            out.add(m.group(1).upper())
+        # Only explicit station syntax; never uppercase arbitrary words (e.g. WHO).
+        for m in re.finditer(r"(?<![A-Za-z0-9])([KW][A-Z]{2,3})(?:-(?:TV|DT|CD|LD|LP|CA)\d*|(?=\s+\d{1,2}(?:\.\d)?\b)|(?=\.(?:us|ca)))",text):
+            if m.group(1) not in run.categories.NOT_CALL_SIGNS:
                 out.add(m.group(1))
-        for m in CALLSIGN_RE.finditer(text.upper()):
+        for m in re.finditer(r"\(([KW][A-Z]{3})\)",text):
             out.add(m.group(1))
     return out
 
+def feed_signature(*texts):
+    low = " ".join(texts).casefold()
+    feeds = set()
+    if re.search(r"\b(?:west|pacific|western)\b",low): feeds.add("west")
+    if re.search(r"\b(?:east|eastern)\b",low): feeds.add("east")
+    if re.search(r"\b(?:central|mountain)\b",low): feeds.add("central/mountain")
+    return feeds
 
-# ------------------------------------------------------------ guide sources
+def subchannel_signature(*texts):
+    out=set()
+    for t in texts:
+        for m in re.finditer(r"\b\d{1,2}\.([2-9])\b|(?:-?(?:DT|TV))([2-9])\b",t,re.I):
+            out.add(m.group(1) or m.group(2))
+    return out
+
+def country_signature(*texts):
+    out=set()
+    for t in texts:
+        for m in re.finditer(r"\.([a-z]{2})(?:\d*|_locals\d*)($|@)",t,re.I):
+            out.add(m.group(1).lower())
+    return out
+
+def language_signature(*texts):
+    t=" ".join(texts).casefold()
+    return {"es"} if re.search(r"\b(?:spanish|espa[nñ]ol|en espa[nñ]ol)\b",t) else ({"en"} if re.search(r"\benglish\b",t) else set())
+
+def provider_namespace(text):
+    t=text.casefold()
+    for names,provider in [(("pluto","plu-"),"pluto"),(("samsung","sam-","stv-"),"samsung"),(("plex",),"plex"),(("roku","rok-"),"roku")]:
+        if any(n in t for n in names):
+            return provider
+    return ""
 
 class GuideChannel:
     __slots__ = ("id", "names", "icon", "west")
@@ -257,54 +290,76 @@ def stream_ids(url: str) -> list[str]:
 
 
 class Index:
-    def __init__(self, chans: dict[str, GuideChannel]):
-        self.by_id = chans
-        self.by_lower_id = {cid.lower(): cid for cid in chans}
-        # Plex ids are "<provider>-<channel>": also index the channel part.
-        self.by_tail = {cid.rsplit("-", 1)[-1].lower(): cid for cid in chans if "-" in cid}
-        self.by_call: dict[str, list[str]] = {}
-        self.by_name: dict[str, list[str]] = {}
-        for cid, ch in chans.items():
-            for cs in callsigns(cid, *ch.names):
-                self.by_call.setdefault(cs, []).append(cid)
-            for n in [cid] + ch.names:
+    def __init__(self,chans: dict[str,GuideChannel],namespace=""):
+        self.by_id=chans
+        self.namespace=namespace
+        self.by_lower_id={}
+        self.by_tail={}
+        self.by_call={}
+        self.by_name={}
+        for cid,ch in chans.items():
+            self.by_lower_id.setdefault(cid.lower(),[]).append(cid)
+            if "-" in cid:
+                self.by_tail.setdefault(cid.rsplit("-",1)[-1].lower(),[]).append(cid)
+            for cs in callsigns(cid,*ch.names):
+                self.by_call.setdefault(cs,[]).append(cid)
+            for n in [cid]+ch.names:
                 for key in name_keys(n):
-                    self.by_name.setdefault(key, []).append(cid)
-        self.names = list(self.by_name)
+                    self.by_name.setdefault(key,[]).append(cid)
+        self.names=list(self.by_name)
 
-    def pick(self, cids: list[str]) -> str:
-        # Prefer the East/main feed over Pacific/West copies.
-        cids = sorted(set(cids), key=lambda c: (self.by_id[c].west, len(c), c))
-        return cids[0]
+    def compatible(self,cid,tvg_id,name,exact=False):
+        ch=self.by_id[cid]
+        a=[tvg_id,name]
+        b=[cid]+ch.names
+        for sig in (callsigns,subchannel_signature,country_signature,language_signature,feed_signature):
+            x,y=sig(*a),sig(*b)
+            if x and y and x!=y:
+                return False
+            if sig in (callsigns,subchannel_signature) and x!=y and (x or y):
+                return False
+            if sig==feed_signature and x!=y and (x or y) and not exact:
+                return False
+        return True
 
-    def match(self, tvg_id: str, name: str, url: str = "") -> tuple[str, str] | None:
-        if tvg_id and tvg_id in self.by_id:
-            return tvg_id, "id"
-        if tvg_id and tvg_id.lower() in self.by_lower_id:
-            return self.by_lower_id[tvg_id.lower()], "id"
-        for sid in stream_ids(url):
-            cid = self.by_lower_id.get(sid) or self.by_tail.get(sid)
+    def pick(self,cids,tvg_id,name,exact=False):
+        compatible=sorted({cid for cid in cids if self.compatible(cid,tvg_id,name,exact)})
+        return compatible[0] if len(compatible)==1 else None
+
+    def match(self,tvg_id,name,url=""):
+        if tvg_id:
+            cid=self.pick(self.by_lower_id.get(tvg_id.lower(),[]),tvg_id,name,True)
             if cid:
-                return cid, "stream id"
-        if USE_CALLSIGN and not SUBCHANNEL_RE.search(name):
-            calls = callsigns(tvg_id, name)
-            hits = [cid for cs in calls for cid in self.by_call.get(cs, [])]
-            if hits:
-                return self.pick(hits), "call sign"
-        for k in sorted(name_keys(name), key=len, reverse=True):
-            if k in self.by_name:
-                return self.pick(self.by_name[k]), "name"
-        key = clean_name(name)
-        if key and FUZZY_CUTOFF <= 1 and len(key) >= 4:
-            close = difflib.get_close_matches(key, self.names, n=3, cutoff=FUZZY_CUTOFF)
-            # Same first word, so "fox news" never matches "fox sports".
-            close = [c for c in close if c.split()[0] == key.split()[0]]
-            if close:
-                return self.pick(self.by_name[close[0]]), "fuzzy"
+                return cid,"id"
+        namespace=provider_namespace(url)
+        if namespace and self.namespace==namespace:
+            for sid in stream_ids(url):
+                cid=self.pick(self.by_lower_id.get(sid,[])+self.by_tail.get(sid,[]),tvg_id,name,True)
+                if cid:
+                    return cid,"stream id"
+        if USE_CALLSIGN:
+            hits=[cid for cs in callsigns(tvg_id,name) for cid in self.by_call.get(cs,[])]
+            cid=self.pick(hits,tvg_id,name)
+            if cid:
+                return cid,"call sign"
+        keys=name_keys(name)
+        exact_hits=[cid for k in keys for cid in self.by_name.get(k,[])]
+        cid=self.pick(exact_hits,tvg_id,name)
+        if cid:
+            return cid,"name"
+        if exact_hits:
+            return None  # ambiguous exact identity must not fall through to fuzzy
+        key=clean_name(name)
+        if FUZZY_CUTOFF<=1 and len(key)>=10 and len(key.split())>=2:
+            close=difflib.get_close_matches(key,self.names,n=3,cutoff=max(.97,FUZZY_CUTOFF))
+            close=[k for k in close if k.split()[0]==key.split()[0] and re.findall(r"\d+",k)==re.findall(r"\d+",key)]
+            if len(close)==1:
+                cid=self.pick(self.by_name[close[0]],tvg_id,name)
+                if cid:
+                    return cid,"fuzzy"
         return None
 
-
-# ------------------------------------------------------------ generic guide
+MATCH_CONFIDENCE = {"stream id":99,"id":98,"call sign":96,"name":90,"fuzzy":80}
 
 CATEGORY_RE = re.compile(rb"<category[^>]*>([^<]{1,60})</category>")
 TITLE_RE = re.compile(rb"<title[^>]*>([^<]{1,200})</title>")
@@ -489,7 +544,7 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
                 source_stats.append((url, "failed", 0, 0, ""))
                 continue
             try:
-                index = Index(read_channels(path))
+                index = Index(read_channels(path), provider_namespace(url + " " + next((lbl for lbl,u in epg_lines if u==url),"")))
             except Exception as err:
                 note = run.warn if url in {u for _, u in epg_lines} else log
                 note(f"guide: could not read {url} (not a valid XMLTV file?): {str(err)[:200]}")
@@ -535,11 +590,23 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
     # name-based matches from guides listed higher.
     for c in chans:
         hits = [(url, found[(c["key"], url)]) for url in c["candidates"] if (c["key"], url) in found]
-        exact = [h for h in hits if h[1][1] in ("id", "stream id")]
-        pick = (exact or hits)[:1]
-        if pick:
-            url, (cid, method) = pick[0]
-            result[c["key"]] = (url, cid, method)
+        hits.sort(key=lambda h: -MATCH_CONFIDENCE[h[1][1]])
+        if hits:
+            url, (cid, method) = hits[0]
+            # Equal-strength candidates with contradictory identities abstain.
+            meta = channel_meta[(url,cid)]
+            sig = (callsigns(cid,*meta.names),subchannel_signature(cid,*meta.names),feed_signature(cid,*meta.names),country_signature(cid,*meta.names))
+            conflict = False
+            for other_url,(other_id,other_method) in hits[1:]:
+                if MATCH_CONFIDENCE[other_method] != MATCH_CONFIDENCE[method]:
+                    break
+                other = channel_meta[(other_url,other_id)]
+                alt = (callsigns(other_id,*other.names),subchannel_signature(other_id,*other.names),feed_signature(other_id,*other.names),country_signature(other_id,*other.names))
+                if any(x and y and x!=y for x,y in zip(sig,alt)):
+                    conflict = True
+                    break
+            if not conflict and MATCH_CONFIDENCE[method]>=85:
+                result[c["key"]] = (url,cid,method)
 
     # Write the combined guide. Every channel gets its permanent id; channels
     # that share a guide entry each get their own copy of the listings.
@@ -583,24 +650,31 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
                     bodies.extend(generic_programmes(oid, c["name"], last_stop, win_end, align=False))
                 genre_count: dict[str, int] = {}
                 for raw in rows:
-                    for g in CATEGORY_RE.findall(raw):
-                        g = g.decode("utf-8", "replace").strip()
-                        if g:
-                            genre_count[g] = genre_count.get(g, 0) + 1
-                top = sorted(genre_count, key=lambda g: -genre_count[g])[:3]
-                ev = live_listings(rows)
+                    if b"No listings available for this channel" in raw:
+                        continue
+                    a = re.search(rb'start="([^"]+)"', raw)
+                    b = re.search(rb'stop="([^"]+)"', raw)
+                    st = parse_time(a.group(1).decode()) if a else None
+                    en = parse_time(b.group(1).decode()) if b else None
+                    minutes = max(1,min(720,int((en-st).total_seconds()/60))) if st and en else 1
+                    for genre in set(CATEGORY_RE.findall(raw)):
+                        genre = escape_back(genre.decode("utf-8","replace")).strip()
+                        if genre:
+                            genre_count[genre] = genre_count.get(genre,0)+minutes
+                top = sorted(genre_count,key=lambda g:-genre_count[g])[:3]
+                ev = live_listings(rows) if MATCH_CONFIDENCE[method]>=90 else []
                 if ev:
                     events_out[c["key"]] = ev
                 origin = "own playlist guide" if url not in epg_urls else \
                     next(lbl for lbl, u in epg_lines if u == url)
                 label = f"{origin} ({method})"
-                epg_map[c["key"]] = {"logo": meta.icon} if meta.icon else {}
-                if top:
-                    epg_map[c["key"]]["genres"] = top
+                epg_map[c["key"]] = {"logo":meta.icon,"guide_id":cid,"method":method,"source":origin,
+                                     "confidence":MATCH_CONFIDENCE[method],"verified":MATCH_CONFIDENCE[method]>=90,
+                                     "genre_minutes":genre_count,"genres":top}
             else:
                 out.write(f"<channel id={quoteattr(oid)}><display-name>{escape(c['name'])}</display-name></channel>\n")
                 bodies.extend(generic_programmes(oid, c["name"], win_start, win_end))
-                epg_map[c["key"]] = {}
+                epg_map[c["key"]] = {"method":"generic","confidence":0,"verified":False}
                 label = "generic guide"
                 generic_names.append(f"[{sources[c['order']][0]}] {c['name']}")
             methods[label] = methods.get(label, 0) + 1
@@ -613,7 +687,7 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
     MAP_FILE.parent.mkdir(parents=True, exist_ok=True)
     MAP_FILE.write_text(json.dumps(epg_map, indent=0, sort_keys=True) + "\n", encoding="utf-8")
     EVENTS_FILE.parent.mkdir(parents=True, exist_ok=True)
-    EVENTS_FILE.write_text(json.dumps(events_out, separators=(",", ":"), sort_keys=True) + "\n", encoding="utf-8")
+    EVENTS_FILE.write_text(json.dumps({"format":2,"channels":events_out}, separators=(",", ":"), sort_keys=True) + "\n", encoding="utf-8")
     log(f"guide: {sum(len(v) for v in events_out.values())} upcoming sports/live listings "
         f"on {len(events_out)} channels saved for live events")
     META_FILE.write_text(json.dumps({"built": int(time.time()), "plan": plan_hash(prep, epg_lines),

@@ -1174,7 +1174,8 @@ def live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
 def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
     now = events.utcnow()
     sched = events.Schedule(events.refresh_espn())
-    listings = events.load_json(events.GUIDE_EVENTS_FILE)
+    listing_data = events.load_json(events.GUIDE_EVENTS_FILE)
+    listings = listing_data.get("channels", {}) if listing_data.get("format") == 2 else {}
     old_state = events.load_json(events.STATE_FILE)
     state: dict[str, dict] = {}
     keep_keys = {e.url.split("|", 1)[0] for _, e in merged}
@@ -1187,12 +1188,14 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
         failed = verdict is not None and is_failure(verdict)
         good = key in keep_keys
         prev = old_state.get(key)
+        if prev and not prev.get("verified"):
+            prev = None  # invalidate pre-v2, potentially cross-sport state
         ev = events.find_event(e.name, listings.get(key), sched, now)
         include = ended = False
-        if ev:
+        if ev and ev.get("verified") and ev.get("confidence",0) >= 95:
             start = events.parse_iso(ev["start"]) or now
             if start > now:
-                include = True  # within the lead time: add early if its feed is not up
+                include = good or passed or events.is_event_feed(e.name)  # only dedicated feeds can be added early
             elif good or passed or (now - start) < grace or (prev and not failed):
                 include = True
         elif prev:
@@ -1210,14 +1213,16 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
         early = key not in keep_keys
         when = events.time_tag(ev["start"])
         title = ev.get("title") or ""
-        started = (events.parse_iso(ev["start"]) or now) <= now
-        head = "ENDED" if ended else "LIVE NOW" if started else when
+        started = ev.get("status") == "in_progress"
+        head = "ENDED" if ended else "LIVE NOW" if started else "DELAYED" if ev.get("status") == "delayed" else when
         tag = f"{head}: {title}" if title else head
         base = prev.get("base") if prev and prev.get("base") else e.name
         info = {"label": ev["label"], "start": ev["start"], "stop": ev.get("stop", ""), "title": title,
                 "base": base, "name": f"{base} | {tag}" if tag else base, "when": when,
-                "early": early, "feed": bool((prev or {}).get("feed") or early or events.is_event_feed(e.name))}
-        state[key] = {k: info[k] for k in ("label", "start", "stop", "title", "base", "feed")}
+                "early": early, "feed": bool((prev or {}).get("feed") or early or events.is_event_feed(e.name)),
+                "verified": True, "confidence": ev.get("confidence",95), "method": ev.get("method","retained verified event"),
+                "event_id": ev.get("event_id",""), "status": "completed" if ended else ev.get("status","unverified")}
+        state[key] = {k: info[k] for k in ("label", "start", "stop", "title", "base", "feed", "verified", "confidence", "method", "event_id", "status")}
         live[key] = info
     # Apply to the playlist list.
     # Channel names never change (TiviMate recordings and favorites follow

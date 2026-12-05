@@ -362,8 +362,8 @@
 },
 "http://23.237.104.106:8080/USA_E/index.m3u8": {
 "genres": [
-"Series",
 "Movie",
+"Series",
 "Comedy"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s10989_dark_360w_270h.png"
@@ -418,9 +418,7 @@
 },
 "http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8": {
 "genres": [
-"Music",
-"Series",
-"Talk"
+"Music"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s74635_dark_360w_270h.png"
 },
@@ -453,7 +451,7 @@
 "genres": [
 "Series",
 "Reality",
-"Romance"
+"House/garden"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s70387_dark_360w_270h.png"
 },
@@ -697,7 +695,12 @@
 "http://45.70.201.81:8000/play/a010/index.m3u8": {},
 "http://45.70.201.81:8000/play/a014/index.m3u8": {},
 "http://65.36.6.216:1935/live/kcwx.smil/playlist.m3u8": {},
-"http://66.242.170.53/hls/live/temp/index.m3u8": {},
+"http://66.242.170.53/hls/live/temp/index.m3u8": {
+"genres": [
+"Politics"
+],
+"logo": "http://dtil.tmsimg.com/sources/generic/generic_sources_h3.png"
+},
 "http://72.46.118.193/Laff/index.m3u8": {
 "genres": [
 "Series",
@@ -718,17 +721,17 @@
 },
 "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8": {
 "genres": [
-"Sports talk",
 "News",
+"Sports talk",
 "Football"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s10179_dark_360w_270h.png"
 },
 "http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8": {
 "genres": [
-"Football",
 "Sports",
-"Series"
+"Series",
+"Football"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s45654_dark_360w_270h.png"
 },
@@ -2295,9 +2298,7 @@
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/60492ee6375a3900079a158c/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a7813-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=0a5ee5c0-cf2f-4c9d-994a-521b3191de6e": {
 "logo": "https://provider-static.plex.tv/epg/cms/production/53d7cc91-9e94-4192-9b0b-c13e05c8e09d/nosey-escandalos_color.png"
 },
-"http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/60492fdd9989d30007ccd30a/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c26f5a5-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=5f89b39e-273a-43e4-8664-6b0d3d3b0fef": {
-"logo": "https://provider-static.plex.tv/epg/cms/production/5e247c07-7b64-422a-87e5-b07091c15702/beIN_SPORTS_XTRA_EN_ESPAN__OL_LOGO.png"
-},
+"http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/60492fdd9989d30007ccd30a/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c26f5a5-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=5f89b39e-273a-43e4-8664-6b0d3d3b0fef": {},
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/60493283ffc52f000710edae/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c26f5a3-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=85e80dc7-d7c2-49ee-b346-20b976b1db9b": {},
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/60511efd71ec430007f50d97/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a29f6-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=e048dd46-54cc-485e-b0d7-5ee578a0a861": {},
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/6051201a0aa8a70007c24a2a/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a29f4-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=7fc7013e-e998-4f7a-8d41-f74aa6395d00": {},
@@ -3775,8 +3776,8 @@
 "http://tvsen5.aynascope.net/willowhd/index.m3u8": {},
 "http://tvsen7.aynascope.net/espn/index.m3u8": {
 "genres": [
-"Sports talk",
 "News",
+"Sports talk",
 "Football"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s10179_dark_360w_270h.png"
@@ -3993,8 +3994,8 @@
 "https://247wlive.foxweather.com/stream/index.m3u8": {
 "genres": [
 "Bingeworthy",
-"News",
-"Weather"
+"Weather",
+"News"
 ],
 "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fox-weather-us.png"
 },
@@ -4749,12 +4750,13 @@
 "https://abcnews-streams.akamaized.net/hls/live/2023569/abcnews10/master.m3u8": {},
 "https://accuweather-xumo.amagi.tv/playlist.m3u8": {},
 "https://admin.formaturamaxi.com.br/ncaa.m3u8": {},
-"https://admin.formaturamaxi.com.br/ncaa2.m3u8": {},
 "https://admin.formaturamaxi.com.br/ncaa3.m3u8": {},
 "https://admin2.formaturamaxi.com.br/arsenal.m3u8": {},
 "https://admin2.formaturamaxi.com.br/beines.m3u8": {},
 "https://admin2.formaturamaxi.com.br/f1.m3u8": {},
+"https://admin2.formaturamaxi.com.br/nba.m3u8": {},
 "https://admin2.formaturamaxi.com.br/nba2.m3u8": {},
+"https://admin2.formaturamaxi.com.br/nbaalt.m3u8": {},
 "https://admin2.formaturamaxi.com.br/nhl4.m3u8": {},
 "https://admin2.formaturamaxi.com.br/one.m3u8": {},
 "https://admin2.formaturamaxi.com.br/peacock.m3u8": {},
@@ -4789,9 +4791,7 @@
 "https://aegis-cloudfront-1.tubi.video/0094c1fc-7c41-45d0-af7a-6bbb62d6cd6e/playlist.m3u8": {
 "logo": "https://canvas-lb.tubitv.com/opts/W9ioP8rN2WZEdQ==/9804e812-0cda-4c43-b18e-ed951546a0b6/CHgQeDoFMS4xLjlAAQ=="
 },
-"https://aegis-cloudfront-1.tubi.video/01f6c149-449b-4248-8bda-2278799205ec/playlist.m3u8": {
-"logo": "https://provider-static.plex.tv/epg/cms/production/5e247c07-7b64-422a-87e5-b07091c15702/beIN_SPORTS_XTRA_EN_ESPAN__OL_LOGO.png"
-},
+"https://aegis-cloudfront-1.tubi.video/01f6c149-449b-4248-8bda-2278799205ec/playlist.m3u8": {},
 "https://aegis-cloudfront-1.tubi.video/0383cf2d-1ca5-4765-aa18-ba81329a7b05/playlist.m3u8": {
 "logo": "https://canvas-lb.tubitv.com/opts/7P1PhF9IBvHjcw==/6693c612-32f8-4e02-be56-0029a4576cb2/CHgQeDoFMS4xLjlAAQ=="
 },
@@ -5584,8 +5584,8 @@
 "https://amg01542-foxweatherllc-foxweather-xumo-ve91o.amagi.tv/playlist.m3u8": {
 "genres": [
 "Bingeworthy",
-"News",
-"Weather"
+"Weather",
+"News"
 ],
 "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fox-weather-us.png"
 },
@@ -5955,8 +5955,8 @@
 "https://apollo.production-public.tubi.io/live/ac-wftx.m3u8": {},
 "https://apollo.production-public.tubi.io/live/ac-wfxt.m3u8": {
 "genres": [
-"News",
 "Series",
+"News",
 "Newsmagazine"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s28719_dark_360w_270h.png"
@@ -6016,8 +6016,8 @@
 "https://apollo.production-public.tubi.io/live/fox-sports.m3u8": {
 "genres": [
 "News",
-"Performing Arts",
-"Talk Shows"
+"Soaps",
+"Environmental"
 ],
 "logo": "https://cdn.tvpassport.com/image/station/240x135/v2/s110839_h15_aa.png"
 },
@@ -6481,8 +6481,8 @@
 },
 "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionmystery-tablo/playlist.m3u8": {
 "genres": [
-"News",
 "Series",
+"News",
 "Newsmagazine"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s28719_dark_360w_270h.png"
@@ -6870,8 +6870,8 @@
 },
 "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cfae/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmFlOjE3OTY0Mzc4MDUwMTU6Y2RubGl2ZXR2LnR2OmFmYzA4YjZiYjFjOWU3N2UuN2MxOThmMWE5NDRjM2RlODNiZjE4NjIyMmMyOTRiZDlmZWI0OWI1MmNkZDJmZDIxZGUzYjY0N2E1NjZmOTU5Yw": {
 "genres": [
-"News",
 "Series",
+"News",
 "Newsmagazine"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s28719_dark_360w_270h.png"
@@ -7084,12 +7084,6 @@
 "https://chatgpt.hereisman.net/playlist/61790/load-playlist": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://chatgpt.hereisman.net/playlist/61797/load-playlist-multi": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://chatgpt.hereisman.net/playlist/61798/load-playlist-multi": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
 "https://chatgpt.hereisman.net/playlist/61799/load-playlist": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
@@ -7102,26 +7096,57 @@
 "https://chatgpt.hereisman.net/playlist/61802/load-playlist": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://chatgpt.hereisman.net/playlist/61803/load-playlist": {},
+"https://chatgpt.hereisman.net/playlist/61803/load-playlist": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
 "https://chatgpt.hereisman.net/playlist/61804/load-playlist": {},
-"https://chatgpt.hereisman.net/playlist/61805/load-playlist": {},
-"https://chatgpt.hereisman.net/playlist/61806/load-playlist": {},
-"https://chatgpt.hereisman.net/playlist/61807/load-playlist": {},
-"https://chatgpt.hereisman.net/playlist/61808/load-playlist": {},
-"https://chatgpt.hereisman.net/playlist/61809/load-playlist": {},
-"https://chatgpt.hereisman.net/playlist/61810/load-playlist": {},
-"https://chatgpt.hereisman.net/playlist/61811/load-playlist": {},
-"https://chatgpt.hereisman.net/playlist/61812/load-playlist": {},
-"https://chatgpt.hereisman.net/playlist/61813/load-playlist": {},
-"https://chatgpt.hereisman.net/playlist/61814/load-playlist": {},
-"https://chatgpt.hereisman.net/playlist/61815/load-playlist": {},
-"https://chatgpt.hereisman.net/playlist/61816/load-playlist": {},
-"https://chatgpt.hereisman.net/playlist/61817/load-playlist": {},
-"https://chatgpt.hereisman.net/playlist/61818/load-playlist": {},
-"https://chatgpt.hereisman.net/playlist/61820/load-playlist": {},
+"https://chatgpt.hereisman.net/playlist/61805/load-playlist": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://chatgpt.hereisman.net/playlist/61806/load-playlist": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://chatgpt.hereisman.net/playlist/61807/load-playlist": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://chatgpt.hereisman.net/playlist/61808/load-playlist": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://chatgpt.hereisman.net/playlist/61809/load-playlist": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://chatgpt.hereisman.net/playlist/61810/load-playlist": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://chatgpt.hereisman.net/playlist/61811/load-playlist": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://chatgpt.hereisman.net/playlist/61812/load-playlist": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://chatgpt.hereisman.net/playlist/61813/load-playlist": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
+},
+"https://chatgpt.hereisman.net/playlist/61815/load-playlist": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://chatgpt.hereisman.net/playlist/61816/load-playlist": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://chatgpt.hereisman.net/playlist/61817/load-playlist": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://chatgpt.hereisman.net/playlist/61818/load-playlist": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://chatgpt.hereisman.net/playlist/61820/load-playlist": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://chatgpt.hereisman.net/playlist/61821/load-playlist": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+},
 "https://chatgpt.hereisman.net/playlist/61822/load-playlist": {},
-"https://chatgpt.hereisman.net/playlist/61823/load-playlist": {},
-"https://chatgpt.hereisman.net/playlist/61824/load-playlist": {},
+"https://chatgpt.hereisman.net/playlist/61826/load-playlist": {},
 "https://cheddar-us.samsung.wurl.tv/playlist.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3504714A_20260610T182304SQUARE.png"
 },
@@ -7181,7 +7206,7 @@
 "genres": [
 "Series",
 "Crime drama",
-"Thriller"
+"Mystery"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s102148_dark_360w_270h.png"
 },
@@ -8136,9 +8161,7 @@
 ],
 "logo": "https://images.vizio.com/api/imageid/1648021508/600/130?quality=80"
 },
-"https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8": {
-"logo": "https://provider-static.plex.tv/epg/cms/production/5e247c07-7b64-422a-87e5-b07091c15702/beIN_SPORTS_XTRA_EN_ESPAN__OL_LOGO.png"
-},
+"https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8": {},
 "https://dc6v647pwrp79.cloudfront.net/matjr.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4500002UB_20260421T141738SQUARE.png"
 },
@@ -8397,31 +8420,7 @@
 },
 "https://edge1.lifestreamcdn.com/live/geb/playlist.m3u8": {},
 "https://edge1.lifestreamcdn.com/live/impactroku1/index.m3u8": {},
-"https://edge2.candyshop.st/live3/tv401875824/index.m3u8?st=3AZkV3sJIDKdDFOHKHjpEw&e=1796430613": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://edge2.candyshop.st/live3/tv401875826/index.m3u8?st=oHAH5rmelSCAUhT47YI6OA&e=1796430612": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://edge2.candyshop.st/live3/tv401876064/index.m3u8?st=3-lYUOecmvovGAFZQ-jWwg&e=1796430614": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://edge2.candyshop.st/live3/tv401876065/index.m3u8?st=pU98iW2vtZ1MP0i43cFTlw&e=1796430614": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://edge2.candyshop.st/live3/tv401876066/index.m3u8?st=tK06rHpeNqhhS8PM2hqhrA&e=1796430615": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
 "https://edge2.candyshop.st/live3/tv401876378/index.m3u8?st=UklalzWfXFc0sRycSemT1A&e=1796434213": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://edge2.candyshop.st/live3/tv401876676/index.m3u8?st=Z9SbGJoNXC3Lf5-73JEgkQ&e=1796430611": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://edge2.candyshop.st/live3/tv401876677/index.m3u8?st=fiJhK3b0Gpf8peU3Y2IKVQ&e=1796430610": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://edge2.candyshop.st/live3/tv401876680/index.m3u8?st=G_8vfxce_yOcN3BpBBDCFw&e=1796430609": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://edge2.candyshop.st/live3/tv401880116/index.m3u8?st=A_vE_imDXWSsdjbVoROnSQ&e=1796434216": {
@@ -8442,18 +8441,6 @@
 "https://edge3.candyshop.st/live3/tv401874984/index.m3u8?st=uFAWB1-mU9DnlOCOh1_Xiw&e=1796434212": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://edge3.candyshop.st/live3/tv401875522/index.m3u8?st=K6DCCnZkDeLdq5T7B9m6Ww&e=1796430611": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://edge3.candyshop.st/live3/tv401876679/index.m3u8?st=5QUY3fUlbOrAo0y5fPj9Hw&e=1796430609": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://edge3.candyshop.st/live3/tv401876681/index.m3u8?st=0-caVSe3XWOqZUf0y1WGyg&e=1796430608": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://edge3.candyshop.st/live3/tv401876682/index.m3u8?st=uWVnRshCmbDOfyaRL3VGiQ&e=1796430607": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
 "https://edge3.candyshop.st/live3/tv401878515/index.m3u8?st=bEMganwPpJu9qHwv2XIUiw&e=1796432411": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
@@ -8470,6 +8457,9 @@
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://edge3.candyshop.st/live3/tv401892855/index.m3u8?st=uq4WUFhr2QxLvIJFD-zJgw&e=1796437807": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
+},
+"https://edge3.candyshop.st/live3/tv401892856/index.m3u8?st=CwHlrnr6u3iNSySmWWRdeA&e=1796441407": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
 },
 "https://edge3.candyshop.st/live3/tv401933793/index.m3u8?st=7zfAxJKDcOEqGoxVDsvOMw&e=1796432410": {
@@ -8542,7 +8532,7 @@
 "genres": [
 "Series",
 "Crime drama",
-"Thriller"
+"Mystery"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s102148_dark_360w_270h.png"
 },
@@ -8805,8 +8795,8 @@
 "https://jmp2.uk/plu-580e87ff497c73ba2f321dd3.m3u8": {
 "genres": [
 "Comedy",
-"Series",
-"Movie"
+"Movie",
+"Series"
 ],
 "logo": "https://images.pluto.tv/channels/580e87ff497c73ba2f321dd3/colorLogoPNG.png"
 },
@@ -8961,7 +8951,7 @@
 "genres": [
 "Movie",
 "Drama",
-"Inspirational Drama"
+"Historical Drama"
 ],
 "logo": "https://images.pluto.tv/channels/5b4e92e4694c027be6ecece1/colorLogoPNG.png"
 },
@@ -8991,7 +8981,7 @@
 "genres": [
 "Series",
 "Science fiction",
-"Zombies"
+"Supernatural Sci-Fi"
 ],
 "logo": "https://images.pluto.tv/channels/5b4fc274694c027be6ed3eea/colorLogoPNG.png"
 },
@@ -8999,15 +8989,15 @@
 "genres": [
 "Movie",
 "Action",
-"Thriller"
+"Science fiction"
 ],
 "logo": "https://images.pluto.tv/channels/5b64a245a202b3337f09e51d/colorLogoPNG_1756834917957.png"
 },
 "https://jmp2.uk/plu-5ba3fb9c4b078e0f37ad34e8.m3u8": {
 "genres": [
 "Movie",
-"Action",
-"Comedy"
+"Comedy",
+"Action"
 ],
 "logo": "https://images.pluto.tv/channels/5ba3fb9c4b078e0f37ad34e8/colorLogoPNG.png"
 },
@@ -9253,7 +9243,7 @@
 "genres": [
 "Series",
 "Comedy",
-"Foreign Comedies"
+"Documentary"
 ],
 "logo": "https://images.pluto.tv/channels/5cf96dad1652631e36d43320/colorLogoPNG_1731837238379.png"
 },
@@ -9833,7 +9823,7 @@
 "genres": [
 "Movie",
 "Drama",
-"Action"
+"Thriller"
 ],
 "logo": "https://images.pluto.tv/channels/5f4d86f519358a00072b978e/colorLogoPNG.png"
 },
@@ -11010,7 +11000,7 @@
 "genres": [
 "Movie",
 "Action",
-"Independent Drama"
+"Thriller"
 ],
 "logo": "https://images.pluto.tv/channels/663946c1b18d700008d9c168/colorLogoPNG_1759338795452.png"
 },
@@ -11743,58 +11733,58 @@
 "https://khala.futvivosk.com/global/amazon1/index.m3u8?token=186ada4b3280549a7f3be54319d11be114b6ec62-35-1796461209-1796407209": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
-"https://khala.futvivosk.com/global/amazon1/index.m3u8?token=509d2ceaadfb246f32f70b329b17c5814691f0b1-60-1796455817-1796401817": {
+"https://khala.futvivosk.com/global/amazon1/index.m3u8?token=cd9948e94a4329a98c96fc79b0796f1ef43e1dec-e6-1796475617-1796421617": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
-"https://khala.futvivosk.com/global/amazon2/index.m3u8?token=a45e3d3864ab465df72457ebaf41995c0ffd7356-fa-1796455817-1796401817": {
+"https://khala.futvivosk.com/global/amazon2/index.m3u8?token=cb3aa452caa8e3275e0cc63137de24e40bf629e9-2b-1796475617-1796421617": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
 "https://khala.futvivosk.com/global/amazon2/index.m3u8?token=cf5d1b335137be8b9c88463d7fea321e1035e6ce-fd-1796461210-1796407210": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
-"https://khala.futvivosk.com/global/appletv1/index.m3u8?token=a9efef44aa8d2a18cffb8a93b2a6f79e135f366f-63-1796455816-1796401816": {
+"https://khala.futvivosk.com/global/appletv1/index.m3u8?token=8d974486ce24eaf93971379e32f36c425998c083-e4-1796475616-1796421616": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/canal5mx/index.m3u8?token=630ae58aa0c2dca92aef14856fd15b16d734f1ae-72-1796455817-1796401817": {
+"https://khala.futvivosk.com/global/canal5mx/index.m3u8?token=9d93079ada872addf7457ee0d4165ea04200cacb-17-1796475617-1796421617": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/canal9mx/index.m3u8?token=6cd5c1a3232885e64f1a3a7a149698a3d08012c2-9f-1796108415-1796054415": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/daznf1/index.m3u8?token=52f4f1c550be0b946bf963b9b24093dcf788ef35-00-1796455818-1796401818": {
+"https://khala.futvivosk.com/global/daznf1/index.m3u8?token=08ce973beb87a03a17f281678a35b520b97419c9-96-1796475619-1796421619": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/daznf1/index.m3u8?token=62f13b36c693521b70913c80783a8940d89b47b8-b6-1796455819-1796401819": {
+"https://khala.futvivosk.com/global/daznf1/index.m3u8?token=c41ac20d3ecd466ffae2a06a9c4a8c8e1a2f0691-c0-1796475618-1796421618": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/disney1/index.m3u8?token=2d82958690a70b40ccc8e1c8afd18c2a5e9db2cf-62-1796108413-1796054413": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney1/index.m3u8?token=977b331b26840bcc61efe3961c1f4a446bce57b1-bb-1796455810-1796401810": {
+"https://khala.futvivosk.com/global/disney1/index.m3u8?token=32d2a9544e3e04b23280aac2b6ffb26bcd96c12d-dc-1796475610-1796421610": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney1/index.m3u8?token=ecb3dc7911b51ca470d7fc8b2e3b5878710c153b-4e-1796455818-1796401818": {
+"https://khala.futvivosk.com/global/disney1/index.m3u8?token=da5b4820055919849a5c66889210052707450fa4-77-1796475617-1796421617": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/disney10/index.m3u8?token=1add95f76edae7f7a20e738bfadf3837f533975f-19-1796461207-1796407207": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney10/index.m3u8?token=2c43fb66b8d2d6bf268daef3863fd09b2c703d4f-98-1796455807-1796401807": {
+"https://khala.futvivosk.com/global/disney10/index.m3u8?token=7fdd6cc1cec37f9deca7bd46ad0af2d158ce18aa-04-1796475608-1796421608": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://khala.futvivosk.com/global/disney11/index.m3u8?token=1d50e75eec90af6754d65a4b85702928b4fee4a0-09-1796475608-1796421608": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/disney11/index.m3u8?token=669864636b9381be7fa6b9147bde169c310f86bb-26-1796461208-1796407208": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney11/index.m3u8?token=e06266a8072a0c85f50a937b8b9aac636ea708f4-d4-1796455807-1796401807": {
+"https://khala.futvivosk.com/global/disney12/index.m3u8?token=232f92c59d18aed751216965a17fe8064eb14418-50-1796475608-1796421608": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/disney12/index.m3u8?token=459c42cae08dd8a268578f72fea8779bf2418ec1-aa-1796461208-1796407208": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney12/index.m3u8?token=d6a10d650f26cabe5c7318c082b80b0663cb4127-3c-1796455808-1796401808": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://khala.futvivosk.com/global/disney13/index.m3u8?token=6f0183829a7a589a0a1b28cb1fb354742ccca029-ae-1796455808-1796401808": {
+"https://khala.futvivosk.com/global/disney13/index.m3u8?token=00b823f6ec004cc6ea3c7661262a35c8317f1eaf-b9-1796475608-1796421608": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/disney13/index.m3u8?token=7ab5416ec61bc51c95105cd95ff0d4945bcbd289-71-1796461208-1796407208": {
@@ -11803,100 +11793,97 @@
 "https://khala.futvivosk.com/global/disney14/index.m3u8?token=24d3ee3b6c9dab5faf1445e8082c1ab92bc3def3-ed-1796461208-1796407208": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney14/index.m3u8?token=8bc7acfe6a846cec8da205902511a64bc2b4fd2b-7e-1796455808-1796401808": {
+"https://khala.futvivosk.com/global/disney14/index.m3u8?token=cfc3aec8bf8549f793cf0dd0be4a2df71510fa90-65-1796475608-1796421608": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney15/index.m3u8?token=71e7da6c437def633822077afe3aa1d49f07c034-b5-1796455813-1796401813": {
+"https://khala.futvivosk.com/global/disney15/index.m3u8?token=883610e4bccc166e1b9b2d2c5bffd714cd1d1368-99-1796475613-1796421613": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney16/index.m3u8?token=6bfcf3dc5f21ad45a98c5d677831793b5b9a3923-41-1796455813-1796401813": {
+"https://khala.futvivosk.com/global/disney16/index.m3u8?token=7eebc01f318f86ebb2fe3fdfe47454f74c316cc1-7e-1796475613-1796421613": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney17/index.m3u8?token=f11888c060c074029d208d42f3f883c29c08f7a6-c2-1796455814-1796401814": {
+"https://khala.futvivosk.com/global/disney17/index.m3u8?token=2e5af055445108274f6ef6c1e269dffbbb173b0e-cd-1796475614-1796421614": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney18/index.m3u8?token=42f30cfad94b6ec7fdf09f66eb15cbffda81ef99-7d-1796455814-1796401814": {
+"https://khala.futvivosk.com/global/disney18/index.m3u8?token=37c369868087bb803881016d0f7c66890c517d92-7b-1796475614-1796421614": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney19/index.m3u8?token=058eef1652fb4390cc0e6553e00cf9719d2cfbf3-0f-1796455810-1796401810": {
+"https://khala.futvivosk.com/global/disney19/index.m3u8?token=6d70de6bfb751e3b5ca11a38fa0dfddeaec6dce3-f3-1796475611-1796421611": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/disney2/index.m3u8?token=3a91ab0a07fd1b812d2286a9c11123b185d5b5ec-f2-1796108416-1796054416": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney2/index.m3u8?token=77b353d808e680f376f0b32bbce1174dd874cc95-e9-1796455818-1796401818": {
+"https://khala.futvivosk.com/global/disney2/index.m3u8?token=7a04e91a9e6c53519c1fe25292579859ef246b55-37-1796475609-1796421609": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney2/index.m3u8?token=cb915b3bbb9a72862878dd183d7b4ba4a6eeb3fc-74-1796455808-1796401808": {
+"https://khala.futvivosk.com/global/disney2/index.m3u8?token=7f66eedc52bf03c658d7c8a76665bcf6a48fb04b-43-1796475618-1796421618": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney20/index.m3u8?token=14b6999c8d69d77911c4099a836cc83144d32e63-f3-1796455814-1796401814": {
+"https://khala.futvivosk.com/global/disney20/index.m3u8?token=b949075fdf59e7625c02a482d8dc8a86e6c47e2a-ed-1796475615-1796421615": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney21/index.m3u8?token=2882792e1d44649d8a0f5114b648789743c20301-b2-1796455807-1796401807": {
+"https://khala.futvivosk.com/global/disney22/index.m3u8?token=a3480e66a1bd04b21b9c3fbde5ff67863e566a61-32-1796475608-1796421608": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney22/index.m3u8?token=56a8f505eb650417a4600baf7d18fce86afa4117-c4-1796455808-1796401808": {
+"https://khala.futvivosk.com/global/disney23/index.m3u8?token=2926cfaa6353d6d20a4a3a0cfbe296772813bf3f-ee-1796475609-1796421609": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney23/index.m3u8?token=24e7a74b53aef8e241b9ce6d3831fbdd09d63af5-af-1796455809-1796401809": {
+"https://khala.futvivosk.com/global/disney24/index.m3u8?token=7e4bdd749161c87570ae0c258a48c189c84fc454-67-1796475615-1796421615": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney24/index.m3u8?token=e1691b96a3efa54f959bd7e6534a0786f2061140-18-1796455815-1796401815": {
+"https://khala.futvivosk.com/global/disney25/index.m3u8?token=056073b2761b3ed66652224edebdbca87fe04227-ee-1796475611-1796421611": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney25/index.m3u8?token=eed1832e08c65513db98ae65880d19d17055863e-c0-1796455811-1796401811": {
+"https://khala.futvivosk.com/global/disney26/index.m3u8?token=957a95506d3e60c6f39e9aafbfb701051e160eb2-fe-1796475614-1796421614": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney26/index.m3u8?token=6d8485f523300c3a3a10de5a4c9f321fbf63c231-83-1796455814-1796401814": {
+"https://khala.futvivosk.com/global/disney27/index.m3u8?token=5cc700b820785360ee76dbd937fbcba356cebbff-e9-1796475608-1796421608": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney27/index.m3u8?token=af02e1c8631d35007f23d93ee3d88105837dd61a-29-1796455808-1796401808": {
+"https://khala.futvivosk.com/global/disney28/index.m3u8?token=e837622d794a5c88d5ada8737252d5c955397f32-96-1796475615-1796421615": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney28/index.m3u8?token=d54247e8fcd111eb656807814eb13fc30f030989-9c-1796455815-1796401815": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://khala.futvivosk.com/global/disney29/index.m3u8?token=0d0bbb505eb0a972f14bba438891b657ccfb5d92-4e-1796455807-1796401807": {
+"https://khala.futvivosk.com/global/disney29/index.m3u8?token=4261e5208808e9540e2c09bb0965187ec76ca25e-9e-1796475608-1796421608": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/disney3/index.m3u8?token=093b75123b8e1896216f5c170e0b522bb575c4dd-57-1796108414-1796054414": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney3/index.m3u8?token=0e6cd67ee0546e93cdfbfd3c935ce327fc97d203-3c-1796455808-1796401808": {
+"https://khala.futvivosk.com/global/disney3/index.m3u8?token=1428252b62f8d8b201ee4a98e77e449d6b00bab3-11-1796475609-1796421609": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney3/index.m3u8?token=ade56f91017c37e9efeb0284491670f898e69b4c-56-1796455818-1796401818": {
+"https://khala.futvivosk.com/global/disney3/index.m3u8?token=ec2bfb34aad127bc34b68e971b972b002bb1d993-88-1796475618-1796421618": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney30/index.m3u8?token=b16925673b0ff8b5cba5094500637e0375b8830f-08-1796455815-1796401815": {
+"https://khala.futvivosk.com/global/disney30/index.m3u8?token=0c8da9ca6dfb1f49ecdec7a5e12ceb0b450573ea-3a-1796475615-1796421615": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney4/index.m3u8?token=9b0f62ca7ff5d80cf8d1e8d2e68ee0ba16d44b40-94-1796455809-1796401809": {
+"https://khala.futvivosk.com/global/disney4/index.m3u8?token=1f0e61d12333bd3e63e0f83967b283dd9f2ec0b3-3b-1796475613-1796421613": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://khala.futvivosk.com/global/disney4/index.m3u8?token=91e3f852ad6791709d6984be73288b25ac6e8079-26-1796475609-1796421609": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/disney4/index.m3u8?token=d31a86d2cf35e59d73d3d88b9ebb3fe244a79666-7d-1796108413-1796054413": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney4/index.m3u8?token=d857565df29318c6fee6a23102468feceaabf3be-88-1796455813-1796401813": {
+"https://khala.futvivosk.com/global/disney5/index.m3u8?token=2234d14cbd632b67f0e14cbe7f41947bbd113d66-f5-1796475612-1796421612": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney5/index.m3u8?token=0c4aca4617da5501979defa11639d685528bbf2c-a1-1796455809-1796401809": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://khala.futvivosk.com/global/disney5/index.m3u8?token=5d6c3ed43c6d0471446e43d6aa6b9d6bff450c6d-3f-1796455812-1796401812": {
+"https://khala.futvivosk.com/global/disney5/index.m3u8?token=93c26e0b9f380fe55edd6a6a47cbb2bd73c4f50d-e4-1796475609-1796421609": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/disney5/index.m3u8?token=ba3a034b85abefc24878715e23c44ec237e6f268-fc-1796108418-1796054418": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
 },
-"https://khala.futvivosk.com/global/disney6/index.m3u8?token=1737eea84dc6376a77a5236a53a232745a7e773c-ab-1796455811-1796401811": {
+"https://khala.futvivosk.com/global/disney6/index.m3u8?token=1d765b5a42d632a4469a77150d1ffe9f187ed5b1-16-1796475611-1796421611": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/disney6/index.m3u8?token=b19f48ab49a48ee853f8fe4bbeea51bae889dde5-71-1796108418-1796054418": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
 },
-"https://khala.futvivosk.com/global/disney6/index.m3u8?token=ce9a0bb9af498cb47a3998ef013ba58438175d7a-a3-1796455818-1796401818": {
+"https://khala.futvivosk.com/global/disney6/index.m3u8?token=f33a09cbb5928965a2930ffa3f37d7d360a29726-d2-1796475618-1796421618": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/disney7/index.m3u8?token=1b0a4554b870e3321cab77ccf51345feb454f991-f4-1796461207-1796407207": {
@@ -11905,46 +11892,46 @@
 "https://khala.futvivosk.com/global/disney7/index.m3u8?token=317c390dea6e5fa9ae6a04bad59ebc6acf1b2c51-af-1796108416-1796054416": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
-"https://khala.futvivosk.com/global/disney7/index.m3u8?token=531a369ddb161f92a88ce043f21fd2604bf3161b-24-1796455819-1796401819": {
+"https://khala.futvivosk.com/global/disney7/index.m3u8?token=b37bc992a64f6b1aa08785c3ca7e05dbe5dd127c-3b-1796475614-1796421614": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney7/index.m3u8?token=a04b0c4c17240118dbb46c4a76ef10708ad3753b-69-1796455814-1796401814": {
+"https://khala.futvivosk.com/global/disney7/index.m3u8?token=c6141407a2a1aa04aba6bc3155dd24a36a9863dc-1b-1796475619-1796421619": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/disney8/index.m3u8?token=0fed48d1526cf6c5945eb4fb03ab08a3b89bb9b7-c4-1796108418-1796054418": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
 },
+"https://khala.futvivosk.com/global/disney8/index.m3u8?token=b2282de33c19c41664be1cd030d62ee8d2e3ea5f-bd-1796475615-1796421615": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
 "https://khala.futvivosk.com/global/disney8/index.m3u8?token=d9213caa053958f479f3778a4b9851fbe9aefbaa-eb-1796461207-1796407207": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney8/index.m3u8?token=dd1f8ea83205c0118ce995909499b94e56e95148-9b-1796455819-1796401819": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://khala.futvivosk.com/global/disney8/index.m3u8?token=e05ed50cb4e9558d1f95538fad226ce7251a9931-70-1796455815-1796401815": {
+"https://khala.futvivosk.com/global/disney8/index.m3u8?token=e87c96e660e2c77604109226d8d84b55d11ae418-94-1796475619-1796421619": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/disney9/index.m3u8?token=1b7081174f89d7b1629971c20b9af63785918f2d-5c-1796108417-1796054417": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
-"https://khala.futvivosk.com/global/disney9/index.m3u8?token=bd2a2cf93429f5d8e4ce891e0b03d132c15addd1-03-1796455819-1796401819": {
+"https://khala.futvivosk.com/global/disney9/index.m3u8?token=75d5a29c63867cff96e31186acabbc3bf2df56dc-4d-1796475619-1796421619": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/disney9/index.m3u8?token=e50f3252c32837776eacf8e07b09b81aaa174191-c9-1796455809-1796401809": {
+"https://khala.futvivosk.com/global/disney9/index.m3u8?token=bed5d824d2f98a2071c27cfabea60d9b529a8fb6-0d-1796475609-1796421609": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/disney9/index.m3u8?token=f5488708151344ba35668158c0286c9e8f463ed5-6d-1796461207-1796407207": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/dsports/index.m3u8?token=37434b22f6f3db04a3bf3cbb2b81f5f2b1b5f13f-33-1796455810-1796401810": {
+"https://khala.futvivosk.com/global/dsports/index.m3u8?token=7dc83061785a03b6a0fb8a3d13968a36475dc3ea-a6-1796475612-1796421612": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/dsports/index.m3u8?token=4ea22bfec5108669c3444673933494fed435a371-77-1796455812-1796401812": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://khala.futvivosk.com/global/dsports/index.m3u8?token=62c5e1f3030d4afefba78e826d60558b449efbde-eb-1796455812-1796401812": {
+"https://khala.futvivosk.com/global/dsports/index.m3u8?token=8f84dce6f76b62e91f49c9fd6e19bc586ac0693e-80-1796475612-1796421612": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/dsports/index.m3u8?token=ae21218ea552a9b3ed5e4f1ab14fde8ed49df100-01-1796108414-1796054414": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://khala.futvivosk.com/global/dsports/index.m3u8?token=fbabcc16c1ef3c6e44793982084d8af8df01d0ed-46-1796475610-1796421610": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/dsports2/index.m3u8?token=14fc0f590c3fb5c32a6dde3982f21e3aab1ccacd-32-1796108415-1796054415": {
@@ -11968,34 +11955,31 @@
 "https://khala.futvivosk.com/global/dsportsplus/index.m3u8?token=d9a395e61fcaf3cdb0dba364ab9583d7d740f2fb-ab-1796108415-1796054415": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/espn/index.m3u8?token=20ca3de59e88632c83c392cab8f2b972e097d660-88-1796455811-1796401811": {
+"https://khala.futvivosk.com/global/espn/index.m3u8?token=08a6e57a1790df58b036a4eab31889c1afd3fc32-0c-1796475613-1796421613": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/espn/index.m3u8?token=4c8978bc8c2932f200d5f23e54133818ca0ff946-e7-1796455813-1796401813": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://khala.futvivosk.com/global/espn/index.m3u8?token=70ba51f7c55202c7079395394663120b43f85c68-11-1796455819-1796401819": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://khala.futvivosk.com/global/espn/index.m3u8?token=7cafa1713660b61ecbcbdafca33b9c3da7eb4331-c7-1796455809-1796401809": {
+"https://khala.futvivosk.com/global/espn/index.m3u8?token=2aa162537309ae871eaa0665fcd2f277d2ca1d65-3d-1796475613-1796421613": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/espn/index.m3u8?token=978eab281f29fea0d6109dc5950955b596d01711-b2-1796461207-1796407207": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/espn/index.m3u8?token=a4ffefbcdb0da91536c33d21191ab4fff3f9bbac-eb-1796455813-1796401813": {
+"https://khala.futvivosk.com/global/espn/index.m3u8?token=98476f1d1b68c6449fe368d6be9fff99d3f896c7-88-1796475611-1796421611": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/espn2/index.m3u8?token=0a2ced34e72bdf4c1da27b063a915fc5bca5d6b5-73-1796455814-1796401814": {
+"https://khala.futvivosk.com/global/espn/index.m3u8?token=efb8485eef3be2e9ac2e83d76154c7a0adb385ee-ad-1796475619-1796421619": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/espn2/index.m3u8?token=4a6a2908d11680090ffada57676f5bf4b5300e3d-af-1796455809-1796401809": {
+"https://khala.futvivosk.com/global/espn/index.m3u8?token=f7a585a81752c69a7a6ef107f2263b0da69d13fc-32-1796475610-1796421610": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://khala.futvivosk.com/global/espn2/index.m3u8?token=2aca5142607b50010e8dfb90991604bdba21f42e-43-1796475614-1796421614": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/espn2/index.m3u8?token=5b8ead5c4b0cf2385a956229248772ec34297837-b2-1796461207-1796407207": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/espn2/index.m3u8?token=9475dfd62e51cfdbad17e87fa40969d45c62c37f-5a-1796455810-1796401810": {
+"https://khala.futvivosk.com/global/espn2/index.m3u8?token=905b449cb49aff4726b21f878131f7f5ee7de41c-71-1796475610-1796421610": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/espn2/index.m3u8?token=b3cf3baf39765dd8da11d0120dae5d2f7f9e0c0b-9d-1796108414-1796054414": {
@@ -12004,49 +11988,52 @@
 "https://khala.futvivosk.com/global/espn2/index.m3u8?token=bfa636e4c2f96f4407bfa81baf56300fb0ee3f13-8e-1796461210-1796407210": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/espn2/index.m3u8?token=d01f7a4a74acdfc97285a3e4b799511c88fd2c3a-96-1796455818-1796401818": {
+"https://khala.futvivosk.com/global/espn2/index.m3u8?token=cb742b390e00d0d5448d5c8a8de73df86c2d3c4a-ce-1796475618-1796421618": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/espn2/index.m3u8?token=dacaee701f79b87fa00e710941b28e0e0f5431b3-3a-1796108417-1796054417": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png"
 },
-"https://khala.futvivosk.com/global/espn2/index.m3u8?token=ed94d432d26e5766501acd4e7746a5d65b15fa40-02-1796108414-1796054414": {
+"https://khala.futvivosk.com/global/espn2/index.m3u8?token=dd8521468c6f3a2a6c3bf101b879c0bbbd39a045-eb-1796475609-1796421609": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=0791f371a22d7585a91b734b75eb3d4ccc319a96-02-1796455809-1796401809": {
+"https://khala.futvivosk.com/global/espn2/index.m3u8?token=ed94d432d26e5766501acd4e7746a5d65b15fa40-02-1796108414-1796054414": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=104c97a9f679e8ce72be5ea7d07d6c46ca9a8cb1-9d-1796108414-1796054414": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=14867f52505a84042b808aa8bc4d2236f2a1c088-b5-1796455814-1796401814": {
+"https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=a593af721dd0058719a6c0f76d4fb9d0c423af1c-95-1796475610-1796421610": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=af3c79f28e6d1a3ed4dfa655f65cd33c4afa26bf-62-1796475609-1796421609": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=b1528fbc108a18a1259059906b79b0e04142a09c-fa-1796475614-1796421614": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=eedbe09343adea66ed29c6d8be5e6b15fbee53a3-ac-1796108414-1796054414": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=f12db8323a2e2dbf190fdebe00aa07f16a9e1edf-4a-1796455810-1796401810": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
 "https://khala.futvivosk.com/global/espn3/index.m3u8?token=1982456f95b7e1ff708077eef55bb1d0196c2254-29-1796461208-1796407208": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/espn3/index.m3u8?token=67b4743884cd5d86286a3c024b784c8dd2474aa8-06-1796455811-1796401811": {
+"https://khala.futvivosk.com/global/espn3/index.m3u8?token=32a015fca871beb48cf54db1c3ba7dc01af52098-6d-1796475611-1796421611": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://khala.futvivosk.com/global/espn3/index.m3u8?token=74889bd0aef776b18a57987e5bd25a8e244b31fc-df-1796475611-1796421611": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/espn3/index.m3u8?token=adf1c95cba9b22163b0e51326789b3ce832ef73a-f7-1796108413-1796054413": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/espn3/index.m3u8?token=f13fbb222fa4411f10bab816c6cfe20b18c3917e-b1-1796455810-1796401810": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
 "https://khala.futvivosk.com/global/espn4/index.m3u8?token=3fe445c0c55f8233d237d54c56242ea0c6deb39f-ab-1796461210-1796407210": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/espn4/index.m3u8?token=56c0f5b83a2eee30822e6fafb5661e981dd1f6a5-84-1796455815-1796401815": {
+"https://khala.futvivosk.com/global/espn4/index.m3u8?token=7929de5ee9210da14e5eba1464638d74d7cd3966-34-1796475615-1796421615": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/espn5/index.m3u8?token=2e9ed92b3ab18adccd38ba5ab7d2d59ef73421da-b8-1796455812-1796401812": {
+"https://khala.futvivosk.com/global/espn5/index.m3u8?token=2dc7c54598d5cc0317749ec41a985d30895440ff-e2-1796475612-1796421612": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/espn5/index.m3u8?token=501907513f9a0ee96c7b581a561ba1f0b4f9bb5a-3e-1796108415-1796054415": {
@@ -12055,49 +12042,49 @@
 "https://khala.futvivosk.com/global/espn5/index.m3u8?token=a9895a02191676f21226d557429e6c1df2a4172d-b3-1796108418-1796054418": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/espnar/index.m3u8?token=25c2b527c4dbb31edf07da044f2ca803b82882ba-10-1796455813-1796401813": {
+"https://khala.futvivosk.com/global/espnar/index.m3u8?token=81895ecd545a3c05c0d1efc9b23c0a992b737261-fc-1796475612-1796421612": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/espnar/index.m3u8?token=9c7082c8941a88bd0496ed17ea07f4d14eae00b6-f4-1796455811-1796401811": {
+"https://khala.futvivosk.com/global/espnar/index.m3u8?token=cfcb1f0918366212e03a995b015f541b7fc97380-7b-1796475613-1796421613": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=3e6130aa07b49206a535d2d6b3eecb30962f3cd9-93-1796455811-1796401811": {
+"https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=0592175ef763f384d4e6264d667e922bcb25a5ff-71-1796475612-1796421612": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=273ef38ff6424e370b889d700a437f7c438960fc-d5-1796475611-1796421611": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=2e0031a42f1889084feec74a33eb195f75ec8c31-a5-1796475610-1796421610": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=5ddcc8c44fb552cb89740f57179b58ad1ddf9ace-7b-1796475611-1796421611": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=5f3f8488853eb6482bd14835090e0f35bb43be5e-7c-1796461208-1796407208": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=802eecbf8c4c60f9b3dab0e132ae1465c5d83ac0-5f-1796455810-1796401810": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=ad677c8e5262292ba7dd10dd931994e2baa6bbfa-db-1796455811-1796401811": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=c2ec4bd619ef2faf8005289dedbd22738f1432db-ce-1796455811-1796401811": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
 "https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=e1d8f4ebcb90f46c4c657c682f4dfe81835425d1-e4-1796108413-1796054413": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/espnplus1/index.m3u8?token=8c2553319bb35ea9edacf4090b9f75e21aba0c96-71-1796455812-1796401812": {
+"https://khala.futvivosk.com/global/espnplus1/index.m3u8?token=57825469e1d487bc64a43292b4eab99a01be7e16-d0-1796475612-1796421612": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/espnplus1/index.m3u8?token=cdb8b06eff587b1818570d677371ae156b4407ab-59-1796461208-1796407208": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/evento1/index.m3u8?token=9a42812bb72868c807223ab2fd05357bfbe44e94-65-1796455815-1796401815": {
+"https://khala.futvivosk.com/global/evento1/index.m3u8?token=b8c08c8a16fa405cb1034bc6dba69a8f259c35c6-7a-1796475615-1796421615": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/evento2/index.m3u8?token=24ceda8edba3624c270ad52322c86da0122f1ee4-5c-1796455816-1796401816": {
+"https://khala.futvivosk.com/global/evento2/index.m3u8?token=783507548f6da037a82e43e86ae4fd74818dc875-cf-1796475616-1796421616": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/evento3/index.m3u8?token=8fe1e3c1957a12818235027f30c436dc2afabd84-35-1796455816-1796401816": {
+"https://khala.futvivosk.com/global/evento3/index.m3u8?token=a4e5f3c8cf8d811c2d7217bd183fd12675874a1b-47-1796475616-1796421616": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/fox1ar/index.m3u8?token=23b8ef6156ec67bb3dfd463b67b377f829778322-ca-1796455818-1796401818": {
+"https://khala.futvivosk.com/global/fox1ar/index.m3u8?token=7ed1eab59a652a6134865c80d5b2b40da62718f5-32-1796475618-1796421618": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/fox1ar/index.m3u8?token=f0358657622de8f461fad3432203abad75ca71e3-81-1796455819-1796401819": {
+"https://khala.futvivosk.com/global/fox1ar/index.m3u8?token=fbdb62fd7a3dcb6afe2c36ca49c2de5134447e78-3c-1796475618-1796421618": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/fox2ar/index.m3u8?token=0d00f68dc5c69f2516061dcc6fa2ea11f9674b15-94-1796108415-1796054415": {
@@ -12106,7 +12093,7 @@
 "https://khala.futvivosk.com/global/fox2ar/index.m3u8?token=63f9cebe758d4e97781cf859ef040e11968a9be1-d7-1796461208-1796407208": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/fox2ar/index.m3u8?token=981cacb3be3d01372608b65acbdf752c8546d3c4-3f-1796455812-1796401812": {
+"https://khala.futvivosk.com/global/fox2ar/index.m3u8?token=af43218c2b9d6322752fd308ca7f88209ed36108-1c-1796475612-1796421612": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/fox2ar/index.m3u8?token=fe8f8756f226e46ea95692794f488f9cfac6418f-bb-1796461207-1796407207": {
@@ -12121,19 +12108,19 @@
 "https://khala.futvivosk.com/global/l1max/index.m3u8?token=03606ea5245183b48478707215fee15686600f75-da-1796461209-1796407209": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/max1/index.m3u8?token=e8cb2c9e466ecb52a57462dbb2b4bd68ae82f1a5-38-1796455816-1796401816": {
+"https://khala.futvivosk.com/global/max1/index.m3u8?token=00cfac0ae670a8358115e299110b5123c8de4c3a-15-1796475616-1796421616": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/max2/index.m3u8?token=fd2dcee64afae0a7ef4292e69e2836cdd715261c-00-1796455816-1796401816": {
+"https://khala.futvivosk.com/global/max2/index.m3u8?token=16215f3b4cd3233c64182589a8886242a7879c9b-d5-1796475616-1796421616": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/max3/index.m3u8?token=261fcc42f2eb71815a6c4f29be8238734897ffcf-18-1796455816-1796401816": {
+"https://khala.futvivosk.com/global/max3/index.m3u8?token=9ae468df82a1e9bf3037e2ed810df61b4bc793cb-51-1796475616-1796421616": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
-},
-"https://khala.futvivosk.com/global/nba1/index.m3u8?token=0ad045f01b0720ecb2f4984da8f7366bd2c4c37b-04-1796455817-1796401817": {
-"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
 "https://khala.futvivosk.com/global/nba1/index.m3u8?token=12d961306fe97d4df2a34c9c483911a1709b48e4-a0-1796461209-1796407209": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+},
+"https://khala.futvivosk.com/global/nba1/index.m3u8?token=74d6f542fbb4a16b528b02ca4607750c210a93bb-c2-1796475617-1796421617": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
 "https://khala.futvivosk.com/global/nba1/index.m3u8?token=db71cfb05d4cedf60f394431e8094f7dd9ef91d6-68-1796108416-1796054416": {
@@ -12145,7 +12132,7 @@
 "https://khala.futvivosk.com/global/nba2/index.m3u8?token=729ed93b76d15c1bbf70cafe09337f991c8483c2-4e-1796108416-1796054416": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
-"https://khala.futvivosk.com/global/nba2/index.m3u8?token=b3c82770832eda85fb28e171c9c6e9db29fa1225-91-1796455817-1796401817": {
+"https://khala.futvivosk.com/global/nba2/index.m3u8?token=b5d976b8e8954b1cd4470577b827eb54e172aab5-4b-1796475617-1796421617": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
 "https://khala.futvivosk.com/global/nba3/index.m3u8?token=cdb55d3713b4fc94b6970c9229cf8f266fa8eafa-c7-1796108416-1796054416": {
@@ -12163,22 +12150,22 @@
 "https://khala.futvivosk.com/global/nba7/index.m3u8?token=a037a75edcbd0054b6e8ffdcabd675a4765987d2-77-1796108417-1796054417": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
-"https://khala.futvivosk.com/global/paramount1/index.m3u8?token=14ded267851302bcccdd7463dd7a753d4f13e870-3d-1796455820-1796401820": {},
-"https://khala.futvivosk.com/global/paramount1/index.m3u8?token=7109a9dba3a628f782882877eaaa314662b5807a-56-1796455819-1796401819": {},
-"https://khala.futvivosk.com/global/paramount2/index.m3u8?token=1d6fe6e46239e53ea35c06284910f077a99a7249-fa-1796455820-1796401820": {},
-"https://khala.futvivosk.com/global/paramount2/index.m3u8?token=8cbe7793d914f99248ae9b061b5e3589d99b350a-9c-1796455820-1796401820": {},
-"https://khala.futvivosk.com/global/paramount3/index.m3u8?token=51fc1042901d9b10fbbde5dca9078c6d3ab54f13-21-1796455820-1796401820": {},
-"https://khala.futvivosk.com/global/paramount3/index.m3u8?token=c8774265ab8f30633ac27d04adc719f4b242a0c0-43-1796455820-1796401820": {},
-"https://khala.futvivosk.com/global/sporttvbr3/index.m3u8?token=2a0308baa0ed82e39a5d38fd1135ed8fe65216f3-0a-1796455819-1796401819": {
+"https://khala.futvivosk.com/global/paramount1/index.m3u8?token=340b7aeb69450044b28a6157d1a9a38ea25d678c-5a-1796475619-1796421619": {},
+"https://khala.futvivosk.com/global/paramount1/index.m3u8?token=ed64c5876cbbd425a72de2a69d55210d580daeeb-fd-1796475620-1796421620": {},
+"https://khala.futvivosk.com/global/paramount2/index.m3u8?token=6e337c7a225877df0087e50ba7f6dbd534b06cc3-c1-1796475619-1796421619": {},
+"https://khala.futvivosk.com/global/paramount2/index.m3u8?token=e0d9bbe0eadf45fe5f002a2fc41b809319c4a24d-43-1796475620-1796421620": {},
+"https://khala.futvivosk.com/global/paramount3/index.m3u8?token=43c51b43db9ea4ab70fcad93377679a9c8f2e637-3f-1796475620-1796421620": {},
+"https://khala.futvivosk.com/global/paramount3/index.m3u8?token=8c3ef328f815560c872109cb0eabd76d91b3a5f3-71-1796475620-1796421620": {},
+"https://khala.futvivosk.com/global/sporttvbr3/index.m3u8?token=6733e3c9ed3d6ba8c319edcc397552ba382f288a-05-1796475618-1796421618": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/sporttvbr3/index.m3u8?token=7e7a1e23fd56d65153f1ba686b59e20f2011b571-29-1796455818-1796401818": {
+"https://khala.futvivosk.com/global/sporttvbr3/index.m3u8?token=e5506d1836752c92b41fa55c227998359d3f657d-15-1796475619-1796421619": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/telemundo/index.m3u8?token=b73bcec6164f4a39d0cddc4a25a61e48bd8f24f6-4c-1796455809-1796401809": {
+"https://khala.futvivosk.com/global/telemundo/index.m3u8?token=088ff43c8785195876e5e5b37d840c1a69346b98-d3-1796475610-1796421610": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/telemundo/index.m3u8?token=dc6f5036dd4e1d5910b50f2b92ebfa577c299c35-fc-1796455810-1796401810": {
+"https://khala.futvivosk.com/global/telemundo/index.m3u8?token=15d87cfd54b133a5ffb344c8bdd2617fd2c88a25-c2-1796475610-1796421610": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/tigo1/index.m3u8?token=2432767e1d00fec3d6d1e7f358081be9321dbb21-0a-1796461209-1796407209": {
@@ -12187,22 +12174,22 @@
 "https://khala.futvivosk.com/global/tigo1/index.m3u8?token=2b512750bc543c5e59a0dba76635e81ec53be3dc-77-1796461209-1796407209": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/tigo1/index.m3u8?token=b9f4c1da4dd4feb50ffd0281ecb5ed8aa3af30c2-61-1796455813-1796401813": {
+"https://khala.futvivosk.com/global/tigo1/index.m3u8?token=ae94313d676c88f15bf87ae9ce0b0f1896f6a1d8-00-1796475613-1796421613": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/tigo2/index.m3u8?token=e826063178e3d7ebcb99d79f059572282d0b15a8-ed-1796455812-1796401812": {
+"https://khala.futvivosk.com/global/tigo2/index.m3u8?token=90faecdd9925beaf65000faa6f29b3f2b19cb092-b2-1796475613-1796421613": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/tntsportschile/index.m3u8?token=7ae4bbd809d0b5c28ac4d9f913a8d809bc9155ea-56-1796455816-1796401816": {
+"https://khala.futvivosk.com/global/tntsportschile/index.m3u8?token=eb3b9dcbd33cb21315a436b20be81adb27d1fb17-af-1796475616-1796421616": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/tudn_usa/index.m3u8?token=bbf884afdb789975498b4324b1dfe87d17f310ca-de-1796455817-1796401817": {
+"https://khala.futvivosk.com/global/tudn_usa/index.m3u8?token=69a29e0c67d4a4b2e09038c074ee5ae9ecd82f64-30-1796475617-1796421617": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/tudnmx/index.m3u8?token=003b5e5d333aaf86f40e870ac06e5d1aa201f9da-43-1796108415-1796054415": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/tudnmx/index.m3u8?token=86f6d215d73af78f42f460e06ff47fbcae30d121-e5-1796455817-1796401817": {
+"https://khala.futvivosk.com/global/tudnmx/index.m3u8?token=b652fa49fc0df675d25fec9aa0eed391e9362965-28-1796475617-1796421617": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/tycsports/index.m3u8?token=c0e599b9005ab7607a846741849c6026b1139d42-7b-1796108415-1796054415": {
@@ -12214,16 +12201,16 @@
 "https://khala.futvivosk.com/global/universo/index.m3u8?token=527c126018af18a8f93e1147f5c66b8246a3c1b1-04-1796108414-1796054414": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/universo/index.m3u8?token=8d9f8597bb4da837cc8b01538cd0f7ba0750fa8d-70-1796455814-1796401814": {
+"https://khala.futvivosk.com/global/universo/index.m3u8?token=69d7a60e3651826284693c08ddba731d31f3f67b-05-1796475614-1796421614": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/universo/index.m3u8?token=ba2c21c6b5ca7a51231ba766d9aea668c88e3ab5-bb-1796461207-1796407207": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/universo/index.m3u8?token=bdf0fe08abd7872af41c74e620558f719e1730d8-7e-1796455813-1796401813": {
+"https://khala.futvivosk.com/global/universo/index.m3u8?token=c471453b437144a541a42922ef6967a601ce2175-22-1796475614-1796421614": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/winplus/index.m3u8?token=a5e0e392cb2bba4ff0c3c5f8602d83f06cc49729-0a-1796455816-1796401816": {
+"https://khala.futvivosk.com/global/winplus/index.m3u8?token=256a2815795a088543acf455076fd2127e30f058-30-1796475616-1796421616": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://khala.futvivosk.com/global/winplus/index.m3u8?token=ba935f8e08fa5dbdf92ba751ba124ff5db0475df-b6-1796461209-1796407209": {
@@ -12232,10 +12219,10 @@
 "https://khala.futvivosk.com/global/zapping_ec/index.m3u8?token=02f859dcd5131817553d392c409296601fdbf882-19-1796108416-1796054416": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/zapping_ec/index.m3u8?token=8de7faa2b03da31c60e914333765dd010598f87d-be-1796455815-1796401815": {
+"https://khala.futvivosk.com/global/zapping_ec/index.m3u8?token=045e4f96b228f15b2fbbab8668357b26d481d08b-2f-1796475615-1796421615": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"https://khala.futvivosk.com/global/zapping_ec/index.m3u8?token=c6525b0f6d7756fe617bd89bbd8b6b5e2c246204-0d-1796455815-1796401815": {
+"https://khala.futvivosk.com/global/zapping_ec/index.m3u8?token=aa02b4eee5da93678486999a83178bdec86c63a2-94-1796475615-1796421615": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://kqeddt2.lls.pbs.org/kqeddt2-hls.m3u8": {},
@@ -12674,8 +12661,8 @@
 "https://livetv-fa.tubi.video/fox-weather/index.m3u8": {
 "genres": [
 "Bingeworthy",
-"News",
-"Weather"
+"Weather",
+"News"
 ],
 "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fox-weather-us.png"
 },
@@ -12983,6 +12970,9 @@
 },
 "https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8": {
 "logo": "https://images.sr.roku.com/idType/roku-trc/context/trc/id/28844a800a4e54909eec9695aa3762b2/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1705586944532_N2_HUD_logo.png"
+},
+"https://node-3cc54a6d.4587.website/6b13cb90.5e0089cai5c3b601d.1d225.b9fd60eb/free.live.sportsnet/master.m3u8": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
 },
 "https://node-c899cd92.mlb9.com/6b0e2a27.b0c07a57i5c3b601d.1c4e7.b95a2a82/free.live.sportsnet/master.m3u8": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
@@ -13431,30 +13421,19 @@
 "https://pl.playlist6.space/playlist/61788/simplefuturetower92/caxi": {},
 "https://pl.playlist6.space/playlist/61789/simplefuturetower92/caxi": {},
 "https://pl.playlist6.space/playlist/61790/simplefuturetower92/caxi": {},
-"https://pl.playlist6.space/playlist/61799/simplefuturetower92/caxi": {},
 "https://pl.playlist6.space/playlist/61800/simplefuturetower92/caxi": {},
-"https://pl.playlist6.space/playlist/61801/simplefuturetower92/caxi": {},
-"https://pl.playlist6.space/playlist/61802/simplefuturetower92/caxi": {},
-"https://pl.playlist6.space/playlist/61803/simplefuturetower92/caxi": {},
 "https://pl.playlist6.space/playlist/61804/simplefuturetower92/caxi": {},
-"https://pl.playlist6.space/playlist/61805/simplefuturetower92/caxi": {},
 "https://pl.playlist6.space/playlist/61806/simplefuturetower92/caxi": {},
-"https://pl.playlist6.space/playlist/61807/simplefuturetower92/caxi": {},
 "https://pl.playlist6.space/playlist/61808/simplefuturetower92/caxi": {},
-"https://pl.playlist6.space/playlist/61809/simplefuturetower92/caxi": {},
 "https://pl.playlist6.space/playlist/61810/simplefuturetower92/caxi": {},
 "https://pl.playlist6.space/playlist/61811/simplefuturetower92/caxi": {},
-"https://pl.playlist6.space/playlist/61812/simplefuturetower92/caxi": {},
 "https://pl.playlist6.space/playlist/61813/simplefuturetower92/caxi": {},
-"https://pl.playlist6.space/playlist/61814/simplefuturetower92/caxi": {},
 "https://pl.playlist6.space/playlist/61815/simplefuturetower92/caxi": {},
 "https://pl.playlist6.space/playlist/61816/simplefuturetower92/caxi": {},
-"https://pl.playlist6.space/playlist/61817/simplefuturetower92/caxi": {},
 "https://pl.playlist6.space/playlist/61818/simplefuturetower92/caxi": {},
-"https://pl.playlist6.space/playlist/61820/simplefuturetower92/caxi": {},
+"https://pl.playlist6.space/playlist/61821/simplefuturetower92/caxi": {},
 "https://pl.playlist6.space/playlist/61822/simplefuturetower92/caxi": {},
-"https://pl.playlist6.space/playlist/61823/simplefuturetower92/caxi": {},
-"https://pl.playlist6.space/playlist/61824/simplefuturetower92/caxi": {},
+"https://pl.playlist6.space/playlist/61826/simplefuturetower92/caxi": {},
 "https://playout7multirtmp.tulix.tv/live21/Stream1/playlist.m3u8": {},
 "https://playworksdigital-ninjakidztv-1-us.vizio.wurl.tv/playlist.m3u8": {},
 "https://playworksdigital-ninjakidztv-1-us.xumo.wurl.tv/playlist.m3u8": {},
@@ -13464,8 +13443,8 @@
 "https://pocketwatch-xumo.amagi.tv/playlist.m3u8": {},
 "https://pubads.g.doubleclick.net/ssai/event/1kItNgwtQUe54NjjBiiTGg/master.m3u8": {
 "genres": [
-"News",
 "Series",
+"News",
 "Newsmagazine"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s28719_dark_360w_270h.png"
@@ -13548,9 +13527,6 @@
 "https://rightsboosterltd-scl-1-us.xumo.wurl.tv/playlist.m3u8": {},
 "https://rjtvhls.wns.live/hls/stream.m3u8": {},
 "https://rpn.bozztv.com/gusa/gusa-ConsumerDirect/index.m3u8": {},
-"https://rrty-sound.hunbiad.cn/rrty/sd-1-4563725_gqzm.m3u8?auth_key=1796417120-0-0-2da6f92d844d52b729c5ff5ef1fa97fb&token=6b3990f03b9fd444&device=4&platform=rrty": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
 "https://rtmp-live-ingest-ap-northeast-2-universe-dacast-com.akamaized.net/transmuxv1/streams/f08fcd45-1d04-9a8c-39ca-f56091820e5c.m3u8": {},
 "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8": {},
 "https://rumble.com/live-hls/6v67mu/playlist.m3u8": {},
@@ -13610,8 +13586,8 @@
 },
 "https://scripps-ionmystery-1-us.xumo.wurl.tv/playlist.m3u8": {
 "genres": [
-"News",
 "Series",
+"News",
 "Newsmagazine"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s28719_dark_360w_270h.png"
@@ -13638,14 +13614,23 @@
 "https://skynewsau-live-premium.akamaized.net/hls/live/2105306/skynewsextra/live_540p.m3u8": {
 "logo": "https://images.open-epg.com/x1901.png"
 },
+"https://sportsbite.org/selfhost/cdn/s-122783a707275a075b41.m3u8?cdn=1": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
 "https://sportsbite.org/selfhost/cdn/s-13905e94abf09d560fcd.m3u8?cdn=1": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://sportsbite.org/selfhost/cdn/s-2d3e3a3da008fb822506.m3u8?cdn=1": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
+"https://sportsbite.org/selfhost/cdn/s-3a0f6c7f0563178c24f0.m3u8?cdn=1": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
 "https://sportsbite.org/selfhost/cdn/s-3e112fbf94602c3db667.m3u8?cdn=1": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://sportsbite.org/selfhost/cdn/s-3f8acab5b17f40f0cd3c.m3u8?cdn=1": {
+"logo": "https://img.freepik.com/premium-vector/american-football-design-white-background-football-line-art-logos-icons-vector-illustration_333603-221.jpg"
 },
 "https://sportsbite.org/selfhost/cdn/s-3fce97c0628ba62dd1f4.m3u8?cdn=1": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
@@ -13659,8 +13644,17 @@
 "https://sportsbite.org/selfhost/cdn/s-7d29978e978842834cc7.m3u8?cdn=1": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
+"https://sportsbite.org/selfhost/cdn/s-8b5c64b3d7aa88a9596d.m3u8?cdn=1": {
+"logo": "https://img.freepik.com/premium-vector/american-football-design-white-background-football-line-art-logos-icons-vector-illustration_333603-221.jpg"
+},
 "https://sportsbite.org/selfhost/cdn/s-929b2507c5b81e83ba66.m3u8?cdn=1": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"https://sportsbite.org/selfhost/cdn/s-a3013452565509ecca8c.m3u8?cdn=1": {
+"logo": "https://img.freepik.com/premium-vector/american-football-design-white-background-football-line-art-logos-icons-vector-illustration_333603-221.jpg"
+},
+"https://sportsbite.org/selfhost/cdn/s-a5003ec54cba1c83c5a8.m3u8?cdn=1": {
+"logo": "https://img.freepik.com/premium-vector/american-football-design-white-background-football-line-art-logos-icons-vector-illustration_333603-221.jpg"
 },
 "https://sportsbite.org/selfhost/cdn/s-c6a5df995f7522ac97a5.m3u8?cdn=1": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
@@ -13734,9 +13728,7 @@
 "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2380": {
 "logo": "https://provider-static.plex.tv/epg/cms/production/c02431c6-190a-426a-a652-38502fec17d8/Novelisima_logo_lightbakg_1500x1000_-_Ali_Clausen.png"
 },
-"https://stream.ads.ottera.tv/playlist.m3u8?network_id=269": {
-"logo": "https://provider-static.plex.tv/epg/images/ott_channels/logos/camp-spoopy-logo_dark.png"
-},
+"https://stream.ads.ottera.tv/playlist.m3u8?network_id=269": {},
 "https://stream.ads.ottera.tv/playlist.m3u8?network_id=3010": {},
 "https://stream.ads.ottera.tv/playlist.m3u8?network_id=4065": {},
 "https://stream.ads.ottera.tv/playlist.m3u8?network_id=652": {
@@ -13936,7 +13928,7 @@
 "https://tedesco.formaturamaxi.com.br/dep.m3u8": {},
 "https://tedesco.formaturamaxi.com.br/foxd.m3u8": {},
 "https://tedesco.formaturamaxi.com.br/fsp.m3u8": {},
-"https://tedesco.formaturamaxi.com.br/nba.m3u8": {},
+"https://tedesco.formaturamaxi.com.br/ncaa2.m3u8": {},
 "https://tedesco.formaturamaxi.com.br/nhl.m3u8": {},
 "https://tedesco.formaturamaxi.com.br/nhl2.m3u8": {},
 "https://tfcguam-abscbn-ono.amagi.tv/index.m3u8": {},
@@ -13958,7 +13950,13 @@
 "logo": "https://images.pluto.tv/channels/5d51e791b7dba3b2ae990ab2/colorLogoPNG.png"
 },
 "https://tixbolt.com/royaltv/index.fmp4.m3u8": {},
-"https://tm-tmtar-xumo.amagi.tv/playlist.m3u8": {},
+"https://tm-tmtar-xumo.amagi.tv/playlist.m3u8": {
+"genres": [
+"travel",
+"documentary",
+"cooking"
+]
+},
 "https://townnews.g-mana.live/media/027a05c7-43b6-49eb-ad10-a0c0f10a0754/main.m3u8": {},
 "https://townnews.g-mana.live/media/14d1fd2c-0548-4803-80ad-6657831a7981/main.m3u8": {},
 "https://townnews.g-mana.live/media/4efc62fa-ad0b-445c-a839-4d1e7636988e/main.m3u8": {},
@@ -14147,8 +14145,8 @@
 },
 "https://tvsen6.aynaott.com/fox5/index.m3u8": {
 "genres": [
-"News",
 "Series",
+"News",
 "Newsmagazine"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s28719_dark_360w_270h.png"
@@ -15799,8 +15797,8 @@
 "https://vt-ip.vodep39240327.workers.dev/2539.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/254.ts": {
 "genres": [
-"Sports talk",
 "News",
+"Sports talk",
 "Football"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s10179_dark_360w_270h.png"
@@ -15823,9 +15821,9 @@
 "https://vt-ip.vodep39240327.workers.dev/2556.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/256.ts": {
 "genres": [
-"Football",
 "Sports",
-"Series"
+"Series",
+"Football"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s45654_dark_360w_270h.png"
 },
@@ -18270,15 +18268,45 @@
 "https://vt-ip.vodep39240327.workers.dev/4990.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/4991.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/4992.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/4993.ts": {},
+"https://vt-ip.vodep39240327.workers.dev/4993.ts": {
+"genres": [
+"Sports",
+"NHL"
+],
+"logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/car.png"
+},
 "https://vt-ip.vodep39240327.workers.dev/4994.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/4995.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/4996.ts": {},
+"https://vt-ip.vodep39240327.workers.dev/4995.ts": {
+"genres": [
+"Sports",
+"NHL"
+],
+"logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/col.png"
+},
+"https://vt-ip.vodep39240327.workers.dev/4996.ts": {
+"genres": [
+"Sports",
+"NHL"
+],
+"logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/cbj.png"
+},
 "https://vt-ip.vodep39240327.workers.dev/4997.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/4998.ts": {},
+"https://vt-ip.vodep39240327.workers.dev/4998.ts": {
+"genres": [
+"Sports",
+"NHL"
+],
+"logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/det.png"
+},
 "https://vt-ip.vodep39240327.workers.dev/4999.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/500.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/5000.ts": {},
+"https://vt-ip.vodep39240327.workers.dev/5000.ts": {
+"genres": [
+"Sports",
+"NHL"
+],
+"logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/fla.png"
+},
 "https://vt-ip.vodep39240327.workers.dev/5001.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/5002.ts": {
 "genres": [
@@ -18290,20 +18318,56 @@
 },
 "https://vt-ip.vodep39240327.workers.dev/5003.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/5004.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/5005.ts": {},
+"https://vt-ip.vodep39240327.workers.dev/5005.ts": {
+"genres": [
+"Sports",
+"NHL"
+],
+"logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/nj.png"
+},
 "https://vt-ip.vodep39240327.workers.dev/5006.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/5007.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/5008.ts": {},
+"https://vt-ip.vodep39240327.workers.dev/5007.ts": {
+"genres": [
+"Sports",
+"NHL"
+],
+"logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/nyr.png"
+},
+"https://vt-ip.vodep39240327.workers.dev/5008.ts": {
+"genres": [
+"Sports",
+"NHL"
+],
+"logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/ott.png"
+},
 "https://vt-ip.vodep39240327.workers.dev/5009.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/501.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/5010.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/5011.ts": {},
+"https://vt-ip.vodep39240327.workers.dev/5011.ts": {
+"genres": [
+"Sports",
+"NHL"
+],
+"logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/sj.png"
+},
 "https://vt-ip.vodep39240327.workers.dev/5012.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/5013.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/5014.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/5015.ts": {},
+"https://vt-ip.vodep39240327.workers.dev/5015.ts": {
+"genres": [
+"Sports",
+"NHL"
+],
+"logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/tor.png"
+},
 "https://vt-ip.vodep39240327.workers.dev/5016.ts": {},
-"https://vt-ip.vodep39240327.workers.dev/5017.ts": {},
+"https://vt-ip.vodep39240327.workers.dev/5017.ts": {
+"genres": [
+"Sports",
+"NHL"
+],
+"logo": "https://a.espncdn.com/i/teamlogos/nhl/500-dark/van.png"
+},
 "https://vt-ip.vodep39240327.workers.dev/5018.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/5019.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/502.ts": {},
@@ -19649,8 +19713,8 @@
 "https://vt-ip.vodep39240327.workers.dev/6407.ts": {},
 "https://vt-ip.vodep39240327.workers.dev/6408.ts": {
 "genres": [
-"News",
 "Series",
+"News",
 "Newsmagazine"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s28719_dark_360w_270h.png"
@@ -20806,9 +20870,13 @@
 "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61816\\/load-playlist": {},
 "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61817\\/load-playlist": {},
 "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61818\\/load-playlist": {},
-"https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61819\\/load-playlist": {},
 "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61820\\/load-playlist": {},
+"https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61821\\/load-playlist": {},
 "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61822\\/load-playlist": {},
+"https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61823\\/load-playlist": {},
+"https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61824\\/load-playlist": {},
 "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61825\\/load-playlist": {},
-"https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61826\\/load-playlist": {}
+"https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61827\\/load-playlist": {},
+"https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61828\\/load-playlist": {},
+"https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61829\\/load-playlist": {}
 }

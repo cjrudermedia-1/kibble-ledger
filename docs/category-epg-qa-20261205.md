@@ -16,3 +16,5 @@ References:
 - https://www.motoamerica.com/motoamerica-enters-a-new-era-of-growth-with-record-viewership-attendance-and-social-reach/
 - https://www.foxweather.com/how-to-watch-fox-weather-on-tv
 - https://www.weathernationtv.com/about-us
+
+Follow-up: audited normalized channel names across all published groups; identified further conflicting BBC News, Fox News Channel, Ryan and Friends, Jamie Oliver, Love Pets, Reelz Famous & Infamous, and OuterSphere placements. Added 7 exact identity aliases. Broad or ambiguous identities such as Backstage remain for evidence review. The existing public-integrity workflow now explicitly fails when a present CW/Fox priority network has only a current generic placeholder, and runs on changes to its own code, in addition to its hourly schedule. A failed public health check never rewrites the playlist.

@@ -42,6 +42,10 @@ def main():
                 if any(data[k]!=manifest[k] for k in ("playlist_sha256","guide_sha256")):
                     raise ValueError("Public bytes differ from verified publication manifest")
                 print(json.dumps(data,indent=2))
+                for network in data.get("priority_networks",[]):
+                    if not network["current_real"]:
+                        raise ValueError(f"Priority network {network['name']} currently has generic EPG filler")
+                    print(f"Priority network {network['name']}: current real programme: {network['current_title']} (until {network['current_stop']})")
                 return 0
         except Exception as err:
             print(f"Public integrity attempt {i+1}/3: {type(err).__name__}: {err}",file=sys.stderr)

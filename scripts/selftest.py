@@ -295,6 +295,10 @@ def test_categories() -> None:
                      ("HBO Xtreme Latin America (1080p)","Movies"),("GEB Network KBPX-LD","Religious"),
                      ("Mark Rober TV","Technology & Creators"),("RugbyPass TV","Sports - Rugby")]:
         check("audited channel "+name,c.classify(name,"TV")["category"]==cat,str(c.classify(name,"TV")))
+    for name,cat in [("BBC News","News"),("Fox News Channel","News"),("Ryan and Friends","Kids"),
+                     ("The Jamie Oliver Channel","Food & Cooking"),("Love Pets","Nature & Animals"),
+                     ("Reelz Famous & Infamous","True Crime & Justice"),("OuterSphere","Sci-Fi & Fantasy")]:
+        check("shared channel identity "+name,c.classify(name,"Documentary")["category"]==cat)
     check("genre fallback", c.categorize("Zzq", "Samsung TV Plus", ["Reality", "Drama"]) == "Reality")
     check("host fallback", c.categorize("Zzq", "", None, "https://livestream.telvue.com/x/y.m3u8")
           == "Government & Public Access")

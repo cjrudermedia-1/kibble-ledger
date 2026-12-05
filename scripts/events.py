@@ -126,6 +126,30 @@ def parse_iso(text: str) -> dt.datetime | None:
 
 # ------------------------------------------------------------------ ESPN
 
+def broadcast_networks(comp: dict) -> list[str]:
+    """Published network labels, not evidence of stream availability.
+
+    Inspired by networksOf in Streamed Arena (MIT, Braedennn, 2026);
+    independently implemented for Ledger's existing ESPN scoreboard reader.
+    """
+    names = {}
+    def add(value):
+        if isinstance(value, str):
+            value = " ".join(value.split()).strip()
+            if value and len(value) <= 120:
+                names.setdefault(value.casefold(), value)
+    for broadcast in comp.get("broadcasts") or []:
+        if isinstance(broadcast, dict):
+            for value in broadcast.get("names") or []:
+                add(value)
+    for broadcast in comp.get("geoBroadcasts") or []:
+        if isinstance(broadcast, dict):
+            media = broadcast.get("media")
+            if isinstance(media, dict):
+                add(media.get("shortName"))
+    return list(names.values())
+
+
 def _espn_one(sport: str, league: str, day: str) -> list[dict]:
     url = ESPN_URL.format(sport=sport, league=league, day=day)
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
@@ -149,6 +173,7 @@ def _espn_one(sport: str, league: str, day: str) -> list[dict]:
         status = ((ev.get("status") or {}).get("type") or {})
         out.append({"start": ev.get("date", ""), "name": ev.get("name", ""), "short": ev.get("shortName", ""),
                     "teams": teams, "participants": participants, "event_id": str(ev.get("id") or ""),
+                    "broadcast_networks": broadcast_networks(comp),
                     "status_detail": status.get("description", ""), "state": status.get("state", ""), "completed": bool(status.get("completed"))})
     return out
 
@@ -416,7 +441,7 @@ def _event_status(g, start, now):
 def _result(sp,lg,start,stop,title,status,confidence,method,g=None):
     return {"label":label(sp,lg),"start":start.isoformat(),"stop":stop.isoformat() if stop else "",
             "title":central_label(title,start,True),"status":status,"confidence":confidence,"method":method,
-            "event_id":(g or {}).get("event_id",""),"verified":True}
+            "event_id":(g or {}).get("event_id",""),"broadcast_networks":(g or {}).get("broadcast_networks",[]),"verified":True}
 
 def find_event(name: str, listings: list, sched: Schedule, now: dt.datetime, source_group="") -> dict | None:
     horizon = now + dt.timedelta(hours=LEAD_HOURS)

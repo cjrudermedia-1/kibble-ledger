@@ -1334,8 +1334,9 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
                 "base": base, "name": f"{base} | {tag}" if tag else base, "when": when,
                 "early": early, "feed": bool((prev or {}).get("feed") or early or events.is_event_feed(e.name)),
                 "verified": ev.get("status") not in ("unverified","completed"), "confidence": ev.get("confidence",95), "method": ev.get("method","retained verified event"),
-                "event_id": ev.get("event_id",""), "status": "completed" if ended else ev.get("status","unverified")}
-        state[key] = {k: info[k] for k in ("label", "start", "stop", "title", "base", "feed", "verified", "confidence", "method", "event_id", "status")}
+                "event_id": ev.get("event_id",""), "status": "completed" if ended else ev.get("status","unverified"),
+                "broadcast_networks": ev.get("broadcast_networks",[]) if ev.get("status") not in ("unverified","completed") and not ended else []}
+        state[key] = {k: info[k] for k in ("label", "start", "stop", "title", "base", "feed", "verified", "confidence", "method", "event_id", "status", "broadcast_networks")}
         live[key] = info
     # Apply to the playlist list.
     # Channel names never change (TiviMate recordings and favorites follow

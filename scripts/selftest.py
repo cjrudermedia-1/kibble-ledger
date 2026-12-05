@@ -310,10 +310,16 @@ def test_live_events() -> None:
     espn = {"leagues": {"Basketball|NBA": [{"start": iso(2), "name": "Indiana Pacers at Cleveland Cavaliers",
                                             "short": "IND @ CLE", "teams": [["Indiana Pacers", "Pacers"],
                                             ["Cleveland Cavaliers", "Cavaliers"]], "state": "pre", "completed": False}]}}
+    network_fixture = {"broadcasts": [{"names": [" ESPN ", "ABC", None]}],
+                       "geoBroadcasts": [{"media": {"shortName": "espn"}}, {"media": {"shortName": "ESPN2"}}, None]}
+    check("ESPN broadcast metadata deduplicated", ev.broadcast_networks(network_fixture) == ["ESPN", "ABC", "ESPN2"])
+    check("missing broadcast metadata safe", ev.broadcast_networks({}) == [])
+    espn["leagues"]["Basketball|NBA"][0]["broadcast_networks"] = ["ESPN", "ABC"]
     sched = ev.Schedule(espn)
     lst = [[iso(2), iso(4.5), "Pacers at Cavaliers", ["Sports event", "Basketball"], True]]
     got = ev.find_event("Some Sports Channel", lst, sched, now)
     check("guide listing -> NBA", got and got["label"] == "Live: Basketball - NBA", str(got))
+    check("matched event retains published networks", got and got.get("broadcast_networks") == ["ESPN", "ABC"], str(got))
     far = [[iso(13), iso(15), "Pacers at Cavaliers", ["Basketball"], True]]
     check("over 12 hours away: not yet", ev.find_event("X", far, sched, now) is None)
     replay = [[iso(-0.5), iso(1), "Pacers at Cavaliers (Replay)", ["Basketball"], False]]

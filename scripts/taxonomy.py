@@ -105,6 +105,10 @@ def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id="")
             candidates[MERGED_GROUPS.get(cat,cat)].append((score, why))
     comp = competition(clean)
     sport = sport_identity(clean)
+    source_comp=competition(source_group)
+    if not comp and source_comp and is_event_name(name):
+        comp=source_comp
+        sport=comp[0]
     explicit_event = is_event_name(name)
     if explicit_event:
         add("Sports - Events", 96 if comp else 85, "structured event feed")
@@ -260,6 +264,9 @@ def event_group(name,decision=None,status="unverified"):
     decision=decision or {}
     comp=competition(name)
     sport,league=(comp[:2] if comp else (decision.get("sport",""),decision.get("competition","")))
+    if not sport:
+        source_comp=competition(decision.get("source_group",""))
+        if source_comp:sport,league=source_comp[:2]
     if not sport:
         key=norm(plain_name(name))
         for phrase,pair in CONFIG.get("event_competition_overrides",{}).items():

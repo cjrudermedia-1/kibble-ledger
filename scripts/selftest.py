@@ -464,6 +464,16 @@ def test_stricter_classification_and_matching():
     check("Story Television not main station",idx.match("","Story Television") is None)
     check("Univision not local affiliate",idx.match("","Univision Network") is None)
     check("explicit incompatible id rejected",idx.match("WHO-DT.us","Doctor Who Classic") is None)
+    locals={cid:guide.GuideChannel(cid,[cid.split(".")[0]],"") for cid in ("WCBS-DT.us_locals1","WGN-DT.us_locals1","WFXT-DT.us_locals1","WNBC-DT.us_locals1")}
+    local_idx=guide.Index(locals,"epgshare")
+    for name,cid in zip(("CBS","CW","Fox","NBC"),locals):
+        check("explicit affiliate "+name,local_idx.match(cid,name)==(cid,"id"))
+    check("unrelated affiliate rejected",local_idx.match("WCBS-DT.us_locals1","Doctor Who Classic") is None)
+    east="Comedy.Central.(US).-.Eastern.Feed.us"
+    west="Comedy.Central.(US).-.Pacific.Feed.us"
+    idx=guide.Index({x:guide.GuideChannel(x,[x],"") for x in (east,west)},"epgshare")
+    check("explicit Comedy Central East mapping",idx.match("ComedyCentral.us@East","Comedy Central (United States)")== (east,"override"))
+    check("no wrong west mapping",guide.Index({west:guide.GuideChannel(west,[west],"")},"epgshare").match("ComedyCentral.us@East","Comedy Central (United States)") is None)
     check("provider namespace required",guide.Index({"5421f71da6af422839419cb3":guide.GuideChannel("5421f71da6af422839419cb3",["X"],"")},"roku").match("","Y","https://jmp2.uk/plu-5421f71da6af422839419cb3.m3u8") is None)
 
 

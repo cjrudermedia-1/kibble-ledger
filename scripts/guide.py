@@ -352,7 +352,7 @@ class Index:
         # A national/FAST brand cannot inherit a local affiliate's guide. An
         # explicit matching digital subchannel is allowed, not the main station.
         if identity and identity[0] not in ("Local Stations","Local News") and target_calls:
-            if not (source_calls==target_calls and ((source_sub and source_sub==target_sub) or (exact and not source_sub and not target_sub and tvg_id.casefold()==cid.casefold()))):
+            if not (source_calls==target_calls and ((source_sub and source_sub==target_sub) or (exact and identity[0]=="General TV Networks" and taxonomy.norm(identity[1]) in {"abc","cbs","fox","nbc","cw","pbs"} and not source_sub and not target_sub and tvg_id.casefold()==cid.casefold()))):
                 return False
         if source_calls and source_calls==target_calls:
             sa,sb=station_service(*a),station_service(*b)
@@ -552,6 +552,7 @@ def plan_hash(prep: dict, epg_lines: list[tuple[str, str]]) -> str:
         h.update(f"{label}|{url}".encode())
     h.update(f"{GENERIC_BLOCK_MIN}|{MATCHING}|{GUIDE_DAYS}|{GUIDE_FORMAT}".encode())
     h.update(json.dumps(taxonomy.CONFIG,sort_keys=True).encode())
+    h.update(json.dumps(taxonomy.DB_CATEGORIES,sort_keys=True).encode())
     return h.hexdigest()[:16]
 
 

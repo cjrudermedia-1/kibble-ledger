@@ -113,16 +113,18 @@ def main():
         old=e.attr("group-title")
         ev=events.find_event(n,listings.get(key,[]),sched,asof,group) if old!="Not Working" else None
         new="Not Working" if old=="Not Working" else ev["label"] if ev else d["category"]
+        if new=="Sports - Events":new=events.taxonomy.event_group(n,d)
         # Preserve exact output identity. Do not fabricate a newly matched guide.
         if not args.refresh_guide and not info.get("verified"):
             info=dict(info,method="legacy map: needs upstream revalidation",confidence=0,verified=False)
         r=audit.row(e,old,new,d,info,ev or {})
         proposed=run.normalized_channel_name(e,ev,d,asof)
+        proposed=events.taxonomy.local_display_name(proposed,d)
         r.update(old_channel=e.name,new_channel=proposed,time_label_changed=proposed!=e.name)
         source=sources[source_order[key]][0] if key in source_order else e.attr("source")
         r["source_exclusion"]=bool(run.is_excluded(rules,source,group,n))
         r["legacy_exclusion"]=bool(run.is_excluded(rules,source,d["legacy_group"],n))
-        r["new_exclusion"]=bool(run.is_excluded(rules,source,d["category"],n))
+        r["new_exclusion"]=bool(run.is_excluded(rules,source,d["category"],n) or (d.get("language")=="es" and run.is_excluded(rules,source,"Spanish",n)))
         counts=programme_counts.get(e.attr("tvg-id"))
         if counts is not None:
             r["new_non_placeholder_programmes"],r["new_placeholder_programmes"]=counts
@@ -139,6 +141,7 @@ def main():
                     "time_labels_changed":sum(r["time_label_changed"] for r in rows),
                     "remaining_eastern_labels":sum(bool(events.event_time.ONLY.search(r["new_channel"]) and __import__("re").search(r"\b(?:ET|EST|EDT)\b",r["new_channel"])) for r in rows),
                     "fresh_epg_methods":fresh_methods,"preview_epg_coverage":preview_coverage,"pair_validation":pair_validation,
+                    "excluded_candidates":sum(r["source_exclusion"] or r["legacy_exclusion"] or r["new_exclusion"] for r in rows),
                     "new_exclusions_only":sum(r["new_exclusion"] and not (r["legacy_exclusion"] or r["source_exclusion"]) for r in rows),
                     "limitations":["Category preview, not a generated production playlist; no playback check.",
                                    "New EPG matches use current upstream listings; baseline lacks original provider IDs." if args.refresh_guide else "No fresh upstream EPG identity verification.",

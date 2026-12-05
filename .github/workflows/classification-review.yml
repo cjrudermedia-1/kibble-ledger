@@ -32,3 +32,23 @@ jobs:
           name: classification-review-audit
           path: work/review-audit/
           retention-days: 30
+  guide-preview:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - name: Read-only upstream guide preview
+        env:
+          EVENTS_OFFLINE: "1"
+        run: python3 scripts/snapshot_audit.py --refresh-guide --out work/guide-preview
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: classification-guide-preview
+          path: work/guide-preview/
+          if-no-files-found: ignore
+          retention-days: 30

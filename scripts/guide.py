@@ -121,7 +121,7 @@ def callsigns(*texts: str) -> set[str]:
             out.add(m.group(1).upper())
         # Only explicit station syntax; never uppercase arbitrary words (e.g. WHO).
         for m in re.finditer(r"(?<![A-Za-z0-9])([KW][A-Z]{2,3})(?:-?(?:TV|DT|CD|LD|LP|CA)\d*\b|(?=\s+\d{1,2}(?:\.\d)?\b)|(?=\.(?:us|ca)))",text):
-            if m.group(1) not in run.categories.NOT_CALL_SIGNS:
+            if m.group(1) not in run.categories.NOT_CALL_SIGNS or re.search(r"-(?:TV|DT|CD|LD|LP|CA)\d*\b",m.group(0)):
                 out.add(m.group(1))
         for m in re.finditer(r"\(([KW][A-Z]{3})\)",text):
             out.add(m.group(1))

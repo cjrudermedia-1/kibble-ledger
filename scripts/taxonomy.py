@@ -117,10 +117,14 @@ def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id="")
         call = re.search(r"\(([KW][A-Z]{3})\)", clean)
     if not call and tvg_id:
         call = re.search(r"@([KW][A-Z]{3})(?:TV|DT|LD|CD)\b", tvg_id, re.I)
-    if call and legacy and call.group(1).upper() not in legacy.NOT_CALL_SIGNS and not explicit_event:
-        add("Local Stations", 92, "station-form call sign")
+    if not call:
+        call = re.search(r"^(?:ABC|CBS|NBC|FOX|Fox|PBS|MNT|CW|The CW|Telemundo|UniMas|Univision)\s+(?:\(United States\)\s+)?([KW][A-Z]{3})(?:-?(?:TV|DT|LD|CD|LP|CA)\d*)?\s*$", clean)
+    if call and legacy and (call.group(1).upper() not in legacy.NOT_CALL_SIGNS or re.search(r"\b"+re.escape(call.group(1))+r"-(?:TV|DT|LD|CD|LP|CA)\d*\b",clean)) and not explicit_event:
+        add("Local Stations", 94, "station-form call sign or network affiliation")
     elif re.match(r"^(?:abc|cbs|nbc|fox|cw|pbs)\s+(?:\d{1,2}\b|local\b)\s+[a-z]", low) and not explicit_event:
         add("Local Stations", 88, "affiliate and market pattern")
+    if re.search(r"\b(?:webcams?|cams?|live view|earthcam)\b",low):
+        add("Live Cams",96,"explicit live camera identity")
     # Explicit government/public access language, not a generic Channel or city.
     if re.search(r"\b(?:public access|cable access|community media|community television|government access|city of|citytv|county television|county tv|city council|township|legislative|citicable)\b", low) or re.match(r"^(?:can tv|akaku|accessvision|bhtv|cmap channel|cvtv channel|nctv|pct channel|tap tv channel)\s*\d+", low):
         add("Government & Public Access", 90, "public-access identifier")
@@ -128,7 +132,8 @@ def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id="")
     if host == "livestream.telvue.com" or host.endswith(".granicus.com") or host == "granicus.com" or host.endswith(".swagit.com"):
         add("Government & Public Access", 82, "public-access hosting")
     # Strong Spanish language evidence. Do not infer a country from language.
-    if re.search(r"\b(?:en espa[nñ]ol|espa[nñ]ol|spanish|telemundo|univisi[oó]n|unim[aá]s|noticias|tudn|galavisi[oó]n)\b", low):
+    spanish_identity = bool(re.search(r"\b(?:en espa[nñ]ol|espa[nñ]ol|spanish|telemundo|univisi[oó]n|unim[aá]s|noticias|tudn|galavisi[oó]n|latinos?|latinas?|deportes|novelas?|estrella\s*(?:tv|news|games)|hispanic)\b|^cine\s+", low))
+    if spanish_identity:
         add("Spanish", 91, "explicit Spanish language or brand")
     if not explicit_event and re.match(r'^\s*(NFL|NBA|NHL|MLB|MLS|WNBA)\s*:\s*\S', name, re.I):
         add('Sports - Team Channels', 93, 'dedicated team feed label')
@@ -142,8 +147,15 @@ def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id="")
                 mapped = next((c for c, _ in legacy.RULES if c.casefold() == part), None)
             if mapped == "Sports":
                 mapped = sport_category(sport) if sport else "Sports - General Networks"
-            if mapped and mapped != "Local Stations":
-                add(mapped, SCORES["source"], "source group: " + part)
+            if not mapped and part.startswith("sports |"):
+                mapped = sport_category(sport) if sport else "Sports - General Networks"
+            if mapped == "Sports - Events" and not (MATCHUP.search(name) or EVENT_MARKER.search(name) or comp):
+                mapped = ""
+            if mapped:
+                source_score = 75 if mapped in ("TV Series","Entertainment","Sports - General Networks") else 84
+                if mapped=="Local Stations" and not (call or re.match(r"^(?:abc|cbs|nbc|fox|cw|pbs)\s+",low)):
+                    source_score=75
+                add(mapped, source_score, "source group: " + part)
         # Count only one hit per category, and never let generic terms alone decide.
         for cat, rx in legacy._COMPILED:
             if cat in ("Government & Public Access", "Spanish", "Sports"):
@@ -154,7 +166,7 @@ def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id="")
             token = norm(match.group())
             if token in CONFIG["weak_words"] and key != token and cat not in ("News","Weather","Music","Movies","Kids","Comedy","Drama","Religious","Science & Tech","Food & Cooking"):
                 continue
-            score = SCORES["weak_name"] if token in CONFIG["weak_words"] else SCORES["specific_name"]
+            score = SCORES["weak_name"] if token in CONFIG["weak_words"] else min(91,SCORES["specific_name"]+max(0,len(token.split())-1)*2)
             if cat == "International" and (token == "turk" or key == "the young turks"):
                 continue
             add(cat, score, "name phrase: " + token)
@@ -180,8 +192,14 @@ def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id="")
     ranked.sort(key=lambda row: (-row[0], row[1]))
     score, cat, reason = ranked[0] if ranked else (0, "Other", "no reliable evidence")
     if ranked and len(ranked)>1 and score < 92 and score-ranked[1][0]<5:
-        reason += "; competing category: " + ranked[1][1]
-        score, cat = min(score, 69), "Other"
+        source_supported = [item for item in ranked if any(r.startswith("source group:") for _,r in candidates[item[1]]) and item[0]>=82 and score-item[0]<5]
+        if len(source_supported)==1 and score<=89:
+            score,cat,reason=source_supported[0]
+            score=min(score,84)
+            reason += "; provisional source-group tie break"
+        else:
+            reason += "; competing category: " + ranked[1][1]
+            score, cat = min(score, 69), "Other"
     if score < SCORES["provisional"]:
         cat = "Other"
     # A clear source sport label should never become an unrelated entertainment group.
@@ -193,6 +211,10 @@ def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id="")
         if cat == "Local Stations":
             geography["call_sign"] = call.group(1).upper()
             geography.setdefault("country", "US")
+    if cat=="Local Stations" and not geography.get("state"):
+        market=re.search(r"\(([A-Za-z .'-]+?)[, ]+([A-Z]{2})\)",clean)
+        if market and market.group(2) in {"AL","AK","AZ","AR","CA","CO","CT","DE","FL","GA","HI","ID","IL","IN","IA","KS","KY","LA","ME","MD","MA","MI","MN","MS","MO","MT","NE","NV","NH","NJ","NM","NY","NC","ND","OH","OK","OR","PA","RI","SC","SD","TN","TX","UT","VT","VA","WA","WV","WI","WY","DC"}:
+            geography.update(country="US",state=market.group(2),market=market.group(1))
     if comp and comp[2]:
         geography["competition_country"] = comp[2]
     stream_id = 'ch.' + hashlib.sha1(url.split('|',1)[0].encode()).hexdigest()[:12] if url else ''
@@ -202,6 +224,6 @@ def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id="")
         geography.update(override.get('geography',{}))
     return {"category": cat, "confidence": score, "reason": reason,
             "canonical_name": alias[1] if alias else clean, "sport": comp[0] if comp else sport,
-            "competition": comp[1] if comp else "", "language": "es" if cat == "Spanish" else "",
+            "competition": comp[1] if comp else "", "language": "es" if cat == "Spanish" or spanish_identity else "",
             "geography": geography, "review": score < SCORES["automatic"],
             "alternatives": [{"category": c, "confidence": s} for s,c,_ in ranked[1:4]]}

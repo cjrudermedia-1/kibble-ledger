@@ -57,6 +57,7 @@ import taxonomy  # noqa: E402
 
 GUIDE_OUTPUT = Path(os.getenv("GUIDE_OUTPUT", "ledger.xml.gz"))
 GUIDE_REFRESH_H = float(os.getenv("GUIDE_REFRESH_H", "6"))
+GUIDE_MIN_RETAIN_RATIO = float(os.getenv("GUIDE_MIN_RETAIN_RATIO", "0.6"))
 GUIDE_DAYS = float(os.getenv("GUIDE_DAYS", "3"))
 GENERIC_BLOCK_MIN = max(5, int(os.getenv("GENERIC_BLOCK_MIN", "60")))
 MATCHING = os.getenv("MATCHING", "balanced").lower()
@@ -64,7 +65,7 @@ MAP_FILE = Path(os.getenv("EPG_MAP_FILE", ".schedule/epg-map.json"))
 META_FILE = Path(os.getenv("GUIDE_META_FILE", ".schedule/guide-meta.json"))
 DOWNLOAD_TIMEOUT = 120
 # Bump when the guide format changes, so the next run rebuilds it.
-GUIDE_FORMAT = 7  # bump to force one rebuild after a format change (5: LIVE/REPLAY title tags)
+GUIDE_FORMAT = 8  # bump to force one rebuild after a format change (5: LIVE/REPLAY title tags)
 FUZZY_CUTOFF = {"strict": 1.01, "balanced": 0.97, "aggressive": 0.97}.get(MATCHING, 0.97)
 USE_CALLSIGN = MATCHING != "strict"
 
@@ -119,12 +120,34 @@ def callsigns(*texts: str) -> set[str]:
             continue
         for m in re.finditer(r"@([KW][A-Z]{3})(?:TV|DT|LD|CD)\b",text,re.I):
             out.add(m.group(1).upper())
+        # IPTV-org network feeds often use ABC.us@KAAL (without TV/DT).
+        for m in re.finditer(r"^(?:ABC|CBS|NBC|FOX|PBS|MNT|THECW|CW|UNIVISION|UNIMAS|TELEMUNDO|MEGATV)\.[a-z]{2}@([KW][A-Z]{2,3})(?:TV|DT|LD|CD)?\b",text,re.I):
+            out.add(m.group(1).upper())
+        m=re.search(r"^(?:ABC|CBS|NBC|FOX|PBS|MNT|THE CW|CW|UNIVISION|UNIMAS|TELEMUNDO|MEGA TV)\s+(?:\(United States\)\s+)?([KW][A-Z]{2,3})(?:-?(?:TV|DT|CD|LD|LP|CA)\d*)?(?:\s+\([^)]*\))*\s*$",text,re.I)
+        if m and m.group(1).isupper() and m.group(1) not in run.categories.NOT_CALL_SIGNS:
+            out.add(m.group(1))
         # Only explicit station syntax; never uppercase arbitrary words (e.g. WHO).
         for m in re.finditer(r"(?<![A-Za-z0-9])([KW][A-Z]{2,3})(?:-?(?:TV|DT|CD|LD|LP|CA)\d*\b|(?=\s+\d{1,2}(?:\.\d)?\b)|(?=\.(?:us|ca)))",text):
             if m.group(1) not in run.categories.NOT_CALL_SIGNS or re.search(r"-(?:TV|DT|CD|LD|LP|CA)\d*\b",m.group(0)):
                 out.add(m.group(1))
         for m in re.finditer(r"\(([KW][A-Z]{3})\)",text):
             out.add(m.group(1))
+    return out
+
+def station_service(*texts):
+    services=set()
+    for text in texts:
+        for m in re.finditer(r"\b[KW][A-Z]{2,3}-?(TV|DT|LD|CD|LP|CA)(?:[2-9])?(?=\W|$)",text):
+            services.add("main" if m[1] in ("TV","DT") else m[1])
+    return services
+
+def network_signature(*texts):
+    out=set()
+    for text in texts:
+        m=re.search(r"^(ABC|CBS|NBC|FOX|PBS|MNT|THE\s?CW|CW|UNIVISION|UNIMAS|TELEMUNDO|MEGA\s?TV)(?=\.|\s|$)",text,re.I)
+        if m:
+            n=m[1].upper().replace(" ","")
+            out.add("CW" if n=="THECW" else n)
     return out
 
 def feed_signature(*texts):
@@ -225,7 +248,9 @@ def parse_time(value: str) -> dt.datetime | None:
     try:
         stamp, _, offset = value.strip().partition(" ")
         base = dt.datetime.strptime(stamp[:14], "%Y%m%d%H%M%S")
-        if offset and re.fullmatch(r"[+-]\d{4}", offset):
+        if offset:
+            if not re.fullmatch(r"[+-]\d{4}",offset) or int(offset[1:3])>14 or int(offset[3:5])>59:
+                return None
             sign = 1 if offset[0] == "+" else -1
             delta = dt.timedelta(hours=int(offset[1:3]), minutes=int(offset[3:5]))
             base = base - sign * delta
@@ -311,11 +336,29 @@ class Index:
     def compatible(self,cid,tvg_id,name,exact=False):
         ch=self.by_id[cid]
         identity=taxonomy.ALIASES.get(taxonomy.norm(taxonomy.plain_name(name)))
-        if identity and identity[0] not in ("Local Stations","Local News") and callsigns(cid,*ch.names):
-            return False
         a=[tvg_id,name]
         b=[cid]+ch.names
+        source_calls,target_calls=callsigns(*a),callsigns(*b)
+        source_sub,target_sub=subchannel_signature(*a),subchannel_signature(*b)
+        # A national/FAST brand cannot inherit a local affiliate's guide. An
+        # explicit matching digital subchannel is allowed, not the main station.
+        if identity and identity[0] not in ("Local Stations","Local News") and target_calls:
+            if not (source_calls==target_calls and source_sub and source_sub==target_sub):
+                return False
+        if source_calls and source_calls==target_calls:
+            sa,sb=station_service(*a),station_service(*b)
+            if sa and sb and sa!=sb and not exact:
+                return False
+            na,nb=network_signature(*a),network_signature(*b)
+            if na and nb and na!=nb:
+                return False
+            # MNT and CW are frequently carried on another station's subchannel.
+            # A bare main call sign is insufficient when that affiliation is unknown.
+            if na & {"MNT","CW"} and not nb and not source_sub and not exact:
+                return False
         for sig in (callsigns,subchannel_signature,country_signature,language_signature,feed_signature):
+            if sig==feed_signature and source_calls and source_calls==target_calls:
+                continue  # "West Texas" is a market, not a time-shifted network feed.
             x,y=sig(*a),sig(*b)
             if x and y and x!=y:
                 return False
@@ -483,7 +526,7 @@ def read_epg_lines() -> list[tuple[str, str]]:
 
 def plan_hash(prep: dict, epg_lines: list[tuple[str, str]]) -> str:
     h = hashlib.sha1()
-    for _, xinf, url, _ in prep["entries"]:
+    for _, xinf, url, _ in sorted(prep["entries"],key=lambda r:(r[2].split("|",1)[0],r[0])):
         e = run.Entry(extinf=xinf, url=url)
         h.update(url.split("|", 1)[0].encode())
         h.update(f"{e.attr('tvg-id')}|{e.attr('tvg-url')}|{e.name}".encode())
@@ -594,9 +637,9 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
             listings = (f"{first_t:%b %d} to {last_t:%b %d}" if first_t and last_t else "none")
             used = 0
             for key, (cid, method) in tentative.items():
-                rows = progs.get(cid, [])
-                # Only count a guide that has listings over the next few hours.
-                if not any(_starts_before(r, soon) for r in rows):
+                rows = ordered_programmes([r for r in progs.get(cid, []) if b"No listings available for this channel" not in r])
+                # Require at least one current or upcoming real programme.
+                if not any(programme_interval(r)[1]>now and programme_interval(r)[0]<soon for r in rows):
                     continue
                 found[(key, url)] = (cid, method)
                 programmes[(url, cid)] = rows
@@ -638,6 +681,10 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
     # Do not replace a functioning guide with all placeholders during an outage.
     if all_urls and chans and not result:
         raise RuntimeError("No usable upstream EPG matches; keeping last published guide")
+    previous_map=events.load_json(MAP_FILE)
+    known={c["key"] for c in chans if (previous_map.get(c["key"]) or {}).get("verified")}
+    if len(known)>=50 and len(known & result.keys())/len(known)<GUIDE_MIN_RETAIN_RATIO:
+        raise RuntimeError("Severe loss of previously verified EPG coverage; keeping last published guide")
     # Write the combined guide. Every channel gets its permanent id; channels
     # that share a guide entry each get their own copy of the listings.
     epg_map: dict[str, dict] = {}

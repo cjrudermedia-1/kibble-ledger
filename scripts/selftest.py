@@ -532,12 +532,37 @@ def test_resilience():
     check("guide order and dedup",guide.ordered_programmes([two,one,one])==[one,two])
 
 
+def test_local_epg_identity():
+    channels={
+        "KAAL-DT.us":guide.GuideChannel("KAAL-DT.us",["KAAL-DT"],""),
+        "KXVA-DT.us":guide.GuideChannel("KXVA-DT.us",["KXVA-DT"],""),
+        "KCTV-DT.us":guide.GuideChannel("KCTV-DT.us",["KCTV-DT"],""),
+        "WCIU-DT.us":guide.GuideChannel("WCIU-DT.us",["WCIU-DT"],""),
+        "WCIU-DT5.us":guide.GuideChannel("WCIU-DT5.us",["Story Television"],""),
+        "WSB-LD.us":guide.GuideChannel("WSB-LD.us",["WSB-LD"],""),
+    }
+    idx=guide.Index(channels)
+    def matches(tvg,name,cid):
+        hit=idx.match(tvg,name)
+        check("station "+name,(hit[0] if hit else None)==cid,str(hit))
+    matches("ABC.us@KAAL","ABC KAAL","KAAL-DT.us")
+    matches("Fox.us@KXVA","Fox 15 West Texas Abilene TX (KXVA)","KXVA-DT.us")
+    matches("MNT.us@KCTV","MNT KCTV",None)
+    matches("WCIUDT5.us","Story Television","WCIU-DT5.us")
+    matches("","Story Television",None) # no explicit local subchannel identity
+    matches("ABC.us@WSBTV","ABC WSB-TV",None)
+    check("malformed XMLTV zone rejected",guide.parse_time("20261205230000 +9959") is None)
+    a={"entries":[[0,'#EXTINF:-1,A',"http://a",[]],[0,'#EXTINF:-1,B',"http://b",[]]]}
+    b={"entries":list(reversed(a["entries"]))}
+    check("guide plan stable against source ordering",guide.plan_hash(a,[])==guide.plan_hash(b,[]))
+
+
 def main() -> int:
     os.environ.pop("GITHUB_STEP_SUMMARY", None)  # keep test output out of the run summary
     os.environ["SYNC_WARNINGS"] = "0"  # test inputs are meant to be messy
     os.environ["EVENTS_OFFLINE"] = "1"
     for test in (test_playlist_parsing, test_sources_file, test_messy_sources_file, test_health_rules, test_matching, test_guide_build,
-                 test_lineup, test_categories, test_live_events, test_stricter_classification_and_matching, test_central_time, test_resilience):
+                 test_lineup, test_categories, test_live_events, test_stricter_classification_and_matching, test_central_time, test_resilience, test_local_epg_identity):
         try:
             test()
         except Exception as err:  # a crash is a failure too

@@ -1340,7 +1340,33 @@ def publication_hold_reason(prep, results, previous, check_links):
         return "Widespread failures among previously working streams; hold previous publication."
     return ""
 
+def refresh_publish_categories(prep):
+    """Use the current guide, including a guide rebuilt by this run. Keep exclusions."""
+    if not prep.get("decisions"):
+        return prep
+    guide=events.load_json(Path(os.getenv("EPG_MAP_FILE",".schedule/epg-map.json")))
+    rules=read_exclusions()
+    result=dict(prep,entries=[],decisions=dict(prep["decisions"]))
+    for order,entry in prep_entries(prep):
+        key=entry.url.split("|",1)[0]
+        cid=stable_id(key)
+        prior=prep["decisions"].get(cid,{})
+        source_group=prior.get("source_group","")
+        info=guide.get(key,{}) or {}
+        d=categories.classify(entry.name,source_group,(info.get("genre_minutes") or info.get("genres")) if info.get("verified") else None,key,entry.attr("tvg-id"))
+        d.update(source_group=source_group,legacy_group=prior.get("legacy_group",""))
+        source=prep["sources"][order][0]
+        if rules and any(is_excluded(rules,source,group,entry.name) for group in
+            (source_group or NO_GROUP,prior.get("legacy_group",""),prep.get("legacy_history",{}).get(cid,""),prior.get("category",""),d["category"])):
+            result["excluded"]=result.get("excluded",0)+1
+            continue
+        set_attr(entry,"group-title",d["category"])
+        result["decisions"][cid]=d
+        result["entries"].append([order,entry.extinf,entry.url,entry.options])
+    return result
+
 def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
+    prep=refresh_publish_categories(prep)
     sources = [tuple(s) for s in prep["sources"]]
     prune_cache(sources)
     status, found, epg_urls = prep["status"], prep["found"], prep["epg"]
@@ -1465,7 +1491,14 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
         key = e.url.split("|", 1)[0]
         old_entry = previous.get(stable_id(key))
         if old_entry and old_entry.url.split('|', 1)[0] == key:
-            e.rename(old_entry.name)
+            # Permanent network names are stable. A provider may reuse an event
+            # slot for a different verified matchup; do not freeze the old event.
+            old_group=old_entry.attr("group-title")
+            source_name=e.name
+            if not (events.is_event_feed(source_name) and events.taxonomy.MATCHUP.search(source_name) and live.get(key) and
+                    live[key].get("status") in ("upcoming","in_progress","delayed") and
+                    events.taxonomy.norm(events.central_label(source_name))!=events.taxonomy.norm(events.central_label(old_entry.name))):
+                e.rename(old_entry.name)
         elif seen_names.get((base_group.get(key, ""), e.name.casefold()), 0) > 1:
             e.rename(f"{e.name} ({sources[order][0]})")
         e.rename(normalized_channel_name(e,live.get(key),prep.get("decisions",{}).get(stable_id(key),{})))

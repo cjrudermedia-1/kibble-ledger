@@ -55,3 +55,17 @@ jobs:
           path: work/guide-preview/
           if-no-files-found: ignore
           retention-days: 30
+  merge-regression:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Validate actual merge candidate
+        env:
+          EVENTS_OFFLINE: "1"
+        run: |
+          python3 -m compileall -q scripts
+          python3 scripts/selftest.py

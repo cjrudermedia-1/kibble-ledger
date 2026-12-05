@@ -260,6 +260,11 @@ jobs:
         with:
           name: guide
 
+      - name: Recheck current editorial inputs
+        run: |
+          git fetch -q origin main
+          python3 scripts/publication_guard.py "$GITHUB_SHA" origin/main
+
       - name: Publish
         env:
           GUIDE_URL: https://raw.githubusercontent.com/${{ github.repository }}/guide/ledger.xml.gz
@@ -269,6 +274,7 @@ jobs:
 
       - name: Upload classification audit
         if: always()
+        continue-on-error: true
         uses: actions/upload-artifact@v7
         with:
           name: classification-audit
@@ -284,6 +290,8 @@ jobs:
         env:
           TOKEN: ${{ github.token }}
         run: |
+          git fetch -q origin main
+          python3 scripts/publication_guard.py "$GITHUB_SHA" origin/main
           tmp=$(mktemp -d)
           cp "$GUIDE_OUTPUT" "$tmp/"
           cd "$tmp"
@@ -312,6 +320,7 @@ jobs:
           [ -d cache ] && cp -a cache "$saved/"
           for i in 1 2 3 4; do
             git fetch -q origin "${GITHUB_REF_NAME}"
+            python3 scripts/publication_guard.py "$GITHUB_SHA" "origin/${GITHUB_REF_NAME}"
             git reset -q --hard "origin/${GITHUB_REF_NAME}"
             rm -rf .schedule cache
             cp -a "$saved/.schedule" .

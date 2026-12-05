@@ -51,14 +51,15 @@
 "http://184.185.54.232/live-10/live/live.m3u8": {},
 "http://185.9.2.18/chid_521/index.m3u8": {},
 "http://186.148.196.82:8001/play/a0a4": {},
-"http://193.47.62.41/hls/DIII.m3u8": {
-"logo": "https://files.catbox.moe/jd3pxq.png"
-},
 "http://193.47.62.41/hls/DIIIA.m3u8": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"http://193.47.62.41/hls/KMMM.m3u8": {},
-"http://193.47.62.41/hls/KMMMA.m3u8": {},
+"http://193.47.62.41/hls/KMMM.m3u8": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
+"http://193.47.62.41/hls/KMMMA.m3u8": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
 "http://193.47.62.41/hls/KUUU.m3u8": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
@@ -107,7 +108,9 @@
 "http://193.47.62.44/hls/DIIIAA.m3u8": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
-"http://193.47.62.44/hls/DIIIAAA.m3u8": {},
+"http://193.47.62.44/hls/DIIIAAA.m3u8": {
+"logo": "https://files.catbox.moe/jd3pxq.png"
+},
 "http://193.47.62.44/hls/OOOOqqqqqa.m3u8": {
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
@@ -351,7 +354,7 @@
 "genres": [
 "Series",
 "Sitcom",
-"Movie"
+"Reality"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s10989_dark_360w_270h.png"
 },
@@ -366,8 +369,8 @@
 "http://23.237.104.106:8080/USA_FUSE/index.m3u8": {
 "genres": [
 "Series",
-"Comedy",
-"Reality"
+"Reality",
+"Comedy"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s14929_dark_360w_270h.png"
 },
@@ -488,7 +491,7 @@
 "genres": [
 "Movie",
 "Adventure",
-"Children"
+"Comedy"
 ],
 "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/starz-encore-family-us.png"
 },
@@ -716,8 +719,8 @@
 "http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8": {
 "genres": [
 "Sports",
-"Series",
-"Football"
+"Football",
+"Series"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s45654_dark_360w_270h.png"
 },
@@ -3425,8 +3428,8 @@
 "http://fl3.moveonjoy.com/ESPN_NEWS/index.m3u8": {
 "genres": [
 "Special",
-"Action sports",
-"Sports talk"
+"Sports talk",
+"Action sports"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s16485_dark_360w_270h.png"
 },
@@ -3453,8 +3456,8 @@
 "http://fl3.moveonjoy.com/FUSE/index.m3u8": {
 "genres": [
 "Series",
-"Comedy",
-"Reality"
+"Reality",
+"Comedy"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s14929_dark_360w_270h.png"
 },
@@ -4607,7 +4610,12 @@
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1700017NM_20261102T091139SQUARE.png"
 },
 "https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=US17000208H&channel_id=newid_346&tp=samsung_tvplus": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US17000208H_20260915T035035SQUARE.png"
+"genres": [
+"Series",
+"Children",
+"Animated"
+],
+"logo": "https://images.pluto.tv/channels/60faffc3fbbc120007fc4376/colorLogoPNG_1754073070812.png"
 },
 "https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=US200001137&channel_id=newid_350&tp=samsung_tvplus": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US200001137_20260819T010646SQUARE.png"
@@ -5255,7 +5263,7 @@
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB4400018LR_20241014T232200SQUARE.png"
 },
 "https://amg00654-itv-amg00654c35-rakuten-gb-7598.playouts.now.amagi.tv/playlist.m3u8": {
-"logo": "https://images.sr.roku.com/idType/roku-trc/context/trc/id/5934441271a0583124d84d704f600bcc/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1731009344280_GrahamNorton_HUD_Logo.png"
+"logo": "https://provider-static.plex.tv/epg/cms/production/f4b4443f-36c5-4bc2-b361-01358026113a/GrahamNorton_Logo_Colour_1500X1000.png"
 },
 "https://amg00684-accuweather-accuweather-rokuus-0endj.amagi.tv/playlist.m3u8": {
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s120551_dark_360w_270h.png"
@@ -6583,16 +6591,16 @@
 "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cefd/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWZkOjE3OTY0NDY4MDQ4NzM6Y2RubGl2ZXR2LnR2OjExZjU3NDc3NDllYWNmOGEuMjVkNTk4NTY4YThlNzQxYjA0ZGIyYzYwOTQ2MTQ2NGQ3NzhkZDJkYmUzN2Q5YmZiNjJkYjdiZmYwZDIxMDRmMA": {
 "genres": [
 "Special",
-"Action sports",
-"Sports talk"
+"Sports talk",
+"Action sports"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s16485_dark_360w_270h.png"
 },
 "https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cefd/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWZkOjE3OTYwODY4MDQ1NjM6Y2RubGl2ZXR2LnR2OmI0ZjIzYTk0YTZjYzY0ZGQuYzIzZDMwYTA2ZDc5ZTI0YWM5MmRjNmUzYzU5MGNjOTM3ZmMwZGNlZGJiYzY4NjE5MzI5OTVjMDI2NmYxZWNkMA": {
 "genres": [
 "Special",
-"Action sports",
-"Sports talk"
+"Sports talk",
+"Action sports"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s16485_dark_360w_270h.png"
 },
@@ -6975,6 +6983,9 @@
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://chatgpt.hereisman.net/playlist/61833/load-playlist": {},
+"https://chatgpt.hereisman.net/playlist/61834/load-playlist": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+},
 "https://chatgpt.hereisman.net/playlist/61835/load-playlist": {},
 "https://chatgpt.hereisman.net/playlist/61836/load-playlist": {},
 "https://chatgpt.hereisman.net/playlist/61837/load-playlist": {},
@@ -7184,9 +7195,7 @@
 "https://d18l78mi5ujmqr.cloudfront.net/playlist.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD700015LK_20241112T000919SQUARE.png"
 },
-"https://d18pj8s9gbivdq.cloudfront.net/The_Big_12.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US37000017A_20260421T143312SQUARE.png"
-},
+"https://d18pj8s9gbivdq.cloudfront.net/The_Big_12.m3u8": {},
 "https://d190au8yjmla79.cloudfront.net/playlist.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US270000585_20250826T234529SQUARE.png"
 },
@@ -7213,9 +7222,7 @@
 "https://d1bcz21zn68he1.cloudfront.net/playlist.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1500002I2_20260421T143208SQUARE.png"
 },
-"https://d1bpufuvfayfg8.cloudfront.net/ZooMoo.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC2400019EF_20260414T005640SQUARE.png"
-},
+"https://d1bpufuvfayfg8.cloudfront.net/ZooMoo.m3u8": {},
 "https://d1c73nj8qxp55a.cloudfront.net/Mystery_Science_Theater_3000.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4500004SQ_20260421T143040SQUARE.png"
 },
@@ -7252,7 +7259,7 @@
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US400006304_20260310T031304SQUARE.png"
 },
 "https://d1gldweznovt26.cloudfront.net/Accuweather.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US50000551O_20260421T133704SQUARE.png"
+"logo": "https://logos.json.schedulesdirect.org/stationLogos/s120551_dark_360w_270h.png"
 },
 "https://d1hf773q57zx9s.cloudfront.net/Vevo_R_B.m3u8": {},
 "https://d1i3g4v4xlfhad.cloudfront.net/The_Asylum.m3u8": {
@@ -7267,7 +7274,12 @@
 },
 "https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8": {},
 "https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2700001QY_20260421T143236SQUARE.png"
+"genres": [
+"News",
+"Environmental",
+"Sitcom"
+],
+"logo": "https://cdn.tvpassport.com/image/station/240x135/v2/s110839_h15_aa.png"
 },
 "https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2600019IC_20260421T141952SQUARE.png"
@@ -7289,7 +7301,12 @@
 },
 "https://d1l4qxz5lz9v2h.cloudfront.net/10501/88886029/hls/master.m3u8?ads.xumo_channelId=88886029": {},
 "https://d1m1xk35ma8qfl.cloudfront.net/master.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD420002446_20250729T010447SQUARE.png"
+"genres": [
+"Sports",
+"Basketball",
+"Sports talk"
+],
+"logo": "https://logos.json.schedulesdirect.org/stationLogos/s114140_dark_360w_270h.png"
 },
 "https://d1mumb5jst6zw0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rqzc6u2smk8dg/ion.m3u8": {
 "genres": [
@@ -7312,7 +7329,12 @@
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4500011SP_20250819T224356SQUARE.png"
 },
 "https://d1ocru52bkg5e9.cloudfront.net/VICE.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB1900006NY_20240520T214721SQUARE.png"
+"genres": [
+"Series",
+"Documentary",
+"Consumer"
+],
+"logo": "https://logos.json.schedulesdirect.org/stationLogos/s18822_dark_360w_270h.png"
 },
 "https://d1oefjzrirx6fc.cloudfront.net/21_Jump_Street_SONO6.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB320000397_20241105T024257SQUARE.png"
@@ -7324,9 +7346,7 @@
 "https://d1p1siomv3cm7b.cloudfront.net/playlist.m3u8": {
 "logo": "https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8248dd05395e0b18c87a4a92d5b9cb84.png"
 },
-"https://d1q60ra9vxbqm1.cloudfront.net/playlist.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC1000017D8_20261125T214058SQUARE.png"
-},
+"https://d1q60ra9vxbqm1.cloudfront.net/playlist.m3u8": {},
 "https://d1qznhvm4vjve7.cloudfront.net/playlist.m3u8": {
 "logo": "https://images.sr.roku.com/idType/roku-trc/context/trc/id/cc72c25b76295e07862192d21bbff05b/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1669079132437_RealCrime_White_260x147_Horizontal.png"
 },
@@ -7377,7 +7397,12 @@
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD4200008RS_20260117T020353SQUARE.png"
 },
 "https://d21vn5eki5qsdi.cloudfront.net/playlist.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2000014IC_20260818T061229SQUARE.png"
+"genres": [
+"Series",
+"Anime Series",
+"Anime"
+],
+"logo": "https://images.pluto.tv/channels/5da0c85bd2c9c10009370984/colorLogoPNG.png"
 },
 "https://d21xx25clbv3i1.cloudfront.net/PBS_Genealogy.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US130000639_20251118T030559SQUARE.png"
@@ -7503,7 +7528,12 @@
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC36000073J_20250701T224525SQUARE.png"
 },
 "https://d2ny9lo79ujali.cloudfront.net/CBC_News_International.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC4400003OU_20251125T030832SQUARE.png"
+"genres": [
+"News",
+"Series",
+"Newsmagazine"
+],
+"logo": "https://logos.json.schedulesdirect.org/stationLogos/s124721_dark_360w_270h.png"
 },
 "https://d2obyvq5go60aw.cloudfront.net/DraftKings_Network.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD700013BW_20251202T005911SQUARE.png"
@@ -7551,9 +7581,7 @@
 "https://d2ydcdd81wyosr.cloudfront.net/playlist.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD300006A6_20260421T141839SQUARE.png"
 },
-"https://d2z0ysa6dgxhlc.cloudfront.net/kchan.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2900015RO_20260421T142016SQUARE.png"
-},
+"https://d2z0ysa6dgxhlc.cloudfront.net/kchan.m3u8": {},
 "https://d2zmd59prfyzho.cloudfront.net/Billboard_TV.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1300003SW_20260203T191109SQUARE.png"
 },
@@ -7586,7 +7614,12 @@
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1900021H0_20260421T141936SQUARE.png"
 },
 "https://d3537vnymvfque.cloudfront.net/playlist.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD700010XU_20260428T031958SQUARE.png"
+"genres": [
+"Drama",
+"Series",
+"Children"
+],
+"logo": "https://images.pluto.tv/channels/5c6eeb85c05dfc257e5a50c4/colorLogoPNG_1796232026350.png"
 },
 "https://d35koolwpjpqaf.cloudfront.net/playlist.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US7000229B_20250826T234540SQUARE.png"
@@ -7642,7 +7675,11 @@
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300016AK_20260915T035106SQUARE.png"
 },
 "https://d3a0tomzw8z726.cloudfront.net/Ryan_and_Friends.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD12000239N_20260414T005610SQUARE.png"
+"genres": [
+"Series",
+"Children"
+],
+"logo": "https://images.pluto.tv/channels/5fb584b7613a31000789de5a/colorLogoPNG.png"
 },
 "https://d3a5mry3t5fzw9.cloudfront.net/playlist.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD7000145C_20241210T013825SQUARE.png"
@@ -7788,7 +7825,11 @@
 "https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-PLEX/121.m3u8": {},
 "https://d3vgs3ro3x6v8a.cloudfront.net/Vevo_Hip_Hop.m3u8": {},
 "https://d3vmpkkd3o2grv.cloudfront.net/playlist.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2500009PQ_20261008T213604SQUARE.png"
+"genres": [
+"Series",
+"Comedy"
+],
+"logo": "https://images.pluto.tv/channels/666b265722acab000885c6aa/colorLogoPNG.png"
 },
 "https://d3w43rc3ob044a.cloudfront.net/PBS_Food.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US13000081O_20250915T233907SQUARE.png"
@@ -7836,9 +7877,7 @@
 "https://d6ef3usc6d9cl.cloudfront.net/Tastemade_Travel.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD700017WC_20240910T003703SQUARE.png"
 },
-"https://d6lk10bkdgfae.cloudfront.net/playlist.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3400003HI_20260421T142031SQUARE.png"
-},
+"https://d6lk10bkdgfae.cloudfront.net/playlist.m3u8": {},
 "https://d70mb4nkspm3g.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-vvwqo3j029lz0/playlist.m3u8": {},
 "https://d726x48n2pd5h.cloudfront.net/XITE_Hits.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300004RH_20260421T141846SQUARE.png"
@@ -7993,14 +8032,17 @@
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4500002UB_20260421T141738SQUARE.png"
 },
 "https://demandafrica-xumo-us.amagi.tv/playlist.m3u8": {},
-"https://depdwjha9qyli.cloudfront.net/Xplore.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC2100008DP_20240520T214902SQUARE.png"
-},
+"https://depdwjha9qyli.cloudfront.net/Xplore.m3u8": {},
 "https://desdobebr2wri.cloudfront.net/Outside.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3504707A_20250325T014938SQUARE.png"
 },
 "https://df1zke3zj042m.cloudfront.net/playlist.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD300022FH_20250304T041443SQUARE.png"
+"genres": [
+"Series",
+"Drama",
+"Thriller"
+],
+"logo": "https://images.pluto.tv/channels/6793ea255225b515b4ba91a7/colorLogoPNG.png"
 },
 "https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8": {
 "genres": [
@@ -8102,7 +8144,12 @@
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ2200009C2_20251209T230204SQUARE.png"
 },
 "https://doumbtmvnsp0z.cloudfront.net/playlist.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2500008CV_20261120T223724SQUARE.png"
+"genres": [
+"Drama",
+"Series",
+"Dramedy"
+],
+"logo": "https://images.pluto.tv/channels/666b38a5efa2a10008b15b3a/colorLogoPNG_1785341580263.png"
 },
 "https://dpltey7dr5q2g.cloudfront.net/TNA_Wrestling.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB1000001XP_20250428T223407SQUARE.png"
@@ -8179,7 +8226,12 @@
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
 "https://dwgcgcahlni2h.cloudfront.net/playlist.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1000003G8_20260414T005637SQUARE.png"
+"genres": [
+"Series",
+"Anime Series",
+"Anime"
+],
+"logo": "https://images.pluto.tv/channels/5f4ec10ed9636f00089b8c89/colorLogoPNG.png"
 },
 "https://dwqz6akge0ila.cloudfront.net/v1/aenetworks_mysteriesxplored_1/samsungheadend_us/latest/main/hls/playlist.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB5200028MM_20260120T230343SQUARE.png"
@@ -8289,9 +8341,7 @@
 "https://estrellanews-roku.amagi.tv/playlist.m3u8": {
 "logo": "https://images.sr.roku.com/idType/roku-trc/context/trc/id/0af429c36c6b517e8df2025e809b3964/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1652921499084_RoKu_260x147_Estrella_NEWS.png"
 },
-"https://estrellanews-samsung-us.amagi.tv/playlist.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ2200020N4_20240520T212525SQUARE.png"
-},
+"https://estrellanews-samsung-us.amagi.tv/playlist.m3u8": {},
 "https://estrellanews-xumo.amagi.tv/playlist.m3u8": {},
 "https://estrellatv-glewed.amagi.tv/playlist.m3u8": {},
 "https://estrellatv-oando.amagi.tv/playlist.m3u8": {},
@@ -8678,8 +8728,7 @@
 "https://jmp2.uk/plu-58e55b14ad8e9c364d55f717.m3u8": {
 "genres": [
 "Action",
-"Movie",
-"Adventure"
+"Movie"
 ],
 "logo": "https://images.pluto.tv/channels/58e55b14ad8e9c364d55f717/colorLogoPNG.png"
 },
@@ -8795,7 +8844,7 @@
 "genres": [
 "Movie",
 "Action",
-"Science fiction"
+"Blockbusters"
 ],
 "logo": "https://images.pluto.tv/channels/5b64a245a202b3337f09e51d/colorLogoPNG_1756834917957.png"
 },
@@ -9629,7 +9678,7 @@
 "genres": [
 "Movie",
 "Drama",
-"Thriller"
+"Independent Drama"
 ],
 "logo": "https://images.pluto.tv/channels/5f4d86f519358a00072b978e/colorLogoPNG.png"
 },
@@ -12231,13 +12280,21 @@
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s87346_dark_360w_270h.png"
 },
 "https://live.gideo.video/americateve2/master.m3u8": {},
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3dd6742e-5179-42e3-bf0b-f4386e7b91c9/master.m3u8": {},
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3f3ccca6-445f-4955-99eb-4d0393539ce8/master.m3u8": {},
+"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3dd6742e-5179-42e3-bf0b-f4386e7b91c9/master.m3u8": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
+},
+"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3f3ccca6-445f-4955-99eb-4d0393539ce8/master.m3u8": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
+},
 "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/97cd97ad-ba12-42c3-b64b-46ab254da98e/master.m3u8": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
 },
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/eb9af19b-8a11-442d-ac17-d5412a1081e4/master.m3u8": {},
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/f04daa6a-18f9-4978-8d7b-efca84b82e14/master.m3u8": {},
+"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/eb9af19b-8a11-442d-ac17-d5412a1081e4/master.m3u8": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
+},
+"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/f04daa6a-18f9-4978-8d7b-efca84b82e14/master.m3u8": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png"
+},
 "https://live.nowtelly.com/now_arabic/live/playlist.m3u8": {
 "genres": [
 "Series",
@@ -12266,7 +12323,9 @@
 "https://live01-cn-ali.kdptepw.cn/live/01836991_tsc.m3u8": {
 "logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
 },
-"https://live01-cn-ali.kdptepw.cn/live/28466045_tsc.m3u8": {},
+"https://live01-cn-ali.kdptepw.cn/live/28466045_tsc.m3u8": {
+"logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png"
+},
 "https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/fCGf6ROk/live.isml/.m3u8": {
 "genres": [
 "Religion",
@@ -12825,7 +12884,12 @@
 "https://parshls.wns.live/hls/stream.m3u8": {},
 "https://pb-0ix3l1oxmg1fj.akamaized.net/playlist.m3u8": {},
 "https://pb-0n3n2ej0w8pl9.akamaized.net/ABCNewsLive_Disney.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC39000171G_20261104T180551SQUARE.png"
+"genres": [
+"Series",
+"News",
+"Talk"
+],
+"logo": "https://logos.json.schedulesdirect.org/stationLogos/s113380_dark_360w_270h.png"
 },
 "https://pb-0yvknepz2ngjh.akamaized.net/playlist.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2900004L2_20241210T013914SQUARE.png"
@@ -12891,13 +12955,23 @@
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1000016Q_20240520T223423SQUARE.png"
 },
 "https://pb-7ien6yaxy2am1.akamaized.net/playlist.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1200004NS_20261001T230824SQUARE.png"
+"genres": [
+"Horror",
+"Series",
+"Zombies"
+],
+"logo": "https://images.pluto.tv/channels/62fa8176b9884200074ef5ae/colorLogoPNG.png"
 },
 "https://pb-7k9tqpp5wqdnj.akamaized.net/Grit_Xtra_US.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC24000213P_20260421T133713SQUARE.png"
 },
 "https://pb-7m2kwpwgu3dqf.akamaized.net/playlist.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4500003B0_20260421T133654SQUARE.png"
+"genres": [
+"Series",
+"Reality",
+"Documentary"
+],
+"logo": "https://logos.json.schedulesdirect.org/stationLogos/s86880_dark_360w_270h.png"
 },
 "https://pb-7zbm16kmdn8iw.akamaized.net/v1/aenetworks_forgedinfire_1/samsungheadend_us/latest/main/hls/playlist.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD2700014QW_20261116T193843SQUARE.png"
@@ -12918,7 +12992,12 @@
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3300008FX_20260421T133803SQUARE.png"
 },
 "https://pb-b62f663v8jteu.akamaized.net/Worlds_Most_Evil_Killers.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC1000002NP_20260421T133710SQUARE.png"
+"genres": [
+"Series",
+"Bus./financial",
+"Interview"
+],
+"logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cnbc-world-us.png"
 },
 "https://pb-bakywpoa0kn1n.akamaized.net/XITE_RnB_Classic_Jams.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD330000948_20240716T002648SQUARE.png"
@@ -12971,13 +13050,22 @@
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US900001CX_20260421T141810SQUARE.png"
 },
 "https://pb-ft51qiiwihqtb.akamaized.net/PBS_Antiques_Roadshow.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD4200017GS_20240520T221538SQUARE.png"
+"genres": [
+"Reality",
+"Human Interest",
+"Series"
+],
+"logo": "https://images.pluto.tv/channels/636c2b3c55d2e700074105c4/colorLogoPNG.png"
 },
 "https://pb-gnznqq6l66wre.akamaized.net/Deal_or_No_Deal.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB4400017N3_20240625T011308SQUARE.png"
 },
 "https://pb-gxzycliwq14lw.akamaized.net/Jamie_Oliver.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC4400016CL_20250526T230404SQUARE.png"
+"genres": [
+"Food &amp; Cooking",
+"Series"
+],
+"logo": "https://images.pluto.tv/channels/64dab9df3d48f40008868091/colorLogoPNG.png"
 },
 "https://pb-hum8cczphcrpf.akamaized.net/FOX_Weather.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD700003L7_20250909T213109SQUARE.png"
@@ -12989,7 +13077,12 @@
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US700011JL_20260818T061352SQUARE.png"
 },
 "https://pb-iiczlgfysam0q.akamaized.net/v1/amcnetworks_bbcnews_1/samsungheadend_us/latest/main/hls/playlist.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4000033L_20260421T133849SQUARE.png"
+"genres": [
+"News &amp; Information",
+"Series",
+"News"
+],
+"logo": "https://images.pluto.tv/channels/65d92a8c8b24c80008e285c0/colorLogoPNG.png"
 },
 "https://pb-ioe9d0fpkd6pp.akamaized.net/playlist.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US400002PS_20250902T225851SQUARE.png"
@@ -12998,7 +13091,11 @@
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3700007E4_20260811T044013SQUARE.png"
 },
 "https://pb-jc9emctsujawo.akamaized.net/playlist.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3504704A_20240520T214709SQUARE.png"
+"genres": [
+"Series",
+"Entertainment"
+],
+"logo": "https://images.pluto.tv/channels/5bb1ad55268cae539bcedb08/colorLogoPNG.png"
 },
 "https://pb-jo4rx96uyjcxx.akamaized.net/v1/aenetworks_pawnstars_1/samsungheadend_us/latest/main/hls/playlist.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US300003S3_20261125T194229SQUARE.png"
@@ -13022,7 +13119,7 @@
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB2900002Z7_20260421T142921SQUARE.png"
 },
 "https://pb-ljudrmfw5j68n.akamaized.net/playlist.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2900017P2_20260421T143247SQUARE.png"
+"logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https://pb-m89wlp8flmjzf.akamaized.net/v1/aenetworks_modernmarvels_1/samsungheadend_us/latest/main/hls/playlist.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB5200025DO_20261113T181328SQUARE.png"
@@ -13030,9 +13127,7 @@
 "https://pb-mfmqu5e0fq1lb.akamaized.net/Duck_Dynasty.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC4400002GF_20261204T021938SQUARE.png"
 },
-"https://pb-mn2nw2xfj5wcy.akamaized.net/Shades_of_Black.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC1000004G8_20250415T010001SQUARE.png"
-},
+"https://pb-mn2nw2xfj5wcy.akamaized.net/Shades_of_Black.m3u8": {},
 "https://pb-mubj6htj155c6.akamaized.net/Baywatch_SONO5.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA2000001BR_20260811T043347SQUARE.png"
 },
@@ -13052,7 +13147,12 @@
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3300010F5_20261016T175636SQUARE.png"
 },
 "https://pb-qmu0m4a1cb5dj.akamaized.net/This_Old_House.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC13000065U_20260127T205359SQUARE.png"
+"genres": [
+"Series",
+"Educational",
+"Home Improvement"
+],
+"logo": "https://images.pluto.tv/channels/5d51e791b7dba3b2ae990ab2/colorLogoPNG.png"
 },
 "https://pb-qon3pgefgm0aj.akamaized.net/playlist.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US370001124_20260901T055829SQUARE.png"
@@ -13107,10 +13207,20 @@
 },
 "https://pb-w5d3w3kisxahy.akamaized.net/playlist.m3u8": {},
 "https://pb-w5i1ok5f9169m.akamaized.net/Project_Runway.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB3500004RC_20260714T040724SQUARE.png"
+"genres": [
+"Reality",
+"Series",
+"Competition Reality"
+],
+"logo": "https://images.pluto.tv/channels/68757c60552299d2b080eab6/colorLogoPNG_1753221108158.png"
 },
 "https://pb-w5ixcojas1swl.akamaized.net/playlist.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3504702A_20240520T215836SQUARE.png"
+"genres": [
+"Fails &amp; Pranks",
+"Series",
+"Comedy"
+],
+"logo": "https://images.pluto.tv/channels/554158e864526b29254ff105/colorLogoPNG.png"
 },
 "https://pb-we3ltka9xobj6.akamaized.net/master.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2600007WJ_20261120T235948SQUARE.png"
@@ -13139,16 +13249,31 @@
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3600001RQ_20261106T175053SQUARE.png"
 },
 "https://pb-xs4ais85724vy.akamaized.net/Pokeman.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US5100003NU_20260421T141802SQUARE.png"
+"genres": [
+"Animated",
+"Series",
+"Children"
+],
+"logo": "https://images.pluto.tv/channels/6675c7868768aa0008d7f1c7/colorLogoPNG.png"
 },
 "https://pb-yu0ylzo7vk8v4.akamaized.net/Cheaters_SONO39.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3500031F3_20260421T133730SQUARE.png"
+"genres": [
+"Reality",
+"Series",
+"Dating Show"
+],
+"logo": "https://images.pluto.tv/channels/627d355aa95efd00077afcc7/colorLogoPNG.png"
 },
 "https://pb-yxy31pwnm3mp2.akamaized.net/v1/aenetworks_tinyhousenation_1/samsungheadend_us/latest/main/hls/playlist.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3400020KC_20261125T213616SQUARE.png"
 },
 "https://pb-yxyesssss0re7.akamaized.net/v1/cinedigm_entertainment_corp_thebobrosschannel_1/samsungheadend_us/latest/main/hls/playlist.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD700012OA_20250121T101037SQUARE.png"
+"genres": [
+"Educational",
+"Arts",
+"Series"
+],
+"logo": "https://images.pluto.tv/channels/5f36d726234ce10007784f2a/colorLogoPNG.png"
 },
 "https://pb-z02izgi68rhao.akamaized.net/Dance_Moms.m3u8": {
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3900021HS_20260929T044330SQUARE.png"
@@ -13163,7 +13288,11 @@
 "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC440000193_20250929T231758SQUARE.png"
 },
 "https://pb-zwcfuzg8t5abc.akamaized.net/Americas_Test_Kitchen.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3800002KI_20251125T030823SQUARE.png"
+"genres": [
+"Food &amp; Cooking",
+"Series"
+],
+"logo": "https://images.pluto.tv/channels/5e84f54a82f05300080e6746/colorLogoPNG.png"
 },
 "https://pbcmedia.pbcgov.org:1936/live/mp4live.sdp/playlist.m3u8": {},
 "https://pbs.lls.cdn.pbs.org/est/index.m3u8": {},
@@ -13831,7 +13960,7 @@
 "genres": [
 "Series",
 "Music",
-"Consumer"
+"Documentary"
 ],
 "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/axs-tv-us.png"
 },
@@ -13889,7 +14018,7 @@
 "genres": [
 "Series",
 "Music",
-"Consumer"
+"Documentary"
 ],
 "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/axs-tv-us.png"
 },
@@ -15295,7 +15424,7 @@
 "genres": [
 "Movie",
 "Adventure",
-"Children"
+"Comedy"
 ],
 "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/starz-encore-family-us.png"
 },
@@ -15588,8 +15717,8 @@
 "https://vt-ip.vodep39240327.workers.dev/256.ts": {
 "genres": [
 "Sports",
-"Series",
-"Football"
+"Football",
+"Series"
 ],
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s45654_dark_360w_270h.png"
 },
@@ -20512,7 +20641,10 @@
 "logo": "https://logos.json.schedulesdirect.org/stationLogos/s147894_dark_360w_270h.png"
 },
 "https://yahoo-samsung.amagi.tv/playlist.m3u8": {
-"logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ4300005PJ_20260120T230333SQUARE.png"
+"genres": [
+"News"
+],
+"logo": "https://logos.json.schedulesdirect.org/stationLogos/s147894_dark_360w_270h.png"
 },
 "https://yahoo-vizio.amagi.tv/playlist.m3u8": {
 "genres": [
@@ -20549,18 +20681,11 @@
 "logo": "https://files.catbox.moe/jd3pxq.png"
 },
 "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61171\\/load-playlist": {},
-"https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61787\\/load-playlist": {},
 "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61789\\/load-playlist-multi": {},
-"https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61790\\/load-playlist": {},
 "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61804\\/load-playlist": {},
-"https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61809\\/load-playlist": {},
-"https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61813\\/load-playlist": {},
-"https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61814\\/load-playlist": {},
 "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61822\\/load-playlist": {},
 "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61823\\/load-playlist": {},
-"https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61824\\/load-playlist": {},
 "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61826\\/load-playlist": {},
-"https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61828\\/load-playlist": {},
 "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61829\\/load-playlist": {},
 "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61830\\/load-playlist": {},
 "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/61831\\/load-playlist": {},

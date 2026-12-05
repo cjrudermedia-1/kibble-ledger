@@ -14,26 +14,27 @@
 # The sync rewrites INCLUDED every run. It never changes anything under EXCLUDED.
 # Saving this file starts a sync.
 
-# Last sync: 2026-12-05 21:24 UTC (2026-12-05 3:24 PM CT)
-# 17 playlists on, 1 off. 8843 channels listed below, 2749 playing, 239 kept under Not Working for recordings.
+# Last sync: 2026-12-05 21:35 UTC (2026-12-05 3:35 PM CT)
+# 18 playlists on, 1 off. 8844 channels listed below, 2777 playing, 251 kept under Not Working for recordings.
 #
-# ON   Buddy: 353 listed, 113 playing
+# ON   Buddy: 353 listed, 109 playing
 # ON   BuddyChewChew: 0 listed, 0 playing (353 same stream as an earlier playlist, listed there)
-# ON   CeresLabX US TV: 630 listed, 518 playing (61 same stream as an earlier playlist, listed there)
-# ON   Doms9: 592 listed, 82 playing (127 same stream as an earlier playlist, listed there)
+# ON   CeresLabX US TV: 630 listed, 519 playing (61 same stream as an earlier playlist, listed there)
+# ON   Doms9: 592 listed, 84 playing (127 same stream as an earlier playlist, listed there)
 # ON   FawaNews: 9 listed, 5 playing (38 same stream as an earlier playlist, listed there)
 # ON   Personal Free TV Kingdavid3g: 952 listed, 807 playing (85 same stream as an earlier playlist, listed there)
-# ON   Roxiestreams: 39 listed, 18 playing (39 same stream as an earlier playlist, listed there)
+# ON   Roxiestreams: 39 listed, 16 playing (39 same stream as an earlier playlist, listed there)
 # ON   Streameast: 0 listed, 0 playing (1 same stream as an earlier playlist, listed there)
 # ON   Streaming-TV: 1287 listed, 604 playing (269 same stream as an earlier playlist, listed there; download failed, used cached copy)
-# ON   The TV App: 37 listed, 6 playing (18 same stream as an earlier playlist, listed there)
+# ON   The TV App: 37 listed, 7 playing (18 same stream as an earlier playlist, listed there)
 # ON   VT IP 392: 3605 listed, 0 playing (download failed, used cached copy)
 # ON   STREAM: HBO: 1 listed, 1 playing
-# ON   Kilirushi US: 472 listed, 237 playing (331 same stream as an earlier playlist, listed there)
-# ON   IPTV-org US pinned: 111 listed, 74 playing (733 same stream as an earlier playlist, listed there)
-# ON   PremiumTV USA: 329 listed, 222 playing (221 same stream as an earlier playlist, listed there)
-# ON   BuiCong OTT: 425 listed, 61 playing (146 same stream as an earlier playlist, listed there)
+# ON   Kilirushi US: 472 listed, 245 playing (331 same stream as an earlier playlist, listed there)
+# ON   IPTV-org US pinned: 111 listed, 81 playing (733 same stream as an earlier playlist, listed there)
+# ON   PremiumTV USA: 329 listed, 229 playing (221 same stream as an earlier playlist, listed there)
+# ON   BuiCong OTT: 425 listed, 68 playing (146 same stream as an earlier playlist, listed there)
 # ON   Boomerang Classic: 1 listed, 1 playing
+# ON   Free Sports Broadcasters: 1 listed, 1 playing (1 same stream as an earlier playlist, listed there)
 # OFF  Stream:    STREAM: Channel Name (turned off in playlists.txt)
 
 [EXCLUDED]
@@ -53,7 +54,7 @@ California | Culture    (7 channels, 6 playing)
 
 Buddy | Action & Adventure    (4 channels, 4 playing)
     Buddy | Action & Adventure | ACE TV (Buddy)    [OK]
-    Buddy | Action & Adventure | American Heroes Channel    [OK]
+    Buddy | Action & Adventure | American Heroes Channel    [OK: last check slow]
     Buddy | Action & Adventure | Charge!    [OK]
     Buddy | Action & Adventure | ROAR TV    [OK]
 
@@ -69,7 +70,7 @@ Buddy | Business & Finance    (6 channels, 6 playing)
     Buddy | Business & Finance | Yahoo Finance    [OK]
 
 Buddy | Classic TV    (2 channels, 1 playing)
-    Buddy | Classic TV | Cinemax Classics    [OK: last check slow]
+    Buddy | Classic TV | Cinemax Classics    [OK]
     Buddy | Classic TV | MeTV    [BAD: unverified]
 
 Buddy | Comedy    (1 channel, 1 playing)
@@ -88,14 +89,13 @@ Buddy | Documentary & History    (5 channels, 4 playing)
 Buddy | Education    (1 channel, 1 playing)
     Buddy | Education | Create    [OK]
 
-Buddy | Entertainment    (7 channels, 5 playing)
-    Buddy | Entertainment | E! Entertainment    [OK]
+Buddy | Entertainment    (6 channels, 4 playing)
+    Buddy | Entertainment | E! Entertainment    [OK: last check slow]
     Buddy | Entertainment | FETV    [BAD: unverified]
     Buddy | Entertainment | Great Entertainment Television    [OK]
     Buddy | Entertainment | INSP    [BAD: unverified]
-    Buddy | Entertainment | Oprah Winfrey Network    [OK]
     Buddy | Entertainment | Reelz Channel    [OK]
-    Buddy | Entertainment | VICE TV    [OK]
+    Buddy | Entertainment | VICE TV    [OK: last check slow]
 
 Buddy | Food & Cooking    (1 channel, 1 playing)
     Buddy | Food & Cooking | Food Network    [OK]
@@ -106,7 +106,7 @@ Buddy | Game Shows    (3 channels, 3 playing)
     Buddy | Game Shows | Game Show Network    [OK]
 
 Buddy | General TV Networks    (19 channels, 15 playing)
-    Buddy | General TV Networks | BBC America    [OK: last check slow]
+    Buddy | General TV Networks | BBC America    [OK]
     Buddy | General TV Networks | BBC One    [OK]
     Buddy | General TV Networks | CBS    [BAD: unverified]
     Buddy | General TV Networks | CW    [OK]
@@ -371,22 +371,20 @@ Buddy | Movies    (9 channels, 6 playing)
     Buddy | Movies | Hallmark Channel    [BAD: unverified]
     Buddy | Movies | Hallmark Movies & More (Buddy)    [OK]
     Buddy | Movies | Showtime Extreme    [BAD: unverified]
-    Buddy | Movies | Showtime FamilyZone    [OK]
+    Buddy | Movies | Showtime FamilyZone    [OK: last check slow]
     Buddy | Movies | Starz Comedy    [OK]
     Buddy | Movies | Starz Encore Family    [OK]
     Buddy | Movies | Turner Classic Movies    [OK]
 
-Buddy | Music    (7 channels, 7 playing)
+Buddy | Music    (5 channels, 5 playing)
     Buddy | Music | AXS TV    [OK]
-    Buddy | Music | Cinemax Hits    [OK]
-    Buddy | Music | CMT    [OK]
+    Buddy | Music | CMT    [OK: last check slow]
     Buddy | Music | Fuse    [OK]
-    Buddy | Music | MTV    [OK: last check slow]
-    Buddy | Music | MTV Live (Buddy)    [OK]
-    Buddy | Music | VH1    [OK: last check slow]
+    Buddy | Music | MTV    [OK]
+    Buddy | Music | MTV Live (Buddy)    [OK: last check slow]
 
 Buddy | Nature & Animals    (1 channel, 1 playing)
-    Buddy | Nature & Animals | Animal Planet    [OK]
+    Buddy | Nature & Animals | Animal Planet    [OK: last check slow]
 
 Buddy | News    (17 channels, 16 playing)
     Buddy | News | ABC News Live (Buddy)    [OK]
@@ -415,12 +413,11 @@ Buddy | Science & Tech    (1 channel, 0 playing)
     Buddy | Science & Tech | Space City Home Network    [BAD: unverified]
 
 Buddy | Sports - Basketball    (1 channel, 1 playing)
-    Buddy | Sports - Basketball | NBA TV (Buddy)    [OK]
+    Buddy | Sports - Basketball | NBA TV (Buddy)    [OK: last check slow]
 
-Buddy | Sports - College    (4 channels, 4 playing)
+Buddy | Sports - College    (3 channels, 3 playing)
     Buddy | Sports - College | ACC Digital Network (Buddy)    [OK]
     Buddy | Sports - College | ACC Network    [OK]
-    Buddy | Sports - College | Big Ten Network (Buddy)    [OK: last check slow]
     Buddy | Sports - College | ESPNU    [OK]
 
 Buddy | Sports - Cricket    (2 channels, 1 playing)
@@ -467,7 +464,7 @@ Buddy | Sports - Racing & Motorsports    (3 channels, 2 playing)
 
 Buddy | Sports - Regional Networks    (2 channels, 2 playing)
     Buddy | Sports - Regional Networks | NBC Sports Philadelphia    [OK]
-    Buddy | Sports - Regional Networks | YES Network (Buddy)    [OK]
+    Buddy | Sports - Regional Networks | YES Network (Buddy)    [OK: last check slow]
 
 Buddy | Sports - Soccer    (3 channels, 2 playing)
     Buddy | Sports - Soccer | CBS Sports Golazo Network (Buddy)    [OK]
@@ -480,7 +477,7 @@ Buddy | Sports - Tennis    (3 channels, 2 playing)
     Buddy | Sports - Tennis | Tennis Channel (Buddy)    [OK]
 
 Buddy | Travel    (1 channel, 1 playing)
-    Buddy | Travel | Destination America    [OK: last check slow]
+    Buddy | Travel | Destination America    [OK]
 
 Buddy | True Crime & Justice    (2 channels, 2 playing)
     Buddy | True Crime & Justice | Court TV (Buddy)    [OK]
@@ -502,25 +499,29 @@ Buddy | Other    (6 channels, 1 playing)
     Buddy | Other | TNT Sports 3    [BAD: unverified]
     Buddy | Other | TNT Sports 4    [BAD: unverified]
 
-Buddy | Not Working    (18 channels, 0 playing)
+Buddy | Not Working    (22 channels, 0 playing)
     Buddy | Not Working | [Snooker] Snooker UK Championshipe 2 (FAWA)    [LISTED: not working (dead), kept for recordings until Sat 5:33 PM CT]
     Buddy | Not Working | ABC (Buddy)    [LISTED: not working (unverified), kept for recordings until Sun 2:33 AM CT]
-    Buddy | Not Working | Bravo TV    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
+    Buddy | Not Working | Big Ten Network (Buddy)    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
+    Buddy | Not Working | Bravo TV    [LISTED: not working (slow), kept for recordings until Sun 3:34 PM CT]
+    Buddy | Not Working | Cinemax Hits    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
     Buddy | Not Working | Cinemax West    [LISTED: not working (unverified), kept for recordings until Sun 1:33 PM CT]
     Buddy | Not Working | CNN (Buddy)    [LISTED: not working (dead), kept for recordings until Sun 2:37 PM CT]
     Buddy | Not Working | Cooking Channel    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
     Buddy | Not Working | Discovery Channel (Buddy)    [LISTED: not working (slow), kept for recordings until Sun 2:09 PM CT]
-    Buddy | Not Working | Disney Channel    [LISTED: not working (slow), kept for recordings until Sun 1:33 PM CT]
-    Buddy | Not Working | FanDuel Racing    [LISTED: not working (broken), kept for recordings until Sun 2:37 PM CT]
+    Buddy | Not Working | Disney Channel    [LISTED: not working (unverified), kept for recordings until Sun 1:33 PM CT]
+    Buddy | Not Working | FanDuel Racing    [LISTED: not working (broken), kept for recordings until Sun 3:34 PM CT]
     Buddy | Not Working | Fox News (Buddy)    [LISTED: not working (dead), kept for recordings until Sun 2:37 PM CT]
     Buddy | Not Working | History Channel    [LISTED: not working (unverified), kept for recordings until Sun 12:03 PM CT]
-    Buddy | Not Working | HLN    [LISTED: not working (broken), kept for recordings until Sun 3:09 PM CT]
+    Buddy | Not Working | HLN    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
     Buddy | Not Working | Investigation Discovery    [LISTED: not working (unverified), kept for recordings until Sun 2:09 PM CT]
     Buddy | Not Working | MS NOW (Buddy)    [LISTED: not working (dead), kept for recordings until Sun 2:37 PM CT]
     Buddy | Not Working | Nat Geo    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
-    Buddy | Not Working | Nick Jr    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
-    Buddy | Not Working | Nicktoons    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
-    Buddy | Not Working | SEC Network    [LISTED: not working (slow), kept for recordings until Sun 2:37 PM CT]
+    Buddy | Not Working | Nick Jr    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
+    Buddy | Not Working | Nicktoons    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
+    Buddy | Not Working | Oprah Winfrey Network    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
+    Buddy | Not Working | SEC Network    [LISTED: not working (slow), kept for recordings until Sun 3:34 PM CT]
+    Buddy | Not Working | VH1    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
 
 CeresLabX US TV | Anime & Animation    (2 channels, 2 playing)
     CeresLabX US TV | Anime & Animation | Adult Swim West    [OK]
@@ -539,7 +540,7 @@ CeresLabX US TV | Arts & Culture    (13 channels, 11 playing)
     CeresLabX US TV | Arts & Culture | Midpen Media Center Channel 30    [BAD: unverified]
     CeresLabX US TV | Arts & Culture | Midpen Media Center Channel 75    [BAD: unverified]
     CeresLabX US TV | Arts & Culture | Olelo 53    [OK]
-    CeresLabX US TV | Arts & Culture | The Bob Ross Channel (CeresLabX US TV)    [OK]
+    CeresLabX US TV | Arts & Culture | The Bob Ross Channel (CeresLabX US TV)    [OK: last check frozen]
 
 CeresLabX US TV | Auto    (1 channel, 1 playing)
     CeresLabX US TV | Auto | Rev and Roll    [OK]
@@ -576,9 +577,9 @@ CeresLabX US TV | Comedy    (22 channels, 17 playing)
     CeresLabX US TV | Comedy | Just for Laughs Gags (CeresLabX US TV)    [OK]
     CeresLabX US TV | Comedy | Kevin Hart's LOL! Network    [OK]
     CeresLabX US TV | Comedy | Laff    [BAD: unverified]
-    CeresLabX US TV | Comedy | Laff More    [OK]
+    CeresLabX US TV | Comedy | Laff More    [OK: last check frozen]
     CeresLabX US TV | Comedy | Love Thy Neighbor    [OK]
-    CeresLabX US TV | Comedy | MST3K    [BAD: unverified]
+    CeresLabX US TV | Comedy | MST3K    [BAD: frozen]
     CeresLabX US TV | Comedy | Mystery Science Theater 3000    [OK]
     CeresLabX US TV | Comedy | NBC Comedy Vault    [OK]
     CeresLabX US TV | Comedy | Portlandia (CeresLabX US TV)    [OK]
@@ -600,7 +601,7 @@ CeresLabX US TV | Documentary & History    (19 channels, 17 playing)
     CeresLabX US TV | Documentary & History | BritBox Mysteries    [BAD: dead]
     CeresLabX US TV | Documentary & History | Crime 360    [OK]
     CeresLabX US TV | Documentary & History | Curiosity NOW EN    [OK]
-    CeresLabX US TV | Documentary & History | Danger TV    [OK]
+    CeresLabX US TV | Documentary & History | Danger TV    [OK: last check frozen]
     CeresLabX US TV | Documentary & History | Discovery Channel (United States)    [OK]
     CeresLabX US TV | Documentary & History | History Hit    [OK]
     CeresLabX US TV | Documentary & History | Love Pets    [OK]
@@ -648,7 +649,7 @@ CeresLabX US TV | Entertainment    (30 channels, 27 playing)
     CeresLabX US TV | Entertainment | Impact Network    [OK]
     CeresLabX US TV | Entertainment | KNino    [OK]
     CeresLabX US TV | Entertainment | LATV    [OK]
-    CeresLabX US TV | Entertainment | Lone Star    [BAD: unverified]
+    CeresLabX US TV | Entertainment | Lone Star    [BAD: frozen]
     CeresLabX US TV | Entertainment | MCN6 Main Channel    [OK]
     CeresLabX US TV | Entertainment | Merit Street    [OK]
     CeresLabX US TV | Entertainment | NBCLX    [OK]
@@ -668,10 +669,10 @@ CeresLabX US TV | Entertainment    (30 channels, 27 playing)
     CeresLabX US TV | Entertainment | YTA TV    [OK]
 
 CeresLabX US TV | Food & Cooking    (1 channel, 1 playing)
-    CeresLabX US TV | Food & Cooking | Wine Watches & Whiskey    [OK]
+    CeresLabX US TV | Food & Cooking | Wine Watches & Whiskey    [OK: last check frozen]
 
 CeresLabX US TV | Game Shows    (5 channels, 5 playing)
-    CeresLabX US TV | Game Shows | Buzzr (CeresLabX US TV)    [OK]
+    CeresLabX US TV | Game Shows | Buzzr (CeresLabX US TV)    [OK: last check slow]
     CeresLabX US TV | Game Shows | Celebrity Name Game    [OK]
     CeresLabX US TV | Game Shows | Game Show Central (CeresLabX US TV)    [OK]
     CeresLabX US TV | Game Shows | Impossible Quiz Show    [OK]
@@ -776,12 +777,12 @@ CeresLabX US TV | Kids    (32 channels, 26 playing)
     CeresLabX US TV | Kids | BabyFirst (CeresLabX US TV)    [OK]
     CeresLabX US TV | Kids | BabyTV Latin America    [BAD: unverified]
     CeresLabX US TV | Kids | Brat TV    [OK]
-    CeresLabX US TV | Kids | Camp Spoopy    [OK]
+    CeresLabX US TV | Kids | Camp Spoopy    [OK: last check frozen]
     CeresLabX US TV | Kids | Disney Junior (United States)    [BAD: unverified]
     CeresLabX US TV | Kids | FMH Kids    [BAD: unverified]
     CeresLabX US TV | Kids | Giggle Mug    [OK]
     CeresLabX US TV | Kids | HappyKids    [OK]
-    CeresLabX US TV | Kids | Kartoon Channel! (CeresLabX US TV)    [OK]
+    CeresLabX US TV | Kids | Kartoon Channel! (CeresLabX US TV)    [OK: last check frozen]
     CeresLabX US TV | Kids | Ketchup TV    [BAD: unverified]
     CeresLabX US TV | Kids | KidsFlix    [OK]
     CeresLabX US TV | Kids | Lego Channel    [OK]
@@ -789,14 +790,14 @@ CeresLabX US TV | Kids    (32 channels, 26 playing)
     CeresLabX US TV | Kids | Lucas & Friends    [BAD: dead]
     CeresLabX US TV | Kids | Maxcine Kids    [OK]
     CeresLabX US TV | Kids | Ninja Kidz TV (CeresLabX US TV)    [OK]
-    CeresLabX US TV | Kids | PBS Kids Alaska    [OK]
-    CeresLabX US TV | Kids | PBS Kids Hawaii    [OK]
-    CeresLabX US TV | Kids | PBS Kids Mountain    [OK]
-    CeresLabX US TV | Kids | PBS Kids Pacific    [OK]
+    CeresLabX US TV | Kids | PBS Kids Alaska    [OK: last check frozen]
+    CeresLabX US TV | Kids | PBS Kids Hawaii    [OK: last check frozen]
+    CeresLabX US TV | Kids | PBS Kids Mountain    [OK: last check frozen]
+    CeresLabX US TV | Kids | PBS Kids Pacific    [OK: last check frozen]
     CeresLabX US TV | Kids | pocket.watch    [OK]
     CeresLabX US TV | Kids | Rainbow Ruby    [OK]
     CeresLabX US TV | Kids | Ryan and Friends (CeresLabX US TV)    [OK]
-    CeresLabX US TV | Kids | Skwad Play    [OK]
+    CeresLabX US TV | Kids | Skwad Play    [OK: last check frozen]
     CeresLabX US TV | Kids | Smurf TV    [OK]
     CeresLabX US TV | Kids | Super Simple Songs    [OK]
     CeresLabX US TV | Kids | TeenNick (United States)    [BAD: unverified]
@@ -827,7 +828,7 @@ CeresLabX US TV | Local Stations    (119 channels, 116 playing)
     CeresLabX US TV | Local Stations | ABC WEWS-TV (Cleveland, OH)    [OK]
     CeresLabX US TV | Local Stations | ABC WFTV (Orlando, FL)    [OK]
     CeresLabX US TV | Local Stations | ABC WMAR-TV (Baltimore, MD)    [OK]
-    CeresLabX US TV | Local Stations | ABC WSB-TV (Atlanta, GA)    [OK]
+    CeresLabX US TV | Local Stations | ABC WSB-TV (Atlanta, GA)    [OK: last check slow]
     CeresLabX US TV | Local Stations | ABC WSOC-TV (Charlotte, NC)    [OK]
     CeresLabX US TV | Local Stations | ABC WTVQ-DT (Lexington, KY)    [OK]
     CeresLabX US TV | Local Stations | ABC WTXL-TV (Tallahassee, FL)    [OK]
@@ -910,7 +911,7 @@ CeresLabX US TV | Local Stations    (119 channels, 116 playing)
     CeresLabX US TV | Local Stations | NBC WPXI (Pittsburgh, PA)    [OK]
     CeresLabX US TV | Local Stations | NBC WSMV-TV (Nashville, TN)    [OK]
     CeresLabX US TV | Local Stations | NBC WTMJ-TV (Milwaukee, WI)    [OK]
-    CeresLabX US TV | Local Stations | NBC WTVJ (Miami, FL)    [OK]
+    CeresLabX US TV | Local Stations | NBC WTVJ (Miami, FL)    [OK: last check unverified]
     CeresLabX US TV | Local Stations | Outlaw WGGS-TV (Greenville, SC)    [OK]
     CeresLabX US TV | Local Stations | PBS KMOS-TV (Sedalia, MO)    [BAD: frozen]
     CeresLabX US TV | Local Stations | PBS KQED (San Francisco, CA)    [OK]
@@ -960,7 +961,7 @@ CeresLabX US TV | Movies    (37 channels, 32 playing)
     CeresLabX US TV | Movies | Shout! Factory TV    [OK]
     CeresLabX US TV | Movies | Sony Movies (United States)    [OK]
     CeresLabX US TV | Movies | Star Action    [OK]
-    CeresLabX US TV | Movies | Starz West (CeresLabX US TV)    [OK]
+    CeresLabX US TV | Movies | Starz West (CeresLabX US TV)    [OK: last check slow]
     CeresLabX US TV | Movies | Stories by AMC (CeresLabX US TV)    [OK]
     CeresLabX US TV | Movies | The Asylum    [OK]
     CeresLabX US TV | Movies | Tribeca Channel    [OK]
@@ -973,7 +974,7 @@ CeresLabX US TV | Music    (29 channels, 18 playing)
     CeresLabX US TV | Music | AXS TV    [OK]
     CeresLabX US TV | Music | Botflix Radioo    [OK]
     CeresLabX US TV | Music | BPX TV Radio    [OK]
-    CeresLabX US TV | Music | California Music Channel (CeresLabX US TV)    [OK]
+    CeresLabX US TV | Music | California Music Channel (CeresLabX US TV)    [OK: last check frozen]
     CeresLabX US TV | Music | CMC-USA Country Music Channel    [OK]
     CeresLabX US TV | Music | Concert Channel    [OK]
     CeresLabX US TV | Music | Fox News Radio    [OK]
@@ -981,21 +982,21 @@ CeresLabX US TV | Music    (29 channels, 18 playing)
     CeresLabX US TV | Music | HMI PROMZ NEWS    [OK]
     CeresLabX US TV | Music | La Que Buena Atlanta    [BAD: dead]
     CeresLabX US TV | Music | LIVExLIVE    [OK]
-    CeresLabX US TV | Music | Metaleitor TV    [OK: last check unverified]
+    CeresLabX US TV | Music | Metaleitor TV    [OK]
     CeresLabX US TV | Music | NEW K-POP    [BAD: unverified]
     CeresLabX US TV | Music | Radio y Television Marti    [OK]
     CeresLabX US TV | Music | Spirit TV    [OK]
     CeresLabX US TV | Music | Stryk TV    [BAD: dead]
     CeresLabX US TV | Music | The Country Network    [OK]
     CeresLabX US TV | Music | Vallenato Internacional    [BAD: dead]
-    CeresLabX US TV | Music | Vevo 2K    [BAD: unverified]
-    CeresLabX US TV | Music | Vevo '70s    [BAD: unverified]
-    CeresLabX US TV | Music | Vevo '80s    [BAD: unverified]
-    CeresLabX US TV | Music | Vevo '90s    [BAD: unverified]
-    CeresLabX US TV | Music | Vevo Hip Hop    [BAD: unverified]
+    CeresLabX US TV | Music | Vevo 2K    [BAD: frozen]
+    CeresLabX US TV | Music | Vevo '70s    [BAD: frozen]
+    CeresLabX US TV | Music | Vevo '80s    [BAD: frozen]
+    CeresLabX US TV | Music | Vevo '90s    [BAD: frozen]
+    CeresLabX US TV | Music | Vevo Hip Hop    [BAD: frozen]
     CeresLabX US TV | Music | Vevo Pop (CeresLabX US TV)    [OK]
-    CeresLabX US TV | Music | Vevo R&B    [BAD: unverified]
-    CeresLabX US TV | Music | Vevo Retro Rock    [BAD: unverified]
+    CeresLabX US TV | Music | Vevo R&B    [BAD: frozen]
+    CeresLabX US TV | Music | Vevo Retro Rock    [BAD: frozen]
     CeresLabX US TV | Music | WLNG Radio    [OK]
     CeresLabX US TV | Music | WOX TV    [OK]
 
@@ -1072,7 +1073,7 @@ CeresLabX US TV | Outdoors    (10 channels, 9 playing)
     CeresLabX US TV | Outdoors | Outside TV (CeresLabX US TV)    [OK]
     CeresLabX US TV | Outdoors | Pursuit Channel    [OK]
     CeresLabX US TV | Outdoors | PursuitUP    [OK]
-    CeresLabX US TV | Outdoors | Swamiji TV American    [OK]
+    CeresLabX US TV | Outdoors | Swamiji TV American    [OK: last check frozen]
     CeresLabX US TV | Outdoors | Waypoint TV    [OK]
     CeresLabX US TV | Outdoors | Wired2FishTV    [OK]
 
@@ -1129,7 +1130,7 @@ CeresLabX US TV | Sports - General Networks    (9 channels, 5 playing)
     CeresLabX US TV | Sports - General Networks | Willow    [BAD: unverified]
 
 CeresLabX US TV | Sports - Hockey    (1 channel, 1 playing)
-    CeresLabX US TV | Sports - Hockey | NHL Network (CeresLabX US TV)    [OK]
+    CeresLabX US TV | Sports - Hockey | NHL Network (CeresLabX US TV)    [OK: last check frozen]
 
 CeresLabX US TV | Sports - Lacrosse    (1 channel, 1 playing)
     CeresLabX US TV | Sports - Lacrosse | Lacrosse TV    [OK]
@@ -1142,7 +1143,7 @@ CeresLabX US TV | Sports - Other    (1 channel, 1 playing)
     CeresLabX US TV | Sports - Other | ACL Cornhole TV    [OK]
 
 CeresLabX US TV | Sports - Pickleball    (1 channel, 1 playing)
-    CeresLabX US TV | Sports - Pickleball | Pickleball TV    [OK]
+    CeresLabX US TV | Sports - Pickleball | Pickleball TV    [OK: last check frozen]
 
 CeresLabX US TV | Sports - Poker & Billiards    (2 channels, 2 playing)
     CeresLabX US TV | Sports - Poker & Billiards | Billiard TV    [OK]
@@ -1160,7 +1161,7 @@ CeresLabX US TV | Sports - Women's Sports    (1 channel, 1 playing)
     CeresLabX US TV | Sports - Women's Sports | Women's Sports Network    [OK]
 
 CeresLabX US TV | Talk & Variety    (6 channels, 6 playing)
-    CeresLabX US TV | Talk & Variety | Best of Dr Phil    [OK]
+    CeresLabX US TV | Talk & Variety | Best of Dr Phil    [OK: last check frozen]
     CeresLabX US TV | Talk & Variety | Entertainment Tonight    [OK]
     CeresLabX US TV | Talk & Variety | Johnny Carson TV    [OK]
     CeresLabX US TV | Talk & Variety | Las Vegas Tonight with Dale Davidson    [OK]
@@ -1182,10 +1183,10 @@ CeresLabX US TV | True Crime & Justice    (7 channels, 6 playing)
 CeresLabX US TV | Westerns    (1 channel, 1 playing)
     CeresLabX US TV | Westerns | Grit Xtra (CeresLabX US TV)    [OK]
 
-CeresLabX US TV | Other    (29 channels, 19 playing)
+CeresLabX US TV | Other    (30 channels, 20 playing)
     CeresLabX US TV | Other | 3TV    [OK]
     CeresLabX US TV | Other | Access Humboldt    [BAD: unverified]
-    CeresLabX US TV | Other | AMGA TV    [OK]
+    CeresLabX US TV | Other | AMGA TV    [OK: last check unverified]
     CeresLabX US TV | Other | AMP 1    [OK]
     CeresLabX US TV | Other | Atlanta Channel    [OK]
     CeresLabX US TV | Other | AWE International    [OK]
@@ -1197,6 +1198,7 @@ CeresLabX US TV | Other    (29 channels, 19 playing)
     CeresLabX US TV | Other | Fox (United States) West    [BAD: unverified]
     CeresLabX US TV | Other | FX (United States)    [BAD: unverified]
     CeresLabX US TV | Other | INSP    [OK]
+    CeresLabX US TV | Other | KOCT Channel 18    [OK]
     CeresLabX US TV | Other | Midpen Media Center Channel 26    [BAD: unverified]
     CeresLabX US TV | Other | MTC    [OK]
     CeresLabX US TV | Other | NAT TV    [OK]
@@ -1213,38 +1215,37 @@ CeresLabX US TV | Other    (29 channels, 19 playing)
     CeresLabX US TV | Other | Whiplash II    [OK]
     CeresLabX US TV | Other | Window TV    [OK]
 
-CeresLabX US TV | Not Working    (35 channels, 0 playing)
-    CeresLabX US TV | Not Working | 30A Darcizzle Offshore    [LISTED: not working (slow), kept for recordings until Sun 5:33 AM CT]
-    CeresLabX US TV | Not Working | 30A Georgia Hollywood Review    [LISTED: not working (slow), kept for recordings until Sun 5:33 AM CT]
+CeresLabX US TV | Not Working    (34 channels, 0 playing)
+    CeresLabX US TV | Not Working | 30A Darcizzle Offshore    [LISTED: not working (frozen), kept for recordings until Sun 5:33 AM CT]
+    CeresLabX US TV | Not Working | 30A Georgia Hollywood Review    [LISTED: not working (frozen), kept for recordings until Sun 5:33 AM CT]
     CeresLabX US TV | Not Working | 30A Golf Kingdom    [LISTED: not working (slow), kept for recordings until Sun 5:33 AM CT]
-    CeresLabX US TV | Not Working | 30A Investment Pitch (CeresLabX US TV)    [LISTED: not working (slow), kept for recordings until Sun 5:33 AM CT]
+    CeresLabX US TV | Not Working | 30A Investment Pitch (CeresLabX US TV)    [LISTED: not working (frozen), kept for recordings until Sun 5:33 AM CT]
     CeresLabX US TV | Not Working | 30A Luxe Life Discovered    [LISTED: not working (frozen), kept for recordings until Sun 5:33 AM CT]
-    CeresLabX US TV | Not Working | 30A Music    [LISTED: not working (frozen), kept for recordings until Sun 5:33 AM CT]
+    CeresLabX US TV | Not Working | 30A Music    [LISTED: not working (slow), kept for recordings until Sun 5:33 AM CT]
     CeresLabX US TV | Not Working | 30A Ridiculous TV    [LISTED: not working (slow), kept for recordings until Sun 5:33 AM CT]
-    CeresLabX US TV | Not Working | 30A Sidewalks    [LISTED: not working (slow), kept for recordings until Sun 5:33 AM CT]
-    CeresLabX US TV | Not Working | 30A Television Channel    [LISTED: not working (frozen), kept for recordings until Sun 5:33 AM CT]
+    CeresLabX US TV | Not Working | 30A Sidewalks    [LISTED: not working (frozen), kept for recordings until Sun 5:33 AM CT]
+    CeresLabX US TV | Not Working | 30A Television Channel    [LISTED: not working (slow), kept for recordings until Sun 5:33 AM CT]
     CeresLabX US TV | Not Working | 30A TV Classic Movies    [LISTED: not working (slow), kept for recordings until Sun 5:33 AM CT]
     CeresLabX US TV | Not Working | American Horrors    [LISTED: not working (slow), kept for recordings until Sun 12:03 PM CT]
-    CeresLabX US TV | Not Working | ARTN TV    [LISTED: not working (unverified), kept for recordings until Sat 4:03 PM CT]
-    CeresLabX US TV | Not Working | CBS KOLD-TV (Tucson, AZ)    [LISTED: not working (broken), kept for recordings until Sun 1:33 PM CT]
+    CeresLabX US TV | Not Working | ARTN TV    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
+    CeresLabX US TV | Not Working | CBS KOLD-TV (Tucson, AZ)    [LISTED: not working (broken), kept for recordings until Sun 3:34 PM CT]
     CeresLabX US TV | Not Working | CNN HD    [LISTED: not working (unverified), kept for recordings until Sun 1:33 PM CT]
-    CeresLabX US TV | Not Working | Disney Channel (United States)    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
+    CeresLabX US TV | Not Working | Disney Channel (United States)    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
     CeresLabX US TV | Not Working | Fubo Sports Network HD    [LISTED: not working (unverified), kept for recordings until Sun 6:04 AM CT]
-    CeresLabX US TV | Not Working | Hallmark Mystery    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
-    CeresLabX US TV | Not Working | KOCT Channel 18    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
-    CeresLabX US TV | Not Working | Marquee Sports Network    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
+    CeresLabX US TV | Not Working | Hallmark Mystery    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
+    CeresLabX US TV | Not Working | Marquee Sports Network    [LISTED: not working (frozen), kept for recordings until Sun 3:24 PM CT]
     CeresLabX US TV | Not Working | News12 Brooklyn    [LISTED: not working (unverified), kept for recordings until Sun 5:04 AM CT]
-    CeresLabX US TV | Not Working | News12 Conneticut    [LISTED: not working (unverified), kept for recordings until Sun 1:48 PM CT]
-    CeresLabX US TV | Not Working | News12 Hudson Valley    [LISTED: not working (unverified), kept for recordings until Sun 10:34 AM CT]
+    CeresLabX US TV | Not Working | News12 Conneticut    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
+    CeresLabX US TV | Not Working | News12 Hudson Valley    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
     CeresLabX US TV | Not Working | News12 Long Island    [LISTED: not working (unverified), kept for recordings until Sun 12:03 PM CT]
     CeresLabX US TV | Not Working | News12 New Jersey    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
-    CeresLabX US TV | Not Working | News12 Westchester    [LISTED: not working (unverified), kept for recordings until Sun 1:03 PM CT]
-    CeresLabX US TV | Not Working | News12+ Connecticut    [LISTED: not working (unverified), kept for recordings until Sun 11:34 AM CT]
-    CeresLabX US TV | Not Working | News12+ Hudson Valley    [LISTED: not working (unverified), kept for recordings until Sun 6:34 AM CT]
-    CeresLabX US TV | Not Working | News12+ New Jersey    [LISTED: not working (unverified), kept for recordings until Sun 3:03 AM CT]
-    CeresLabX US TV | Not Working | News12+ New York    [LISTED: not working (unverified), kept for recordings until Sun 12:33 AM CT]
+    CeresLabX US TV | Not Working | News12 Westchester    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
+    CeresLabX US TV | Not Working | News12+ Connecticut    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
+    CeresLabX US TV | Not Working | News12+ Hudson Valley    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
+    CeresLabX US TV | Not Working | News12+ New Jersey    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
+    CeresLabX US TV | Not Working | News12+ New York    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
     CeresLabX US TV | Not Working | Outdoor Channel HD    [LISTED: not working (slow), kept for recordings until Sun 2:37 PM CT]
-    CeresLabX US TV | Not Working | People Are Awesome    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
+    CeresLabX US TV | Not Working | People Are Awesome    [LISTED: not working (slow), kept for recordings until Sun 3:34 PM CT]
     CeresLabX US TV | Not Working | TED    [LISTED: not working (frozen), kept for recordings until Sat 10:36 PM CT]
     CeresLabX US TV | Not Working | Tennis Channel 2 (CeresLabX US TV)    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
     CeresLabX US TV | Not Working | TNT (United States)    [LISTED: not working (slow), kept for recordings until Sun 11:04 AM CT]
@@ -1253,8 +1254,8 @@ CeresLabX US TV | Not Working    (35 channels, 0 playing)
 Doms9 | Documentary & History    (1 channel, 1 playing)
     Doms9 | Documentary & History | History Channel (Alt) (Doms9)    [OK]
 
-Doms9 | General TV Networks    (4 channels, 3 playing)
-    Doms9 | General TV Networks | Fox    [BAD: slow]
+Doms9 | General TV Networks    (4 channels, 4 playing)
+    Doms9 | General TV Networks | CBS (Doms9)    [OK]
     Doms9 | General TV Networks | FX (Doms9)    [OK]
     Doms9 | General TV Networks | FXX (Doms9)    [OK]
     Doms9 | General TV Networks | NBC (Doms9)    [OK]
@@ -1263,13 +1264,14 @@ Doms9 | Kids    (2 channels, 2 playing)
     Doms9 | Kids | Cartoon Network    [OK]
     Doms9 | Kids | Nickelodeon (Doms9)    [OK]
 
-Doms9 | Live: Basketball - College Basketball (Unverified)    (7 channels, 7 playing)
+Doms9 | Live: Basketball - College Basketball (Unverified)    (8 channels, 8 playing)
     Doms9 | Live: Basketball - College Basketball (Unverified) | [HD] Fresno State Bulldogs vs Southern University Jaguars — 1:30 PM CT Dec 5 (Source 1)    [OK]
-    Doms9 | Live: Basketball - College Basketball (Unverified) | [HD] Marquette Golden Eagles vs Wisconsin Badgers — In Progress (Source 1)    [OK: last check dead]
     Doms9 | Live: Basketball - College Basketball (Unverified) | [HD] Michigan State Spartans vs Drake Bulldogs — 1:30 PM CT Dec 5 (Source 1)    [OK]
-    Doms9 | Live: Basketball - College Basketball (Unverified) | [HD] Notre Dame Fighting Irish vs TCU Horned Frogs — In Progress (Source 1)    [OK]
+    Doms9 | Live: Basketball - College Basketball (Unverified) | [HD] Notre Dame Fighting Irish vs TCU Horned Frogs — In Progress (Source 1)    [OK: last check dead]
     Doms9 | Live: Basketball - College Basketball (Unverified) | [HD] Oklahoma State Cowboys vs St Mary's Gaels — 2:15 PM CT Dec 5 (Source 1)    [OK]
     Doms9 | Live: Basketball - College Basketball (Unverified) | [HD] Oregon Ducks vs USC Trojans — 3:00 PM CT Dec 5 (Source 1)    [OK]
+    Doms9 | Live: Basketball - College Basketball (Unverified) | [HD] Pittsburgh Panthers vs Tarleton State Texans — In Progress (Source 1)    [OK]
+    Doms9 | Live: Basketball - College Basketball (Unverified) | [HD] Utah Utes vs Washington Huskies — 2:00 PM CT Dec 5 (Source 1)    [OK]
     Doms9 | Live: Basketball - College Basketball (Unverified) | [NCAA Men] BYU vs NW Wildcats (iSTRMEAST)    [OK]
 
 Doms9 | Live: Basketball - NBA    (4 channels, 0 playing)
@@ -1305,11 +1307,11 @@ Doms9 | Live: Football (Unverified)    (13 channels, 0 playing)
     Doms9 | Live: Football (Unverified) | [Football] Villarreal vs. Real Sociedad 1 (SPRTSBITE)    [BAD: dead]
     Doms9 | Live: Football (Unverified) | [Football] Villarreal vs. Real Sociedad 2 (SPRTSBITE)    [BAD: dead]
 
-Doms9 | Live: Football - College Football    (5 channels, 2 playing)
+Doms9 | Live: Football - College Football    (5 channels, 3 playing)
     Doms9 | Live: Football - College Football | [American Football] Texas Longhorns at Georgia Bulldogs 1 (SPRTSBITE)    [OK: live event, starts 3:00 PM CT]
     Doms9 | Live: Football - College Football | [American Football] Texas Longhorns at Georgia Bulldogs 2 (SPRTSBITE)    [OK: live event, starts 3:00 PM CT]
     Doms9 | Live: Football - College Football | [CFB] Georgia Bulldogs vs Texas (iSTRMEAST)    [OK]
-    Doms9 | Live: Football - College Football | [College Football] Longhorns @ Bulldogs | Main Feed (FUTBOLX)    [OK: live event, starts 3:00 PM CT]
+    Doms9 | Live: Football - College Football | [College Football] Longhorns @ Bulldogs | Main Feed (FUTBOLX)    [OK]
     Doms9 | Live: Football - College Football | [NCAA American Football] Miami FL vs Wake Forest (FAWA)    [OK]
 
 Doms9 | Live: Football - NFL (Unverified)    (12 channels, 0 playing)
@@ -1332,20 +1334,22 @@ Doms9 | Live: Golf - PGA Tour (Unverified)    (1 channel, 1 playing)
 Doms9 | Live: Hockey - HockeyAllsvenskan (Unverified)    (1 channel, 1 playing)
     Doms9 | Live: Hockey - HockeyAllsvenskan (Unverified) | [Sweden HockeyAllsvenskan] Mora vs Leksand (FAWA)    [OK]
 
-Doms9 | Live: Hockey - NHL    (13 channels, 6 playing)
+Doms9 | Live: Hockey - NHL    (11 channels, 5 playing)
     Doms9 | Live: Hockey - NHL | [NHL Hockey] Calgary Flames vs Washington Capitals (FAWA)    [OK: live event, starts 2:30 PM CT]
-    Doms9 | Live: Hockey - NHL | [NHL Hockey] Nashville Predators vs Columbus Blue Jackets (FAWA)    [OK]
     Doms9 | Live: Hockey - NHL | [NHL Hockey] Pittsburgh Penguins vs New Jersey Devils (FAWA)    [OK]
     Doms9 | Live: Hockey - NHL | [NHL] Avalanche vs Rangers (WEBCAST)    [OK: live event, starts 6:00 PM CT]
     Doms9 | Live: Hockey - NHL | [NHL] Calgary Flames vs Washington Capitals (iSTRMEAST)    [OK]
-    Doms9 | Live: Hockey - NHL | [NHL] Columbus Blue Jackets vs Nashville Predators (MP66)    [OK: live event, starts 1:00 PM CT]
     Doms9 | Live: Hockey - NHL | [NHL] Flyers vs Wild (WEBCAST)    [OK: live event, starts 7:00 PM CT]
     Doms9 | Live: Hockey - NHL | [NHL] Lightning vs Senators (WEBCAST)    [OK: live event, starts 6:00 PM CT]
     Doms9 | Live: Hockey - NHL | [NHL] Maple Leafs vs Hurricanes (WEBCAST)    [OK: live event, starts 6:00 PM CT]
-    Doms9 | Live: Hockey - NHL | [NHL] Nashville Predators vs Columbus Blue Jackets (iSTRMEAST)    [OK]
+    Doms9 | Live: Hockey - NHL | [NHL] New Jersey Devils vs Pittsburgh Penguins (MP66)    [OK]
     Doms9 | Live: Hockey - NHL | [NHL] Pittsburgh Penguins vs New Jersey Devils (iSTRMEAST)    [OK]
     Doms9 | Live: Hockey - NHL | [NHL] Stars vs Canucks (WEBCAST)    [OK: live event, starts 9:00 PM CT]
     Doms9 | Live: Hockey - NHL | [NHL] Washington Capitals vs Calgary Flames (MP66)    [OK]
+
+Doms9 | Live: Hockey - NHL (Ended)    (2 channels, 2 playing)
+    Doms9 | Live: Hockey - NHL (Ended) | [NHL Hockey] Nashville Predators vs Columbus Blue Jackets (FAWA)    [OK]
+    Doms9 | Live: Hockey - NHL (Ended) | [NHL] Nashville Predators vs Columbus Blue Jackets (iSTRMEAST)    [OK]
 
 Doms9 | Live: Hockey - NHL (Unverified)    (7 channels, 0 playing)
     Doms9 | Live: Hockey - NHL (Unverified) | [NHL] Capitals vs Flames (WEBCAST)    [BAD: unverified]
@@ -1379,7 +1383,7 @@ Doms9 | Live: Racing - Formula 1 (Unverified)    (13 channels, 1 playing)
 Doms9 | Live: Rugby - United Rugby Championship (Unverified)    (1 channel, 1 playing)
     Doms9 | Live: Rugby - United Rugby Championship (Unverified) | [United Rugby Championship] Zebre vs Munster (FAWA)    [OK]
 
-Doms9 | Live: Soccer - 2. Bundesliga (Unverified)    (8 channels, 1 playing)
+Doms9 | Live: Soccer - 2. Bundesliga (Unverified)    (7 channels, 0 playing)
     Doms9 | Live: Soccer - 2. Bundesliga (Unverified) | [2. Bundesliga] Hannover 96 vs Hertha Berlin | Disney + (STRMXHD)    [BAD: unverified]
     Doms9 | Live: Soccer - 2. Bundesliga (Unverified) | [2. Bundesliga] Hannover 96 vs Hertha BSC | Fox Sports (TVF90)    [BAD: unverified]
     Doms9 | Live: Soccer - 2. Bundesliga (Unverified) | [2. Bundesliga] Hannover 96 vs Hertha BSC | Fox Sports | OP2 (TVF90)    [BAD: unverified]
@@ -1387,7 +1391,6 @@ Doms9 | Live: Soccer - 2. Bundesliga (Unverified)    (8 channels, 1 playing)
     Doms9 | Live: Soccer - 2. Bundesliga (Unverified) | [2. Bundesliga] Karlsruher SC vs Holstein Kiel | Disney+ (TVF90)    [BAD: unverified]
     Doms9 | Live: Soccer - 2. Bundesliga (Unverified) | [2. Bundesliga] Nürnberg vs Bochum | Fox Sports 2 (TVF90)    [BAD: unverified]
     Doms9 | Live: Soccer - 2. Bundesliga (Unverified) | [2. Bundesliga] Nürnberg vs Bochum | Fox Sports 2 | OP2 (TVF90)    [BAD: unverified]
-    Doms9 | Live: Soccer - 2. Bundesliga (Unverified) | [German 2 Bundesliga] Hannover vs Hertha Berlin (FAWA)    [OK]
 
 Doms9 | Live: Soccer - Austrian Bundesliga (Unverified)    (2 channels, 0 playing)
     Doms9 | Live: Soccer - Austrian Bundesliga (Unverified) | [AUT 1] Grazer AK vs TSV Hartberg | English (STRMGATE)    [BAD: dead]
@@ -1432,12 +1435,8 @@ Doms9 | Live: Soccer - Bundesliga (Unverified)    (26 channels, 0 playing)
 Doms9 | Live: Soccer - CAF Champions League (Unverified)    (1 channel, 1 playing)
     Doms9 | Live: Soccer - CAF Champions League (Unverified) | [CAF Champions League] Maghreb Fez vs Al Hilal Omdurman (FAWA)    [OK]
 
-Doms9 | Live: Soccer - CAF Confederation Cup (Unverified)    (1 channel, 1 playing)
-    Doms9 | Live: Soccer - CAF Confederation Cup (Unverified) | [CAF Confederation Cup] Al Ahly Tripoli vs FAR Rabat (FAWA)    [OK: last check dead]
-
-Doms9 | Live: Soccer - Ecuador Liga Pro (Unverified)    (2 channels, 1 playing)
+Doms9 | Live: Soccer - Ecuador Liga Pro (Unverified)    (1 channel, 0 playing)
     Doms9 | Live: Soccer - Ecuador Liga Pro (Unverified) | [Ecuador Liga Pro] Aucas vs U Catolica (FAWA)    [BAD: dead]
-    Doms9 | Live: Soccer - Ecuador Liga Pro (Unverified) | [Ecuador Liga Pro] Manta vs Mushuc Runa (FAWA)    [OK: last check dead]
 
 Doms9 | Live: Soccer - Ekstraklasa (Unverified)    (1 channel, 1 playing)
     Doms9 | Live: Soccer - Ekstraklasa (Unverified) | [Poland Ekstraklasa] GKS Katowice vs Legia Warsaw (FAWA)    [OK]
@@ -1742,7 +1741,7 @@ Doms9 | Live: Soccer - Süper Lig (Unverified)    (3 channels, 0 playing)
 Doms9 | Live: Tennis - ATP (Unverified)    (1 channel, 0 playing)
     Doms9 | Live: Tennis - ATP (Unverified) | [ATP Challenger Temuco] Semifinales | ESPN 5 (STRMXHD)    [BAD: unverified]
 
-Doms9 | Live: Unclassified Events (Unverified)    (76 channels, 5 playing)
+Doms9 | Live: Unclassified Events (Unverified)    (75 channels, 4 playing)
     Doms9 | Live: Unclassified Events (Unverified) | [Boxeo] David Benavidez vs Michal Cieslak | Disney + (STRMXHD)    [BAD: unverified]
     Doms9 | Live: Unclassified Events (Unverified) | [Boxeo] David Benavidez vs Michal Cieslak | ESPN (STRMXHD)    [BAD: unverified]
     Doms9 | Live: Unclassified Events (Unverified) | [Campeonato W de CONCACAF] Jamaica vs Canadá | ESPN MX (TVF90)    [BAD: unverified]
@@ -1783,7 +1782,6 @@ Doms9 | Live: Unclassified Events (Unverified)    (76 channels, 5 playing)
     Doms9 | Live: Unclassified Events (Unverified) | [ECU 1] Mushuc Runa vs Manta F.C. | English (STRMGATE)    [BAD: dead]
     Doms9 | Live: Unclassified Events (Unverified) | [ECU 1] Universidad Católica (Quito) vs Aucas | English (STRMGATE)    [BAD: dead]
     Doms9 | Live: Unclassified Events (Unverified) | [GRE 1] AEK Athens vs Olympiacos | English (STRMGATE)    [BAD: dead]
-    Doms9 | Live: Unclassified Events (Unverified) | [HD] Michigan Wolverines vs Oklahoma Sooners — In Progress (Source 1)    [OK: last check dead]
     Doms9 | Live: Unclassified Events (Unverified) | [HD] Rice Owls vs Princeton Tigers — 3:00 PM CT Dec 5 (Source 1)    [OK]
     Doms9 | Live: Unclassified Events (Unverified) | [Liga BetPlay] Atlético Bucaramanga vs Millonarios 1 (STP)    [BAD: unverified]
     Doms9 | Live: Unclassified Events (Unverified) | [Liga BetPlay] Atlético Bucaramanga vs Millonarios 1 (STRMX723)    [BAD: unverified]
@@ -1855,13 +1853,13 @@ Doms9 | Sports - Cricket    (1 channel, 1 playing)
 Doms9 | Sports - Football    (1 channel, 1 playing)
     Doms9 | Sports - Football | NFL Network (Doms9)    [OK]
 
-Doms9 | Sports - General Networks    (8 channels, 0 playing)
+Doms9 | Sports - General Networks    (8 channels, 1 playing)
     Doms9 | Sports - General Networks | Altitude Sports    [BAD: unverified]
     Doms9 | Sports - General Networks | Chicago Sports Network    [BAD: unverified]
     Doms9 | Sports - General Networks | ESPNEWS    [BAD: unverified]
     Doms9 | Sports - General Networks | Fox Sports 2    [BAD: slow]
     Doms9 | Sports - General Networks | MSG    [BAD: unverified]
-    Doms9 | Sports - General Networks | Sky Sports Mix    [BAD: slow]
+    Doms9 | Sports - General Networks | Sky Sports Main Event (Doms9)    [OK]
     Doms9 | Sports - General Networks | TSN 4    [BAD: unverified]
     Doms9 | Sports - General Networks | TSN 5    [BAD: slow]
 
@@ -1877,10 +1875,7 @@ Doms9 | Sports - Racing & Motorsports    (1 channel, 1 playing)
 Doms9 | Sports - Soccer    (1 channel, 0 playing)
     Doms9 | Sports - Soccer | Sky Sports Football    [BAD: slow]
 
-Doms9 | Sports - Tennis    (1 channel, 0 playing)
-    Doms9 | Sports - Tennis | Sky Sports Tennis    [BAD: unverified]
-
-Doms9 | Other    (9 channels, 1 playing)
+Doms9 | Other    (9 channels, 2 playing)
     Doms9 | Other | [GP de Abu Dhabi] Carrera Sprint | ESPN 2 (STRMXHD)    [BAD: unverified]
     Doms9 | Other | [GP de Abu Dhabi] Clasificación | Cámara Colapinto | Disney (STRMXHD)    [BAD: unverified]
     Doms9 | Other | [GP de Abu Dhabi] Clasificación | Cámara Hamilton | Disney (STRMXHD)    [BAD: unverified]
@@ -1888,19 +1883,21 @@ Doms9 | Other    (9 channels, 1 playing)
     Doms9 | Other | [GP de Abu Dhabi] Clasificación | FOX Sports 1 AR (STRMXHD)    [BAD: unverified]
     Doms9 | Other | [GP de Abu Dhabi] Clasificación | Sportv 3 BR (STRMXHD)    [BAD: unverified]
     Doms9 | Other | The Travel Channel (Doms9)    [OK]
+    Doms9 | Other | TNT Sports 1 (Doms9)    [OK]
     Doms9 | Other | TNT Sports 3    [BAD: slow]
-    Doms9 | Other | TNT Sports 4    [BAD: slow]
 
-Doms9 | Not Working    (79 channels, 0 playing)
+Doms9 | Not Working    (83 channels, 0 playing)
     Doms9 | Not Working | [Austria Bundesliga] SK Rapid vs LASK (FAWA)    [LISTED: not working (dead), kept for recordings until Sun 2:37 PM CT]
     Doms9 | Not Working | [Bundesliga] Eintracht Frankfurt vs SV Werder Bremen (iSTRMEAST)    [LISTED: not working (dead), kept for recordings until Sun 1:33 PM CT]
     Doms9 | Not Working | [Bundesliga] Frankfurt vs Bremen | Main Feed (FUTBOLX)    [LISTED: not working (dead), kept for recordings until Sun 1:33 PM CT]
+    Doms9 | Not Working | [CAF Confederation Cup] Al Ahly Tripoli vs FAR Rabat (FAWA)    [LISTED: not working (dead), kept for recordings until Sun 3:09 PM CT]
     Doms9 | Not Working | [CFB] Buffalo vs Toledo (iSTRMEAST)    [LISTED: not working (dead), kept for recordings until Sun 2:37 PM CT]
     Doms9 | Not Working | [CFB] College GameDay (iSTRMEAST)    [LISTED: not working (dead), kept for recordings until Sun 2:09 PM CT]
     Doms9 | Not Working | [CFB] Miami Hurricanes vs Wake Forest (iSTRMEAST)    [LISTED: not working (dead), kept for recordings until Sun 1:48 PM CT]
     Doms9 | Not Working | [Dutch Eredivisie] Sparta Rotterdam vs NEC Nijmegen (FAWA)    [LISTED: not working (dead), kept for recordings until Sun 1:33 PM CT]
+    Doms9 | Not Working | [Ecuador Liga Pro] Manta vs Mushuc Runa (FAWA)    [LISTED: not working (dead), kept for recordings until Sun 3:09 PM CT]
     Doms9 | Not Working | [ENG FA] Kidderminster Harriers vs Barrow | English (STRMGATE)    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
-    Doms9 | Not Working | [English FA Cup] Barrow vs Kidderminster (FAWA)    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
+    Doms9 | Not Working | [English FA Cup] Barrow vs Kidderminster (FAWA)    [LISTED: not working (slow), kept for recordings until Sun 3:34 PM CT]
     Doms9 | Not Working | [English National League] Aldershot vs Forest Green (FAWA)    [LISTED: not working (dead), kept for recordings until Sun 11:04 AM CT]
     Doms9 | Not Working | [English National League] Solihull Moors vs Eastleigh (FAWA)    [LISTED: not working (dead), kept for recordings until Sun 11:04 AM CT]
     Doms9 | Not Working | [English National League] Southend vs Harrogate (FAWA)    [LISTED: not working (dead), kept for recordings until Sun 11:04 AM CT]
@@ -1911,14 +1908,15 @@ Doms9 | Not Working    (79 channels, 0 playing)
     Doms9 | Not Working | [English Premier League] Nottingham Forest vs Brighton 3 (FAWA)    [LISTED: not working (unverified), kept for recordings until Sun 12:34 PM CT]
     Doms9 | Not Working | [EPL] Nottingham vs Brighton | Main Feed (FUTBOLX)    [LISTED: not working (dead), kept for recordings until Sun 1:33 PM CT]
     Doms9 | Not Working | [GER 2] Hertha Berlin vs Hannover 96 | English (STRMGATE)    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
+    Doms9 | Not Working | [German 2 Bundesliga] Hannover vs Hertha Berlin (FAWA)    [LISTED: not working (dead), kept for recordings until Sun 3:24 PM CT]
     Doms9 | Not Working | [Handball EHF Euro Women] Hungary W vs Slovenia W (FAWA)    [LISTED: not working (dead), kept for recordings until Sun 2:37 PM CT]
+    Doms9 | Not Working | [HD] Marquette Golden Eagles vs Wisconsin Badgers — In Progress (Source 1)    [LISTED: not working (dead), kept for recordings until Sun 3:09 PM CT]
+    Doms9 | Not Working | [HD] Michigan Wolverines vs Oklahoma Sooners — In Progress (Source 1)    [LISTED: not working (dead), kept for recordings until Sun 3:09 PM CT]
     Doms9 | Not Working | [HD] Northwestern Wildcats vs Indiana Hoosiers — In Progress (Source 1)    [LISTED: not working (dead), kept for recordings until Sun 2:37 PM CT]
-    Doms9 | Not Working | [HD] Pittsburgh Panthers vs Tarleton State Texans — In Progress (Source 1)    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
-    Doms9 | Not Working | [HD] Utah Utes vs Washington Huskies — 2:00 PM CT Dec 5 (Source 1)    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
     Doms9 | Not Working | [Hungary NB 1 Liga] Nyiregyhaza vs MTK Budapest (FAWA)    [LISTED: not working (dead), kept for recordings until Sun 2:09 PM CT]
     Doms9 | Not Working | [Italy Serie B] Juve Stabia vs Benevento (FAWA)    [LISTED: not working (dead), kept for recordings until Sun 2:37 PM CT]
     Doms9 | Not Working | [La Liga] Celta Vigo vs Barcelona | English (STRMGATE) (Doms9)    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
-    Doms9 | Not Working | [La Liga] Celta Vigo vs Barcelona | english (STRMGATE) (Doms9)    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
+    Doms9 | Not Working | [La Liga] Celta Vigo vs Barcelona | english (STRMGATE) (Doms9)    [LISTED: not working (unverified), kept for recordings until Sun 3:09 PM CT]
     Doms9 | Not Working | [LaLiga] Villarreal vs Real Sociedad (iSTRMEAST)    [LISTED: not working (dead), kept for recordings until Sun 1:03 PM CT]
     Doms9 | Not Working | [Laliga] Villarreal vs Real Sociedad | Main Feed (FUTBOLX)    [LISTED: not working (dead), kept for recordings until Sun 1:33 PM CT]
     Doms9 | Not Working | [Liga Portugal] Santa Clara vs FC Porto | Main Feed (FUTBOLX)    [LISTED: not working (dead), kept for recordings until Sun 2:09 PM CT]
@@ -1935,20 +1933,20 @@ Doms9 | Not Working    (79 channels, 0 playing)
     Doms9 | Not Working | [NCAA Men] St. Bonaventure vs FL Atlantic (iSTRMEAST)    [LISTED: not working (dead), kept for recordings until Sun 2:09 PM CT]
     Doms9 | Not Working | [NCAA Men] St. John's vs Arizona (iSTRMEAST)    [LISTED: not working (dead), kept for recordings until Sun 1:03 PM CT]
     Doms9 | Not Working | [NCAA Women] Rutgers Scarlet Knights vs Ohio State Buckeyes (iSTRMEAST)    [LISTED: not working (dead), kept for recordings until Sun 1:03 PM CT]
-    Doms9 | Not Working | [NED 1] PSV Eindhoven vs AZ Alkmaar | English (STRMGATE)    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
+    Doms9 | Not Working | [NED 1] PSV Eindhoven vs AZ Alkmaar | English (STRMGATE)    [LISTED: not working (dead), kept for recordings until Sun 3:24 PM CT]
     Doms9 | Not Working | [NHL Hockey] Boston Bruins vs Detroit Red Wings (FAWA)    [LISTED: not working (frozen), kept for recordings until Sun 2:37 PM CT]
     Doms9 | Not Working | [NHL] Boston Bruins vs Detroit Red Wings (iSTRMEAST)    [LISTED: not working (dead), kept for recordings until Sun 2:37 PM CT]
+    Doms9 | Not Working | [NHL] Columbus Blue Jackets vs Nashville Predators (MP66)    [LISTED: not working (slow), kept for recordings until Sun 3:34 PM CT]
     Doms9 | Not Working | [NHL] Columbus Blue Jackets vs Nashville Predators | English (STRMGATE)    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
-    Doms9 | Not Working | [NHL] Detroit Red Wings vs Boston Bruins (MP66)    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
+    Doms9 | Not Working | [NHL] Detroit Red Wings vs Boston Bruins (MP66)    [LISTED: not working (slow), kept for recordings until Sun 3:34 PM CT]
     Doms9 | Not Working | [NHL] Detroit Red Wings vs Boston Bruins | English (STRMGATE)    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
     Doms9 | Not Working | [NHL] Florida Panthers vs Montreal Canadiens | English (STRMGATE)    [LISTED: not working (dead), kept for recordings until Sun 3:09 PM CT]
-    Doms9 | Not Working | [NHL] Florida Panthers vs Montréal Canadiens (MP66)    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
+    Doms9 | Not Working | [NHL] Florida Panthers vs Montréal Canadiens (MP66)    [LISTED: not working (slow), kept for recordings until Sun 3:34 PM CT]
     Doms9 | Not Working | [NHL] Montréal Canadiens vs Florida Panthers (iSTRMEAST)    [LISTED: not working (dead), kept for recordings until Sun 2:37 PM CT]
-    Doms9 | Not Working | [NHL] New Jersey Devils vs Pittsburgh Penguins (MP66)    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
     Doms9 | Not Working | [NHL] New Jersey Devils vs Pittsburgh Penguins | English (STRMGATE)    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
     Doms9 | Not Working | [NHL] Washington Capitals vs Calgary Flames | English (STRMGATE)    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
-    Doms9 | Not Working | [Paraguay Copa] 2 de Mayo vs Nacional Asuncion (FAWA)    [LISTED: not working (dead), kept for recordings until Sun 3:24 PM CT]
-    Doms9 | Not Working | [Paraguay Copa] Ameliano vs Libertad Asuncion (FAWA)    [LISTED: not working (dead), kept for recordings until Sun 3:24 PM CT]
+    Doms9 | Not Working | [Paraguay Copa] 2 de Mayo vs Nacional Asuncion (FAWA)    [LISTED: not working (dead), kept for recordings until Sun 3:34 PM CT]
+    Doms9 | Not Working | [Paraguay Copa] Ameliano vs Libertad Asuncion (FAWA)    [LISTED: not working (dead), kept for recordings until Sun 3:34 PM CT]
     Doms9 | Not Working | [POR 1] Arouca vs Braga | English (STRMGATE)    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
     Doms9 | Not Working | [Portugal Primeira Liga] Santa Clara vs FC Porto (FAWA)    [LISTED: not working (dead), kept for recordings until Sun 2:09 PM CT]
     Doms9 | Not Working | [Premier League] Manchester City vs Brentford | English (STRMGATE)    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
@@ -1956,21 +1954,22 @@ Doms9 | Not Working    (79 channels, 0 playing)
     Doms9 | Not Working | [Romania Superliga] CFR Cluj vs FC Rapid Bucuresti (FAWA)    [LISTED: not working (dead), kept for recordings until Sun 1:48 PM CT]
     Doms9 | Not Working | [Serie A] Frosinone vs Inter (iSTRMEAST)    [LISTED: not working (dead), kept for recordings until Sun 1:03 PM CT]
     Doms9 | Not Working | [Serie A] Lecce vs Napoli | English (STRMGATE)    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
-    Doms9 | Not Working | [United Rugby Championship] Glasgow Warriors vs Benetton (FAWA)    [LISTED: not working (dead), kept for recordings until Sun 3:24 PM CT]
+    Doms9 | Not Working | [United Rugby Championship] Glasgow Warriors vs Benetton (FAWA)    [LISTED: not working (dead), kept for recordings until Sun 3:34 PM CT]
     Doms9 | Not Working | [Women World Cup Qualifications] Austria W vs Switzerland W (FAWA)    [LISTED: not working (dead), kept for recordings until Sun 11:04 AM CT]
-    Doms9 | Not Working | [Women World Cup Qualifications] Italy W vs Finland W (FAWA)    [LISTED: not working (dead), kept for recordings until Sun 3:24 PM CT]
+    Doms9 | Not Working | [Women World Cup Qualifications] Italy W vs Finland W (FAWA)    [LISTED: not working (dead), kept for recordings until Sun 3:34 PM CT]
     Doms9 | Not Working | ABC (Doms9)    [LISTED: not working (unverified), kept for recordings until Sun 3:09 PM CT]
-    Doms9 | Not Working | CBS (Doms9)    [LISTED: not working (broken), kept for recordings until Sun 3:09 PM CT]
+    Doms9 | Not Working | Fox (Doms9)    [LISTED: not working (slow), kept for recordings until Sun 3:34 PM CT]
     Doms9 | Not Working | FX Movie Channel (Doms9)    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
     Doms9 | Not Working | HGTV (Doms9)    [LISTED: not working (unverified), kept for recordings until Sat 6:06 PM CT]
     Doms9 | Not Working | INSP (Doms9)    [LISTED: not working (unverified), kept for recordings until Sun 1:48 PM CT]
-    Doms9 | Not Working | News24    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
+    Doms9 | Not Working | News24    [LISTED: not working (slow), kept for recordings until Sun 3:34 PM CT]
     Doms9 | Not Working | News24 Weather    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
     Doms9 | Not Working | News24 World    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
-    Doms9 | Not Working | Sky Sports Main Event (Doms9)    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
+    Doms9 | Not Working | Sky Sports Mix (Doms9)    [LISTED: not working (slow), kept for recordings until Sun 3:34 PM CT]
+    Doms9 | Not Working | Sky Sports Tennis (Doms9)    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
     Doms9 | Not Working | SportsNet New York (Doms9)    [LISTED: not working (unverified), kept for recordings until Sun 3:09 PM CT]
-    Doms9 | Not Working | TNT Sports 1 (Doms9)    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
     Doms9 | Not Working | TNT Sports 2 (Doms9)    [LISTED: not working (unverified), kept for recordings until Sun 3:09 PM CT]
+    Doms9 | Not Working | TNT Sports 4 (Doms9)    [LISTED: not working (slow), kept for recordings until Sun 3:34 PM CT]
 
 FawaNews | Live: Boxing (Unverified)    (1 channel, 1 playing)
     FawaNews | Live: Boxing (Unverified) | Boxing : Walker vs Rocha [TBD]    [OK]
@@ -1994,7 +1993,7 @@ FawaNews | Other    (1 channel, 1 playing)
     FawaNews | Other | Brought to you by 1 Pix Media    [OK]
 
 FawaNews | Not Working    (2 channels, 0 playing)
-    FawaNews | Not Working | MMA Oktagon 99 : Aras vs Flores [TBD]    [LISTED: not working (dead), kept for recordings until Sun 3:24 PM CT]
+    FawaNews | Not Working | MMA Oktagon 99 : Aras vs Flores [TBD]    [LISTED: not working (dead), kept for recordings until Sun 3:34 PM CT]
     FawaNews | Not Working | Montreal Canadiens vs Florida Panthers [1:00 PM CT]    [LISTED: not working (frozen), kept for recordings until Sun 2:37 PM CT]
 
 Personal Free TV Kingdavid3g | Action & Adventure    (11 channels, 11 playing)
@@ -2048,8 +2047,8 @@ Personal Free TV Kingdavid3g | Anime & Animation    (22 channels, 21 playing)
 
 Personal Free TV Kingdavid3g | Arts & Culture    (4 channels, 4 playing)
     Personal Free TV Kingdavid3g | Arts & Culture | MVMT of Culture (1080p)    [OK]
-    Personal Free TV Kingdavid3g | Arts & Culture | Perform (720p)    [OK]
-    Personal Free TV Kingdavid3g | Arts & Culture | The Bob Ross Channel (720p) [Geo-blocked]    [OK]
+    Personal Free TV Kingdavid3g | Arts & Culture | Perform (720p)    [OK: last check frozen]
+    Personal Free TV Kingdavid3g | Arts & Culture | The Bob Ross Channel (720p) [Geo-blocked]    [OK: last check frozen]
     Personal Free TV Kingdavid3g | Arts & Culture | The Bob Ross Channel (Personal Free TV Kingdavid3g)    [OK]
 
 Personal Free TV Kingdavid3g | Auto    (15 channels, 13 playing)
@@ -2186,7 +2185,7 @@ Personal Free TV Kingdavid3g | Crime & Mystery    (34 channels, 29 playing)
     Personal Free TV Kingdavid3g | Crime & Mystery | Universe Mysteries Solved (1080p) [Geo-blocked]    [OK]
 
 Personal Free TV Kingdavid3g | Documentary & History    (28 channels, 28 playing)
-    Personal Free TV Kingdavid3g | Documentary & History | Alone By History (720p)    [OK]
+    Personal Free TV Kingdavid3g | Documentary & History | Alone By History (720p)    [OK: last check frozen]
     Personal Free TV Kingdavid3g | Documentary & History | American Stories (1080p)    [OK]
     Personal Free TV Kingdavid3g | Documentary & History | Ancient Aliens (720p)    [OK]
     Personal Free TV Kingdavid3g | Documentary & History | Ancient Aliens (720p) [Geo-blocked]    [OK]
@@ -2211,7 +2210,7 @@ Personal Free TV Kingdavid3g | Documentary & History    (28 channels, 28 playing
     Personal Free TV Kingdavid3g | Documentary & History | Pluto TV History (Personal Free TV Kingdavid3g)    [OK]
     Personal Free TV Kingdavid3g | Documentary & History | Pluto TV Military (Personal Free TV Kingdavid3g)    [OK]
     Personal Free TV Kingdavid3g | Documentary & History | Smithsonian Channel Selects (Personal Free TV Kingdavid3g)    [OK]
-    Personal Free TV Kingdavid3g | Documentary & History | The Curse of Oak Island (1080p) [Geo-blocked]    [OK]
+    Personal Free TV Kingdavid3g | Documentary & History | The Curse of Oak Island (1080p) [Geo-blocked]    [OK: last check frozen]
     Personal Free TV Kingdavid3g | Documentary & History | True History Channel (720p)    [OK]
     Personal Free TV Kingdavid3g | Documentary & History | Wonder (1080p)    [OK]
 
@@ -2418,7 +2417,7 @@ Personal Free TV Kingdavid3g | Kids    (41 channels, 37 playing)
     Personal Free TV Kingdavid3g | Kids | Ninja Kidz TV (Personal Free TV Kingdavid3g)    [OK]
     Personal Free TV Kingdavid3g | Kids | Peppa Pig    [OK]
     Personal Free TV Kingdavid3g | Kids | Pokémon    [OK]
-    Personal Free TV Kingdavid3g | Kids | Pokémon (1080p) [Geo-blocked]    [OK]
+    Personal Free TV Kingdavid3g | Kids | Pokémon (1080p) [Geo-blocked]    [OK: last check frozen]
     Personal Free TV Kingdavid3g | Kids | Sensical Jr (1080p)    [OK]
     Personal Free TV Kingdavid3g | Kids | Sensical Makers (1080p)    [OK]
     Personal Free TV Kingdavid3g | Kids | Strawberry Shortcake (720p)    [OK]
@@ -2489,9 +2488,9 @@ Personal Free TV Kingdavid3g | Movies    (29 channels, 26 playing)
     Personal Free TV Kingdavid3g | Movies | Filmex Clásico (1080p) [Geo-blocked]    [OK]
     Personal Free TV Kingdavid3g | Movies | Genie K Movie (1080p)    [BAD: unverified]
     Personal Free TV Kingdavid3g | Movies | Hallmark Movies & More (720p)    [OK]
-    Personal Free TV Kingdavid3g | Movies | Hallmark Movies & More (1080p) [Geo-blocked]    [OK]
+    Personal Free TV Kingdavid3g | Movies | Hallmark Movies & More (1080p) [Geo-blocked]    [OK: last check frozen]
     Personal Free TV Kingdavid3g | Movies | Lifetime Movie Favorites (720p)    [OK]
-    Personal Free TV Kingdavid3g | Movies | Lifetime Movie Favorites (720p) [Geo-blocked]    [OK]
+    Personal Free TV Kingdavid3g | Movies | Lifetime Movie Favorites (720p) [Geo-blocked]    [OK: last check frozen]
     Personal Free TV Kingdavid3g | Movies | Lifetime Movies Love & Drama (1080p)    [OK]
     Personal Free TV Kingdavid3g | Movies | Live Music (Personal Free TV Kingdavid3g)    [OK]
     Personal Free TV Kingdavid3g | Movies | Miramax Channel (1080p) [Geo-blocked]    [OK]
@@ -2534,14 +2533,14 @@ Personal Free TV Kingdavid3g | Music    (49 channels, 37 playing)
     Personal Free TV Kingdavid3g | Music | TRACE Brazuca (1080p)    [OK]
     Personal Free TV Kingdavid3g | Music | TRACE UK (1080p)    [OK]
     Personal Free TV Kingdavid3g | Music | Vevo 2K (Personal Free TV Kingdavid3g)    [OK]
-    Personal Free TV Kingdavid3g | Music | Vevo 2010s (1080p)    [BAD: unverified]
+    Personal Free TV Kingdavid3g | Music | Vevo 2010s (1080p)    [BAD: frozen]
     Personal Free TV Kingdavid3g | Music | Vevo '70s (Personal Free TV Kingdavid3g)    [OK]
     Personal Free TV Kingdavid3g | Music | Vevo '80s (Personal Free TV Kingdavid3g)    [OK]
     Personal Free TV Kingdavid3g | Music | Vevo '90s (Personal Free TV Kingdavid3g)    [OK]
-    Personal Free TV Kingdavid3g | Music | Vevo Country (1080p) [Geo-blocked]    [BAD: unverified]
+    Personal Free TV Kingdavid3g | Music | Vevo Country (1080p) [Geo-blocked]    [BAD: frozen]
     Personal Free TV Kingdavid3g | Music | Vevo Country (Personal Free TV Kingdavid3g)    [OK]
     Personal Free TV Kingdavid3g | Music | Vevo Country Rewind (1080p)    [OK]
-    Personal Free TV Kingdavid3g | Music | Vevo Pop (1080p)    [BAD: unverified]
+    Personal Free TV Kingdavid3g | Music | Vevo Pop (1080p)    [BAD: frozen]
     Personal Free TV Kingdavid3g | Music | Vevo Pop (Personal Free TV Kingdavid3g)    [OK]
     Personal Free TV Kingdavid3g | Music | Vevo R&B (Personal Free TV Kingdavid3g)    [OK]
     Personal Free TV Kingdavid3g | Music | Vevo Regional Mexicano (Personal Free TV Kingdavid3g)    [OK]
@@ -2624,7 +2623,7 @@ Personal Free TV Kingdavid3g | News    (69 channels, 59 playing)
     Personal Free TV Kingdavid3g | News | Euronews English (720p)    [BAD: dead]
     Personal Free TV Kingdavid3g | News | FOX Weather (720p)    [OK]
     Personal Free TV Kingdavid3g | News | Fox Weather (720p) [Not 24/7]    [BAD: dead]
-    Personal Free TV Kingdavid3g | News | FOX Weather (1080p) [Geo-blocked]    [OK]
+    Personal Free TV Kingdavid3g | News | FOX Weather (1080p) [Geo-blocked]    [OK: last check frozen]
     Personal Free TV Kingdavid3g | News | LiveNOW from FOX (720p) (Personal Free TV Kingdavid3g)    [OK]
     Personal Free TV Kingdavid3g | News | LiveNOW from FOX (1080p) [Geo-blocked]    [OK]
     Personal Free TV Kingdavid3g | News | NBC Los Angeles News (720p)    [OK]
@@ -2706,8 +2705,8 @@ Personal Free TV Kingdavid3g | Reality    (82 channels, 75 playing)
     Personal Free TV Kingdavid3g | Reality | Cheaters    [OK]
     Personal Free TV Kingdavid3g | Reality | Cheaters (1080p) [Geo-blocked]    [OK]
     Personal Free TV Kingdavid3g | Reality | Dance Moms (1080p)    [BAD: dead]
-    Personal Free TV Kingdavid3g | Reality | Dance Moms (1080p) [Geo-blocked]    [OK]
-    Personal Free TV Kingdavid3g | Reality | DangerTV (720p)    [OK]
+    Personal Free TV Kingdavid3g | Reality | Dance Moms (1080p) [Geo-blocked]    [OK: last check frozen]
+    Personal Free TV Kingdavid3g | Reality | DangerTV (720p)    [OK: last check frozen]
     Personal Free TV Kingdavid3g | Reality | Dating Disasters (Personal Free TV Kingdavid3g)    [OK]
     Personal Free TV Kingdavid3g | Reality | DCC: Making the Team    [OK]
     Personal Free TV Kingdavid3g | Reality | Dog the Bounty Hunter (1080p) [Geo-blocked]    [OK]
@@ -2716,9 +2715,9 @@ Personal Free TV Kingdavid3g | Reality    (82 channels, 75 playing)
     Personal Free TV Kingdavid3g | Reality | Duck Dynasty (1080p) [Geo-blocked]    [OK]
     Personal Free TV Kingdavid3g | Reality | Fear Factor (720p)    [BAD: dead]
     Personal Free TV Kingdavid3g | Reality | Fear Factor (1080p)    [OK]
-    Personal Free TV Kingdavid3g | Reality | Forged In Fire (720p) [Geo-blocked]    [OK]
-    Personal Free TV Kingdavid3g | Reality | Hoarders by A&E (720p)    [OK]
-    Personal Free TV Kingdavid3g | Reality | I Survived… (720p)    [OK]
+    Personal Free TV Kingdavid3g | Reality | Forged In Fire (720p) [Geo-blocked]    [OK: last check frozen]
+    Personal Free TV Kingdavid3g | Reality | Hoarders by A&E (720p)    [OK: last check frozen]
+    Personal Free TV Kingdavid3g | Reality | I Survived… (720p)    [OK: last check frozen]
     Personal Free TV Kingdavid3g | Reality | Ice Road Truckers (720p)    [OK]
     Personal Free TV Kingdavid3g | Reality | Ink Master (Personal Free TV Kingdavid3g)    [OK]
     Personal Free TV Kingdavid3g | Reality | Intervention by A&E (1080p) [Geo-blocked]    [OK]
@@ -2743,7 +2742,7 @@ Personal Free TV Kingdavid3g | Reality    (82 channels, 75 playing)
     Personal Free TV Kingdavid3g | Reality | Real Housewives Vault (1080p)    [OK]
     Personal Free TV Kingdavid3g | Reality | Real Housewives Vault (Personal Free TV Kingdavid3g)    [OK]
     Personal Free TV Kingdavid3g | Reality | Storage Wars by A&E (720p)    [OK]
-    Personal Free TV Kingdavid3g | Reality | Storage Wars LA (720p) [Geo-blocked]    [OK]
+    Personal Free TV Kingdavid3g | Reality | Storage Wars LA (720p) [Geo-blocked]    [OK: last check frozen]
     Personal Free TV Kingdavid3g | Reality | Survivor (Personal Free TV Kingdavid3g)    [OK]
     Personal Free TV Kingdavid3g | Reality | Swamp People (1080p) [Geo-blocked]    [OK]
     Personal Free TV Kingdavid3g | Reality | Teen Mom (Personal Free TV Kingdavid3g)    [OK]
@@ -2770,7 +2769,7 @@ Personal Free TV Kingdavid3g | Sci-Fi & Fantasy    (29 channels, 27 playing)
     Personal Free TV Kingdavid3g | Sci-Fi & Fantasy | Beyond Paranormal (1080p)    [OK]
     Personal Free TV Kingdavid3g | Sci-Fi & Fantasy | Dark Matter TV (720p)    [OK]
     Personal Free TV Kingdavid3g | Sci-Fi & Fantasy | Dinos 24/7    [OK]
-    Personal Free TV Kingdavid3g | Sci-Fi & Fantasy | Dinos 24/7 (1080p)    [OK: last check slow]
+    Personal Free TV Kingdavid3g | Sci-Fi & Fantasy | Dinos 24/7 (1080p)    [OK]
     Personal Free TV Kingdavid3g | Sci-Fi & Fantasy | Doctor Who Classic (720p) (Personal Free TV Kingdavid3g)    [OK]
     Personal Free TV Kingdavid3g | Sci-Fi & Fantasy | Doctor Who Classic (1080p)    [BAD: dead]
     Personal Free TV Kingdavid3g | Sci-Fi & Fantasy | Doctor Who Classic (Personal Free TV Kingdavid3g)    [OK]
@@ -2784,7 +2783,7 @@ Personal Free TV Kingdavid3g | Sci-Fi & Fantasy    (29 channels, 27 playing)
     Personal Free TV Kingdavid3g | Sci-Fi & Fantasy | Stargate (Personal Free TV Kingdavid3g)    [OK]
     Personal Free TV Kingdavid3g | Sci-Fi & Fantasy | Supernatural Drama (Personal Free TV Kingdavid3g)    [OK]
     Personal Free TV Kingdavid3g | Sci-Fi & Fantasy | The Twilight Zone    [OK]
-    Personal Free TV Kingdavid3g | Sci-Fi & Fantasy | The UnXplained with William Shatner (1080p) [Geo-blocked]    [OK]
+    Personal Free TV Kingdavid3g | Sci-Fi & Fantasy | The UnXplained with William Shatner (1080p) [Geo-blocked]    [OK: last check frozen]
     Personal Free TV Kingdavid3g | Sci-Fi & Fantasy | The Walking Dead Universe (720p)    [OK]
     Personal Free TV Kingdavid3g | Sci-Fi & Fantasy | The Walking Dead Universe (720p) [Geo-blocked]    [OK]
     Personal Free TV Kingdavid3g | Sci-Fi & Fantasy | The Walking Dead Universe (Personal Free TV Kingdavid3g)    [OK]
@@ -2854,11 +2853,10 @@ Personal Free TV Kingdavid3g | Sports - Football    (3 channels, 3 playing)
     Personal Free TV Kingdavid3g | Sports - Football | NFL Channel (720p)    [OK]
     Personal Free TV Kingdavid3g | Sports - Football | NFL Channel (1080p) [Geo-blocked]    [OK]
 
-Personal Free TV Kingdavid3g | Sports - General Networks    (15 channels, 12 playing)
+Personal Free TV Kingdavid3g | Sports - General Networks    (14 channels, 11 playing)
     Personal Free TV Kingdavid3g | Sports - General Networks | BeIN SPORTS XTRA (720p)    [BAD: dead]
     Personal Free TV Kingdavid3g | Sports - General Networks | beIN SPORTS XTRA (1080p) (Personal Free TV Kingdavid3g)    [OK]
     Personal Free TV Kingdavid3g | Sports - General Networks | BeIN Sports XTRA (1080p) (Personal Free TV Kingdavid3g)    [OK]
-    Personal Free TV Kingdavid3g | Sports - General Networks | ESPN8 The Ocho (1080p)    [OK: last check slow]
     Personal Free TV Kingdavid3g | Sports - General Networks | FOX Sports (1080p)    [OK]
     Personal Free TV Kingdavid3g | Sports - General Networks | FOX Sports (1080p) [Geo-blocked]    [OK]
     Personal Free TV Kingdavid3g | Sports - General Networks | Fubo Sports Network (1080p) [Geo-blocked]    [BAD: dead]
@@ -2901,7 +2899,7 @@ Personal Free TV Kingdavid3g | Sports - Other    (2 channels, 2 playing)
     Personal Free TV Kingdavid3g | Sports - Other | Strongman Champions League    [OK]
 
 Personal Free TV Kingdavid3g | Sports - Pickleball    (1 channel, 1 playing)
-    Personal Free TV Kingdavid3g | Sports - Pickleball | PickleballTV (1080p) [Geo-blocked]    [OK]
+    Personal Free TV Kingdavid3g | Sports - Pickleball | PickleballTV (1080p) [Geo-blocked]    [OK: last check frozen]
 
 Personal Free TV Kingdavid3g | Sports - Poker & Billiards    (4 channels, 4 playing)
     Personal Free TV Kingdavid3g | Sports - Poker & Billiards | PokerGO (Personal Free TV Kingdavid3g)    [OK]
@@ -2915,7 +2913,7 @@ Personal Free TV Kingdavid3g | Sports - Racing & Motorsports    (7 channels, 5 p
     Personal Free TV Kingdavid3g | Sports - Racing & Motorsports | Nascar (1080p) [Geo-blocked]    [BAD: dead]
     Personal Free TV Kingdavid3g | Sports - Racing & Motorsports | NASCAR Channel (1080p)    [OK]
     Personal Free TV Kingdavid3g | Sports - Racing & Motorsports | NHRA TV (720p)    [BAD: dead]
-    Personal Free TV Kingdavid3g | Sports - Racing & Motorsports | RACER Select (1080p)    [OK]
+    Personal Free TV Kingdavid3g | Sports - Racing & Motorsports | RACER Select (1080p)    [OK: last check frozen]
     Personal Free TV Kingdavid3g | Sports - Racing & Motorsports | Speed Sport 1 (1080p)    [OK]
 
 Personal Free TV Kingdavid3g | Sports - Regional Networks    (1 channel, 1 playing)
@@ -2926,7 +2924,7 @@ Personal Free TV Kingdavid3g | Sports - Soccer    (2 channels, 2 playing)
     Personal Free TV Kingdavid3g | Sports - Soccer | UEFA Champions League (720p)    [OK]
 
 Personal Free TV Kingdavid3g | Sports - Tennis    (2 channels, 2 playing)
-    Personal Free TV Kingdavid3g | Sports - Tennis | Tennis Channel 2 (1080p) [Geo-blocked]    [OK]
+    Personal Free TV Kingdavid3g | Sports - Tennis | Tennis Channel 2 (1080p) [Geo-blocked]    [OK: last check broken]
     Personal Free TV Kingdavid3g | Sports - Tennis | TennisChannel 2 (720p)    [OK]
 
 Personal Free TV Kingdavid3g | Sports - Women's Sports    (3 channels, 2 playing)
@@ -3038,14 +3036,14 @@ Personal Free TV Kingdavid3g | Westerns    (24 channels, 20 playing)
     Personal Free TV Kingdavid3g | Westerns | Wild West TV (1080p)    [OK]
     Personal Free TV Kingdavid3g | Westerns | Wild West TV (1080p) [Geo-blocked]    [OK]
 
-Personal Free TV Kingdavid3g | Other    (32 channels, 16 playing)
+Personal Free TV Kingdavid3g | Other    (30 channels, 17 playing)
     Personal Free TV Kingdavid3g | Other | 4UV (1080p)    [OK]
     Personal Free TV Kingdavid3g | Other | ACCDN (1080p)    [BAD: dead]
     Personal Free TV Kingdavid3g | Other | BizaarTV (720p)    [OK]
     Personal Free TV Kingdavid3g | Other | China Travel (1080p)    [BAD: dead]
     Personal Free TV Kingdavid3g | Other | Cirque du Soleil (1080p) [Geo-blocked]    [BAD: dead]
     Personal Free TV Kingdavid3g | Other | Discovering China (1080p)    [BAD: dead]
-    Personal Free TV Kingdavid3g | Other | Envoy FAST (720p) [Geo-blocked]    [OK]
+    Personal Free TV Kingdavid3g | Other | Envoy FAST (720p) [Geo-blocked]    [OK: last check frozen]
     Personal Free TV Kingdavid3g | Other | Feva TV (1080p)    [OK]
     Personal Free TV Kingdavid3g | Other | FreeTV Estelar (1080p)    [OK]
     Personal Free TV Kingdavid3g | Other | Her Sphere (720p) [Geo-blocked]    [BAD: dead]
@@ -3058,24 +3056,25 @@ Personal Free TV Kingdavid3g | Other    (32 channels, 16 playing)
     Personal Free TV Kingdavid3g | Other | RightNow TV (720p)    [OK]
     Personal Free TV Kingdavid3g | Other | RugbyPass TV (720p)    [BAD: unverified]
     Personal Free TV Kingdavid3g | Other | RVTV (1080p) [Geo-blocked]    [OK]
-    Personal Free TV Kingdavid3g | Other | Series K Edge (1080p)    [BAD: slow]
-    Personal Free TV Kingdavid3g | Other | Series K Heart (1080p)    [BAD: slow]
-    Personal Free TV Kingdavid3g | Other | Series K Legacy (1080p)    [BAD: slow]
     Personal Free TV Kingdavid3g | Other | SLVR (1080p)    [OK]
     Personal Free TV Kingdavid3g | Other | Spark TV (1080p)    [OK]
     Personal Free TV Kingdavid3g | Other | Spark TV Luz & Amor (1080p)    [BAD: dead]
     Personal Free TV Kingdavid3g | Other | The Carol Burnett Show (720p)    [BAD: dead]
     Personal Free TV Kingdavid3g | Other | The Johnny Carson Show (720p)    [BAD: dead]
+    Personal Free TV Kingdavid3g | Other | The LEGO Channel (1080p)    [OK]
     Personal Free TV Kingdavid3g | Other | Total Crime (1080p)    [BAD: dead]
     Personal Free TV Kingdavid3g | Other | Valuetainment (1080p)    [OK]
-    Personal Free TV Kingdavid3g | Other | Victory+ (1080p)    [BAD: unverified]
+    Personal Free TV Kingdavid3g | Other | Victory+ (1080p)    [BAD: frozen]
     Personal Free TV Kingdavid3g | Other | Wild TV (1080p)    [OK]
     Personal Free TV Kingdavid3g | Other | Zoomer TV (1080p)    [BAD: unverified]
 
-Personal Free TV Kingdavid3g | Not Working    (3 channels, 0 playing)
+Personal Free TV Kingdavid3g | Not Working    (6 channels, 0 playing)
+    Personal Free TV Kingdavid3g | Not Working | ESPN8 The Ocho (1080p)    [LISTED: not working (frozen), kept for recordings until Sun 3:09 PM CT]
     Personal Free TV Kingdavid3g | Not Working | Fox Sports (720p) (Personal Free TV Kingdavid3g)    [LISTED: not working (broken), kept for recordings until Sun 3:24 PM CT]
     Personal Free TV Kingdavid3g | Not Working | Genie K Drama (1080p)    [LISTED: not working (unverified), kept for recordings until Sun 12:03 AM CT]
-    Personal Free TV Kingdavid3g | Not Working | The LEGO Channel (1080p)    [LISTED: not working (frozen), kept for recordings until Sun 3:24 PM CT]
+    Personal Free TV Kingdavid3g | Not Working | Series K Edge (1080p)    [LISTED: not working (slow), kept for recordings until Sun 3:34 PM CT]
+    Personal Free TV Kingdavid3g | Not Working | Series K Heart (1080p)    [LISTED: not working (slow), kept for recordings until Sun 3:34 PM CT]
+    Personal Free TV Kingdavid3g | Not Working | Series K Legacy (1080p)    [LISTED: not working (slow), kept for recordings until Sun 3:34 PM CT]
 
 Roxiestreams | Live: Basketball - NBA    (4 channels, 0 playing)
     Roxiestreams | Live: Basketball - NBA | Boston Celtics vs Detroit Pistons - Dec 05 (6:30 PM CT)    [OK: live event, starts 6:30 PM CT]
@@ -3095,10 +3094,6 @@ Roxiestreams | Live: Football - NFL (Unverified)    (4 channels, 4 playing)
 Roxiestreams | Live: Hockey - NHL    (1 channel, 0 playing)
     Roxiestreams | Live: Hockey - NHL | New Jersey Devils vs Pittsburgh Penguins - Dec 05 (2:00 PM CT)    [OK: live event, starts 2:00 PM CT]
 
-Roxiestreams | Live: Hockey - NHL (Unverified)    (2 channels, 2 playing)
-    Roxiestreams | Live: Hockey - NHL (Unverified) | Detroit Red Wings vs Boston Bruins - Dec 05 (12:00 PM CT)    [OK: last check frozen]
-    Roxiestreams | Live: Hockey - NHL (Unverified) | Florida Panthers vs Montreal Canadiens - Dec 05 (12:00 PM CT)    [OK: last check frozen]
-
 Roxiestreams | Live: MMA - UFC (Unverified)    (3 channels, 3 playing)
     Roxiestreams | Live: MMA - UFC (Unverified) | UFC Fight Night: Adesanya vs. Kopylov - Dec 05 (9:00 AM CT)    [OK]
     Roxiestreams | Live: MMA - UFC (Unverified) | UFC Fight Night: Adesanya vs. Kopylov - Dec 05 (9:00 AM CT) (Stream 2)    [OK]
@@ -3108,19 +3103,19 @@ Roxiestreams | Live: Racing - Formula 1 (Unverified)    (1 channel, 1 playing)
     Roxiestreams | Live: Racing - Formula 1 (Unverified) | Formula 1 - Dec 05 (4:30 AM CT)    [OK]
 
 Roxiestreams | Live: Soccer (Unverified)    (3 channels, 3 playing)
-    Roxiestreams | Live: Soccer (Unverified) | Dover Athletic vs Leicester City - Dec 05 (11:15 AM CT)    [OK: last check frozen]
+    Roxiestreams | Live: Soccer (Unverified) | Dover Athletic vs Leicester City - Dec 05 (11:15 AM CT)    [OK]
     Roxiestreams | Live: Soccer (Unverified) | Manchester United vs Coventry City - Dec 05 (9:00 AM CT)    [OK]
     Roxiestreams | Live: Soccer (Unverified) | Monza vs Como - Dec 05 (8:00 AM CT)    [OK]
 
 Roxiestreams | Live: Soccer - LaLiga (Unverified)    (2 channels, 2 playing)
-    Roxiestreams | Live: Soccer - LaLiga (Unverified) | Laliga - Dec 05 (7:00 AM CT)    [OK: last check broken]
+    Roxiestreams | Live: Soccer - LaLiga (Unverified) | Laliga - Dec 05 (7:00 AM CT)    [OK]
     Roxiestreams | Live: Soccer - LaLiga (Unverified) | Laliga - Dec 05 (7:00 AM CT) (Stream 2)    [OK]
 
 Roxiestreams | Live: Soccer - Liga MX (Unverified)    (1 channel, 0 playing)
     Roxiestreams | Live: Soccer - Liga MX (Unverified) | Liga MX Apertura Semifinals - Dec 05 (9:00 PM CT)    [BAD: dead]
 
 Roxiestreams | Live: Soccer - Ligue 1 (Unverified)    (1 channel, 1 playing)
-    Roxiestreams | Live: Soccer - Ligue 1 (Unverified) | Lille vs Auxerre - Dec 05 (10:15 AM CT)    [OK: last check frozen]
+    Roxiestreams | Live: Soccer - Ligue 1 (Unverified) | Lille vs Auxerre - Dec 05 (10:15 AM CT)    [OK]
 
 Roxiestreams | Live: Soccer - Premier League (Unverified)    (1 channel, 1 playing)
     Roxiestreams | Live: Soccer - Premier League (Unverified) | Nottingham vs Brighton - Dec 05 (11:30 AM CT) (Stream 2)    [OK]
@@ -3131,13 +3126,15 @@ Roxiestreams | Live: Unclassified Events (Unverified)    (4 channels, 0 playing)
     Roxiestreams | Live: Unclassified Events (Unverified) | New England vs Columbus Crew - Dec 05 (6:30 PM CT)    [BAD: dead]
     Roxiestreams | Live: Unclassified Events (Unverified) | Stoke City vs QPR - Dec 05 (9:00 AM CT)    [BAD: dead]
 
-Roxiestreams | Not Working    (11 channels, 0 playing)
+Roxiestreams | Not Working    (13 channels, 0 playing)
     Roxiestreams | Not Working | Aston Villa vs Crystal Palace - Dec 05 (9:00 AM CT)    [LISTED: not working (broken), kept for recordings until Sun 11:04 AM CT]
     Roxiestreams | Not Working | Bayer Leverkusen vs M'gladbach - Dec 05 (8:30 AM CT)    [LISTED: not working (frozen), kept for recordings until Sun 2:37 PM CT]
     Roxiestreams | Not Working | Bournemouth vs Hull - Dec 05 (9:00 AM CT)    [LISTED: not working (unverified), kept for recordings until Sun 10:34 AM CT]
     Roxiestreams | Not Working | Bristol vs Swansea - Dec 05 (6:30 AM CT)    [LISTED: not working (frozen), kept for recordings until Sun 11:04 AM CT]
     Roxiestreams | Not Working | Chelsea vs Liverpool - Dec 05 (6:30 AM CT)    [LISTED: not working (frozen), kept for recordings until Sun 10:03 AM CT]
     Roxiestreams | Not Working | Chelsea vs Liverpool - Dec 05 (6:30 AM CT) (Stream 2)    [LISTED: not working (frozen), kept for recordings until Sun 12:03 PM CT]
+    Roxiestreams | Not Working | Detroit Red Wings vs Boston Bruins - Dec 05 (12:00 PM CT)    [LISTED: not working (frozen), kept for recordings until Sun 3:09 PM CT]
+    Roxiestreams | Not Working | Florida Panthers vs Montreal Canadiens - Dec 05 (12:00 PM CT)    [LISTED: not working (frozen), kept for recordings until Sun 3:09 PM CT]
     Roxiestreams | Not Working | Formula 1 - Dec 05 (4:30 AM CT) (Stream 2)    [LISTED: not working (frozen), kept for recordings until Sun 10:03 AM CT]
     Roxiestreams | Not Working | Leeds vs Ipswich - Dec 05 (9:00 AM CT)    [LISTED: not working (frozen), kept for recordings until Sun 11:04 AM CT]
     Roxiestreams | Not Working | Middlesbrough vs Derby County - Dec 05 (6:30 AM CT)    [LISTED: not working (frozen), kept for recordings until Sun 11:34 AM CT]
@@ -3231,7 +3228,7 @@ Streaming-TV | Classic TV    (26 channels, 18 playing)
     Streaming-TV | Classic TV | The Andy Griffith Show (Streaming-TV)    [OK]
     Streaming-TV | Classic TV | The Archive (486p)    [BAD: unverified]
     Streaming-TV | Classic TV | The Archive (1080p)    [BAD: dead]
-    Streaming-TV | Classic TV | The Carol Burnett Show (1080p)    [BAD: unverified]
+    Streaming-TV | Classic TV | The Carol Burnett Show (1080p)    [BAD: frozen]
     Streaming-TV | Classic TV | The Lone Ranger    [OK]
     Streaming-TV | Classic TV | The Love Boat (Streaming-TV)    [OK]
     Streaming-TV | Classic TV | TVS Cipher Network (360p)    [OK]
@@ -3267,7 +3264,7 @@ Streaming-TV | Comedy    (39 channels, 25 playing)
     Streaming-TV | Comedy | LOL TV    [OK]
     Streaming-TV | Comedy | More TV Sitcoms (Streaming-TV)    [OK]
     Streaming-TV | Comedy | MST3K (Streaming-TV)    [OK]
-    Streaming-TV | Comedy | Mystery Science Theater 3000 (1080p)    [BAD: unverified]
+    Streaming-TV | Comedy | Mystery Science Theater 3000 (1080p)    [BAD: frozen]
     Streaming-TV | Comedy | Pluto TV Comedy (Streaming-TV)    [OK]
     Streaming-TV | Comedy | Pluto TV Pranks    [OK]
     Streaming-TV | Comedy | RiffTrax (Streaming-TV)    [OK]
@@ -3886,8 +3883,8 @@ Streaming-TV | Music    (52 channels, 33 playing)
     Streaming-TV | Music | 90s Throwback (Streaming-TV)    [OK]
     Streaming-TV | Music | Blues TV    [OK]
     Streaming-TV | Music | California Music Channel (720p) [Not 24/7]    [OK]
-    Streaming-TV | Music | California Music Channel (Streaming-TV)    [OK]
-    Streaming-TV | Music | CMC (California Music Channel)    [OK]
+    Streaming-TV | Music | California Music Channel (Streaming-TV)    [OK: last check frozen]
+    Streaming-TV | Music | CMC (California Music Channel)    [OK: last check frozen]
     Streaming-TV | Music | CMT East    [BAD: dead]
     Streaming-TV | Music | CMT Equal Play    [OK]
     Streaming-TV | Music | Fox Soul    [BAD: dead]
@@ -3966,7 +3963,7 @@ Streaming-TV | Nature & Animals    (30 channels, 23 playing)
     Streaming-TV | Nature & Animals | WildEarth    [OK]
     Streaming-TV | Nature & Animals | WildEarth (1080p) (Streaming-TV)    [OK]
 
-Streaming-TV | News    (115 channels, 50 playing)
+Streaming-TV | News    (114 channels, 50 playing)
     Streaming-TV | News | ABC News (720p)    [BAD: dead]
     Streaming-TV | News | ABC News Live 1 (720p)    [BAD: unverified]
     Streaming-TV | News | ABC News Live 2 (720p)    [BAD: unverified]
@@ -4039,7 +4036,6 @@ Streaming-TV | News    (115 channels, 50 playing)
     Streaming-TV | News | MSNBC (720p)    [BAD: dead]
     Streaming-TV | News | MSNBC (720p)    [BAD: dead]
     Streaming-TV | News | NBC Boston News    [BAD: unverified]
-    Streaming-TV | News | NBC Chicago News    [BAD: unverified]
     Streaming-TV | News | NBC Chicago News 24/7 (1080p)    [BAD: unverified]
     Streaming-TV | News | NBC Connecticut News    [BAD: dead]
     Streaming-TV | News | NBC Dallas Fortworth News    [BAD: dead]
@@ -4188,7 +4184,7 @@ Streaming-TV | Sports - Betting & Fantasy    (4 channels, 3 playing)
     Streaming-TV | Sports - Betting & Fantasy | FanDuel TV Extra    [OK]
     Streaming-TV | Sports - Betting & Fantasy | Fanduel TV Extra (720p)    [BAD: dead]
     Streaming-TV | Sports - Betting & Fantasy | SportsGrid (720p)    [OK]
-    Streaming-TV | Sports - Betting & Fantasy | SportsGrid (Streaming-TV)    [OK]
+    Streaming-TV | Sports - Betting & Fantasy | SportsGrid (Streaming-TV)    [OK: last check frozen]
 
 Streaming-TV | Sports - Bowling    (1 channel, 1 playing)
     Streaming-TV | Sports - Bowling | TVS Bowling Network (720p)    [OK]
@@ -4315,7 +4311,7 @@ Streaming-TV | Talk & Variety    (12 channels, 6 playing)
     Streaming-TV | Talk & Variety | Confess by Nosey (Streaming-TV)    [OK]
     Streaming-TV | Talk & Variety | Entertainment Tonight (720p)    [BAD: unverified]
     Streaming-TV | Talk & Variety | Filmrise Cheaters (720p)    [BAD: dead]
-    Streaming-TV | Talk & Variety | Johnny Carson TV (720p)    [BAD: unverified]
+    Streaming-TV | Talk & Variety | Johnny Carson TV (720p)    [BAD: frozen]
     Streaming-TV | Talk & Variety | Nosey (720p)    [BAD: dead]
     Streaming-TV | Talk & Variety | Nosey (Streaming-TV)    [OK]
     Streaming-TV | Talk & Variety | Nosey (Streaming-TV)    [OK]
@@ -4437,7 +4433,7 @@ Streaming-TV | Other    (143 channels, 33 playing)
     Streaming-TV | Other | Fido TV (1080p)    [BAD: unverified]
     Streaming-TV | Other | FilmRise Unsolved Mysteries (720p)    [BAD: dead]
     Streaming-TV | Other | Filmrise World's Most Evil Killers (720p)    [BAD: dead]
-    Streaming-TV | Other | Fork & Flight    [BAD: unverified]
+    Streaming-TV | Other | Fork & Flight    [BAD: frozen]
     Streaming-TV | Other | Freebie TV (720p)    [BAD: unverified]
     Streaming-TV | Other | Fresno CMAC 1 Public Channel (720p)    [BAD: unverified]
     Streaming-TV | Other | Fuse East (720p)    [BAD: dead]
@@ -4548,16 +4544,17 @@ Streaming-TV | Other    (143 channels, 33 playing)
     Streaming-TV | Other | Youtoo America (1080p)    [BAD: dead]
     Streaming-TV | Other | Zoom! Zoom!    [OK]
 
-Streaming-TV | Not Working    (9 channels, 0 playing)
-    Streaming-TV | Not Working | 30A Music Channel    [LISTED: not working (frozen), kept for recordings until Sun 5:33 AM CT]
+Streaming-TV | Not Working    (10 channels, 0 playing)
+    Streaming-TV | Not Working | 30A Music Channel    [LISTED: not working (slow), kept for recordings until Sun 5:33 AM CT]
     Streaming-TV | Not Working | 30A The Beach Show (720p)    [LISTED: not working (frozen), kept for recordings until Sun 5:33 AM CT]
-    Streaming-TV | Not Working | 30A We Love Cars    [LISTED: not working (slow), kept for recordings until Sun 5:33 AM CT]
+    Streaming-TV | Not Working | 30A We Love Cars    [LISTED: not working (frozen), kept for recordings until Sun 5:33 AM CT]
     Streaming-TV | Not Working | Buena Park Television (360p)    [LISTED: not working (unverified), kept for recordings until Sun 2:09 PM CT]
     Streaming-TV | Not Working | DAZN Ringside (Streaming-TV)    [LISTED: not working (unverified), kept for recordings until Sun 2:37 PM CT]
     Streaming-TV | Not Working | KRCA-TV Estrella Los Angeles (720p) (Riverside, CA)    [LISTED: not working (unverified), kept for recordings until Sun 11:04 AM CT]
+    Streaming-TV | Not Working | NBC Chicago News    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
     Streaming-TV | Not Working | SCVTV (Santa Clarita CA) (1080p)    [LISTED: not working (unverified), kept for recordings until Sun 8:34 AM CT]
     Streaming-TV | Not Working | The Country Network (720p)    [LISTED: not working (unverified), kept for recordings until Sun 1:33 PM CT]
-    Streaming-TV | Not Working | Traverse Area Community Media CommunityTV Channel 189 (Traverse City MI) (1080p) [Geo-blocked]    [LISTED: not working (unverified), kept for recordings until Sun 2:03 AM CT]
+    Streaming-TV | Not Working | Traverse Area Community Media CommunityTV Channel 189 (Traverse City MI) (1080p) [Geo-blocked]    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
 
 The TV App | Live: Basketball - College Basketball    (2 channels, 0 playing)
     The TV App | Live: Basketball - College Basketball | [HD] Brigham Young Cougars vs Northwestern Wildcats — 3:00 PM CT Dec 5 (Source 2)    [OK: live event, starts 3:00 PM CT]
@@ -4611,8 +4608,8 @@ The TV App | Live: Soccer - Premier League    (1 channel, 1 playing)
 The TV App | Live: Soccer - Premier League (Unverified)    (1 channel, 0 playing)
     The TV App | Live: Soccer - Premier League (Unverified) | [HD] Brentford vs Manchester City — In Progress (Source 2)    [BAD: dead]
 
-The TV App | Live: Soccer - Serie A    (1 channel, 0 playing)
-    The TV App | Live: Soccer - Serie A | [HD] SSC Napoli vs Lecce — In Progress (Source 1)    [OK: live event, starts 1:45 PM CT]
+The TV App | Live: Soccer - Serie A    (1 channel, 1 playing)
+    The TV App | Live: Soccer - Serie A | [HD] SSC Napoli vs Lecce — In Progress (Source 1)    [OK]
 
 The TV App | Live: Soccer - Serie A (Unverified)    (1 channel, 0 playing)
     The TV App | Live: Soccer - Serie A (Unverified) | [HD] SSC Napoli vs Lecce — In Progress (Source 2)    [BAD: dead]
@@ -8347,7 +8344,7 @@ Kilirushi US | Anime & Animation    (11 channels, 5 playing)
     Kilirushi US | Anime & Animation | Placid (1080p) [Not 24/7]    [OK]
     Kilirushi US | Anime & Animation | Sonic TV (720p) (Kilirushi US)    [OK]
     Kilirushi US | Anime & Animation | Sonic TV (720p) (Kilirushi US)    [OK]
-    Kilirushi US | Anime & Animation | Toonami Aftermath West (480p)    [OK]
+    Kilirushi US | Anime & Animation | Toonami Aftermath West (480p)    [OK: last check frozen]
     Kilirushi US | Anime & Animation | Yu-Gi-Oh! (1080p)    [OK]
 
 Kilirushi US | Arts & Culture    (3 channels, 0 playing)
@@ -8393,10 +8390,11 @@ Kilirushi US | Comedy    (8 channels, 2 playing)
     Kilirushi US | Comedy | Universal Comedy (1080p)    [BAD: unverified]
 
 Kilirushi US | Crime & Mystery    (2 channels, 1 playing)
-    Kilirushi US | Crime & Mystery | ION TV (720p)    [OK]
+    Kilirushi US | Crime & Mystery | ION TV (720p)    [OK: last check slow]
     Kilirushi US | Crime & Mystery | Universal Crime (1080p)    [BAD: unverified]
 
-Kilirushi US | Documentary & History    (25 channels, 14 playing)
+Kilirushi US | Documentary & History    (26 channels, 15 playing)
+    Kilirushi US | Documentary & History | Discovery Channel Latin America (1080p) (Kilirushi US)    [OK]
     Kilirushi US | Documentary & History | Discovery Family (720p)    [OK]
     Kilirushi US | Documentary & History | Discovery Kids Latin America (1080p) (Kilirushi US)    [OK]
     Kilirushi US | Documentary & History | Discovery Kids Latin America Chile (1080p)    [OK]
@@ -8411,7 +8409,7 @@ Kilirushi US | Documentary & History    (25 channels, 14 playing)
     Kilirushi US | Documentary & History | History 2 Latin America (1080p)    [BAD: unverified]
     Kilirushi US | Documentary & History | History 2 Latin America (1080p) (Kilirushi US)    [OK]
     Kilirushi US | Documentary & History | History Latin America (1080p)    [BAD: unverified]
-    Kilirushi US | Documentary & History | History Latin America (1080p)    [BAD: unverified]
+    Kilirushi US | Documentary & History | History Latin America (1080p)    [BAD: slow]
     Kilirushi US | Documentary & History | History Latin America (1080p) (Kilirushi US)    [OK]
     Kilirushi US | Documentary & History | Military History (720p)    [OK]
     Kilirushi US | Documentary & History | National Geographic HD East (720p)    [BAD: unverified]
@@ -8427,13 +8425,14 @@ Kilirushi US | Entertainment    (2 channels, 1 playing)
     Kilirushi US | Entertainment | Celebrity Scene TV (720p) (Kilirushi US)    [OK]
     Kilirushi US | Entertainment | Reelz (720p)    [BAD: dead]
 
-Kilirushi US | Family    (8 channels, 6 playing)
+Kilirushi US | Family    (9 channels, 7 playing)
     Kilirushi US | Family | 6 Wise Tv (720p) (Kilirushi US)    [OK]
     Kilirushi US | Family | 6 Wise Tv (720p) (Kilirushi US)    [OK]
     Kilirushi US | Family | HBO Family Latin America    [BAD: unverified]
     Kilirushi US | Family | HBO Family Latin America (720p) [Geo-blocked]    [OK]
     Kilirushi US | Family | HBO Family Latin America (1080p)    [OK]
     Kilirushi US | Family | Positiv (720p)    [BAD: unverified]
+    Kilirushi US | Family | Positiv TV (636p)    [OK]
     Kilirushi US | Family | Positiv TV (1080p)    [OK]
     Kilirushi US | Family | TVS Family Channel (360p) (Kilirushi US)    [OK]
 
@@ -8454,8 +8453,8 @@ Kilirushi US | General TV Networks    (4 channels, 0 playing)
     Kilirushi US | General TV Networks | truTV (720p)    [BAD: dead]
     Kilirushi US | General TV Networks | USA Network (720p)    [BAD: unverified]
 
-Kilirushi US | Government & Public Access    (16 channels, 9 playing)
-    Kilirushi US | Government & Public Access | ATL 26    [OK]
+Kilirushi US | Government & Public Access    (15 channels, 9 playing)
+    Kilirushi US | Government & Public Access | ATL 26    [OK: last check unverified]
     Kilirushi US | Government & Public Access | ATXN1 (1080p)    [OK]
     Kilirushi US | Government & Public Access | BATV Government Channel    [OK]
     Kilirushi US | Government & Public Access | Bloomfield Access Government TV (480p)    [BAD: unverified]
@@ -8467,7 +8466,6 @@ Kilirushi US | Government & Public Access    (16 channels, 9 playing)
     Kilirushi US | Government & Public Access | HCTV Public Access Channel    [BAD: unverified]
     Kilirushi US | Government & Public Access | LGTV (1080p)    [OK]
     Kilirushi US | Government & Public Access | Monroe Community Media Education Channel    [BAD: unverified]
-    Kilirushi US | Government & Public Access | Monroe Community Media Public Access Channel    [BAD: unverified]
     Kilirushi US | Government & Public Access | Natick Government Channel (720p)    [OK]
     Kilirushi US | Government & Public Access | PHLgovTV (720p)    [OK]
     Kilirushi US | Government & Public Access | TVSA Government Channel (720p)    [OK]
@@ -8477,14 +8475,16 @@ Kilirushi US | Home & Lifestyle    (5 channels, 2 playing)
     Kilirushi US | Home & Lifestyle | HGTV Latin America (1080p)    [BAD: unverified]
     Kilirushi US | Home & Lifestyle | Magnolia Network (720p)    [BAD: unverified]
     Kilirushi US | Home & Lifestyle | NBC LX Home (720p)    [OK]
-    Kilirushi US | Home & Lifestyle | TLC Latin America (1080p) (Kilirushi US)    [OK]
+    Kilirushi US | Home & Lifestyle | TLC Latin America (1080p) (Kilirushi US)    [OK: last check slow]
 
-Kilirushi US | Kids    (28 channels, 10 playing)
+Kilirushi US | Kids    (30 channels, 12 playing)
     Kilirushi US | Kids | Cartoon Network Latin America    [BAD: unverified]
     Kilirushi US | Kids | Cartoon Network Latin America North Atlantic (1080p)    [BAD: unverified]
     Kilirushi US | Kids | Cartoon Network Latin America North Atlantic (1080p)    [BAD: unverified]
     Kilirushi US | Kids | Cartoon Network Latin America North Atlantic (1080p)    [BAD: unverified]
+    Kilirushi US | Kids | Cartoon Network Latin America South Atlantic (1080p)    [OK]
     Kilirushi US | Kids | Cartoon Network Latin America South Pacific (576p)    [OK]
+    Kilirushi US | Kids | Disney Jr. Latin America (1080p)    [OK]
     Kilirushi US | Kids | Disney Junior (480p)    [BAD: unverified]
     Kilirushi US | Kids | Disney Junior (480p)    [BAD: unverified]
     Kilirushi US | Kids | Disney Junior (480p)    [BAD: dead]
@@ -8551,19 +8551,20 @@ Kilirushi US | Local Stations    (40 channels, 35 playing)
     Kilirushi US | Local Stations | WVIT-DT1 (1080p) (New Britain, CT)    [OK]
     Kilirushi US | Local Stations | WVVH-CD 18.1 (720p)    [OK]
 
-Kilirushi US | Movies    (41 channels, 14 playing)
+Kilirushi US | Movies    (42 channels, 15 playing)
     Kilirushi US | Movies | AMC (720p)    [BAD: unverified]
     Kilirushi US | Movies | AMC (1080p) [Geo-blocked]    [BAD: dead]
     Kilirushi US | Movies | AMC Latin America (1080p)    [BAD: dead]
     Kilirushi US | Movies | AMC Latin America (1080p)    [BAD: dead]
-    Kilirushi US | Movies | AMC Latin America (1080p)    [BAD: unverified]
+    Kilirushi US | Movies | AMC Latin America (1080p)    [BAD: slow]
     Kilirushi US | Movies | Aneflix Live (720p)    [OK]
     Kilirushi US | Movies | AXN Adria    [BAD: slow]
     Kilirushi US | Movies | AXN Latin America    [OK]
-    Kilirushi US | Movies | AXN Latin America (1080p)    [BAD: unverified]
+    Kilirushi US | Movies | AXN Latin America (1080p)    [BAD: slow]
     Kilirushi US | Movies | AXN Latin America (1080p) (Kilirushi US)    [OK]
     Kilirushi US | Movies | AXN Latin America (1080p) (Kilirushi US)    [OK]
     Kilirushi US | Movies | AXN Latin America (1080p) (Kilirushi US)    [OK]
+    Kilirushi US | Movies | AXN Latin America Andes (1080p) (Kilirushi US)    [OK]
     Kilirushi US | Movies | AXN Latin America South    [BAD: unverified]
     Kilirushi US | Movies | Cinecanal (1080p)    [BAD: unverified]
     Kilirushi US | Movies | Cinecanal (1080p)    [BAD: unverified]
@@ -8594,7 +8595,7 @@ Kilirushi US | Movies    (41 channels, 14 playing)
     Kilirushi US | Movies | Warner Channel Colombia (1080p)    [OK]
     Kilirushi US | Movies | Wu Tang Collection (720p)    [OK]
 
-Kilirushi US | Music    (18 channels, 11 playing)
+Kilirushi US | Music    (19 channels, 12 playing)
     Kilirushi US | Music | AXS TV (720p)    [BAD: unverified]
     Kilirushi US | Music | GMTV (1080p)    [BAD: dead]
     Kilirushi US | Music | HTV (720p) (Kilirushi US)    [OK]
@@ -8602,6 +8603,7 @@ Kilirushi US | Music    (18 channels, 11 playing)
     Kilirushi US | Music | HTV Argentina (720p)    [BAD: unverified]
     Kilirushi US | Music | Mi Musica Reggaeton (1080p)    [OK]
     Kilirushi US | Music | Mi Musica Romantica (1080p)    [BAD: unverified]
+    Kilirushi US | Music | Mi Musica Romantica (1080p) (Kilirushi US)    [OK]
     Kilirushi US | Music | Mi Musica Salsa (1080p) (Kilirushi US)    [OK]
     Kilirushi US | Music | MTV (720p)    [BAD: unverified]
     Kilirushi US | Music | MTV Latin America    [OK]
@@ -8617,11 +8619,11 @@ Kilirushi US | Music    (18 channels, 11 playing)
 Kilirushi US | Nature & Animals    (5 channels, 3 playing)
     Kilirushi US | Nature & Animals | Animal Planet (720p)    [BAD: unverified]
     Kilirushi US | Nature & Animals | Animal Planet Latin America (1080p)    [BAD: unverified]
-    Kilirushi US | Nature & Animals | Animal Planet Latin America HD (720p) [Geo-blocked]    [OK]
+    Kilirushi US | Nature & Animals | Animal Planet Latin America HD (720p) [Geo-blocked]    [OK: last check unverified]
     Kilirushi US | Nature & Animals | Mad Dog and Merrill (540p) [Not 24/7] (Kilirushi US)    [OK]
     Kilirushi US | Nature & Animals | TVS Pet Parade Network (360p) (Kilirushi US)    [OK]
 
-Kilirushi US | News    (18 channels, 13 playing)
+Kilirushi US | News    (17 channels, 13 playing)
     Kilirushi US | News | CBS News Los Angeles (Kilirushi US)    [OK]
     Kilirushi US | News | CNN (Kilirushi US)    [OK]
     Kilirushi US | News | CNN International (1080p)    [OK]
@@ -8636,7 +8638,6 @@ Kilirushi US | News    (18 channels, 13 playing)
     Kilirushi US | News | MS NOW    [OK]
     Kilirushi US | News | NBC News NOW (1080p) (Kilirushi US)    [OK]
     Kilirushi US | News | NBC News NOW (1080p) (Kilirushi US)    [OK]
-    Kilirushi US | News | News12+ Long Island (1080p) [Geo-blocked]    [BAD: unverified]
     Kilirushi US | News | NOW News Global (720p)    [BAD: unverified]
     Kilirushi US | News | One America News Network (Kilirushi US)    [OK]
     Kilirushi US | News | Zoom TV Kurdish (720p)    [BAD: unverified]
@@ -8653,7 +8654,7 @@ Kilirushi US | Sports - Baseball    (1 channel, 0 playing)
 
 Kilirushi US | Sports - Basketball    (2 channels, 1 playing)
     Kilirushi US | Sports - Basketball | NBA TV (720p)    [BAD: unverified]
-    Kilirushi US | Sports - Basketball | NBA TV (720p) (Kilirushi US)    [OK]
+    Kilirushi US | Sports - Basketball | NBA TV (720p) (Kilirushi US)    [OK: last check unverified]
 
 Kilirushi US | Sports - Bowling    (1 channel, 1 playing)
     Kilirushi US | Sports - Bowling | TVS Bowling Network (720p) (Kilirushi US)    [OK]
@@ -8676,7 +8677,7 @@ Kilirushi US | Sports - Extreme & Action    (2 channels, 2 playing)
 Kilirushi US | Sports - Football    (1 channel, 0 playing)
     Kilirushi US | Sports - Football | NFL Network (720p)    [BAD: unverified]
 
-Kilirushi US | Sports - General Networks    (31 channels, 7 playing)
+Kilirushi US | Sports - General Networks    (30 channels, 7 playing)
     Kilirushi US | Sports - General Networks | DSports 2 (1080p)    [BAD: unverified]
     Kilirushi US | Sports - General Networks | DSports (720p)    [BAD: unverified]
     Kilirushi US | Sports - General Networks | DSports (1080p)    [BAD: dead]
@@ -8691,7 +8692,6 @@ Kilirushi US | Sports - General Networks    (31 channels, 7 playing)
     Kilirushi US | Sports - General Networks | ESPN 6 Latin America (720p)    [BAD: unverified]
     Kilirushi US | Sports - General Networks | ESPN 6 Latin America (1080p)    [BAD: unverified]
     Kilirushi US | Sports - General Networks | ESPN 7 Latin America (1080p)    [BAD: unverified]
-    Kilirushi US | Sports - General Networks | ESPN (720p) [Geo-blocked]    [BAD: slow]
     Kilirushi US | Sports - General Networks | ESPN Extra Latin America (1080p)    [BAD: unverified]
     Kilirushi US | Sports - General Networks | ESPN Latin America (1080p)    [BAD: unverified]
     Kilirushi US | Sports - General Networks | ESPN Latin America Argentina    [BAD: unverified]
@@ -8719,7 +8719,7 @@ Kilirushi US | Sports - News & Analysis    (1 channel, 1 playing)
     Kilirushi US | Sports - News & Analysis | TVS Sports Bureau (720p) (Kilirushi US)    [OK]
 
 Kilirushi US | Sports - Racing & Motorsports    (1 channel, 1 playing)
-    Kilirushi US | Sports - Racing & Motorsports | Racer Select (1080p) (Kilirushi US)    [OK]
+    Kilirushi US | Sports - Racing & Motorsports | Racer Select (1080p) (Kilirushi US)    [OK: last check frozen]
 
 Kilirushi US | Sports - Tennis    (3 channels, 2 playing)
     Kilirushi US | Sports - Tennis | Tennis Channel (720p)    [BAD: unverified]
@@ -8759,9 +8759,9 @@ Kilirushi US | Westerns    (5 channels, 4 playing)
     Kilirushi US | Westerns | TVS Western Movie (270p) (Kilirushi US)    [OK]
     Kilirushi US | Westerns | Westerns 4U (1080p)    [BAD: slow]
 
-Kilirushi US | Other    (113 channels, 51 playing)
+Kilirushi US | Other    (113 channels, 53 playing)
     Kilirushi US | Other | A&E (720p)    [BAD: unverified]
-    Kilirushi US | Other | A&E Latin America (1080p)    [BAD: slow]
+    Kilirushi US | Other | A&E Latin America (1080p)    [BAD: unverified]
     Kilirushi US | Other | A&E Latin America (1080p) (Kilirushi US)    [OK]
     Kilirushi US | Other | Access 19    [BAD: unverified]
     Kilirushi US | Other | Adult Swim Latin America Brazil (720p)    [BAD: unverified]
@@ -8776,7 +8776,6 @@ Kilirushi US | Other    (113 channels, 51 playing)
     Kilirushi US | Other | AXN White Portugal (480p)    [BAD: unverified]
     Kilirushi US | Other | AXN White Portugal (576p)    [BAD: unverified]
     Kilirushi US | Other | BIG Civic Channel    [BAD: unverified]
-    Kilirushi US | Other | BIG Community Channel    [BAD: unverified]
     Kilirushi US | Other | Bloomfield Access TV Channel 5 (480p)    [BAD: unverified]
     Kilirushi US | Other | Botflix TV (1080p)    [OK]
     Kilirushi US | Other | BX Inform (1080p)    [BAD: unverified]
@@ -8790,8 +8789,9 @@ Kilirushi US | Other    (113 channels, 51 playing)
     Kilirushi US | Other | DHE (1080p)    [BAD: unverified]
     Kilirushi US | Other | DHE (1080p)    [BAD: unverified]
     Kilirushi US | Other | DHE (1080p) (Kilirushi US)    [OK]
-    Kilirushi US | Other | Discovery Kids Latin America Brazil (720p) [Geo-blocked]    [OK]
+    Kilirushi US | Other | Discovery Kids Latin America Brazil (720p) [Geo-blocked]    [OK: last check unverified]
     Kilirushi US | Other | Discovery Theater Latin America (1080p)    [OK]
+    Kilirushi US | Other | Discovery Turbo (720p)    [OK]
     Kilirushi US | Other | Disney Channel Latin America (720p)    [OK]
     Kilirushi US | Other | E! Latin America (1080p)    [BAD: unverified]
     Kilirushi US | Other | FX Latin America (1080p)    [BAD: unverified]
@@ -8810,17 +8810,16 @@ Kilirushi US | Other    (113 channels, 51 playing)
     Kilirushi US | Other | HBO Latin America (720p) [Geo-blocked]    [OK]
     Kilirushi US | Other | HBO Signature Latin America    [BAD: unverified]
     Kilirushi US | Other | HBO Xtreme Latin America    [BAD: unverified]
-    Kilirushi US | Other | HBO+ Latin America (720p) [Geo-blocked]    [OK]
+    Kilirushi US | Other | HBO+ Latin America (720p) [Geo-blocked]    [OK: last check unverified]
     Kilirushi US | Other | HBO+ Latin America (1080p)    [BAD: unverified]
     Kilirushi US | Other | Hola! TV Latin America (1080p)    [BAD: slow]
-    Kilirushi US | Other | Hola! TV Latin America (1080p) (Kilirushi US)    [OK]
+    Kilirushi US | Other | Hola! TV Latin America (1080p) (Kilirushi US)    [OK: last check unverified]
     Kilirushi US | Other | Investigation Discovery Latin America South (1080p)    [OK]
     Kilirushi US | Other | Iran National Revolution TV    [OK]
     Kilirushi US | Other | KidOO (1080p) [Geo-blocked]    [BAD: dead]
     Kilirushi US | Other | KPVM Prime TV25    [OK]
     Kilirushi US | Other | La Rosa de Guadalupe (360p)    [BAD: dead]
     Kilirushi US | Other | Lifetime Latin America Brazil (720p)    [BAD: unverified]
-    Kilirushi US | Other | Montgomery Channel    [BAD: unverified]
     Kilirushi US | Other | MTV2 (720p)    [BAD: unverified]
     Kilirushi US | Other | NowMedia Television (1080p)    [OK]
     Kilirushi US | Other | Outdoor Channel Vietnam (1080p)    [BAD: slow]
@@ -8862,6 +8861,7 @@ Kilirushi US | Other    (113 channels, 51 playing)
     Kilirushi US | Other | TVS Flashback Network (360p) (Kilirushi US)    [OK]
     Kilirushi US | Other | TVS Select Network (720p) (Kilirushi US)    [OK]
     Kilirushi US | Other | TVS Television Network (480p)    [OK]
+    Kilirushi US | Other | TVS Vintage Network (360p) (Kilirushi US)    [OK]
     Kilirushi US | Other | Universal TV Latin America (1080p)    [BAD: unverified]
     Kilirushi US | Other | Universal TV Latin America (1080p) (Kilirushi US)    [OK]
     Kilirushi US | Other | Universal TV Latin America Colombia (1080p)    [OK]
@@ -8874,28 +8874,25 @@ Kilirushi US | Other    (113 channels, 51 playing)
     Kilirushi US | Other | Zarin TV (1080p)    [BAD: unverified]
     Kilirushi US | Other | ZTV (1080p)    [BAD: dead]
 
-Kilirushi US | Not Working    (22 channels, 0 playing)
+Kilirushi US | Not Working    (19 channels, 0 playing)
     Kilirushi US | Not Working | Access 4 PAC    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
-    Kilirushi US | Not Working | AXN Latin America Andes (1080p) (Kilirushi US)    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
-    Kilirushi US | Not Working | Boomerang (720p) [Geo-blocked]    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
+    Kilirushi US | Not Working | BIG Community Channel    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
+    Kilirushi US | Not Working | Boomerang (720p) [Geo-blocked]    [LISTED: not working (unverified), kept for recordings until Sun 3:09 PM CT]
     Kilirushi US | Not Working | BX Inspire (720p) (Kilirushi US)    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
-    Kilirushi US | Not Working | Cartoon Network (720p) [Geo-blocked]    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
-    Kilirushi US | Not Working | Cartoon Network Latin America South Atlantic (1080p)    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
+    Kilirushi US | Not Working | Cartoon Network (720p) [Geo-blocked]    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
     Kilirushi US | Not Working | Channel 18 GAC    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
     Kilirushi US | Not Working | Detroit Channel 21    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
     Kilirushi US | Not Working | Detroit Channel 22    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
-    Kilirushi US | Not Working | Discovery Channel Latin America (1080p) (Kilirushi US)    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
-    Kilirushi US | Not Working | Discovery Turbo (720p)    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
-    Kilirushi US | Not Working | Disney Jr. Latin America (1080p)    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
+    Kilirushi US | Not Working | ESPN (720p) [Geo-blocked]    [LISTED: not working (slow), kept for recordings until Sun 3:34 PM CT]
     Kilirushi US | Not Working | HCTV Educational Access Channel    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
     Kilirushi US | Not Working | HCTV Government Channel    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
     Kilirushi US | Not Working | History Asia (720p)    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
-    Kilirushi US | Not Working | Mi Musica Romantica (1080p) (Kilirushi US)    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
-    Kilirushi US | Not Working | Positiv TV (636p)    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
-    Kilirushi US | Not Working | Radio Tele Sentinel    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
+    Kilirushi US | Not Working | Monroe Community Media Public Access Channel    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
+    Kilirushi US | Not Working | Montgomery Channel    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
+    Kilirushi US | Not Working | News12+ Long Island (1080p) [Geo-blocked]    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
+    Kilirushi US | Not Working | Radio Tele Sentinel    [LISTED: not working (slow), kept for recordings until Sun 3:34 PM CT]
     Kilirushi US | Not Working | St Lucie Public Schools    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
     Kilirushi US | Not Working | TNT Latin America Colombia (1080p)    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
-    Kilirushi US | Not Working | TVS Vintage Network (360p) (Kilirushi US)    [LISTED: not working (frozen), kept for recordings until Sun 3:24 PM CT]
     Kilirushi US | Not Working | Warner TV Asia (720p)    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
 
 IPTV-org US pinned | Anime & Animation    (2 channels, 1 playing)
@@ -8925,7 +8922,7 @@ IPTV-org US pinned | Food & Cooking    (1 channel, 1 playing)
     IPTV-org US pinned | Food & Cooking | Food Network Latin America (1080p) (IPTV-org US pinned)    [OK]
 
 IPTV-org US pinned | General TV Networks    (1 channel, 1 playing)
-    IPTV-org US pinned | General TV Networks | ABC (1080p)    [OK]
+    IPTV-org US pinned | General TV Networks | ABC (1080p)    [OK: last check frozen]
 
 IPTV-org US pinned | Home & Lifestyle    (3 channels, 3 playing)
     IPTV-org US pinned | Home & Lifestyle | HGTV Latin America (720p)    [OK]
@@ -8936,9 +8933,10 @@ IPTV-org US pinned | Horror    (2 channels, 2 playing)
     IPTV-org US pinned | Horror | Scares by Shudder (1080p) (IPTV-org US pinned)    [OK]
     IPTV-org US pinned | Horror | Scares by Shudder (1080p) (IPTV-org US pinned)    [OK]
 
-IPTV-org US pinned | Kids    (8 channels, 6 playing)
-    IPTV-org US pinned | Kids | Cartoon Cartoons (720p)    [BAD: dead]
+IPTV-org US pinned | Kids    (9 channels, 7 playing)
+    IPTV-org US pinned | Kids | Cartoon Cartoons (720p)    [BAD: unverified]
     IPTV-org US pinned | Kids | Cartoon Network Latin America South Pacific (1080p)    [OK]
+    IPTV-org US pinned | Kids | Disney Junior (720p) [Not 24/7]    [OK]
     IPTV-org US pinned | Kids | Lost Cartoon Treasures (480p)    [BAD: unverified]
     IPTV-org US pinned | Kids | Nick Jr. Latin America (1080p) (IPTV-org US pinned)    [OK]
     IPTV-org US pinned | Kids | Nickelodeon (IPTV-org US pinned)    [OK]
@@ -8959,10 +8957,11 @@ IPTV-org US pinned | Movies    (11 channels, 9 playing)
     IPTV-org US pinned | Movies | Warner Channel (1080p)    [OK]
     IPTV-org US pinned | Movies | Warner Channel South    [OK]
 
-IPTV-org US pinned | Music    (5 channels, 4 playing)
+IPTV-org US pinned | Music    (6 channels, 5 playing)
     IPTV-org US pinned | Music | HBO Pop Latin America (1080p)    [OK]
     IPTV-org US pinned | Music | HBO Pop Latin America (1080p) [Geo-blocked]    [OK]
     IPTV-org US pinned | Music | Mi Musica Hits (720p)    [BAD: dead]
+    IPTV-org US pinned | Music | Mi Musica Popular (1080p)    [OK]
     IPTV-org US pinned | Music | Mi Musica Salsa (1080p) (IPTV-org US pinned)    [OK]
     IPTV-org US pinned | Music | MTV Latin America (1080p) (IPTV-org US pinned)    [OK]
 
@@ -8981,9 +8980,6 @@ IPTV-org US pinned | News    (8 channels, 2 playing)
 
 IPTV-org US pinned | Reality    (1 channel, 0 playing)
     IPTV-org US pinned | Reality | A&E (1080p)    [BAD: unverified]
-
-IPTV-org US pinned | Sci-Fi & Fantasy    (1 channel, 0 playing)
-    IPTV-org US pinned | Sci-Fi & Fantasy | Freeform (720p)    [BAD: slow]
 
 IPTV-org US pinned | Sports - Extreme & Action    (1 channel, 1 playing)
     IPTV-org US pinned | Sports - Extreme & Action | American Ninja Warrior (1080p) (IPTV-org US pinned)    [OK]
@@ -9006,9 +9002,10 @@ IPTV-org US pinned | Talk & Variety    (1 channel, 1 playing)
 IPTV-org US pinned | Weather    (1 channel, 1 playing)
     IPTV-org US pinned | Weather | WeatherNation (1080p) (IPTV-org US pinned)    [OK]
 
-IPTV-org US pinned | Other    (32 channels, 28 playing)
+IPTV-org US pinned | Other    (37 channels, 33 playing)
     IPTV-org US pinned | Other | A&E Latin America (1080p) (IPTV-org US pinned)    [OK]
     IPTV-org US pinned | Other | AMC Series Latin America    [OK]
+    IPTV-org US pinned | Other | AMC Series Latin America (1080p) (IPTV-org US pinned)    [OK]
     IPTV-org US pinned | Other | AXN White (576i)    [BAD: slow]
     IPTV-org US pinned | Other | AXN White Portugal    [BAD: not checked yet]
     IPTV-org US pinned | Other | Cartoon Network Latin America Brazil (IPTV-org US pinned)    [OK]
@@ -9017,42 +9014,40 @@ IPTV-org US pinned | Other    (32 channels, 28 playing)
     IPTV-org US pinned | Other | E! Latin America (1080p) (IPTV-org US pinned)    [OK]
     IPTV-org US pinned | Other | E! Latin America Colombia (1080p)    [OK]
     IPTV-org US pinned | Other | Fox Business Network    [BAD: unverified]
+    IPTV-org US pinned | Other | HBO 2 Latin America HD (1080p) (IPTV-org US pinned)    [OK]
     IPTV-org US pinned | Other | HBO Latin America (1080p)    [OK]
     IPTV-org US pinned | Other | HBO Xtreme Latin America (1080p)    [OK]
-    IPTV-org US pinned | Other | HBO Xtreme Latin America (1080p) [Geo-blocked]    [OK]
+    IPTV-org US pinned | Other | HBO Xtreme Latin America (1080p) [Geo-blocked]    [OK: last check unverified]
     IPTV-org US pinned | Other | HBO Xtreme Latin America (IPTV-org US pinned)    [OK]
     IPTV-org US pinned | Other | HBO+ Latin America (1080p) (IPTV-org US pinned)    [OK]
     IPTV-org US pinned | Other | Investigation Discovery Latin America South    [OK]
     IPTV-org US pinned | Other | RVTV (1080p)    [OK]
     IPTV-org US pinned | Other | Shin-chan (720p)    [BAD: unverified]
+    IPTV-org US pinned | Other | Sony Channel Andes HD (1080p)    [OK]
     IPTV-org US pinned | Other | Star Channel Latin America (1080p) (IPTV-org US pinned)    [OK]
     IPTV-org US pinned | Other | Star Channel Latin America South (IPTV-org US pinned)    [OK]
     IPTV-org US pinned | Other | Studio Universal Latin America (1080p) (IPTV-org US pinned)    [OK]
     IPTV-org US pinned | Other | Studio Universal Latin America Colombia (1080p)    [OK]
     IPTV-org US pinned | Other | Studio Universal Latin America South    [OK]
     IPTV-org US pinned | Other | TCM Latin America (1080p) (IPTV-org US pinned)    [OK]
+    IPTV-org US pinned | Other | TCM Latin America (1080p) (IPTV-org US pinned)    [OK]
     IPTV-org US pinned | Other | Telecyan (720p)    [OK]
-    IPTV-org US pinned | Other | Timeless TV (IPTV-org US pinned)    [OK]
+    IPTV-org US pinned | Other | Timeless TV (IPTV-org US pinned)    [OK: last check frozen]
     IPTV-org US pinned | Other | TNT Latin America Pacific (1080p)    [OK]
     IPTV-org US pinned | Other | TNT Series Latin America (1080p) (IPTV-org US pinned)    [OK]
+    IPTV-org US pinned | Other | Tooncast (480p)    [OK]
     IPTV-org US pinned | Other | Tooncast (720p) (IPTV-org US pinned)    [OK]
     IPTV-org US pinned | Other | Tooncast (1080p) (IPTV-org US pinned)    [OK]
     IPTV-org US pinned | Other | Universal TV Latin America (1080p) (IPTV-org US pinned)    [OK]
     IPTV-org US pinned | Other | USA Network Latin America (1080p) (IPTV-org US pinned)    [OK]
 
-IPTV-org US pinned | Not Working    (9 channels, 0 playing)
-    IPTV-org US pinned | Not Working | AMC Series Latin America (1080p) (IPTV-org US pinned)    [LISTED: not working (unverified), kept for recordings until Sun 3:09 PM CT]
-    IPTV-org US pinned | Not Working | Disney Junior (720p) [Not 24/7]    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
+IPTV-org US pinned | Not Working    (3 channels, 0 playing)
+    IPTV-org US pinned | Not Working | Freeform (720p)    [LISTED: not working (slow), kept for recordings until Sun 3:34 PM CT]
     IPTV-org US pinned | Not Working | FX Latin America (1080p) (IPTV-org US pinned)    [LISTED: not working (unverified), kept for recordings until Sun 3:09 PM CT]
-    IPTV-org US pinned | Not Working | HBO 2 Latin America HD (1080p) (IPTV-org US pinned)    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
     IPTV-org US pinned | Not Working | HBO Signature Latin America (1080p)    [LISTED: not working (unverified), kept for recordings until Sun 3:09 PM CT]
-    IPTV-org US pinned | Not Working | Mi Musica Popular (1080p)    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
-    IPTV-org US pinned | Not Working | Sony Channel Andes HD (1080p)    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
-    IPTV-org US pinned | Not Working | TCM Latin America (1080p) (IPTV-org US pinned)    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
-    IPTV-org US pinned | Not Working | Tooncast (480p)    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
 
 PremiumTV USA | Action & Adventure    (4 channels, 3 playing)
-    PremiumTV USA | Action & Adventure | Farscape    [OK]
+    PremiumTV USA | Action & Adventure | Farscape    [OK: last check unverified]
     PremiumTV USA | Action & Adventure | Lawless    [BAD: unverified]
     PremiumTV USA | Action & Adventure | MTV2    [OK]
     PremiumTV USA | Action & Adventure | Pluto TV Ciné Rétro    [OK]
@@ -9109,7 +9104,7 @@ PremiumTV USA | Documentary & History    (9 channels, 8 playing)
     PremiumTV USA | Documentary & History | Pluto TV Historia (720p)    [OK]
     PremiumTV USA | Documentary & History | Pluto TV Historia (United States)    [OK]
     PremiumTV USA | Documentary & History | Pluto TV Historia (United States) LatAm    [OK]
-    PremiumTV USA | Documentary & History | The Curse of Oak Island    [OK]
+    PremiumTV USA | Documentary & History | The Curse of Oak Island    [OK: last check frozen]
 
 PremiumTV USA | Drama    (3 channels, 3 playing)
     PremiumTV USA | Drama | Melrose Place    [OK]
@@ -9121,7 +9116,7 @@ PremiumTV USA | Entertainment    (10 channels, 9 playing)
     PremiumTV USA | Entertainment | CATFISH TV    [OK]
     PremiumTV USA | Entertainment | Dhar Mann TV    [OK]
     PremiumTV USA | Entertainment | Mark Rober TV    [OK]
-    PremiumTV USA | Entertainment | MrBeast    [OK]
+    PremiumTV USA | Entertainment | MrBeast    [OK: last check unverified]
     PremiumTV USA | Entertainment | Mythical 24/7    [BAD: unverified]
     PremiumTV USA | Entertainment | Pluto TV El Encantador de Perros (720p)    [OK]
     PremiumTV USA | Entertainment | Pluto TV Velocidad​ (720p)    [OK]
@@ -9185,7 +9180,7 @@ PremiumTV USA | Kids    (20 channels, 19 playing)
     PremiumTV USA | Kids | ZooMoo    [OK]
 
 PremiumTV USA | Local Stations    (5 channels, 4 playing)
-    PremiumTV USA | Local Stations | ABC 9 Orlando FL (WFTV) (720p)    [OK]
+    PremiumTV USA | Local Stations | ABC 9 Orlando FL (WFTV) (720p)    [OK: last check frozen]
     PremiumTV USA | Local Stations | KTOO 360TV KTOO-TV (1080p) (Juneau, AK)    [OK]
     PremiumTV USA | Local Stations | WACX 55.1 (720p) (Leesburg, FL)    [BAD: unverified]
     PremiumTV USA | Local Stations | WSOC Charlotte (NC)    [OK]
@@ -9194,14 +9189,12 @@ PremiumTV USA | Local Stations    (5 channels, 4 playing)
 PremiumTV USA | Movies    (1 channel, 0 playing)
     PremiumTV USA | Movies | Movieitaly Channel    [BAD: unverified]
 
-PremiumTV USA | Music    (14 channels, 9 playing)
+PremiumTV USA | Music    (12 channels, 9 playing)
     PremiumTV USA | Music | Billboard TV    [OK]
     PremiumTV USA | Music | CJ ENM K-POP    [OK]
-    PremiumTV USA | Music | Flashback 70s    [BAD: unverified]
     PremiumTV USA | Music | FreeTV Banda    [BAD: unverified]
     PremiumTV USA | Music | Metal.Rocks    [BAD: unverified]
     PremiumTV USA | Music | Non-Stop '90s    [BAD: unverified]
-    PremiumTV USA | Music | Nothin' But 90s    [BAD: unverified]
     PremiumTV USA | Music | Pluto TV Love Songs    [OK]
     PremiumTV USA | Music | XITE 80s Flashback    [OK]
     PremiumTV USA | Music | XITE 90s Throwback    [OK]
@@ -9210,31 +9203,30 @@ PremiumTV USA | Music    (14 channels, 9 playing)
     PremiumTV USA | Music | XITE Just Chill    [OK]
     PremiumTV USA | Music | XITE Reggae Vibes    [OK]
 
-PremiumTV USA | Nature & Animals    (3 channels, 3 playing)
+PremiumTV USA | Nature & Animals    (2 channels, 2 playing)
     PremiumTV USA | Nature & Animals | Clarity 4K (PremiumTV USA)    [OK]
-    PremiumTV USA | Nature & Animals | The Pet Collective International (720p)    [OK]
     PremiumTV USA | Nature & Animals | WildEarth (PremiumTV USA)    [OK]
 
 PremiumTV USA | News    (2 channels, 2 playing)
-    PremiumTV USA | News | Local Now Charlotte    [OK]
+    PremiumTV USA | News | Local Now Charlotte    [OK: last check unverified]
     PremiumTV USA | News | The Hill    [OK]
 
 PremiumTV USA | Outdoors    (4 channels, 4 playing)
     PremiumTV USA | Outdoors | Brave Wilderness    [OK]
-    PremiumTV USA | Outdoors | Hunter    [OK]
+    PremiumTV USA | Outdoors | Hunter    [OK: last check unverified]
     PremiumTV USA | Outdoors | Hunter x Hunter    [OK]
     PremiumTV USA | Outdoors | RIG TV    [OK]
 
-PremiumTV USA | Reality    (14 channels, 11 playing)
+PremiumTV USA | Reality    (14 channels, 12 playing)
     PremiumTV USA | Reality | America's Got Talent    [OK]
     PremiumTV USA | Reality | Bring It!    [OK]
     PremiumTV USA | Reality | Caught on Tape    [OK]
     PremiumTV USA | Reality | Challenge Accepted    [OK]
     PremiumTV USA | Reality | Cheaters (PremiumTV USA)    [OK]
     PremiumTV USA | Reality | Extreme Jobs    [BAD: unverified]
-    PremiumTV USA | Reality | Forged In Fire    [OK]
+    PremiumTV USA | Reality | Forged In Fire    [OK: last check frozen]
     PremiumTV USA | Reality | Little Women: LA    [OK]
-    PremiumTV USA | Reality | Mayday: Air Disaster    [BAD: unverified]
+    PremiumTV USA | Reality | Love & Marriage    [OK]
     PremiumTV USA | Reality | Mountain Men    [OK]
     PremiumTV USA | Reality | Operation Repo    [BAD: unverified]
     PremiumTV USA | Reality | Pawn Stars    [OK]
@@ -9245,7 +9237,7 @@ PremiumTV USA | Sci-Fi & Fantasy    (5 channels, 4 playing)
     PremiumTV USA | Sci-Fi & Fantasy | Alien Nation by DUST    [OK]
     PremiumTV USA | Sci-Fi & Fantasy | Paranormal Files    [BAD: unverified]
     PremiumTV USA | Sci-Fi & Fantasy | Pluto TV The Walking Dead ESP (720p)    [OK]
-    PremiumTV USA | Sci-Fi & Fantasy | The UnXplained with William Shatner    [OK]
+    PremiumTV USA | Sci-Fi & Fantasy | The UnXplained with William Shatner    [OK: last check frozen]
     PremiumTV USA | Sci-Fi & Fantasy | Van Helsing    [OK]
 
 PremiumTV USA | Science & Tech    (2 channels, 2 playing)
@@ -9255,13 +9247,13 @@ PremiumTV USA | Science & Tech    (2 channels, 2 playing)
 PremiumTV USA | Sports - Baseball    (1 channel, 1 playing)
     PremiumTV USA | Sports - Baseball | MiLB    [OK]
 
-PremiumTV USA | Sports - Extreme & Action    (2 channels, 1 playing)
-    PremiumTV USA | Sports - Extreme & Action | FUEL TV    [BAD: unverified]
+PremiumTV USA | Sports - Extreme & Action    (1 channel, 1 playing)
     PremiumTV USA | Sports - Extreme & Action | SURFER TV    [OK]
 
-PremiumTV USA | Sports - General Networks    (2 channels, 0 playing)
+PremiumTV USA | Sports - General Networks    (3 channels, 1 playing)
     PremiumTV USA | Sports - General Networks | Fanduel TV    [BAD: broken]
     PremiumTV USA | Sports - General Networks | NESN NATION    [BAD: unverified]
+    PremiumTV USA | Sports - General Networks | Outside    [OK]
 
 PremiumTV USA | Sports - News & Analysis    (1 channel, 1 playing)
     PremiumTV USA | Sports - News & Analysis | The Jim Rome Show    [OK]
@@ -9269,10 +9261,9 @@ PremiumTV USA | Sports - News & Analysis    (1 channel, 1 playing)
 PremiumTV USA | Sports - Poker & Billiards    (1 channel, 1 playing)
     PremiumTV USA | Sports - Poker & Billiards | Triton Poker (PremiumTV USA)    [OK]
 
-PremiumTV USA | Talk & Variety    (5 channels, 4 playing)
+PremiumTV USA | Talk & Variety    (4 channels, 4 playing)
     PremiumTV USA | Talk & Variety | Conan O'Brien TV    [OK]
-    PremiumTV USA | Talk & Variety | Dr. Phil Envoy    [OK]
-    PremiumTV USA | Talk & Variety | Nosey Escándalos    [BAD: unverified]
+    PremiumTV USA | Talk & Variety | Dr. Phil Envoy    [OK: last check frozen]
     PremiumTV USA | Talk & Variety | The Ringer from Spotify    [OK]
     PremiumTV USA | Talk & Variety | Tony Robbins    [OK]
 
@@ -9293,11 +9284,11 @@ PremiumTV USA | Westerns    (6 channels, 5 playing)
     PremiumTV USA | Westerns | Dallas Cowboys Cheer    [OK]
     PremiumTV USA | Westerns | Death Valley Days    [OK]
     PremiumTV USA | Westerns | Grjngo    [OK]
-    PremiumTV USA | Westerns | Outlaw    [OK]
+    PremiumTV USA | Westerns | Outlaw    [OK: last check unverified]
     PremiumTV USA | Westerns | Wanted: Dead or Alive    [BAD: dead]
     PremiumTV USA | Westerns | Western Bound    [OK]
 
-PremiumTV USA | Other    (132 channels, 76 playing)
+PremiumTV USA | Other    (129 channels, 82 playing)
     PremiumTV USA | Other | 4UV (PremiumTV USA)    [OK]
     PremiumTV USA | Other | 40 y 20    [OK]
     PremiumTV USA | Other | Access Tuolumne (720p)    [BAD: unverified]
@@ -9324,20 +9315,22 @@ PremiumTV USA | Other    (132 channels, 76 playing)
     PremiumTV USA | Other | Dramon    [OK]
     PremiumTV USA | Other | Drop Dead Diva    [BAD: dead]
     PremiumTV USA | Other | Dungeons & Dragons: Adventures    [BAD: dead]
+    PremiumTV USA | Other | Emoción Atres    [OK]
     PremiumTV USA | Other | Entertains    [BAD: unverified]
-    PremiumTV USA | Other | FC Public Media (1080p)    [BAD: unverified]
+    PremiumTV USA | Other | FashionTV    [OK]
+    PremiumTV USA | Other | FC Public Media (1080p)    [BAD: frozen]
     PremiumTV USA | Other | FCTV (1080p)    [BAD: unverified]
     PremiumTV USA | Other | Fear Zone    [BAD: dead]
     PremiumTV USA | Other | Felicity    [BAD: dead]
     PremiumTV USA | Other | FEVA TV    [BAD: unverified]
     PremiumTV USA | Other | Field & Stream    [OK]
+    PremiumTV USA | Other | Fifth Gear (UK)    [OK]
     PremiumTV USA | Other | FilmRise British TV    [BAD: unverified]
+    PremiumTV USA | Other | FilmRise Concursos de Cocina    [OK]
     PremiumTV USA | Other | FilmRise Creators    [OK]
     PremiumTV USA | Other | FilmRise Mysteries    [BAD: unverified]
     PremiumTV USA | Other | First Channel America    [OK]
-    PremiumTV USA | Other | Fluffy TV    [OK]
     PremiumTV USA | Other | Four in a Bed (720p)    [OK]
-    PremiumTV USA | Other | FreeTV Live    [OK]
     PremiumTV USA | Other | FreeTV Sureño    [BAD: unverified]
     PremiumTV USA | Other | Galanes    [OK]
     PremiumTV USA | Other | get TV    [BAD: dead]
@@ -9345,17 +9338,17 @@ PremiumTV USA | Other    (132 channels, 76 playing)
     PremiumTV USA | Other | Hanukkah Vibes    [OK]
     PremiumTV USA | Other | HBTV (720p)    [BAD: unverified]
     PremiumTV USA | Other | Highway Thru Hell    [OK]
-    PremiumTV USA | Other | Hit List    [BAD: unverified]
     PremiumTV USA | Other | Hong Kong Fight Club    [OK]
-    PremiumTV USA | Other | Ideas En 5 Minutos    [BAD: unverified]
+    PremiumTV USA | Other | I Shouldn't Be Alive    [OK]
+    PremiumTV USA | Other | Ice Pilots NWT    [OK]
     PremiumTV USA | Other | In The Heat Of The Night by MGM    [OK]
-    PremiumTV USA | Other | INTER 24/7    [BAD: unverified]
     PremiumTV USA | Other | IRONBOAR    [OK]
     PremiumTV USA | Other | Jimmy Fallon TV    [BAD: dead]
     PremiumTV USA | Other | Johnny Test    [OK]
-    PremiumTV USA | Other | Jubao    [OK]
+    PremiumTV USA | Other | JoySauce    [OK]
     PremiumTV USA | Other | KFON TV (720p) [Geo-blocked]    [BAD: unverified]
     PremiumTV USA | Other | Killer Mysteries    [OK]
+    PremiumTV USA | Other | Kim's Convenience    [OK]
     PremiumTV USA | Other | Las 3 Marías    [OK]
     PremiumTV USA | Other | Legacy    [BAD: unverified]
     PremiumTV USA | Other | Les Cordier    [OK]
@@ -9366,23 +9359,18 @@ PremiumTV USA | Other    (132 channels, 76 playing)
     PremiumTV USA | Other | Love Boat    [OK]
     PremiumTV USA | Other | Lucha Plus    [BAD: unverified]
     PremiumTV USA | Other | Man City 24/7    [BAD: unverified]
-    PremiumTV USA | Other | Mera Mera TV    [OK]
-    PremiumTV USA | Other | MGM Presents: Westerns    [OK]
+    PremiumTV USA | Other | MGM Presents: Westerns    [OK: last check unverified]
     PremiumTV USA | Other | Mi Casa    [BAD: unverified]
     PremiumTV USA | Other | MI-5    [BAD: unverified]
     PremiumTV USA | Other | More U    [BAD: unverified]
     PremiumTV USA | Other | MotoAmerica TV    [OK]
-    PremiumTV USA | Other | Mr. Bean    [BAD: unverified]
-    PremiumTV USA | Other | Mr. Bean Live Action    [BAD: unverified]
     PremiumTV USA | Other | My Little Pony    [BAD: unverified]
     PremiumTV USA | Other | Nashville    [OK]
-    PremiumTV USA | Other | Naturaleza    [BAD: unverified]
     PremiumTV USA | Other | Naturaleza Salvaje    [BAD: unverified]
     PremiumTV USA | Other | NESC    [OK]
-    PremiumTV USA | Other | NEW KFOOD    [BAD: unverified]
+    PremiumTV USA | Other | Nikita    [OK]
     PremiumTV USA | Other | Pac-12 Channel    [OK]
-    PremiumTV USA | Other | Penn & Teller: Fool Us    [BAD: unverified]
-    PremiumTV USA | Other | Pink Panther    [OK]
+    PremiumTV USA | Other | Pink Panther    [OK: last check unverified]
     PremiumTV USA | Other | Plated    [BAD: dead]
     PremiumTV USA | Other | Pluto TV Asesinatos de Midsomer (720p)    [OK]
     PremiumTV USA | Other | Pluto TV Cocina (Spain) (720p)    [OK]
@@ -9409,14 +9397,14 @@ PremiumTV USA | Other    (132 channels, 76 playing)
     PremiumTV USA | Other | Start TV (PremiumTV USA)    [OK]
     PremiumTV USA | Other | StarTalk    [OK]
     PremiumTV USA | Other | Tales from the Crypt    [OK]
-    PremiumTV USA | Other | TeleXitos    [BAD: unverified]
     PremiumTV USA | Other | Temecula TV (1080p)    [BAD: unverified]
     PremiumTV USA | Other | The Brady Bunch    [OK]
     PremiumTV USA | Other | The Daily Wire TV    [OK]
     PremiumTV USA | Other | The Hills/Laguna Beach    [OK]
     PremiumTV USA | Other | The Incredible Dr. Pol    [BAD: dead]
-    PremiumTV USA | Other | The LEGO Channel    [OK]
+    PremiumTV USA | Other | The LEGO Channel    [OK: last check frozen]
     PremiumTV USA | Other | The Nanny    [OK]
+    PremiumTV USA | Other | The Pet Collective International (720p)    [OK]
     PremiumTV USA | Other | The Yorkshire Vet    [OK]
     PremiumTV USA | Other | To Catch a Smuggler    [BAD: dead]
     PremiumTV USA | Other | Transformers    [BAD: dead]
@@ -9431,30 +9419,37 @@ PremiumTV USA | Other    (132 channels, 76 playing)
     PremiumTV USA | Other | Z Nation    [OK]
     PremiumTV USA | Other | ¿Qué Culpa Tiene Fatmagül?    [OK]
 
-PremiumTV USA | Not Working    (23 channels, 0 playing)
+PremiumTV USA | Not Working    (30 channels, 0 playing)
     PremiumTV USA | Not Working | ABC (Eastern feed)    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
     PremiumTV USA | Not Working | Concord TV (720p)    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
-    PremiumTV USA | Not Working | Emoción Atres    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
-    PremiumTV USA | Not Working | FashionTV    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
-    PremiumTV USA | Not Working | Fifth Gear (UK)    [LISTED: not working (unverified), kept for recordings until Sun 3:09 PM CT]
-    PremiumTV USA | Not Working | FilmRise Concursos de Cocina    [LISTED: not working (unverified), kept for recordings until Sun 3:09 PM CT]
+    PremiumTV USA | Not Working | Flashback 70s    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
+    PremiumTV USA | Not Working | Fluffy TV    [LISTED: not working (unverified), kept for recordings until Sun 3:09 PM CT]
     PremiumTV USA | Not Working | FreeTV Clásico    [LISTED: not working (unverified), kept for recordings until Sun 3:09 PM CT]
     PremiumTV USA | Not Working | FreeTV Estelar    [LISTED: not working (unverified), kept for recordings until Sun 3:09 PM CT]
-    PremiumTV USA | Not Working | I Shouldn't Be Alive    [LISTED: not working (unverified), kept for recordings until Sun 3:09 PM CT]
-    PremiumTV USA | Not Working | Ice Pilots NWT    [LISTED: not working (unverified), kept for recordings until Sun 3:09 PM CT]
+    PremiumTV USA | Not Working | FreeTV Live    [LISTED: not working (unverified), kept for recordings until Sun 3:09 PM CT]
+    PremiumTV USA | Not Working | FUEL TV    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
+    PremiumTV USA | Not Working | Hit List    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
+    PremiumTV USA | Not Working | Ideas En 5 Minutos    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
+    PremiumTV USA | Not Working | INTER 24/7    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
     PremiumTV USA | Not Working | Jade Fever    [LISTED: not working (unverified), kept for recordings until Sun 3:09 PM CT]
-    PremiumTV USA | Not Working | JoySauce    [LISTED: not working (unverified), kept for recordings until Sun 3:09 PM CT]
+    PremiumTV USA | Not Working | Jubao    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
     PremiumTV USA | Not Working | Judge Judy    [LISTED: not working (unverified), kept for recordings until Sun 3:09 PM CT]
-    PremiumTV USA | Not Working | Kim's Convenience    [LISTED: not working (unverified), kept for recordings until Sun 3:09 PM CT]
     PremiumTV USA | Not Working | KNBC-DT1 (1080p) (Los Angeles, CA)    [LISTED: not working (unverified), kept for recordings until Sun 3:09 PM CT]
     PremiumTV USA | Not Working | Lone Star (PremiumTV USA)    [LISTED: not working (unverified), kept for recordings until Sun 3:09 PM CT]
-    PremiumTV USA | Not Working | Love & Marriage    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
+    PremiumTV USA | Not Working | Mayday: Air Disaster    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
+    PremiumTV USA | Not Working | Mera Mera TV    [LISTED: not working (unverified), kept for recordings until Sun 3:09 PM CT]
+    PremiumTV USA | Not Working | Mr. Bean    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
+    PremiumTV USA | Not Working | Mr. Bean Live Action    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
     PremiumTV USA | Not Working | Mysteria    [LISTED: not working (unverified), kept for recordings until Sun 3:09 PM CT]
+    PremiumTV USA | Not Working | Naturaleza    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
     PremiumTV USA | Not Working | NEW K-POP (PremiumTV USA)    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
-    PremiumTV USA | Not Working | Nikita    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
-    PremiumTV USA | Not Working | Outside    [LISTED: not working (unverified), kept for recordings until Sun 3:09 PM CT]
+    PremiumTV USA | Not Working | NEW KFOOD    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
+    PremiumTV USA | Not Working | Nosey Escándalos (PremiumTV USA)    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
+    PremiumTV USA | Not Working | Nothin' But 90s    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
     PremiumTV USA | Not Working | Paranormal Chronicles    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
     PremiumTV USA | Not Working | PeliMex    [LISTED: not working (unverified), kept for recordings until Sun 3:09 PM CT]
+    PremiumTV USA | Not Working | Penn & Teller: Fool Us    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
+    PremiumTV USA | Not Working | TeleXitos    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
 
 BuiCong OTT | Documentary & History    (1 channel, 0 playing)
     BuiCong OTT | Documentary & History | giam doc giai dau Nhat Ban xin loi    [BAD: slow]
@@ -9467,7 +9462,7 @@ BuiCong OTT | Game Shows    (1 channel, 0 playing)
 
 BuiCong OTT | Gaming & Esports    (3 channels, 0 playing)
     BuiCong OTT | Gaming & Esports | 00:30 06/12 T1 VS G2 ESPORTS - HD MARTY    [BAD: dead]
-    BuiCong OTT | Gaming & Esports | 01:00 06/12 T1 vs G2 Esports (HD MARTY)    [BAD: unverified]
+    BuiCong OTT | Gaming & Esports | 01:00 06/12 T1 vs G2 Esports (HD MARTY)    [BAD: dead]
     BuiCong OTT | Gaming & Esports | 01:00 06/12 T1 VS G2 ESPORTS - HD MARTY    [BAD: dead]
 
 BuiCong OTT | Health & Fitness    (1 channel, 1 playing)
@@ -9486,9 +9481,9 @@ BuiCong OTT | Live Cams    (2 channels, 0 playing)
     BuiCong OTT | Live Cams | 00:30 06/12 Eintracht Frankfurt vs Werder Bremen (Nep Cam) [hls]    [BAD: unverified]
     BuiCong OTT | Live Cams | Brentford - Arsenal: Cam vang lai de vang roi (Ngoai hang Anh)    [BAD: slow]
 
-BuiCong OTT | Live: Soccer - LaLiga    (3 channels, 2 playing)
+BuiCong OTT | Live: Soccer - LaLiga    (3 channels, 3 playing)
     BuiCong OTT | Live: Soccer - LaLiga | 03:00 06/12 [ - ] FC Barcelona vs Celta Vigo [VDQG Tay Ban Nha] [FLV]    [OK]
-    BuiCong OTT | Live: Soccer - LaLiga | 03:00 06/12 [ - ] FC Barcelona vs Celta Vigo [VDQG Tay Ban Nha] [HLS]    [OK: live event, starts 2:00 PM CT]
+    BuiCong OTT | Live: Soccer - LaLiga | 03:00 06/12 [ - ] FC Barcelona vs Celta Vigo [VDQG Tay Ban Nha] [HLS]    [OK]
     BuiCong OTT | Live: Soccer - LaLiga | 03:00 06/12 Barcelona vs Celta Vigo | Bong da | La Liga | BLV BLV Tam Mao | Main    [OK]
 
 BuiCong OTT | Live: Soccer - LaLiga (Unverified)    (3 channels, 0 playing)
@@ -9496,19 +9491,16 @@ BuiCong OTT | Live: Soccer - LaLiga (Unverified)    (3 channels, 0 playing)
     BuiCong OTT | Live: Soccer - LaLiga (Unverified) | 00:30 06/12 Villarreal vs Real Sociedad | Bong da | La Liga | BLV BLV Xoi Gac | Main    [BAD: dead]
     BuiCong OTT | Live: Soccer - LaLiga (Unverified) | 22:15 06/12 Ath Bilbao vs Real Madrid | Bong da | La Liga | BLV Khay Luong Kho | Main    [BAD: dead]
 
-BuiCong OTT | Live: Soccer - Ligue 1    (3 channels, 1 playing)
+BuiCong OTT | Live: Soccer - Ligue 1    (1 channel, 1 playing)
     BuiCong OTT | Live: Soccer - Ligue 1 | 02:45 06/12 Paris FC vs Le Mans (Ga Sieu Nhi) [FLV]    [OK]
-    BuiCong OTT | Live: Soccer - Ligue 1 | 02:45 06/12 PARIS FC VS LE MANS - HD BEE    [OK: live event, starts 1:45 PM CT]
-    BuiCong OTT | Live: Soccer - Ligue 1 | 02:45 06/12 STRASBOURG VS LORIENT - HD XMEN    [OK: live event, starts 1:45 PM CT]
 
-BuiCong OTT | Live: Soccer - Premier League    (11 channels, 10 playing)
+BuiCong OTT | Live: Soccer - Premier League    (10 channels, 10 playing)
     BuiCong OTT | Live: Soccer - Premier League | 03:00 06/12 [ - ] Brentford vs Manchester City [Ngoai Hang Anh] [FLV] (BuiCong OTT)    [OK]
     BuiCong OTT | Live: Soccer - Premier League | 03:00 06/12 [ - ] Brentford vs Manchester City [Ngoai Hang Anh] [FLV] (BuiCong OTT)    [OK]
     BuiCong OTT | Live: Soccer - Premier League | 03:00 06/12 [ - ] Brentford vs Manchester City [Ngoai Hang Anh] [FLV] (BuiCong OTT)    [OK]
     BuiCong OTT | Live: Soccer - Premier League | 03:00 06/12 [ - ] Brentford vs Manchester City [Ngoai Hang Anh] [HLS] (BuiCong OTT)    [OK]
     BuiCong OTT | Live: Soccer - Premier League | 03:00 06/12 [ - ] Brentford vs Manchester City [Ngoai Hang Anh] [HLS] (BuiCong OTT)    [OK]
     BuiCong OTT | Live: Soccer - Premier League | 03:00 06/12 Brentford vs Manchester City (Ga Sieu Gay) [FLV]    [OK]
-    BuiCong OTT | Live: Soccer - Premier League | 03:00 06/12 Brentford vs Manchester City (HD MIKE)    [OK: live event, starts 2:00 PM CT]
     BuiCong OTT | Live: Soccer - Premier League | 03:00 06/12 Brentford vs Manchester City (NGUOI NHEN) [flv]    [OK]
     BuiCong OTT | Live: Soccer - Premier League | 03:00 06/12 BRENTFORD VS MANCHESTER CITY - BRADY    [OK]
     BuiCong OTT | Live: Soccer - Premier League | 03:00 06/12 BRENTFORD VS MANCHESTER CITY - ROY    [OK]
@@ -9520,27 +9512,26 @@ BuiCong OTT | Live: Soccer - Premier League (Unverified)    (1 channel, 0 playin
 BuiCong OTT | Live: Soccer - Primeira Liga    (1 channel, 1 playing)
     BuiCong OTT | Live: Soccer - Primeira Liga | 04:00 06/12 Sporting Braga vs FC Arouca (NGUOI CAO) [flv]    [OK]
 
-BuiCong OTT | Live: Soccer - Serie A    (5 channels, 4 playing)
+BuiCong OTT | Live: Soccer - Serie A    (4 channels, 4 playing)
     BuiCong OTT | Live: Soccer - Serie A | 02:45 06/12 [ - ] Napoli vs Lecce [VDQG Y] [FLV]    [OK]
     BuiCong OTT | Live: Soccer - Serie A | 02:45 06/12 Napoli vs Lecce (Ga Sieu To) [FLV]    [OK]
     BuiCong OTT | Live: Soccer - Serie A | 02:45 06/12 Napoli vs Lecce (NGUOI TRAU) [flv]    [OK]
-    BuiCong OTT | Live: Soccer - Serie A | 02:45 06/12 NAPOLI VS LECCE - HD JOHAN    [OK: live event, starts 1:45 PM CT]
     BuiCong OTT | Live: Soccer - Serie A | 02:45 06/12 NAPOLI VS LECCE - JOHAN    [OK]
 
 BuiCong OTT | Live: Soccer - Serie A (Unverified)    (2 channels, 0 playing)
     BuiCong OTT | Live: Soccer - Serie A (Unverified) | 02:45 06/12 Napoli vs Lecce | Bong da | Serie A | BLV BLV Kho Mat | FLV    [BAD: unverified]
-    BuiCong OTT | Live: Soccer - Serie A (Unverified) | 02:45 06/12 Napoli vs Lecce | Bong da | Serie A | BLV BLV Kho Mat | Main    [BAD: slow]
+    BuiCong OTT | Live: Soccer - Serie A (Unverified) | 02:45 06/12 Napoli vs Lecce | Bong da | Serie A | BLV BLV Kho Mat | Main    [BAD: broken]
 
 BuiCong OTT | Local Stations    (1 channel, 0 playing)
     BuiCong OTT | Local Stations | 10:00 06/12 Portland Trail Blazers vs Memphis Grizzlies (KOBE)    [BAD: dead]
 
 BuiCong OTT | Music    (3 channels, 0 playing)
     BuiCong OTT | Music | 05:00 07/12 UTAH JAZZ VS MILWAUKEE BUCKS - HD 1    [BAD: dead]
-    BuiCong OTT | Music | 05:00 07/12 UTAH JAZZ VS MILWAUKEE BUCKS - HD ALAN    [BAD: unverified]
+    BuiCong OTT | Music | 05:00 07/12 UTAH JAZZ VS MILWAUKEE BUCKS - HD ALAN    [BAD: dead]
     BuiCong OTT | Music | 18:00 06/12 Song Lam Nghe An vs Thanh Hoa (LY LANG LA) [geo]    [BAD: unverified]
 
 BuiCong OTT | Nature & Animals    (3 channels, 1 playing)
-    BuiCong OTT | Nature & Animals | 00:30 06/12 Nottingham Forest vs Brighton Hove Albion (NGUOI CAT) [flv]    [BAD: dead]
+    BuiCong OTT | Nature & Animals | 00:30 06/12 Nottingham Forest vs Brighton Hove Albion (NGUOI CAT) [flv]    [BAD: unverified]
     BuiCong OTT | Nature & Animals | 00:30 06/12 Nottingham Forest vs Brighton Hove Albion (NGUOI CAT) [hls]    [BAD: dead]
     BuiCong OTT | Nature & Animals | FPT Play Quang Cao The Ocean Resort    [OK]
 
@@ -9553,21 +9544,22 @@ BuiCong OTT | Sports - Racing & Motorsports    (3 channels, 0 playing)
     BuiCong OTT | Sports - Racing & Motorsports | 06:05 06/12 PLATENSE VS RACING DE CHIVILCOY - HD 1    [BAD: unverified]
     BuiCong OTT | Sports - Racing & Motorsports | 07:30 06/12 SV SPORTING VS RACING CLUB ARUBA - HD 1    [BAD: unverified]
 
-BuiCong OTT | Sports - Soccer    (9 channels, 8 playing)
+BuiCong OTT | Sports - Soccer    (10 channels, 9 playing)
     BuiCong OTT | Sports - Soccer | ap sat ngoi dau (Saudi Pro League)    [BAD: slow]
-    BuiCong OTT | Sports - Soccer | Real Sociedad - Real Madrid: "Ken ken trang" trut gian hiep 2 (La Liga) [Hiep 1]    [OK]
-    BuiCong OTT | Sports - Soccer | U17 Croatia - U17 Argentina: Ruot duoi kich tinh (U17 World Cup) [Hiep 2]    [OK]
-    BuiCong OTT | Sports - Soccer | U17 Mali - U17 Venezuela: Phu dau choang vang (U17 World Cup) [Hiep 1]    [OK]
-    BuiCong OTT | Sports - Soccer | U17 Mali - U17 Venezuela: Phu dau choang vang (U17 World Cup) [Hiep 2]    [OK]
-    BuiCong OTT | Sports - Soccer | U17 Nhat Ban - U17 Colombia: “Samurai xanh” xuat sac doat ve (U17 World Cup) [Hiep 1]    [OK]
+    BuiCong OTT | Sports - Soccer | Real Sociedad - Real Madrid: "Ken ken trang" trut gian hiep 2 (La Liga) [Hiep 1]    [OK: last check slow]
+    BuiCong OTT | Sports - Soccer | Real Sociedad - Real Madrid: "Ken ken trang" trut gian hiep 2 (La Liga) [Hiep 2]    [OK]
+    BuiCong OTT | Sports - Soccer | U17 Croatia - U17 Argentina: Ruot duoi kich tinh (U17 World Cup) [Hiep 2]    [OK: last check slow]
+    BuiCong OTT | Sports - Soccer | U17 Mali - U17 Venezuela: Phu dau choang vang (U17 World Cup) [Hiep 1]    [OK: last check slow]
+    BuiCong OTT | Sports - Soccer | U17 Mali - U17 Venezuela: Phu dau choang vang (U17 World Cup) [Hiep 2]    [OK: last check slow]
+    BuiCong OTT | Sports - Soccer | U17 Nhat Ban - U17 Colombia: “Samurai xanh” xuat sac doat ve (U17 World Cup) [Hiep 1]    [OK: last check slow]
     BuiCong OTT | Sports - Soccer | U17 Nhat Ban - U17 Colombia: “Samurai xanh” xuat sac doat ve (U17 World Cup) [Hiep 2]    [OK]
-    BuiCong OTT | Sports - Soccer | U17 Phap - U17 Uganda: Vat va gianh ve vao vong 1/8 (U17 World Cup) [Hiep 1]    [OK]
+    BuiCong OTT | Sports - Soccer | U17 Phap - U17 Uganda: Vat va gianh ve vao vong 1/8 (U17 World Cup) [Hiep 1]    [OK: last check slow]
     BuiCong OTT | Sports - Soccer | U17 Phap - U17 Uganda: Vat va gianh ve vao vong 1/8 (U17 World Cup) [Hiep 2]    [OK]
 
 BuiCong OTT | Travel    (1 channel, 0 playing)
     BuiCong OTT | Travel | 14:05 07/12 TOKYO UNITED BASKETBALL CLUB VS TOKYO HACHIOJI TRAINS - HD 1    [BAD: unverified]
 
-BuiCong OTT | Other    (339 channels, 33 playing)
+BuiCong OTT | Other    (341 channels, 38 playing)
     BuiCong OTT | Other | 00:00 06/12 AC SPARTA PRAHA VS FK MLADA BOLESLAV - HD 1    [BAD: unverified]
     BuiCong OTT | Other | 00:00 06/12 Frosinone vs Inter (LY LANG LA) [geo]    [BAD: unverified]
     BuiCong OTT | Other | 00:00 06/12 Frosinone vs Inter (Teppy) [hls]    [BAD: unverified]
@@ -9578,7 +9570,7 @@ BuiCong OTT | Other    (339 channels, 33 playing)
     BuiCong OTT | Other | 00:00 06/12 NU DAI LOAN VS NU ECUADOR - HD 1    [BAD: unverified]
     BuiCong OTT | Other | 00:00 06/12 Nu Ha Lan vs Nu Slovenia (HD POLO)    [BAD: dead]
     BuiCong OTT | Other | 00:00 06/12 NU HA LAN VS NU SLOVENIA - HD POLO    [BAD: dead]
-    BuiCong OTT | Other | 00:00 06/12 NU HA LAN VS NU SLOVENIA - POLO    [OK]
+    BuiCong OTT | Other | 00:00 06/12 NU HA LAN VS NU SLOVENIA - POLO    [OK: last check dead]
     BuiCong OTT | Other | 00:00 06/12 NU IRELAND VS NU BA LAN - HD 1    [BAD: unverified]
     BuiCong OTT | Other | 00:00 06/12 NU NAM PHI VS NU UZBEKISTAN - HD 1    [BAD: unverified]
     BuiCong OTT | Other | 00:00 06/12 NU OPOLE VS NU MIELEC - HD 1    [BAD: unverified]
@@ -9629,7 +9621,7 @@ BuiCong OTT | Other    (339 channels, 33 playing)
     BuiCong OTT | Other | 00:30 06/12 Villarreal vs Real Sociedad (HD TOM)    [BAD: dead]
     BuiCong OTT | Other | 00:30 06/12 Villarreal vs Real Sociedad (LY LAY LOI) [geo]    [BAD: unverified]
     BuiCong OTT | Other | 00:30 06/12 VILLARREAL VS REAL SOCIEDAD - ASTRA    [BAD: dead]
-    BuiCong OTT | Other | 00:30 06/12 VILLARREAL VS REAL SOCIEDAD - HD ASTRA    [BAD: unverified]
+    BuiCong OTT | Other | 00:30 06/12 VILLARREAL VS REAL SOCIEDAD - HD ASTRA    [BAD: dead]
     BuiCong OTT | Other | 00:30 06/12 VILLARREAL VS REAL SOCIEDAD - HD TOM    [BAD: dead]
     BuiCong OTT | Other | 00:30 06/12 VILLARREAL VS REAL SOCIEDAD - TOM    [OK]
     BuiCong OTT | Other | 00:45 06/12 SPARTA ROTTERDAM VS NEC NIJMEGEN - FELIX    [OK]
@@ -9650,7 +9642,7 @@ BuiCong OTT | Other    (339 channels, 33 playing)
     BuiCong OTT | Other | 02:00 06/12 MAGHREB FEZ VS AL-HILAL OMDURMAN - HD 1    [BAD: unverified]
     BuiCong OTT | Other | 02:00 06/12 MANTA FC VS MUSHUC RUNA - HD 1    [BAD: unverified]
     BuiCong OTT | Other | 02:00 06/12 PARTIZAN VS SUBOTICA - HD 1    [BAD: unverified]
-    BuiCong OTT | Other | 02:00 06/12 T1 vs Movistar KOI (HD MARTY)    [BAD: unverified]
+    BuiCong OTT | Other | 02:00 06/12 T1 vs Movistar KOI (HD MARTY)    [BAD: dead]
     BuiCong OTT | Other | 02:00 06/12 T1 VS MOVISTAR KOI - HD MARTY    [BAD: dead]
     BuiCong OTT | Other | 02:00 08/12 RATIOPHARM ULM VS BROSE BAMBERG - HD 1    [BAD: unverified]
     BuiCong OTT | Other | 02:10 06/12 FELIPE MELIGENI ALVES VS STEFAN KOZLOV - HD 1    [BAD: unverified]
@@ -9723,7 +9715,7 @@ BuiCong OTT | Other    (339 channels, 33 playing)
     BuiCong OTT | Other | 06:30 06/12 Jamaica W vs Canada W (Nobita) [hls]    [BAD: unverified]
     BuiCong OTT | Other | 06:30 06/12 NU JAMAICA VS NU CANADA - HD LOGAN    [BAD: dead]
     BuiCong OTT | Other | 06:30 08/12 HOUSTON UNIVERSITY VS ALABAMA - HD 1    [BAD: unverified]
-    BuiCong OTT | Other | 07:00 06/12 ATL. BUCARAMANGA VS MILLONARIOS - HD JEAN    [BAD: unverified]
+    BuiCong OTT | Other | 07:00 06/12 ATL. BUCARAMANGA VS MILLONARIOS - HD JEAN    [BAD: dead]
     BuiCong OTT | Other | 07:00 06/12 ATL. BUCARAMANGA VS MILLONARIOS - JEAN    [BAD: dead]
     BuiCong OTT | Other | 07:00 06/12 Atletico Bucaramanga vs Millonarios (Ga Sieu Toc) [FLV]    [BAD: dead]
     BuiCong OTT | Other | 07:00 06/12 GRAND RAPIDS GOLD VS WISCONSIN HERD - HD 1    [BAD: unverified]
@@ -9745,7 +9737,7 @@ BuiCong OTT | Other    (339 channels, 33 playing)
     BuiCong OTT | Other | 07:30 06/12 DETROIT PISTONS VS BOSTON CELTICS - HD TOMMY    [BAD: dead]
     BuiCong OTT | Other | 07:30 06/12 DETROIT PISTONS VS BOSTON CELTICS - TOMMY    [BAD: dead]
     BuiCong OTT | Other | 07:30 06/12 New England Revolution vs Columbus Crew (Ricky) [hls]    [BAD: unverified]
-    BuiCong OTT | Other | 07:30 06/12 NEW ENGLAND VS COLUMBUS CREW - HD NEMO    [BAD: unverified]
+    BuiCong OTT | Other | 07:30 06/12 NEW ENGLAND VS COLUMBUS CREW - HD NEMO    [BAD: dead]
     BuiCong OTT | Other | 07:30 06/12 NEW ENGLAND VS COLUMBUS CREW - NEMO    [BAD: dead]
     BuiCong OTT | Other | 08:00 06/12 OKLAHOMA CITY BLUE VS TEXAS LEGENDS - HD 1    [BAD: unverified]
     BuiCong OTT | Other | 08:00 06/12 PEPPERDINE UNIVERSITY VS FLORIDA GULF COAST U - HD 1    [BAD: unverified]
@@ -9826,9 +9818,9 @@ BuiCong OTT | Other    (339 channels, 33 playing)
     BuiCong OTT | Other | FPT Play Quang Cao Grand Phoenix Hotel    [OK]
     BuiCong OTT | Other | FPT Play Quang Cao The Mira Hotel    [OK]
     BuiCong OTT | Other | FPT Play Su Kien 1    [BAD: unverified]
-    BuiCong OTT | Other | FPT Play Su Kien 2    [BAD: unverified]
     BuiCong OTT | Other | FPT Play Su Kien 3    [BAD: unverified]
     BuiCong OTT | Other | FPT Play Su Kien 4    [BAD: unverified]
+    BuiCong OTT | Other | FPT Play Su Kien 5    [OK]
     BuiCong OTT | Other | FPT Play Su Kien 6    [BAD: unverified]
     BuiCong OTT | Other | FPT Play Su Kien 7    [BAD: unverified]
     BuiCong OTT | Other | FPT Play Su Kien 8    [BAD: unverified]
@@ -9865,9 +9857,9 @@ BuiCong OTT | Other    (339 channels, 33 playing)
     BuiCong OTT | Other | FPT Play Su Kien 39    [BAD: unverified]
     BuiCong OTT | Other | FPT Play Su Kien 40    [BAD: unverified]
     BuiCong OTT | Other | FPT Play Su Kien 41    [BAD: unverified]
-    BuiCong OTT | Other | Man City - Leeds United: Haaland ghi danh lich su (Ngoai hang Anh)    [BAD: slow]
-    BuiCong OTT | Other | Ninh Binh bien dong thuong tang truoc them dai chien CAHN [720p]    [BAD: slow]
-    BuiCong OTT | Other | Ninh Binh bien dong thuong tang truoc them dai chien CAHN [720p] (BuiCong OTT)    [OK]
+    BuiCong OTT | Other | Ninh Binh bien dong thuong tang truoc them dai chien CAHN [720p] (BuiCong OTT)    [OK: last check slow]
+    BuiCong OTT | Other | pha ky luc hon 50 nam cua Real Madrid    [OK]
+    BuiCong OTT | Other | Real Madrid bam duoi    [OK]
     BuiCong OTT | Other | Real Sociedad vs Real Madrid    [OK]
     BuiCong OTT | Other | Ronaldo xin phep Al Nassr de lam dong doi voi Messi (Clip tin nong bong da 24h)    [OK]
     BuiCong OTT | Other | SaoKeTV Carot    [BAD: unverified]
@@ -9880,8 +9872,9 @@ BuiCong OTT | Other    (339 channels, 33 playing)
     BuiCong OTT | Other | VTV3    [BAD: unverified]
     BuiCong OTT | Other | VTV3 (BuiCong OTT)    [OK]
     BuiCong OTT | Other | VTV4    [BAD: unverified]
+    BuiCong OTT | Other | VTV4 (BuiCong OTT)    [OK]
     BuiCong OTT | Other | VTV5    [BAD: unverified]
-    BuiCong OTT | Other | VTV5 (BuiCong OTT)    [OK]
+    BuiCong OTT | Other | VTV5 (BuiCong OTT)    [OK: last check slow]
     BuiCong OTT | Other | VTV5 Tay Nam Bo    [BAD: unverified]
     BuiCong OTT | Other | VTV5 Tay Nguyen    [BAD: unverified]
     BuiCong OTT | Other | VTV6    [BAD: unverified]
@@ -9889,9 +9882,10 @@ BuiCong OTT | Other    (339 channels, 33 playing)
     BuiCong OTT | Other | VTV7    [BAD: unverified]
     BuiCong OTT | Other | VTV7 (BuiCong OTT)    [OK]
     BuiCong OTT | Other | VTV8    [BAD: unverified]
-    BuiCong OTT | Other | VTV8 (BuiCong OTT)    [OK]
+    BuiCong OTT | Other | VTV8 (BuiCong OTT)    [OK: last check slow]
     BuiCong OTT | Other | VTV9    [BAD: unverified]
     BuiCong OTT | Other | VTV10    [BAD: unverified]
+    BuiCong OTT | Other | VTV10 (BuiCong OTT)    [OK]
     BuiCong OTT | Other | VTVgo - Ca nhac    [BAD: slow]
     BuiCong OTT | Other | VTVgo - Du Lich    [BAD: slow]
     BuiCong OTT | Other | VTVgo - Phim truyen    [BAD: slow]
@@ -9908,28 +9902,32 @@ BuiCong OTT | Other    (339 channels, 33 playing)
     BuiCong OTT | Other | VTVGo Thieu Nhi-1    [BAD: slow]
     BuiCong OTT | Other | VTVGo Vui Ve-1    [BAD: slow]
 
-BuiCong OTT | Not Working    (21 channels, 0 playing)
+BuiCong OTT | Not Working    (22 channels, 0 playing)
     BuiCong OTT | Not Working | 00:30 06/12 Eintracht Frankfurt vs Werder Bremen | Bong da | Bundesliga | BLV BLV Kho Cay | Main    [LISTED: not working (dead), kept for recordings until Sun 3:09 PM CT]
-    BuiCong OTT | Not Working | 02:00 06/12 AZ ALKMAAR VS PSV EINDHOVEN - LOGAN    [LISTED: not working (dead), kept for recordings until Sun 3:09 PM CT]
+    BuiCong OTT | Not Working | 02:00 06/12 AZ ALKMAAR VS PSV EINDHOVEN - LOGAN    [LISTED: not working (unverified), kept for recordings until Sun 3:09 PM CT]
+    BuiCong OTT | Not Working | 02:45 06/12 NAPOLI VS LECCE - HD JOHAN    [LISTED: not working (dead), kept for recordings until Sun 3:24 PM CT]
+    BuiCong OTT | Not Working | 02:45 06/12 PARIS FC VS LE MANS - HD BEE    [LISTED: not working (dead), kept for recordings until Sun 3:24 PM CT]
+    BuiCong OTT | Not Working | 02:45 06/12 STRASBOURG VS LORIENT - HD XMEN    [LISTED: not working (dead), kept for recordings until Sun 3:24 PM CT]
     BuiCong OTT | Not Working | 03:00 06/12 BARCELONA VS RC CELTA - FULL HD NICK    [LISTED: not working (dead), kept for recordings until Sun 3:24 PM CT]
+    BuiCong OTT | Not Working | 03:00 06/12 Brentford vs Manchester City (HD MIKE)    [LISTED: not working (dead), kept for recordings until Sun 3:24 PM CT]
     BuiCong OTT | Not Working | 03:30 07/12 HOUSTON ROCKETS VS PHOENIX SUNS - HD 1    [LISTED: not working (dead), kept for recordings until Sun 3:24 PM CT]
     BuiCong OTT | Not Working | 07:00 06/12 DEPORTIVO CALI VS AMERICA DE CALI - HD TONI    [LISTED: not working (dead), kept for recordings until Sun 3:24 PM CT]
     BuiCong OTT | Not Working | 07:30 08/12 TORONTO RAPTORS VS CHARLOTTE HORNETS - HD 1    [LISTED: not working (dead), kept for recordings until Sun 3:24 PM CT]
     BuiCong OTT | Not Working | Barcelona - Atletico: Tuyet dinh Yamal (La Liga)    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
     BuiCong OTT | Not Working | CEO Berrada bi CDV trao tan tay giay sa thai    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
-    BuiCong OTT | Not Working | FPT Play Su Kien 5    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
+    BuiCong OTT | Not Working | FPT Play Su Kien 2    [LISTED: not working (unverified), kept for recordings until Sun 3:34 PM CT]
     BuiCong OTT | Not Working | giup Barcelona thang nghet tho nhu the nao?    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
+    BuiCong OTT | Not Working | Man City - Leeds United: Haaland ghi danh lich su (Ngoai hang Anh)    [LISTED: not working (slow), kept for recordings until Sun 3:34 PM CT]
     BuiCong OTT | Not Working | Newcastle - MU: Harvey Barnes ban ha "Quy do" (Ngoai hang Anh)    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
-    BuiCong OTT | Not Working | pha ky luc hon 50 nam cua Real Madrid    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
-    BuiCong OTT | Not Working | Real Madrid bam duoi    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
-    BuiCong OTT | Not Working | Real Sociedad - Real Madrid: "Ken ken trang" trut gian hiep 2 (La Liga) [Hiep 2]    [LISTED: not working (unverified), kept for recordings until Sun 3:24 PM CT]
+    BuiCong OTT | Not Working | Ninh Binh bien dong thuong tang truoc them dai chien CAHN [720p] (BuiCong OTT)    [LISTED: not working (slow), kept for recordings until Sun 3:34 PM CT]
     BuiCong OTT | Not Working | Tottenham - Fulham: Du bi giai cuu (Ngoai hang Anh)    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
     BuiCong OTT | Not Working | U17 Croatia - U17 Argentina: Ruot duoi kich tinh (U17 World Cup) [Hiep 1]    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
     BuiCong OTT | Not Working | U17 Hy Lap - U17 Senegal: The do tai hai (U17 World Cup)    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
-    BuiCong OTT | Not Working | VTV4 (BuiCong OTT)    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
     BuiCong OTT | Not Working | VTV5 Tay Nam Bo (BuiCong OTT)    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
     BuiCong OTT | Not Working | VTV9 (BuiCong OTT)    [LISTED: not working (slow), kept for recordings until Sun 3:24 PM CT]
-    BuiCong OTT | Not Working | VTV10 (BuiCong OTT)    [LISTED: not working (slow), kept for recordings until Sun 3:09 PM CT]
 
 Boomerang Classic | Classic TV    (1 channel, 1 playing)
     Boomerang Classic | Classic TV | Boomerang Classic    [OK]
+
+Free Sports Broadcasters | Sports - General Networks    (1 channel, 1 playing)
+    Free Sports Broadcasters | Sports - General Networks | Red Bull TV US (1080p)    [OK]

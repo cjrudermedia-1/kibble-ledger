@@ -212,7 +212,7 @@ def merge_scoreboard_days(previous, observed, jobs, now):
         else:
             record = prior.get(slot)
             # Migrate the old league cache without renewing its age.
-            if record is None:
+            if record is None and "scoreboard_days" not in previous:
                 stamp = (previous.get("league_fetched") or {}).get(key) or previous.get("fetched")
                 games = [g for g in (previous.get("leagues") or {}).get(key,[])
                          if (parse_iso(g.get("start","")) or now).strftime("%Y%m%d")==day]

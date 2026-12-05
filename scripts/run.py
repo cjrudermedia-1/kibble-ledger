@@ -1737,8 +1737,7 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
                     new_health[key] = {k: rec[k] for k in ("h", "why", "ok", "metrics") if k in rec}
             current_keys={u.split("|",1)[0] for _,_,u,_ in prep["entries"]}
             for key in quarantine & current_keys:
-                if key in current_keys:
-                    new_health[key] = {"h":"F","why":"vod: finite HLS manifest","vod":True}
+                new_health[key] = {"h":"F","why":"vod: positive on-demand evidence","vod":True}
             save_health(new_health)
         merged = keep
         log(f"left out {sum(dead_counts)} streams")
@@ -1768,7 +1767,10 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
         info = live.get(k)
         if entry_group(entry).startswith("Live: "):
             set_attr(entry, "x-event-status", (info or {}).get("status", "unverified"))
-            set_attr(entry, "x-playback-status", "pending" if (info or {}).get("early") else "available")
+            verdict=(results.get(k) or [None])[0]
+            playback=("pending" if (info or {}).get("early") else "passed" if verdict==ALIVE
+                      else "recent-failure" if verdict and is_failure(verdict) else "not-checked")
+            set_attr(entry, "x-playback-status", playback)
         if entry_group(entry) == "Sports - Completed Events" or entry_group(entry).endswith(" (Ended)"):
             set_attr(entry, "x-event-status", "completed")
         normalize_live_tv(entry)

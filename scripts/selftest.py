@@ -696,6 +696,8 @@ def test_live_tv_policy():
     old["scoreboard_days"][key+"|20261206"]["fetched"]=(now-dt.timedelta(hours=ev.ESPN_MAX_AGE_H+1)).isoformat()
     data=ev.merge_scoreboard_days(old,{key+"|20261205":[]},days,now)
     check("expired failed date not revived",not data["leagues"][key])
+    data=ev.merge_scoreboard_days(data,{key+"|20261205":[]},days,now)
+    check("removed date cannot be recreated from newer league timestamp",key+"|20261206" not in data["scoreboard_days"])
     check("group-only NFL unverified falls back to football",taxonomy.event_group("Toledo vs Buffalo - Dec 05 (11:00 AM CT)",{"sport":"Football","competition":"NFL","source_group":"NFL"})=="Live: Football")
     check("Chile league alias",taxonomy.competition("[Chile Liga de Primera] Palestino vs Everton")[:2]==("Soccer","Chile Primera División"))
     check("Spanish Segunda alias",taxonomy.competition("[Spanish Segunda Liga] Tenerife vs Eldense")[:2]==("Soccer","LaLiga 2"))

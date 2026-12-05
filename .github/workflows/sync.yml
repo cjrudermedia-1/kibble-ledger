@@ -96,9 +96,16 @@ jobs:
             echo "proceed=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Self-test
+      - name: Offline regression and publication safety tests
         if: steps.gate.outputs.proceed == 'true'
-        run: python3 scripts/selftest.py
+        env:
+          EVENTS_OFFLINE: "1"
+        run: |
+          python3 -m compileall -q scripts
+          python3 scripts/selftest.py
+          bash -n scripts/publish_pair.sh
+          python3 scripts/test_atomic_publish.py
+          python3 scripts/test_pipeline.py
 
       - name: Fetch and merge sources
         id: plan

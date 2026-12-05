@@ -645,6 +645,25 @@ def test_direct_streams():
             check("ordinary m3u8 list auto-detection",bool(got and got[0][0].name=="News"))
         finally:run.CACHE_DIR,run.fetch=saved
     check("invalid direct scheme rejected",run.load_source("STREAM: Test","file:///tmp/x.m3u8") is None)
+    tricky=run.Entry('#EXTINF:-1 tvg-id="original" group-title="News",Title group-title="literal", extra',"https://example.org/title")
+    check("quoted attribute text in name is not metadata",tricky.name=='Title group-title="literal", extra' and tricky.attr("group-title")=="News")
+    run.set_attr(tricky,"group-title","Movies")
+    check("title metadata-looking text preserved",tricky.name=='Title group-title="literal", extra' and tricky.attr("group-title")=="Movies")
+    dup=run.Entry('#EXTINF:-1 tvg-id="a" tvg-id="b",Station',"https://example.org/dup")
+    run.set_attr(dup,"tvg-id","c")
+    check("duplicate header attributes normalized",dup.extinf.count('tvg-id=')==1 and dup.attr("tvg-id")=="c")
+    saved=run.http_get
+    def mock_http(url,headers,limit):
+        if url.endswith("/master.m3u8"):
+            return b"#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=6000000\nhigh.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=1500000\nlow.m3u8\n",url
+        if url.endswith("/high.m3u8"):raise TimeoutError("high rendition unavailable")
+        if url.endswith("/low.m3u8"):return b"#EXTM3U\n#EXT-X-TARGETDURATION:6\n#EXTINF:6,\nseg1.ts\n#EXTINF:6,\nseg2.ts\n",url
+        return b"segment",url
+    try:
+        run.http_get=mock_http
+        verdict,note,state=run.hls_speed(run.Entry("#EXTINF:-1,Adaptive","https://example.org/master.m3u8"))
+        check("adaptive fallback",verdict==run.ALIVE and "adaptive fallback" in note and state["url"].endswith("/low.m3u8"))
+    finally:run.http_get=saved
 
 
 def main() -> int:

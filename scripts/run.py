@@ -143,10 +143,12 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 
 def name_start(extinf: str) -> int:
     """Index of the comma that starts the display name in an #EXTINF line."""
-    last = None
-    for last in ATTR_RE.finditer(extinf):
-        pass
-    return extinf.find(",", last.end() if last else len("#EXTINF:"))
+    quoted=False
+    for i in range(len("#EXTINF:"),len(extinf)):
+        ch=extinf[i]
+        if ch=='"':quoted=not quoted
+        elif ch=="," and not quoted:return i
+    return -1
 
 
 @dataclass
@@ -156,7 +158,9 @@ class Entry:
     options: list[str] = field(default_factory=list)
 
     def attr(self, name: str) -> str:
-        for key, value in ATTR_RE.findall(self.extinf):
+        end=name_start(self.extinf)
+        if end<0:return ""
+        for key, value in ATTR_RE.findall(self.extinf[:end]):
             if key == name:
                 return value
         return ""
@@ -343,16 +347,18 @@ def is_blocked(url: str, hosts: list[str]) -> bool:
 def read_sources(quiet: bool = True) -> list[tuple[str, str]]:
     """Return (label, url) pairs for the playlist lines."""
     sources: list[tuple[str, str]] = []
+    seen_urls=set()
     for n, title, url in source_lines(quiet):
         if is_epg_label(title) or is_block_label(title):
             continue
         title = title.replace('"', "'")
         url = normalize_url(url)
-        if (title, url) in sources:
+        if url in seen_urls:
             if not quiet:
                 warn(f"{SOURCES_FILE.name} line {n}: same playlist listed twice; using it once")
             continue
         sources.append((title, url))
+        seen_urls.add(url)
     return sources
 
 
@@ -486,25 +492,26 @@ def stable_id(url_key: str) -> str:
 
 
 def set_attr(entry: Entry, name: str, value: str) -> None:
-    """Set or add an attribute in the #EXTINF line."""
-    pattern = re.compile(rf'\b{re.escape(name)}="[^"]*"')
-    new = f'{name}="{value.replace(chr(34), "")}"'
-    if pattern.search(entry.extinf):
-        entry.extinf = pattern.sub(lambda _m: new, entry.extinf, count=1)
-        return
-    m = re.match(r"(#EXTINF:\s*-?\d+(?:\.\d+)?)", entry.extinf)
-    if m:
-        entry.extinf = f"{m.group(1)} {new}{entry.extinf[m.end():]}"
-
+    """Set a header attribute only; never rewrite a similarly named title."""
+    end=name_start(entry.extinf)
+    if end<0:return
+    head,tail=entry.extinf[:end],entry.extinf[end:]
+    pattern=re.compile(rf'\b{re.escape(name)}="[^"]*"')
+    new=f'{name}="{value.replace(chr(34),"")}"'
+    matches=list(pattern.finditer(head))
+    if matches:
+        for m in reversed(matches[1:]):
+            head=head[:m.start()]+head[m.end():]
+        head=pattern.sub(lambda _:new,head,count=1)
+    else:
+        m=re.match(r"(#EXTINF:\s*-?\d+(?:\.\d+)?)",head)
+        if not m:return
+        head=head[:m.end()]+" "+new+head[m.end():]
+    entry.extinf=head+tail
 
 def tag_source(entry: Entry, label: str) -> None:
     """Add source="<label>" to the #EXTINF attributes. Players ignore it."""
-    extinf = SOURCE_RE.sub("", entry.extinf)
-    comma = name_start(extinf)
-    if comma == -1:
-        entry.extinf = f'{extinf} source="{label}",'
-    else:
-        entry.extinf = f'{extinf[:comma].rstrip()} source="{label}"{extinf[comma:]}'
+    set_attr(entry,"source",label)
 
 
 
@@ -711,11 +718,32 @@ def hls_speed(entry: Entry) -> tuple[str, str, dict | None]:
                     variants.append((int(bw.group(1)) if bw else 0, urljoin(base, nxt)))
         if not variants:
             return DEAD, "master playlist has no variants", None
-        media_url = max(variants)[1]  # the quality a player climbs to
-        body, base = http_get(media_url, headers, 2_000_000)
-        text = decode(body)
-    else:
-        media_url = url
+        ranked=sorted(set(variants),reverse=True)
+        # Try at most two distinct variants. A broken high-bitrate rendition
+        # is not proof that the adaptive stream is entirely unavailable.
+        choices=[ranked[0]]
+        if len(ranked)>1:
+            choices.append(ranked[len(ranked)//2])
+        outcomes=[]
+        for _,media_url in choices:
+            try:
+                variant_start=time.monotonic()
+                body, media_base=http_get(media_url,headers,2_000_000)
+                variant_text=decode(body)
+                if not is_hls_manifest(variant_text) or "#EXT-X-STREAM-INF" in variant_text:
+                    outcomes.append((UNKNOWN,"variant is not a media manifest",None));continue
+                outcome=probe_media(variant_text,media_base,media_url,headers,variant_start)
+                if outcome[0]==ALIVE:
+                    verdict,note,state=outcome
+                    if media_url!=choices[0][1]:note+=" (adaptive fallback)"
+                    return verdict,note,state
+                outcomes.append(outcome)
+            except (urllib.error.URLError,TimeoutError,ValueError,OSError) as err:
+                outcomes.append((UNKNOWN,input_safety.redacted(err),None))
+        return outcomes[0] if outcomes else (UNKNOWN,"no usable HLS variant",None)
+    return probe_media(text,base,url,headers,t0)
+
+def probe_media(text,base,media_url,headers,t0):
     if "#EXT-X-BYTERANGE" in text or "#EXT-X-PART:" in text:
         # FFmpeg decodes byte-range / low-latency HLS directly; a partial range
         # or incomplete low-latency segment is not an ordinary speed sample.
@@ -739,7 +767,7 @@ def hls_speed(entry: Entry) -> tuple[str, str, dict | None]:
         if n == 0:
             startup = time.monotonic() - t0
         if not data:
-            return DEAD, "empty segment", None
+            return UNKNOWN, "empty segment", None
         total_dur += dur
         total_dl += dl
         total_bytes += len(data)

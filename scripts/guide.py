@@ -424,7 +424,7 @@ class Index:
 MATCH_CONFIDENCE = {"override":100,"stream id":99,"id":98,"call sign":96,"name":90,"fuzzy":80}
 
 CATEGORY_RE = re.compile(rb"<category[^>]*>([^<]{1,60})</category>")
-TITLE_RE = re.compile(rb"<title[^>]*>([^<]{1,200})</title>")
+TITLE_RE = re.compile(rb"<title(?:\s[^>]*)?>([^<]*)</title>",re.S)
 EVENTS_FILE = Path(os.getenv("GUIDE_EVENTS_FILE", ".schedule/events.json"))
 SPORTY_RE = re.compile(r"sport|football|basketball|baseball|hockey|soccer|golf|tennis|racing|mma|boxing|"
                        r"wrestl|rugby|cricket|ufc|nfl|nba|mlb|nhl|\bvs\.?\b|\bv\.\s|\s@\s|\sat\s", re.I)

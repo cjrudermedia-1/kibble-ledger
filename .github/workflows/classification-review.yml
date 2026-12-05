@@ -27,6 +27,7 @@ jobs:
           python3 scripts/selftest.py
           bash -n scripts/publish_pair.sh
           python3 scripts/test_atomic_publish.py
+          python3 scripts/test_pipeline.py
       - name: Before and after snapshot audit
         if: always()
         env:
@@ -74,3 +75,4 @@ jobs:
           python3 scripts/selftest.py
           bash -n scripts/publish_pair.sh
           python3 scripts/test_atomic_publish.py
+          python3 scripts/test_pipeline.py

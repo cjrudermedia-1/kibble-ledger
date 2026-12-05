@@ -283,7 +283,9 @@ def event_group(name,decision=None,status="unverified"):
     sport=sport or sport_identity(name)
     label="Live: "+(sport or "Unclassified Events")
     if league:label+=" - "+league
-    return label+" (Ended)" if status=="completed" else label
+    if status=="completed":
+        return "Sports - Completed Events"
+    return label if sport else "Sports - Unclassified Events"
 
 def local_display_name(name, decision):
     if decision.get("category")!="Local Stations":return name

@@ -446,7 +446,7 @@ def test_stricter_classification_and_matching():
     check("local station market",taxonomy.local_display_name("ABC KAAL",local)!="ABC KAAL",str(local))
     check("market name idempotent",taxonomy.local_display_name(taxonomy.local_display_name("ABC KAAL",local),local)==taxonomy.local_display_name("ABC KAAL",local))
     check("merged unverified event group",taxonomy.event_group("[GER 2] Hertha Berlin vs Hannover 96")=="Live: Soccer - 2. Bundesliga")
-    check("ended event group distinct",taxonomy.event_group("[GER 2] Hertha Berlin vs Hannover 96",status="completed")=="Live: Soccer - 2. Bundesliga (Ended)")
+    check("ended event group distinct",taxonomy.event_group("[GER 2] Hertha Berlin vs Hannover 96",status="completed")=="Sports - Completed Events")
     check("Austrian league distinct",taxonomy.competition("[AUT 1] Hartberg vs Grazer AK")[:2]==("Soccer","Austrian Bundesliga"))
     check("women's qualifier",taxonomy.competition("[Women World Cup Qualifications] Ireland W vs Poland W")[:2]==("Soccer","FIFA Women's World Cup Qualifying"))
     check("NBA Cup over incidental NBA",taxonomy.competition("[NBA Cup] Boston Celtics vs Detroit Pistons | NBA League Pass")[:2]==("Basketball","NBA Cup"))
@@ -665,6 +665,7 @@ def test_hls_freshness_and_media():
 
 
 def test_live_tv_policy():
+    import taxonomy
     e=run.Entry('#EXTINF:0 tvg-type="live" group-title="Movies",HBO','https://example.org/live.m3u8')
     check("linear movie channel remains",not run.vod_reason(e))
     run.normalize_live_tv(e)
@@ -676,7 +677,17 @@ def test_live_tv_policy():
                         ('#EXTINF:-1,Series','https://example.org/series/user/pass/23')]:
         check("VOD excluded "+extinf, bool(run.vod_reason(run.Entry(extinf,url))))
     check("merged legacy event group",run.live_tv_group("Live: Soccer - LaLiga (Unverified)")=="Live: Soccer - LaLiga")
-    check("ended group preserved",run.live_tv_group("Live: Soccer (Ended)")=="Live: Soccer (Ended)")
+    check("ended group moved outside Live",run.live_tv_group("Live: Soccer (Ended)")=="Sports - Completed Events")
+    check("Toonami Movies excluded",bool(run.vod_reason(run.Entry('#EXTINF:-1 tvg-type="live",Toonami Aftermath Movies','http://api.toonamiaftermath.com:3000/movies/playlist.m3u8'))))
+    check("Toonami East preserved",not run.vod_reason(run.Entry('#EXTINF:-1,Toonami Aftermath East','http://api.toonamiaftermath.com:3000/est/playlist.m3u8')))
+    check("encoded replay URL excluded",bool(run.vod_reason(run.Entry('#EXTINF:-1,Replay','https://example.org/%76ideoclip/foo.m3u8'))))
+    check("finite HLS rejected before segment downloads",run.probe_media("#EXTM3U\n#EXT-X-ENDLIST\n","https://example.org/","https://example.org/test.m3u8",{},0)[0]==run.VOD)
+    check("VOD playlist type rejected",run.finite_manifest("#EXTM3U\n#EXT-X-PLAYLIST-TYPE:VOD\n"))
+    check("live EVENT manifest permitted",not run.finite_manifest("#EXTM3U\n#EXT-X-PLAYLIST-TYPE:EVENT\n"))
+    check("VOD always a failure",run.is_failure(run.VOD))
+    check("Chile league alias",taxonomy.competition("[Chile Liga de Primera] Palestino vs Everton")[:2]==("Soccer","Chile Primera División"))
+    check("Spanish Segunda alias",taxonomy.competition("[Spanish Segunda Liga] Tenerife vs Eldense")[:2]==("Soccer","LaLiga 2"))
+    check("Serie A misspelling",taxonomy.competition("[Seria A] Napoli vs Lecce")[:2]==("Soccer","Serie A"))
     metrics=run.health_metrics("PPFP","3.0x, 5.5 Mbps, start 1.2s")
     check("observed health metrics",metrics=={"checks":4,"uptime_pct":75.0,"speed_ratio":3.0,"download_mbps":5.5,"startup_s":1.2})
     check("no invented quality metrics",run.health_metrics("P","4 frames")=={"checks":1,"uptime_pct":100.0})

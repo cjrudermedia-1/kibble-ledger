@@ -65,6 +65,15 @@ LEAGUES: list[tuple[str, str, str, str, str]] = [
     ("soccer", "ger.1", "Soccer", "Bundesliga", r"bundesliga"),
     ("soccer", "ita.1", "Soccer", "Serie A", r"serie a\b"),
     ("soccer", "fra.1", "Soccer", "Ligue 1", r"ligue 1"),
+    ("soccer", "fra.2", "Soccer", "Ligue 2", r"ligue 2"),
+    ("soccer", "esp.2", "Soccer", "LaLiga 2", r"laliga 2|segunda"),
+    ("soccer", "ger.2", "Soccer", "2. Bundesliga", r"2\. bundesliga"),
+    ("soccer", "pol.1", "Soccer", "Ekstraklasa", r"ekstraklasa"),
+    ("soccer", "sui.1", "Soccer", "Swiss Super League", r"swiss super league"),
+    ("soccer", "chi.1", "Soccer", "Chile Primera División", r"chile liga de primera"),
+    ("soccer", "bol.1", "Soccer", "Bolivia División Profesional", r"bolivia division profesional"),
+    ("soccer", "bel.cup", "Soccer", "Belgian Cup", r"belgian cup"),
+    ("soccer", "caf.champions", "Soccer", "CAF Champions League", r"caf champions league"),
     ("soccer", "usa.1", "Soccer", "MLS", r"\bmls\b"),
     ("soccer", "usa.nwsl", "Soccer", "NWSL", r"\bnwsl\b"),
     ("soccer", "mex.1", "Soccer", "Liga MX", r"liga mx"),
@@ -160,9 +169,13 @@ def corroborating_network(channel: str, tvg_name: str, networks: list[str]) -> s
 
 def _espn_one(sport: str, league: str, day: str) -> list[dict]:
     url = ESPN_URL.format(sport=sport, league=league, day=day)
+    if league in ("mens-college-basketball","womens-college-basketball","college-football"):
+        url = url.replace("limit=300","limit=500&groups=50")
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req, timeout=12) as r:
-        data = json.loads(r.read().decode("utf-8", "replace"))
+        data = json.loads(r.read(12_000_001).decode("utf-8", "replace"))
+    if not isinstance(data,dict) or not isinstance(data.get("events"),list):
+        raise ValueError("Invalid ESPN scoreboard response")
     out = []
     for ev in data.get("events", []):
         comp = (ev.get("competitions") or [{}])[0]
@@ -466,6 +479,11 @@ def find_event(name: str, listings: list, sched: Schedule, now: dt.datetime, sou
     # Dedicated event feeds may be promoted on exact schedule corroboration.
     if not NOT_LIVE_RE.search(name) and not past_year(name,now) and (taxonomy.is_event_name(name) or MATCHUP_RE.search(name) or (channel_comp and NONTEAM_EVENT_RE.search(name))):
         g = sched.match(name,named_time,sport_hint,league_hint,earliest,horizon)
+        # Provider group labels can be wrong (e.g. NCAA football in NFL).
+        # A unique independent match may override a group-only NFL hint,
+        # never a conflicting explicit competition in the event name.
+        if not g and not taxonomy.competition(name) and source_comp and source_comp[:2]==("Football","NFL"):
+            g = sched.match(name,named_time,"Football","College Football",earliest,horizon)
         if g:
             status = _event_status(g[3],g[2],now)
             if status in ("upcoming","in_progress","delayed") and g[2]<=horizon:
@@ -517,6 +535,16 @@ def find_event(name: str, listings: list, sched: Schedule, now: dt.datetime, sou
     found.sort(key=lambda x:(0 if x["status"]=="in_progress" else 1,
                              parse_iso(x["start"]),-x["confidence"]))
     return found[0]
+
+def completed_match(name, sched, now, source_group=""):
+    if NOT_LIVE_RE.search(name) or not is_event_feed(name):
+        return None
+    comp = taxonomy.competition(name) or taxonomy.competition(source_group)
+    sport,league = comp[:2] if comp else (sport_from_text(name),"")
+    match = sched.match(name,_explicit_time(name,now),sport,league,
+                        now-dt.timedelta(hours=MAX_EVENT_HOURS),now)
+    return match if match and _event_status(match[3],match[2],now)=="completed" else None
+
 
 YEAR_RE = re.compile(r"(?<!\d)(19[5-9]\d|20\d\d)(?!\d)")
 

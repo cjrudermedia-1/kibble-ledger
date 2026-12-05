@@ -83,7 +83,7 @@ import time
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, wait
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, unquote
 from urllib.parse import urljoin
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -428,7 +428,17 @@ def vod_reason(entry: Entry) -> str:
         if k in ("tvg-type", "type", "media-type", "stream-type", "content-type") and v in (
                 "movie", "movies", "vod", "video", "series", "tvshow", "tvshows", "episode"):
             return "explicit on-demand type"
-    path = urlsplit(entry.url.split("|",1)[0]).path.lower()
+    try:
+        parsed = urlsplit(entry.url.split("|",1)[0])
+        path = unquote(parsed.path).lower().rstrip("/")
+    except ValueError:
+        return "invalid media URL"
+    # Explicit client-compatibility exception: this path is reported in
+    # TiviMate's Movies section even though it is formatted as live HLS.
+    if parsed.hostname == "api.toonamiaftermath.com" and re.match(r"^/movies(?:/|$)", path):
+        return "TiviMate movie-route exclusion"
+    if re.search(r"/(?:vod|videos?|videoclip|replay|catchup)(?:/|$)", path) and path.endswith((".m3u8",".mpd")):
+        return "on-demand HLS/DASH route"
     if re.search(r"\.(?:mp4|m4v|mkv|avi|mov|webm|wmv|flv|mpeg|mpg)$", path):
         return "standalone video file"
     if re.search(r"/(?:movie|series)/[^/]+/[^/]+/[^/]+$", path):
@@ -440,7 +450,12 @@ def live_tv_group(group: str) -> str:
     if group == "Movies":
         return "Movie Channels"
     if group.startswith("Live: "):
-        return re.sub(r"\s+\(Unverified\)$", "", group, flags=re.I)
+        if group.endswith(" (Ended)"):
+            return "Sports - Completed Events"
+        group = re.sub(r"\s+\(Unverified\)$", "", group, flags=re.I)
+        if group in ("Live: Events", "Live: Unclassified Events"):
+            return "Sports - Unclassified Events"
+        return group
     return group
 
 
@@ -558,6 +573,7 @@ def tag_source(entry: Entry, label: str) -> None:
 
 ALIVE, DEAD, UNKNOWN = "alive", "dead", "unknown"
 SLOW, FROZEN, BROKEN = "slow", "frozen", "broken"
+VOD = "vod"  # positive on-demand evidence, never publish in live TV
 
 # Messages from FFmpeg (and the HTTP check) that prove a stream is broken.
 # Anything else (403, 5xx, timeouts) is often geo, referrer or load related,
@@ -823,10 +839,20 @@ def hls_speed(entry: Entry) -> tuple[str, str, dict | None]:
                 outcomes.append(outcome)
             except (urllib.error.URLError,TimeoutError,ValueError,OSError) as err:
                 outcomes.append((UNKNOWN,input_safety.redacted(err),None))
-        return outcomes[0] if outcomes else (UNKNOWN,"no usable HLS variant",None)
+        # An uncertain variant must not mask a confirmed finite one, nor
+        # should a single finite rendition condemn an otherwise live master.
+        if outcomes and all(x[0] == VOD for x in outcomes):
+            return VOD, "all sampled renditions are finite HLS", None
+        return next((x for x in outcomes if x[0] != VOD), (UNKNOWN,"no usable HLS variant",None))
     return probe_media(text,base,url,headers,t0)
 
+def finite_manifest(text):
+    return bool(re.search(r"(?m)^\s*#EXT-X-(?:ENDLIST\s*$|PLAYLIST-TYPE:\s*VOD\s*$)", text, re.I))
+
+
 def probe_media(text,base,media_url,headers,t0):
+    if finite_manifest(text):
+        return VOD, "finite HLS manifest", None
     edge_age = live_edge_age(text)
     max_age = float(os.getenv("HLS_MAX_EDGE_AGE", "900"))
     if max_age > 0 and edge_age is not None and edge_age > max_age:
@@ -884,6 +910,8 @@ def frozen_check(state: dict) -> tuple[str, str]:
         time.sleep(wait_for)
     body, base = http_get(state["url"], state["headers"], 2_000_000)
     text = decode(body)
+    if finite_manifest(text):
+        return VOD, "HLS ended during validation"
     seq = SEQ_RE.search(text)
     segs = media_segments(text, base)
     moved = (state["seq"] is not None and seq and int(seq.group(1)) > state["seq"]) or (
@@ -934,7 +962,7 @@ def check_stream(entry: Entry) -> tuple[str, str]:
     url = entry.url.split("|", 1)[0]
     with host_slot(url):
         verdict, reason = check_once(entry)
-        if RETRY_FAILURES and is_failure(verdict) and not is_permanent(reason):
+        if RETRY_FAILURES and verdict != VOD and is_failure(verdict) and not is_permanent(reason):
             time.sleep(2)
             verdict2, reason2 = check_once(entry)
             if not is_failure(verdict2):
@@ -962,7 +990,7 @@ def is_throttled(verdict: str, reason: str) -> bool:
 
 
 def is_failure(verdict: str) -> bool:
-    if verdict in (DEAD, SLOW, FROZEN, BROKEN):
+    if verdict in (DEAD, SLOW, FROZEN, BROKEN, VOD):
         return True
     return STRICT and verdict == UNKNOWN
 
@@ -1399,11 +1427,13 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
     grace = dt_minutes(events.START_GRACE_MIN)
     for key, (order, e) in by_key.items():
         verdict = (results.get(key) or [None])[0]
+        if verdict == VOD or vod_reason(e) or key in prep.get("vod_quarantine", ()):
+            continue
         passed = verdict == ALIVE if verdict is not None else key in keep_keys
         failed = verdict is not None and is_failure(verdict)
         good = key in keep_keys
         prev = old_state.get(key)
-        if prev and not prev.get("verified"):
+        if prev and not prev.get("verified") and not (prev.get("status") == "completed" and prev.get("feed") and prev.get("confidence",0)>=95):
             prev = None  # invalidate pre-v2, potentially cross-sport state
         decision = prep.get("decisions",{}).get(stable_id(key),{})
         ev = events.find_event(e.name, listings.get(key), sched, now, decision.get("source_group",""))
@@ -1412,7 +1442,7 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
             start = events.parse_iso(ev["start"]) or now
             if start > now:
                 include = good or passed or events.is_event_feed(e.name)  # only dedicated feeds can be added early
-            elif good or passed or (now - start) < grace or (prev and not failed):
+            elif good or passed:
                 include = True
         elif prev:
             # Event-only feeds stay until their stream fails or KEEP_DAYS after
@@ -1423,7 +1453,7 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
             prior_status=sched.prior_status(prev,now)
             if start:
                 deadline=stop or start+dt_minutes(events.MAX_EVENT_HOURS*60)
-                ended=prior_status=="completed" or bool(stop and stop<=now)
+                ended=prior_status=="completed" or bool(prior_status!="in_progress" and stop and stop<=now)
                 # Missing fresh evidence never asserts LIVE NOW. Retain a playable
                 # dedicated feed in Sports - Events, bounded by the existing retention.
                 recent=now<deadline+dt_minutes(events.KEEP_DAYS*24*60)
@@ -1431,6 +1461,16 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
                     include,ev=True,dict(prev,status="completed" if ended else "unverified",
                                          label=events.taxonomy.event_group(e.name,decision,"completed" if ended else "unverified"))
         if not include:
+            # A completed matchup may never have been in the previous state.
+            # Move a positively matched, playable completed event out of Live.
+            if good and not failed and events.is_event_feed(e.name):
+                past = events.completed_match(e.name, sched, now, decision.get("source_group",""))
+                if past:
+                    set_attr(e, "group-title", "Sports - Completed Events")
+                    # Apply to the actual publish entries, not the detached prep entry.
+                    for _, kept in merged:
+                        if kept.url.split("|",1)[0] == key:
+                            set_attr(kept, "group-title", "Sports - Completed Events")
             # Not live: label a past game or event airing now as a replay.
             continue  # replays are labelled in the guide, not in channel names
         early = key not in keep_keys
@@ -1605,6 +1645,13 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
     prune_cache(sources)
     status, found, epg_urls = prep["status"], prep["found"], prep["epg"]
     merged = prep_entries(prep)
+    # A definitive VOD result cannot ride the normal one-failure allowance,
+    # the recordings grace period, or the early-event insertion path.
+    prior_health = load_health() if CHECK_LINKS else {}
+    quarantine = {k for k,r in prior_health.items() if r.get("vod") and (results.get(k) or [None])[0] != ALIVE}
+    quarantine.update(k for k,v in results.items() if v and v[0] == VOD)
+    prep["vod_quarantine"] = sorted(quarantine)
+    merged = [(o,e) for o,e in merged if not vod_reason(e) and e.url.split("|",1)[0] not in quarantine]
     previous = {e.attr("tvg-id"): e for e in parse(OUTPUT.read_text(encoding="utf-8"))} if OUTPUT.exists() else {}
     hold=publication_hold_reason(prep,results,previous,CHECK_LINKS)
     if hold:
@@ -1676,6 +1723,9 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
                         metrics = rec["metrics"]
                     rec["metrics"] = metrics
                     new_health[key] = {k: rec[k] for k in ("h", "why", "ok", "metrics") if k in rec}
+            for key in quarantine:
+                if key in {u.split("|",1)[0] for _,_,u,_ in prep["entries"]}:
+                    new_health[key] = {"h":"F","why":"vod: finite HLS manifest","vod":True}
             save_health(new_health)
         merged = keep
         log(f"left out {sum(dead_counts)} streams")
@@ -1705,6 +1755,8 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
         info = live.get(k)
         if entry_group(entry).startswith("Live: "):
             set_attr(entry, "x-event-status", (info or {}).get("status", "unverified"))
+        if entry_group(entry) == "Sports - Completed Events" or entry_group(entry).endswith(" (Ended)"):
+            set_attr(entry, "x-event-status", "completed")
         normalize_live_tv(entry)
 
     # Point each channel at its permanent id in the combined guide, and fill
@@ -1795,7 +1847,7 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
         rec = health_now.get(key) or {}
         info = live.get(key)
         if info and info.get("early"):
-            return f"OK: live event, starts {info['when']}"
+            return f"OK: upcoming event; playback pending, starts {info['when']}"
         if key in nw_keys:
             word = STATUS_WORDS.get(rec.get("why", "").split(":", 1)[0].strip(), "failing")
             until = int(rec.get("ok", 0)) + int(KEEP_LISTED_H * 3600)

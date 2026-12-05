@@ -231,7 +231,7 @@ def is_local_station(name: str) -> bool:
     return False
 
 
-def categorize(name: str, source_group: str = "", genres: list[str] | None = None, url: str = "") -> str:
+def legacy_categorize(name: str, source_group: str = "", genres: list[str] | None = None, url: str = "") -> str:
     plain = re.sub(r"\s*[\(\[][^)\]]*[\)\]]", " ", name)  # drop "(720p)", "[Geo-blocked]" for matching only
     if is_local_station(name) or AFFILIATE_RE.search(plain):
         return "Local Stations"
@@ -260,3 +260,14 @@ def categorize(name: str, source_group: str = "", genres: list[str] | None = Non
     if PEG_RE.search(plain) or CITY_STATE_RE.search(name):
         return "Government & Public Access"
     return OTHER
+
+
+# Keep legacy rules solely for existing exclusion and naming compatibility.
+def classify(name, source_group='', genres=None, url='', tvg_id=''):
+    import sys
+    import taxonomy
+    return taxonomy.classify(name, source_group, genres, url, sys.modules[__name__], tvg_id)
+
+
+def categorize(name, source_group='', genres=None, url='', tvg_id=''):
+    return classify(name, source_group, genres, url, tvg_id)['category']

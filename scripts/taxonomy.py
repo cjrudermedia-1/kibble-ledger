@@ -1,0 +1,191 @@
+"""Conservative channel classification with reusable evidence and audit metadata.
+No network I/O. Scores are policy thresholds, not statistical probabilities.
+"""
+from __future__ import annotations
+import json
+import re
+import unicodedata
+from pathlib import Path
+from urllib.parse import urlsplit
+from collections import defaultdict
+
+CONFIG = json.loads((Path(__file__).resolve().parent.parent / "config" / "classification.json").read_text(encoding="utf-8"))
+SCORES = CONFIG["confidence"]
+SPORT_GROUP = {"Racing": "Racing & Motorsports", "Boxing": "Boxing & Combat",
+               "MMA": "MMA", "Wrestling": "Wrestling", "Rodeo": "Equestrian & Rodeo",
+               "Poker": "Poker & Billiards", "Billiards": "Poker & Billiards"}
+def norm(value):
+    value = unicodedata.normalize("NFKD", value.casefold())
+    value = "".join(c for c in value if not unicodedata.combining(c))
+    return " ".join(re.sub(r"[^\w]+", " ", value).split())
+
+def plain_name(name):
+    name = re.sub(r"\[\s*(?:geo.blocked|not 24/7|hd|fhd|uhd|\d{3,4}p)\s*\]", " ", name, flags=re.I)
+    name = re.sub(r"\(\s*(?:\d{3,4}p|4k|hd|fhd|uhd|stream \d+|source \d+)\s*\)", " ", name, flags=re.I)
+    for suffix in CONFIG["provider_suffixes"]:
+        name = re.sub(r"\(\s*" + re.escape(suffix) + r"\s*\)", " ", name, flags=re.I)
+    return " ".join(name.split())
+
+ALIASES = {norm(a): (group, a) for group, values in CONFIG["aliases"].items() for a in values}
+LEAGUE_ALIASES = sorted([(norm(a), sport, league, country) for sport, league, aliases, country in CONFIG["leagues"] for a in aliases],
+                        key=lambda x: (-len(x[0]), x[0]))
+def competition(text):
+    """Longest explicit alias wins; ambiguous, non-overlapping aliases abstain."""
+    n = " " + norm(text) + " "
+    hits = []
+    spans = []
+    for a, sport, league, country in LEAGUE_ALIASES:
+        for m in re.finditer(r"(?<!\w)" + re.escape(a) + r"(?!\w)", n):
+            if any(m.start() < end and m.end() > start for start, end in spans):
+                continue
+            spans.append((m.start(), m.end()))
+            hits.append((sport, league, country))
+    distinct = set(hits)
+    return hits[0] if len(distinct) == 1 else None
+
+SPORT_PATTERNS = [
+    ("Basketball", r"\bbasketball\b|\bhoops?\b"),
+    ("Football", r"\bamerican football\b|\bgridiron\b|\bfootball\b"),
+    ("Baseball", r"\bbaseball\b"),
+    ("Hockey", r"\bhockey\b"),
+    ("Soccer", r"\bsoccer\b|\bf[uú]tbol\b|\bfootball club\b"),
+    ("Racing", r"\bmotorsports?\b|\bgrand prix\b|\bracing\b"),
+    ("MMA", r"\bmma\b|\bmixed martial arts\b"),
+    ("Boxing", r"\bboxing\b|\bkickboxing\b"),
+    ("Wrestling", r"\bwrestling\b"),
+    ("Golf", r"\bgolf\b"),
+    ("Tennis", r"\btennis\b"),
+    ("Cricket", r"\bcricket\b"),
+    ("Rugby", r"\brugby\b"),
+    ("Lacrosse", r"\blacrosse\b"),
+    ("Pickleball", r"\bpickleball\b"),
+    ("Volleyball", r"\bvolleyball\b"),
+    ("Softball", r"\bsoftball\b"),
+    ("Gymnastics", r"\bgymnastics\b"),
+    ("Bowling", r"\bbowling\b"),
+    ("Poker", r"\bpoker\b"),
+    ("Billiards", r"\bbilliards?\b"),
+    ("Rodeo", r"\brodeo\b"),
+    ("Cycling", r"\bcycling\b"),
+    ("Swimming", r"\bswimming\b"),
+    ("Darts", r"\bdarts\b"),
+    ("Esports", r"\besports?\b"),
+]
+MATCHUP = re.compile(r"\b(?:vs\.?|versus|v\.?)\s|\s@\s", re.I)
+EVENT_MARKER = re.compile(r"\b(?:in progress|main feed|stream \d+|source \d+|dec \d+|jan \d+|feb \d+|mar \d+|apr \d+|may \d+|jun \d+|jul \d+|aug \d+|sep \d+|oct \d+|nov \d+|tbd)\b|\d{1,2}:\d{2}\s*(?:am|pm)", re.I)
+def sport_identity(text):
+    comp = competition(text)
+    if comp:
+        return comp[0]
+    hits = {s for s, p in SPORT_PATTERNS if re.search(p, text, re.I)}
+    return next(iter(hits)) if len(hits) == 1 else ""
+
+def is_event_name(name):
+    return bool(MATCHUP.search(name) and (competition(name) or EVENT_MARKER.search(name))) or bool(competition(name) and EVENT_MARKER.search(name))
+def sport_category(sport):
+    return "Sports - " + SPORT_GROUP.get(sport, sport) if sport else "Sports - Events"
+
+def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id=""):
+    clean = plain_name(name)
+    key = norm(clean)
+    candidates = defaultdict(list)
+    def add(cat, score, why):
+        if cat:
+            candidates[cat].append((score, why))
+    comp = competition(clean)
+    sport = sport_identity(clean)
+    explicit_event = is_event_name(name)
+    if explicit_event:
+        add("Sports - Events", 96 if comp else 85, "structured event feed")
+    # Exact identity overrides both weaker source labels and generic name rules.
+    alias = ALIASES.get(key)
+    if alias:
+        add(alias[0], SCORES["alias"], "canonical alias: " + alias[1])
+    low = clean.casefold()
+    # Require real station-like context, not any capitalized K/W word.
+    call = re.search(r"(?<![A-Z0-9])([KW][A-Z]{2,3})(?:-?(?:TV|DT|LD|CD|LP|CA)\d*|(?=\s+\d{1,2}\b))", clean)
+    if not call:
+        call = re.search(r"\(([KW][A-Z]{3})\)", clean)
+    if not call and tvg_id:
+        call = re.search(r"@([KW][A-Z]{3})(?:TV|DT|LD|CD)\b", tvg_id, re.I)
+    if call and legacy and call.group(1).upper() not in legacy.NOT_CALL_SIGNS and not explicit_event:
+        add("Local Stations", 92, "station-form call sign")
+    elif re.match(r"^(?:abc|cbs|nbc|fox|cw|pbs)\s+(?:\d{1,2}\b|local\b)\s+[a-z]", low) and not explicit_event:
+        add("Local Stations", 88, "affiliate and market pattern")
+    # Explicit government/public access language, not a generic Channel or city.
+    if re.search(r"\b(?:public access|cable access|community media|community television|government access|city of|citytv|county television|county tv|city council|township|legislative|citicable)\b", low) or re.match(r"^(?:can tv|akaku|accessvision|bhtv|cmap channel|cvtv channel|nctv|pct channel|tap tv channel)\s*\d+", low):
+        add("Government & Public Access", 90, "public-access identifier")
+    host = (urlsplit(url).hostname or "").lower()
+    if host == "livestream.telvue.com" or host.endswith(".granicus.com") or host == "granicus.com" or host.endswith(".swagit.com"):
+        add("Government & Public Access", 82, "public-access hosting")
+    # Strong Spanish language evidence. Do not infer a country from language.
+    if re.search(r"\b(?:en espa[nñ]ol|espa[nñ]ol|spanish|telemundo|univisi[oó]n|unim[aá]s|noticias|tudn|galavisi[oó]n)\b", low):
+        add("Spanish", 91, "explicit Spanish language or brand")
+    if not explicit_event and sport and not alias:
+        add(sport_category(sport), 87 if comp else 79, "sport/competition name")
+    if legacy:
+        for part in re.split(r"[;,/]", source_group.casefold()):
+            part = " ".join(part.split())
+            mapped = CONFIG["source_group_overrides"].get(part, legacy.GROUP_MAP.get(part))
+            if not mapped:
+                mapped = next((c for c, _ in legacy.RULES if c.casefold() == part), None)
+            if mapped == "Sports":
+                mapped = sport_category(sport) if sport else "Sports - General Networks"
+            if mapped and mapped != "Local Stations":
+                add(mapped, SCORES["source"], "source group: " + part)
+        # Count only one hit per category, and never let generic terms alone decide.
+        for cat, rx in legacy._COMPILED:
+            if cat in ("Government & Public Access", "Spanish", "Sports"):
+                continue
+            match = rx.search(low)
+            if not match:
+                continue
+            token = norm(match.group())
+            if token in CONFIG["weak_words"] and key != token and cat not in ("News","Weather","Music","Movies","Kids","Comedy","Drama","Religious","Science & Tech","Food & Cooking"):
+                continue
+            score = SCORES["weak_name"] if token in CONFIG["weak_words"] else SCORES["specific_name"]
+            if cat == "International" and (token == "turk" or key == "the young turks"):
+                continue
+            add(cat, score, "name phrase: " + token)
+        weights = defaultdict(int)
+        # Guide writer supplies duration-ranked genres; generic listings contribute none.
+        for rank, genre in enumerate(genres or []):
+            for cat, rx in legacy._GENRE:
+                if rx.search(genre.casefold()):
+                    if cat == "Sports":
+                        cat = sport_category(sport) if sport else "Sports - General Networks"
+                    weights[cat] += max(1, 3-rank)
+                    break
+        if weights:
+            ordered = sorted(weights.items(), key=lambda x: (-x[1], x[0]))
+            top, weight = ordered[0]
+            if len(ordered) == 1 or weight > ordered[1][1]:
+                add(top, SCORES["genre"] if len(ordered)==1 else 77, "dominant guide genres")
+    ranked = []
+    for cat, evidence in candidates.items():
+        best = max(s for s, _ in evidence)
+        score = min(99, best + (4 if len({r.split(":")[0] for _, r in evidence}) > 1 else 0))
+        ranked.append((score, cat, "; ".join(r for _, r in evidence)))
+    ranked.sort(key=lambda row: (-row[0], row[1]))
+    score, cat, reason = ranked[0] if ranked else (0, "Other", "no reliable evidence")
+    if ranked and len(ranked)>1 and score < 92 and score-ranked[1][0]<5:
+        reason += "; competing category: " + ranked[1][1]
+        score, cat = min(score, 69), "Other"
+    if score < SCORES["provisional"]:
+        cat = "Other"
+    # A clear source sport label should never become an unrelated entertainment group.
+    if explicit_event:
+        score, cat, reason = (96 if comp else 85), "Sports - Events", "structured event feed; live status not asserted"
+    geography = dict(CONFIG["local_markets"].get(key, {}))
+    if call:
+        geography.update(CONFIG["local_markets"].get(call.group(1).casefold(), {}))
+        if cat == "Local Stations":
+            geography["call_sign"] = call.group(1).upper()
+            geography.setdefault("country", "US")
+    if comp and comp[2]:
+        geography["competition_country"] = comp[2]
+    return {"category": cat, "confidence": score, "reason": reason,
+            "canonical_name": alias[1] if alias else clean, "sport": comp[0] if comp else sport,
+            "competition": comp[1] if comp else "", "language": "es" if cat == "Spanish" else "",
+            "geography": geography, "review": score < SCORES["automatic"],
+            "alternatives": [{"category": c, "confidence": s} for s,c,_ in ranked[1:4]]}

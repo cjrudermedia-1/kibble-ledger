@@ -1075,6 +1075,12 @@ def stage_fetch() -> dict | None:
     blocked_hosts = read_blocked_hosts()
     excluded_count = blocked_count = 0
     genres = load_genres()
+    try:
+        guide_meta = json.loads(Path(os.getenv('EPG_MAP_FILE', '.schedule/epg-map.json')).read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        guide_meta = {}
+    decisions = {}
+    legacy_groups = {}
     orig_groups: list[str] = []
     blocked_by = [0] * len(sources)
     dupes_by = [0] * len(sources)
@@ -1106,8 +1112,12 @@ def stage_fetch() -> dict | None:
                 continue
             url_key = entry.url.split("|", 1)[0]
             source_group = entry.attr("group-title").strip()
-            category = categories.categorize(entry.name, source_group, genres.get(url_key), url_key)
+            legacy_group = categories.legacy_categorize(entry.name, source_group, genres.get(url_key), url_key)
+            guide_info = guide_meta.get(url_key) or {}
+            decision = categories.classify(entry.name, source_group, guide_info.get('genres') if guide_info.get('verified') else None, url_key, entry.attr('tvg-id'))
+            category = decision['category']
             if rules and (is_excluded(rules, title, source_group or NO_GROUP, entry.name)
+                          or is_excluded(rules, title, legacy_group, entry.name)
                           or is_excluded(rules, title, category, entry.name)):
                 excluded_count += 1
                 continue
@@ -1122,6 +1132,8 @@ def stage_fetch() -> dict | None:
                 continue
             set_attr(entry, "group-title", category)
             orig_groups.append(source_group)
+            decisions[stable_id(url_key)] = dict(decision, source_group=source_group, legacy_group=legacy_group)
+            legacy_groups[stable_id(url_key)] = legacy_group
             seen_urls.add(url_key)
             if tvg_id:
                 seen_ids.add(tvg_id)
@@ -1143,6 +1155,7 @@ def stage_fetch() -> dict | None:
         "excluded": excluded_count,
         "blocked": blocked_by, "dupes": dupes_by, "orig_groups": orig_groups,
         "off": disabled_playlists(),
+        "decisions": decisions, "legacy_groups": legacy_groups,
         "entries": [[o, e.extinf, e.url, e.options] for o, e in merged],
     }
 
@@ -1388,12 +1401,16 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
     seen_names: dict[tuple[str, str], int] = {}
     base_group: dict[str, str] = {}
     for _, e in prep_entries(prep):
-        k = (entry_group(e), e.name.casefold())
+        k = (prep.get('legacy_groups', {}).get(stable_id(e.url.split('|', 1)[0]), entry_group(e)), e.name.casefold())
         seen_names[k] = seen_names.get(k, 0) + 1
-        base_group[e.url.split("|", 1)[0]] = entry_group(e)
+        base_group[e.url.split("|", 1)[0]] = k[0]
+    previous = {e.attr('tvg-id'): e for e in parse(OUTPUT.read_text(encoding='utf-8'))} if OUTPUT.exists() else {}
     for order, e in merged:
         key = e.url.split("|", 1)[0]
-        if seen_names.get((base_group.get(key, ""), e.name.casefold()), 0) > 1:
+        old_entry = previous.get(stable_id(key))
+        if old_entry and old_entry.url.split('|', 1)[0] == key:
+            e.rename(old_entry.name)
+        elif seen_names.get((base_group.get(key, ""), e.name.casefold()), 0) > 1:
             e.rename(f"{e.name} ({sources[order][0]})")
     merged.sort(key=lambda item: (categories.sort_key(entry_group(item[1])),
                                   categories.name_key(item[1].name), item[0]))
@@ -1484,6 +1501,8 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
         return 0
     old = OUTPUT.read_text(encoding="utf-8") if OUTPUT.exists() else ""
     recording_safety_check(old, merged, sources)
+    import audit
+    audit.write_publish_audit(previous, merged, prep.get('decisions', {}), epg_map, live)
     if old == content:
         log(f"no changes ({len(merged)} channels)")
         note = (note + " No changes since the last run.").strip()

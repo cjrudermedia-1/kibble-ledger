@@ -12,6 +12,8 @@ from collections import defaultdict
 
 CONFIG = json.loads((Path(__file__).resolve().parent.parent / "config" / "classification.json").read_text(encoding="utf-8"))
 SCORES = CONFIG["confidence"]
+DB_CATEGORIES=json.loads((Path(__file__).resolve().parent.parent/"config"/"us-channel-categories.json").read_text(encoding="utf-8"))
+MERGED_GROUPS={"Local News":"Local Stations","Radio & Audio":"Music","TV Series":"Entertainment"}
 SPORT_GROUP = {"Racing": "Racing & Motorsports", "Boxing": "Boxing & Combat",
                "MMA": "MMA", "Wrestling": "Wrestling", "Rodeo": "Equestrian & Rodeo",
                "Poker": "Poker & Billiards", "Billiards": "Poker & Billiards"}
@@ -100,9 +102,13 @@ def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id="")
     candidates = defaultdict(list)
     def add(cat, score, why):
         if cat:
-            candidates[cat].append((score, why))
+            candidates[cat if cat=="TV Series" else MERGED_GROUPS.get(cat,cat)].append((score, why))
     comp = competition(clean)
     sport = sport_identity(clean)
+    source_comp=competition(source_group)
+    if not comp and source_comp and is_event_name(name):
+        comp=source_comp
+        sport=comp[0]
     explicit_event = is_event_name(name)
     if explicit_event:
         add("Sports - Events", 96 if comp else 85, "structured event feed")
@@ -111,6 +117,10 @@ def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id="")
     if alias:
         add(alias[0], SCORES["alias"], "canonical alias: " + alias[1])
     low = clean.casefold()
+    db_cat=DB_CATEGORIES.get(tvg_id.split("@",1)[0].casefold()) if tvg_id else None
+    # Broad directory categories are fallback evidence, not a competing genre.
+    # In particular, "general" in the directory does not mean a national network.
+    if re.search(r"\b(?:radio|fm radio|audio only)\b",low):add("Music",90,"radio/audio identity")
     # Require real station-like context, not any capitalized K/W word.
     call = re.search(r"(?<![A-Z0-9])([KW][A-Z]{2,3})(?:-?(?:TV|DT|LD|CD|LP|CA)\d*|(?=\s+\d{1,2}\b))", clean)
     if not call:
@@ -202,6 +212,11 @@ def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id="")
         score = min(99, best + (4 if len({r.split(":")[0] for _, r in evidence}) > 1 else 0))
         ranked.append((score, cat, "; ".join(r for _, r in evidence)))
     ranked.sort(key=lambda row: (-row[0], row[1]))
+    if ranked and ranked[0][1]=="TV Series":
+        more_specific=[x for x in ranked[1:] if x[1] not in ("Entertainment","General TV Networks","TV Series") and x[0]>=SCORES["provisional"] and ranked[0][0]-x[0]<=10]
+        if more_specific:
+            winner=more_specific[0]
+            ranked=[winner]+[x for x in ranked if x!=winner and x[1]!="TV Series"]
     score, cat, reason = ranked[0] if ranked else (0, "Other", "no reliable evidence")
     if ranked and len(ranked)>1 and score < 92 and score-ranked[1][0]<5:
         source_supported = [item for item in ranked if any(r.startswith("source group:") for _,r in candidates[item[1]]) and item[0]>=82 and score-item[0]<5]
@@ -214,6 +229,8 @@ def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id="")
             score, cat = min(score, 69), "Other"
     if score < SCORES["provisional"]:
         cat = "Other"
+    if cat=="Other" and db_cat and db_cat not in ("Adult","General TV Networks","Entertainment") and "competing category" not in reason:
+        cat,score,reason=db_cat,82,"exact IPTV-org US channel identity (fallback)"
     # A clear source sport label should never become an unrelated entertainment group.
     if explicit_event:
         score, cat, reason = (96 if comp else 85), "Sports - Events", "structured event feed; live status not asserted"
@@ -234,7 +251,13 @@ def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id="")
     if override:
         cat, score, reason = override['category'], 100, 'approved override: ' + override.get('reason','configured')
         geography.update(override.get('geography',{}))
+    cat=MERGED_GROUPS.get(cat,cat)
     language = "es" if cat=="Spanish" or spanish_identity else ""
+    if cat=="Local Stations" and not geography.get("market"):
+        # Match a single known call sign, including bare and compact forms.
+        hits={k for k in re.findall(r"(?<![A-Za-z0-9])([KW][A-Z]{2,3})(?=\b|(?:TV|DT|LD|CD)\b)",name+" "+tvg_id) if k.lower() in CONFIG["local_markets"]}
+        if len(hits)==1:
+            geography.update(CONFIG["local_markets"][next(iter(hits)).lower()])
     for label,code in (("english","en"),("hindi","hi"),("arabic","ar"),("french","fr"),("portuguese","pt"),("korean","ko"),("japanese","ja"),("german","de"),("punjabi","pa"),("urdu","ur")):
         if not language and re.search(r"\b"+label+r"\b", source_group.casefold()):
             language=code
@@ -243,3 +266,37 @@ def classify(name, source_group="", genres=None, url="", legacy=None, tvg_id="")
             "competition": comp[1] if comp else "", "language": language,
             "geography": geography, "review": score < SCORES["automatic"],
             "alternatives": [{"category": c, "confidence": s} for s,c,_ in ranked[1:4]]}
+
+def event_group(name,decision=None,status="unverified"):
+    """An event folder is not evidence that an event is currently live."""
+    decision=decision or {}
+    comp=competition(name)
+    sport,league=(comp[:2] if comp else (decision.get("sport",""),decision.get("competition","")))
+    if not sport:
+        source_comp=competition(decision.get("source_group",""))
+        if source_comp:sport,league=source_comp[:2]
+    if not sport:
+        key=norm(plain_name(name))
+        for phrase,pair in CONFIG.get("event_competition_overrides",{}).items():
+            if re.search(r"(?<!\w)"+re.escape(phrase)+r"(?!\w)",key):
+                sport,league=pair;break
+    sport=sport or sport_identity(name)
+    label="Live: "+(sport or "Unclassified Events")
+    if league:label+=" - "+league
+    return label+" ("+("Ended" if status=="completed" else "Unverified")+")"
+
+def local_display_name(name, decision):
+    if decision.get("category")!="Local Stations":return name
+    geo=decision.get("geography") or {}
+    market,state=geo.get("market",""),geo.get("state","")
+    if not market or not state:return name
+    n=norm(name); m=norm(market)
+    # Already contains the region and state, or our prior migration.
+    market_forms={m,*[norm(x) for x in re.split(r"[-/]",market) if len(x.strip())>3]}
+    if m.endswith(" city"):market_forms.add(m[:-5])
+    has_market=any(re.search(r"(?<!\w)"+re.escape(x)+r"(?!\w)",n) for x in market_forms)
+    if has_market and re.search(r"(?<!\w)"+re.escape(state.lower())+r"(?!\w)",n):
+        return name
+    if has_market:
+        return name+" ("+state+")"
+    return name+" ("+market+", "+state+")"

@@ -433,6 +433,13 @@ def test_stricter_classification_and_matching():
     }.items():
         got=c.classify(n)
         check("strict category "+n,got["category"]==expected,str(got))
+    for name,expected in [("ABC News Live","News"),("BBC Drama US","Drama"),("Don't Tell The Bride","Reality"),("WLNG Radio","Music"),("WSOC Now","Local Stations"),("HBO","Movies"),("Hero World Challenge [1:00 PM ET]","Sports - Events")]:
+        got=c.classify(name)
+        check("preferred taxonomy "+name,got["category"]==expected,str(got))
+    local=c.classify("ABC KAAL")
+    check("local station market",taxonomy.local_display_name("ABC KAAL",local)!="ABC KAAL",str(local))
+    check("market name idempotent",taxonomy.local_display_name(taxonomy.local_display_name("ABC KAAL",local),local)==taxonomy.local_display_name("ABC KAAL",local))
+    check("unverified event group",taxonomy.event_group("[GER 2] Hertha Berlin vs Hannover 96").startswith("Live: Soccer - 2. Bundesliga") and "Unverified" in taxonomy.event_group("[GER 2] Hertha Berlin vs Hannover 96"))
     check("Austrian league distinct",taxonomy.competition("[AUT 1] Hartberg vs Grazer AK")[:2]==("Soccer","Austrian Bundesliga"))
     check("women's qualifier",taxonomy.competition("[Women World Cup Qualifications] Ireland W vs Poland W")[:2]==("Soccer","FIFA Women's World Cup Qualifying"))
     check("NBA Cup over incidental NBA",taxonomy.competition("[NBA Cup] Boston Celtics vs Detroit Pistons | NBA League Pass")[:2]==("Basketball","NBA Cup"))
@@ -457,6 +464,20 @@ def test_stricter_classification_and_matching():
     check("Story Television not main station",idx.match("","Story Television") is None)
     check("Univision not local affiliate",idx.match("","Univision Network") is None)
     check("explicit incompatible id rejected",idx.match("WHO-DT.us","Doctor Who Classic") is None)
+    locals={cid:guide.GuideChannel(cid,[cid.split(".")[0]],"") for cid in ("WCBS-DT.us_locals1","WGN-DT.us_locals1","WFXT-DT.us_locals1","WNBC-DT.us_locals1")}
+    local_idx=guide.Index(locals,"epgshare")
+    for name,cid in zip(("CBS","CW","Fox","NBC"),locals):
+        check("explicit affiliate "+name,local_idx.match(cid,name)==(cid,"id"))
+    check("unrelated affiliate rejected",local_idx.match("WCBS-DT.us_locals1","Doctor Who Classic") is None)
+    east="Comedy.Central.HD.us2"
+    west="Comedy.Central.HD.(Pacific).us2"
+    idx=guide.Index({x:guide.GuideChannel(x,[x],"") for x in (east,west)},"epgshare")
+    check("explicit Comedy Central East mapping",idx.match("ComedyCentral.us@East","Comedy Central (United States)")== (east,"override"))
+    check("no wrong west mapping",guide.Index({west:guide.GuideChannel(west,[west],"")},"epgshare").match("ComedyCentral.us@East","Comedy Central (United States)") is None)
+    pbs="PBS.Stream.us2"
+    check("PBS national stream identity",guide.Index({pbs:guide.GuideChannel(pbs,[pbs],"")},"epgshare").match("PBS.us@East","PBS")== (pbs,"override"))
+    check("do not relabel already located station",taxonomy.local_display_name("ABC 8 Dallas TX (WFAA)",{"category":"Local Stations","geography":{"market":"Dallas-Fort Worth","state":"TX"}})=="ABC 8 Dallas TX (WFAA)")
+    check("broad database metadata cannot displace specific genre",c.classify("Deal or No Deal","Series",tvg_id="DealorNoDeal.us@SD")["category"]=="Game Shows")
     check("provider namespace required",guide.Index({"5421f71da6af422839419cb3":guide.GuideChannel("5421f71da6af422839419cb3",["X"],"")},"roku").match("","Y","https://jmp2.uk/plu-5421f71da6af422839419cb3.m3u8") is None)
 
 

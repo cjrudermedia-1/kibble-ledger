@@ -66,7 +66,7 @@ MAP_FILE = Path(os.getenv("EPG_MAP_FILE", ".schedule/epg-map.json"))
 META_FILE = Path(os.getenv("GUIDE_META_FILE", ".schedule/guide-meta.json"))
 DOWNLOAD_TIMEOUT = 120
 # Bump when the guide format changes, so the next run rebuilds it.
-GUIDE_FORMAT = 8  # bump to force one rebuild after a format change (5: LIVE/REPLAY title tags)
+GUIDE_FORMAT = 9  # bump to force one rebuild after a format change (5: LIVE/REPLAY title tags)
 FUZZY_CUTOFF = {"strict": 1.01, "balanced": 0.97, "aggressive": 0.97}.get(MATCHING, 0.97)
 USE_CALLSIGN = MATCHING != "strict"
 
@@ -180,6 +180,8 @@ def language_signature(*texts):
 
 def provider_namespace(text):
     t=text.casefold()
+    if "epgshare01" in t:return "epgshare"
+    if "acidjesuz/epgtalk" in t:return "epgtalk"
     for names,provider in [(("pluto","plu-"),"pluto"),(("samsung","sam-","stv-"),"samsung"),(("plex",),"plex"),(("roku","rok-"),"roku")]:
         if any(n in t for n in names):
             return provider
@@ -350,7 +352,7 @@ class Index:
         # A national/FAST brand cannot inherit a local affiliate's guide. An
         # explicit matching digital subchannel is allowed, not the main station.
         if identity and identity[0] not in ("Local Stations","Local News") and target_calls:
-            if not (source_calls==target_calls and source_sub and source_sub==target_sub):
+            if not (source_calls==target_calls and ((source_sub and source_sub==target_sub) or (exact and identity[0]=="General TV Networks" and taxonomy.norm(identity[1]) in {"abc","cbs","fox","nbc","cw","pbs"} and not source_sub and not target_sub and tvg_id.casefold()==cid.casefold()))):
                 return False
         if source_calls and source_calls==target_calls:
             sa,sb=station_service(*a),station_service(*b)
@@ -386,6 +388,10 @@ class Index:
             if self.compatible(cid,tvg_id,name,True):
                 return cid,"override"
         if tvg_id:
+            mapped=taxonomy.CONFIG.get("epg_source_ids",{}).get(tvg_id.casefold(),{}).get(self.namespace,[])
+            for target in mapped:
+                cid=self.pick(self.by_lower_id.get(target.casefold(),[]),tvg_id,name,True)
+                if cid:return cid,"override"
             cid=self.pick(self.by_lower_id.get(tvg_id.lower(),[]),tvg_id,name,True)
             if cid:
                 return cid,"id"
@@ -546,6 +552,7 @@ def plan_hash(prep: dict, epg_lines: list[tuple[str, str]]) -> str:
         h.update(f"{label}|{url}".encode())
     h.update(f"{GENERIC_BLOCK_MIN}|{MATCHING}|{GUIDE_DAYS}|{GUIDE_FORMAT}".encode())
     h.update(json.dumps(taxonomy.CONFIG,sort_keys=True).encode())
+    h.update(json.dumps(taxonomy.DB_CATEGORIES,sort_keys=True).encode())
     return h.hexdigest()[:16]
 
 
@@ -713,7 +720,9 @@ def build(prep: dict, epg_lines: list[tuple[str, str]]) -> dict:
         bodies: list[str] = []
         for c in chans:
             oid = run.stable_id(c["key"])
-            display = run.normalized_channel_name(c["entry"],decision=prep.get("decisions",{}).get(oid,{}),reference=now)
+            decision=prep.get("decisions",{}).get(oid,{})
+            display = run.normalized_channel_name(c["entry"],decision=decision,reference=now)
+            display=taxonomy.local_display_name(display,decision)
             hit = result.get(c["key"])
             if hit:
                 url, cid, method = hit

@@ -42,6 +42,9 @@ def main():
         if result.returncode:raise RuntimeError(result.stdout+result.stderr)
         def refs():return git("ls-remote","--heads","origin")
         first=refs()
+        # A candidate from before this publication must never overwrite it.
+        stale=cmd("python3","scripts/publication_guard.py",base,"HEAD",check=False)
+        if stale.returncode!=2:raise RuntimeError("Stale verified publication was not rejected")
         if "refs/heads/guide" not in first:raise RuntimeError("Guide ref not created")
         manifest=json.loads((repo/".schedule/publication.json").read_text())
         if manifest["playlist_sha256"]!=hashlib.sha256((repo/"ledger.m3u").read_bytes()).hexdigest():raise RuntimeError("manifest mismatch")

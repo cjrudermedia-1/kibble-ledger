@@ -26,11 +26,22 @@ def main():
     changed=git("diff","--name-only",base,head,"--","playlists.txt","sources/","config/","scripts/",".github/workflows/sync.yml")
     if changed.strip():
         print("::error::Input files changed during sync; hold publication and retry on next run.")
+        # Git quotes unusual paths; avoid printing raw multiline annotations.
+        print("Changed input paths:", repr(changed.splitlines()))
+        return 2
+    # A concurrent successful publication is also a newer snapshot. Never
+    # overwrite its health, cache, guide metadata or playlist with old results.
+    if git("diff","--name-only",base,head,"--",".schedule/publication.json").strip():
+        print("::error::A newer verified publication exists; hold stale candidate.")
         return 2
     def show(ref):
-        try: return git("show",ref+":lineup.txt")
-        except subprocess.CalledProcessError: return ""
-    if exclusions(show(base))!=exclusions(show(head)):
+        return git("show",ref+":lineup.txt")
+    try:
+        old_lineup, new_lineup = show(base), show(head)
+    except subprocess.CalledProcessError:
+        print("::error::Cannot verify lineup exclusions; hold publication.")
+        return 1
+    if exclusions(old_lineup)!=exclusions(new_lineup):
         print("::error::Lineup exclusions changed during sync; hold publication and retry.")
         return 2
     return 0

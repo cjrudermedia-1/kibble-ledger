@@ -123,9 +123,12 @@ def callsigns(*texts: str) -> set[str]:
         prefix=re.match(r"^[A-Z]{2}\s*\|\s*[^|]+\|\s*(.+)$",text)
         if prefix:text=prefix[1].strip()
         compact=re.fullmatch(r"(?:ABC|CBS|NBC|FOX|PBS|CW|MY|MNT|IND|ION|TELEMUNDO|UNIVISION|UNIMAS)([KW][A-Z]{3})(?:-?(?:TV|DT|LD|CD)\d*)?\.us(?:_locals\d+)?",text,re.I)
-        if compact:out.add(compact[1].upper())
+        if compact and compact[1].upper() != "WEST":
+            out.add(compact[1].upper())
         station=re.match(r"^(?:ABC|CBS|NBC|FOX|PBS|CW|MY|MNT|IND|ION|TELEMUNDO|UNIVISION|UNIMAS)\s+([KW][A-Z]{3})(?:-?(?:TV|DT|LD|CD)\d*)?(?:\s+HD[12])?$",text,re.I)
-        if station:out.add(station[1].upper())
+        # A time-zone feed is not an affiliate (including mixed-case labels).
+        if station and station[1].upper() != "WEST":
+            out.add(station[1].upper())
         for m in re.finditer(r"@([KW][A-Z]{3})(?:TV|DT|LD|CD)\b",text,re.I):
             out.add(m.group(1).upper())
         # IPTV-org network feeds often use ABC.us@KAAL (without TV/DT).
@@ -140,7 +143,8 @@ def callsigns(*texts: str) -> set[str]:
             if m.group(1) not in run.categories.NOT_CALL_SIGNS or re.search(r"-(?:TV|DT|CD|LD|LP|CA)\d*\b",m.group(0)):
                 out.add(m.group(1))
         for m in re.finditer(r"\(([KW][A-Z]{3})\)",text):
-            out.add(m.group(1))
+            if m.group(1) != "WEST":
+                out.add(m.group(1))
     return out
 
 def station_service(*texts):

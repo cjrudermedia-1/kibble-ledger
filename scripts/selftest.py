@@ -612,7 +612,12 @@ def test_local_epg_identity():
     a={"entries":[[0,'#EXTINF:-1,A',"http://a",[]],[0,'#EXTINF:-1,B',"http://b",[]]]}
     b={"entries":list(reversed(a["entries"]))}
     check("guide plan stable against source ordering",guide.plan_hash(a,[])==guide.plan_hash(b,[]))
-    check("West feed not a call sign",not guide.callsigns("ABC.us@West","ABC West"))
+    for label in ("ABC West", "ABC WEST", "ABC west", "FOX West HD1", "ABCWEST.us", "ABC (WEST)", "ABC.us@West"):
+        check("West feed not a call sign: "+label, not guide.callsigns(label))
+    check("West feed remains a regional feed", guide.feed_signature("ABC West")=={"west"})
+    check("Real local call sign preserved",guide.callsigns("ABC.us@KAAL","ABC KAAL")=={"KAAL"})
+    check("Compact local call sign preserved",guide.callsigns("FOXKSCW.us")=={"KSCW"})
+    check("Mixed case real local call sign preserved",guide.callsigns("ABC Kaal")=={"KAAL"})
 
 
 def test_publication_integrity():

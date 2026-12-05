@@ -57,6 +57,7 @@ import run  # noqa: E402  (shares playlist parsing and settings)
 import events  # noqa: E402
 import taxonomy  # noqa: E402
 import input_safety  # noqa: E402
+import guide_cache  # noqa: E402
 
 GUIDE_OUTPUT = Path(os.getenv("GUIDE_OUTPUT", "ledger.xml.gz"))
 GUIDE_REFRESH_H = float(os.getenv("GUIDE_REFRESH_H", "6"))
@@ -621,7 +622,7 @@ def is_due(prep: dict, epg_lines: list[tuple[str, str]], force: bool) -> bool:
     return False
 
 
-def build(prep: dict, epg_lines: list[tuple[str, str]], emit_keys=None) -> dict:
+def build(prep: dict, epg_lines: list[tuple[str, str]], emit_keys=None, allow_empty_matches=False) -> dict:
     now = dt.datetime.now(dt.timezone.utc)
     win_start = now - dt.timedelta(hours=2)
     win_end = now + dt.timedelta(days=GUIDE_DAYS)
@@ -656,10 +657,11 @@ def build(prep: dict, epg_lines: list[tuple[str, str]], emit_keys=None) -> dict:
     with tempfile.TemporaryDirectory() as tmp:
         paths = {url: Path(tmp) / f"g{n}.xml" for n, url in enumerate(all_urls)}
         errors: dict[str, str] = {}
+        cached = {}
 
         def fetch_one(url: str) -> None:
             try:
-                download(url, paths[url])
+                cached[url] = guide_cache.obtain(url, paths[url], download)
             except Exception as err:
                 errors[url] = str(err)
 
@@ -684,6 +686,7 @@ def build(prep: dict, epg_lines: list[tuple[str, str]], emit_keys=None) -> dict:
             except Exception as err:
                 note = run.warn if url in {u for _, u in epg_lines} else log
                 note(f"guide: could not read {url} (not a valid XMLTV file?): {str(err)[:200]}")
+                guide_cache.reject(url,cached.get(url))
                 source_stats.append((url, "unreadable", 0, 0, ""))
                 continue
             tentative: dict[str, tuple[str, str]] = {}
@@ -698,7 +701,10 @@ def build(prep: dict, epg_lines: list[tuple[str, str]], emit_keys=None) -> dict:
                 progs = read_programmes(path, wanted, win_start, win_end, span)
             except Exception as err:
                 log(f"guide: could not read listings in {url}: {err}")
-                progs = {}
+                guide_cache.reject(url,cached.get(url))
+                source_stats.append((url,"unreadable listings",0,0,""))
+                continue
+            guide_cache.remember(url,path,cached.get(url))
             first_t = parse_time(span[0][0]) if span else None
             last_t = parse_time(span[0][1]) if span else None
             listings = (f"{first_t:%b %d} to {last_t:%b %d}" if first_t and last_t else "none")
@@ -758,7 +764,7 @@ def build(prep: dict, epg_lines: list[tuple[str, str]], emit_keys=None) -> dict:
                 result[c["key"]] = (url,cid,method)
 
     # Do not replace a functioning guide with all placeholders during an outage.
-    if all_urls and chans and not result:
+    if all_urls and chans and not result and not allow_empty_matches:
         raise RuntimeError("No usable upstream EPG matches; keeping last published guide")
     previous_map=events.load_json(MAP_FILE)
     known={c["key"] for c in chans if (previous_map.get(c["key"]) or {}).get("verified")}

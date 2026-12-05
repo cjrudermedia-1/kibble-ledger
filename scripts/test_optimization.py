@@ -7,6 +7,8 @@ from pathlib import Path
 import event_epg
 import guide
 import run
+import guide_sync
+import guide_cache
 
 def test_prune():
     with tempfile.TemporaryDirectory() as temp:
@@ -27,6 +29,26 @@ def test_fuzzy():
     assert guide.MATCH_CONFIDENCE["fuzzy"]<85
     assert guide.parse_time("20261205230000 +0000")==dt.datetime(2026,12,5,23,tzinfo=dt.timezone.utc)
 
+def test_incremental():
+    now=100000
+    old={"global":"g","records":{"a":"1","b":"2"}}
+    oldmap={"a":{},"b":{}}
+    meta={"built":now-60}
+    assert guide_sync.choose_mode(old,"g",{"a":"1","b":"2"},{"a"},{"a"},oldmap,meta,now)==("reuse",set())
+    assert guide_sync.choose_mode(old,"g",{"a":"1","b":"2"},{"a","b"},{"a"},oldmap,meta,now)==("incremental",{"b"})
+    assert guide_sync.choose_mode(old,"g",{"a":"new","b":"2"},{"a"},{"a"},oldmap,meta,now)==("incremental",{"a"})
+    assert guide_sync.choose_mode(old,"changed",{"a":"1"},{"a"},{"a"},oldmap,meta,now)[0]=="full"
+    with tempfile.TemporaryDirectory() as tmp:
+        d=Path(tmp)
+        def write(p,ids):
+            p.write_bytes(gzip.compress(("<tv>"+"".join(f'<channel id="{i}"/>' for i in ids)+"".join(f'<programme channel="{i}"><title>{i}</title></programme>' for i in ids)+"</tv>").encode()))
+        write(d/"old.gz",["a","b","remove"])
+        write(d/"new.gz",["b","c"])
+        guide_sync.merge_xml(d/"old.gz",d/"new.gz",d/"out.gz",{"a","b","c"},{"b","c"})
+        root=ET.fromstring(gzip.decompress((d/"out.gz").read_bytes()))
+        assert [x.get("id") for x in root.findall("channel")]==["a","b","c"]
+        assert [x.get("channel") for x in root.findall("programme")]==["a","b","c"]
+
 if __name__=="__main__":
-    test_prune();test_fuzzy()
+    test_prune();test_fuzzy();test_incremental()
     print("Guide scope, idempotence, matching and time cache tests passed.")

@@ -650,6 +650,11 @@ def test_input_safety():
     import io
     for url in ("file:///etc/passwd","ftp://example.org/a","http://127.0.0.1/a","http://169.254.169.254/a","http://[::1]/","http://2130706433/a","http://0x7f000001/a","https://u:p@example.org/a","https://example.org/\n","http://localhost/a"):
         check("reject unsafe URL",not safe.public_url(url))
+    for url in ("https://https://example.org/live", "https://host/live", "https://example..org/live",
+                "https://-example.org/live", "https://example.org:/live", "https://example.org:0/live",
+                "https://example.org/live bad", "https://example.org\\bad", "https://%65xample.org/live"):
+        check("reject malformed authority or raw URL: "+url,not safe.public_url(url))
+    check("public encoded URL accepted",safe.public_url("https://example.org/live%20stream?x=1"))
     check("public HTTPS accepted",safe.public_url("https://example.org/live.m3u8"))
     check("public IPv4 accepted",safe.public_url("http://8.8.8.8/test"))
     check("redact query", "secret" not in safe.redacted("https://example.org/a?token=secret"))

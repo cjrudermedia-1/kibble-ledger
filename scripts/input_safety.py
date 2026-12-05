@@ -24,14 +24,16 @@ def redacted(text):
     return URL_RE.sub(clean,str(text)).replace("\r"," ").replace("\n"," ")
 
 def public_url(url):
-    if not isinstance(url,str) or len(url)>8192 or any(ord(c)<32 or ord(c)==127 for c in url):
+    if not isinstance(url,str) or len(url)>8192 or "\\" in url or any(c.isspace() or ord(c)<32 or ord(c)==127 for c in url):
         return False
     try:
         u=urlsplit(url)
         host=(u.hostname or "").rstrip(".").lower()
         if u.scheme not in ("http","https") or not host or u.username is not None or u.password is not None:
             return False
-        _=u.port
+        port=u.port
+        if u.netloc.endswith(":") or port==0 or "%" in host:
+            return False
         if host=="localhost" or host.endswith((".localhost",".local",".internal",".home.arpa")):
             return False
         try:
@@ -40,8 +42,13 @@ def public_url(url):
         except ValueError:
             if ":" in host or "%" in host or re.fullmatch(r"(?:0x[0-9a-f]+|\d+)(?:\.(?:0x[0-9a-f]+|\d+))*",host):
                 return False
-            return True
-    except ValueError:
+            # Reject single-label names (including nested-scheme typos), empty
+            # labels and invalid DNS authority syntax. This is not a DNS sandbox.
+            ascii_host=host.encode("idna").decode("ascii")
+            return len(ascii_host)<=253 and "." in ascii_host and all(
+                re.fullmatch(r"[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?",label,re.I)
+                for label in ascii_host.split("."))
+    except (ValueError,UnicodeError):
         return False
 
 def require_url(url):

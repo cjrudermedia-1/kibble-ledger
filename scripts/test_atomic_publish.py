@@ -59,6 +59,10 @@ def main():
         if result.returncode:raise RuntimeError(result.stdout+result.stderr)
         second=refs()
         if second==first:raise RuntimeError("Replacement failed")
+        before=dict((ref,sha) for sha,ref in (line.split() for line in first.splitlines()))
+        after=dict((ref,sha) for sha,ref in (line.split() for line in second.splitlines()))
+        if after.get("refs/heads/guide-backup")!=before["refs/heads/guide"]:
+            raise RuntimeError("Last verified guide backup was not retained")
         # A new guide is not needed; existing guide can be reused with matching IDs.
         base=git("rev-parse","HEAD")
         result=cmd("bash","scripts/publish_pair.sh",base,"false",expected,check=False)

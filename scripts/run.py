@@ -213,9 +213,7 @@ def warn(msg: str) -> None:
 
 
 def decode(data: bytes) -> str:
-    if data[:2] == b"\x1f\x8b":
-        data = gzip.decompress(data)
-    return data.decode("utf-8-sig", errors="replace")
+    return input_safety.decode_playlist(data)
 
 
 def fetch(url: str) -> str:

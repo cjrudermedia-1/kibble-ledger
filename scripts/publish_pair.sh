@@ -10,7 +10,16 @@ export GIT_TERMINAL_PROMPT=0
 git fetch -q origin +refs/heads/main:refs/remotes/origin/main
 python3 scripts/publication_guard.py "$base" origin/main
 old_guide=$(git ls-remote --heads origin refs/heads/guide | awk '{print $1}')
+old_backup=$(git ls-remote --heads origin refs/heads/guide-backup | awk '{print $1}')
+backup_lease=()
+backup_ref=()
 if [ "$guide_built" = true ]; then
+  if [ -n "$old_guide" ]; then
+    git fetch -q --depth=1 origin +refs/heads/guide:refs/remotes/origin/guide
+    test "$(git rev-parse refs/remotes/origin/guide)" = "$old_guide" || { echo "::error::Guide changed during backup preparation"; exit 1; }
+    backup_lease+=(--force-with-lease="refs/heads/guide-backup:$old_backup")
+    backup_ref+=("$old_guide:refs/heads/guide-backup")
+  fi
   test -s ledger.xml.gz
   blob=$(git hash-object -w ledger.xml.gz)
   tree=$(printf '100644 blob %s\tledger.xml.gz\n' "$blob" | git mktree)
@@ -51,7 +60,7 @@ for ((i=1;i<=${PUBLISH_RETRIES:-4};i++)); do
   if ! git diff --cached --quiet; then
     git commit -q -m "sync $(date -u +'%Y-%m-%d %H:%M')"
   fi
-  if git push --atomic --force-with-lease="refs/heads/guide:$old_guide" origin HEAD:refs/heads/main "$guide_commit:refs/heads/guide"; then
+  if git push --atomic --force-with-lease="refs/heads/guide:$old_guide" "${backup_lease[@]}" origin HEAD:refs/heads/main "$guide_commit:refs/heads/guide" "${backup_ref[@]}"; then
     echo "Validated playlist and guide published."
     exit 0
   fi

@@ -30,6 +30,12 @@ def main():
                 age=dt.datetime.now(dt.timezone.utc)-dt.datetime.fromisoformat(manifest["verified_at"])
                 if not dt.timedelta(minutes=-5)<=age<=dt.timedelta(hours=2):
                     raise ValueError("Last verified publication is older than two hours")
+                built=manifest.get("guide_built_at","")
+                if not built:
+                    raise ValueError("Missing last guide rebuild timestamp")
+                guide_age=dt.datetime.now(dt.timezone.utc)-dt.datetime.fromisoformat(built)
+                if not dt.timedelta(minutes=-5)<=guide_age<=dt.timedelta(hours=24):
+                    raise ValueError("Guide has not been rebuilt within 24 hours")
                 download(base+"/main/ledger.m3u",d/"ledger.m3u",95*1024*1024)
                 download(expected,d/"ledger.xml.gz",95*1024*1024)
                 data=vp.validate(d/"ledger.m3u",d/"ledger.xml.gz",expected,strict=False)

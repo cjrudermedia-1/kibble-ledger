@@ -34,7 +34,9 @@ def public_url(url):
         _=u.port
         if host=="localhost" or host.endswith((".localhost",".local",".internal",".home.arpa")):
             return False
-        try:return ipaddress.ip_address(host).is_global
+        try:
+            ip=ipaddress.ip_address(host)
+            return ip.is_global and not ip.is_multicast
         except ValueError:
             if ":" in host or "%" in host or re.fullmatch(r"(?:0x[0-9a-f]+|\d+)(?:\.(?:0x[0-9a-f]+|\d+))*",host):
                 return False

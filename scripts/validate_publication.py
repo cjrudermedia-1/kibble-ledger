@@ -102,6 +102,11 @@ def main():
     try:
         data=validate(args.playlist,args.guide,args.expected_url,strict=not args.legacy_guide)
         data.update(verified_at=dt.datetime.now(dt.timezone.utc).isoformat(),guide_commit=args.guide_commit,source_commit=args.source_commit)
+        try:
+            meta=json.loads(Path(".schedule/guide-meta.json").read_text(encoding="utf-8"))
+            data["guide_built_at"]=dt.datetime.fromtimestamp(float(meta["built"]),dt.timezone.utc).isoformat()
+        except (OSError,ValueError,KeyError,TypeError,OverflowError):
+            data["guide_built_at"]=""
         if args.manifest:
             path=Path(args.manifest);path.parent.mkdir(parents=True,exist_ok=True)
             path.write_text(json.dumps(data,indent=2,sort_keys=True)+"\n",encoding="utf-8")

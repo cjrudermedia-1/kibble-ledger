@@ -30,6 +30,16 @@ jobs:
           python3 scripts/test_pipeline.py
           python3 scripts/test_event_epg.py
           python3 scripts/test_optimization.py
+          python3 scripts/test_lineup_policy.py
+      - name: Channel cleanup preview (read only)
+        env:
+          EVENTS_OFFLINE: "1"
+        run: python3 scripts/lineup_policy_preview.py
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: lineup-policy-preview
+          path: work/lineup-policy-preview/
+          retention-days: 30
       - name: Before and after snapshot audit
         if: always()
         env:
@@ -80,6 +90,7 @@ jobs:
           python3 scripts/test_pipeline.py
           python3 scripts/test_event_epg.py
           python3 scripts/test_optimization.py
+          python3 scripts/test_lineup_policy.py
 
   preference-source-preview:
     if: github.event_name == 'pull_request' && startsWith(github.head_ref, 'review/lineup-preferences')

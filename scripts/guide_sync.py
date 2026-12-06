@@ -24,7 +24,7 @@ PLAN=Path(".schedule/guide-plan.json")
 
 def fingerprints(prep, epg_lines):
     global_hash=hashlib.sha256(json.dumps([epg_lines,guide.GUIDE_FORMAT,guide.GUIDE_DAYS,
-        guide.GENERIC_BLOCK_MIN,guide.MATCHING,guide.taxonomy.CONFIG,guide.taxonomy.DB_CATEGORIES],
+        guide.GENERIC_BLOCK_MIN,guide.MATCHING,guide.taxonomy.CONFIG,guide.taxonomy.DB_CATEGORIES,run.lineup_policy.CONFIG],
         sort_keys=True).encode()).hexdigest()
     own=prep.get("source_epg",{})
     records={}

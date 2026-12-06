@@ -79,6 +79,7 @@ import os
 import re
 import socket
 import sync_policy
+import lineup_policy
 import sys
 import time
 import urllib.error
@@ -1363,6 +1364,8 @@ def stage_fetch() -> dict | None:
     rules = read_exclusions()
     blocked_hosts = read_blocked_hosts()
     excluded_count = blocked_count = 0
+    policy_excluded = {}
+    policy_examples = []
     genres = load_genres()
     try:
         guide_meta = json.loads(Path(os.getenv('EPG_MAP_FILE', '.schedule/epg-map.json')).read_text(encoding='utf-8'))
@@ -1419,14 +1422,22 @@ def stage_fetch() -> dict | None:
             legacy_group = categories.legacy_categorize(entry.name, source_group, genres.get(url_key), url_key)
             old_legacy_group = legacy_history.setdefault(stable_id(url_key),legacy_group)
             guide_info = guide_meta.get(url_key) or {}
-            decision = categories.classify(entry.name, source_group, (guide_info.get('genre_minutes') or guide_info.get('genres')) if guide_info.get('verified') else None, url_key, entry.attr('tvg-id'))
+            decision = categories.classify(lineup_policy.display_name(entry.name), source_group, (guide_info.get('genre_minutes') or guide_info.get('genres')) if guide_info.get('verified') else None, url_key, entry.attr('tvg-id'))
+            decision = lineup_policy.classify(entry.name,source_group,decision,entry.attr("tvg-id"))
             category = decision['category']
-            if rules and (is_excluded(rules, title, source_group or NO_GROUP, entry.name)
-                          or is_excluded(rules, title, legacy_group, entry.name)
-                          or is_excluded(rules, title, old_legacy_group, entry.name)
-                          or is_excluded(rules, title, category, entry.name)
-                          or is_excluded(rules, title, live_tv_group(category), entry.name)
-                          or (decision.get("language")=="es" and is_excluded(rules,title,"Spanish",entry.name))):
+            policy_reason=lineup_policy.exclusion_reason(entry.name,source_group,entry.attr("tvg-id"),decision)
+            if policy_reason:
+                excluded_count+=1
+                policy_excluded[policy_reason]=policy_excluded.get(policy_reason,0)+1
+                if len(policy_examples)<100:policy_examples.append({"id":stable_id(url_key),"name":entry.name,"reason":policy_reason})
+                continue
+            active_rules=lineup_policy.editorial_rules(rules,entry.name,source_group,decision)
+            if active_rules and (is_excluded(active_rules, title, source_group or NO_GROUP, entry.name)
+                          or is_excluded(active_rules, title, legacy_group, entry.name)
+                          or is_excluded(active_rules, title, old_legacy_group, entry.name)
+                          or is_excluded(active_rules, title, category, entry.name)
+                          or is_excluded(active_rules, title, live_tv_group(category), entry.name)
+                          or (decision.get("language")=="es" and is_excluded(active_rules,title,"Spanish",entry.name))):
                 excluded_count += 1
                 continue
             if blocked_hosts and is_blocked(url_key, blocked_hosts):
@@ -1464,6 +1475,7 @@ def stage_fetch() -> dict | None:
         "sources": sources, "status": status, "found": found, "epg": epg_urls,
         "source_epg": source_epg,
         "excluded": excluded_count,
+        "policy_excluded": policy_excluded, "policy_examples":policy_examples,
         "blocked": blocked_by, "dupes": dupes_by, "orig_groups": orig_groups,
         "off": disabled_playlists(),
         "decisions": decisions, "legacy_groups": legacy_groups, "legacy_history": legacy_history,
@@ -1615,13 +1627,14 @@ def normalized_channel_name(entry, info=None, decision=None, reference=None):
     """Only explicit sports/event clocks change; all other published names are stable."""
     info=info or {}
     decision=decision or {}
+    cleaned=lineup_policy.display_name(entry.name)
     group=entry_group(entry)
     if not (group.startswith(("Live:","Sports")) or decision.get("sport") or
             str(decision.get("category","")).startswith("Sports") or events.is_event_feed(entry.name)
             or (events.taxonomy.MATCHUP.search(entry.name) and event_time.explicit_time(entry.name,reference or events.utcnow()))):
-        return entry.name
+        return cleaned
     start=events.parse_iso(info.get("start",""))
-    return events.central_label(entry.name,start or reference or events.utcnow(),bool(start))
+    return events.central_label(cleaned,start or reference or events.utcnow(),bool(start))
 
 def dt_minutes(m: float):
     import datetime as _dt
@@ -1702,17 +1715,25 @@ def refresh_publish_categories(prep):
         return prep
     guide=events.load_json(Path(os.getenv("EPG_MAP_FILE",".schedule/epg-map.json")))
     rules=read_exclusions()
-    result=dict(prep,entries=[],decisions=dict(prep["decisions"]))
+    result=dict(prep,entries=[],decisions=dict(prep["decisions"]),policy_excluded=dict(prep.get("policy_excluded",{})),policy_examples=list(prep.get("policy_examples",[])))
     for order,entry in prep_entries(prep):
         key=entry.url.split("|",1)[0]
         cid=stable_id(key)
         prior=prep["decisions"].get(cid,{})
         source_group=prior.get("source_group","")
         info=guide.get(key,{}) or {}
-        d=categories.classify(entry.name,source_group,(info.get("genre_minutes") or info.get("genres")) if info.get("verified") else None,key,entry.attr("tvg-id"))
+        d=categories.classify(lineup_policy.display_name(entry.name),source_group,(info.get("genre_minutes") or info.get("genres")) if info.get("verified") else None,key,entry.attr("tvg-id"))
+        d=lineup_policy.classify(entry.name,source_group,d,entry.attr("tvg-id"))
         d.update(source_group=source_group,legacy_group=prior.get("legacy_group",""))
         source=prep["sources"][order][0]
-        if rules and any(is_excluded(rules,source,group,entry.name) for group in
+        reason=lineup_policy.exclusion_reason(entry.name,source_group,entry.attr("tvg-id"),d)
+        if reason:
+            result["excluded"]=result.get("excluded",0)+1
+            counts=result["policy_excluded"];counts[reason]=counts.get(reason,0)+1
+            if len(result["policy_examples"])<100:result["policy_examples"].append({"id":cid,"name":entry.name,"reason":reason})
+            continue
+        active_rules=lineup_policy.editorial_rules(rules,entry.name,source_group,d)
+        if active_rules and any(is_excluded(active_rules,source,group,entry.name) for group in
             (source_group or NO_GROUP,prior.get("legacy_group",""),prep.get("legacy_history",{}).get(cid,""),prior.get("category",""),d["category"],live_tv_group(d["category"]),"Spanish" if d.get("language")=="es" else "")):
             result["excluded"]=result.get("excluded",0)+1
             continue
@@ -1899,6 +1920,25 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
             if logo and not entry.attr("tvg-logo"):
                 set_attr(entry, "tvg-logo", logo)
 
+    # Cap equivalent channels only after health and event eligibility are known.
+    # Unselected URLs remain in prep/health for later failover and rechecks.
+    raw_by_key={e.url.split("|",1)[0]:e for _,e in prep_entries(prep)}
+    previous_keys={e.url.split("|",1)[0] for e in previous.values()}
+    before_cap=len(merged)
+    merged,duplicate_dropped,duplicate_families=lineup_policy.select(merged,raw_by_key,
+        prep.get("decisions",{}),epg_map,load_health() if CHECK_LINKS else {},previous_keys)
+    published_keys={e.url.split("|",1)[0] for _,e in merged}
+    nw_keys.intersection_update(published_keys)
+    live={k:v for k,v in live.items() if k in published_keys}
+    policy_report={"before_cap":before_cap,"after_cap":len(merged),"duplicates_removed":len(duplicate_dropped),
+        "families":duplicate_families,"international_excluded":prep.get("policy_excluded",{}),
+        "international_examples":prep.get("policy_examples",[]),
+        "previous_ids_not_retained":sorted(set(previous)-{e.attr("tvg-id") for _,e in merged})}
+    policy_path=Path(".schedule/lineup-policy.json")
+    policy_path.parent.mkdir(parents=True,exist_ok=True)
+    policy_path.write_text(json.dumps(policy_report,ensure_ascii=False,sort_keys=True,separators=(",",":"))+"\n",encoding="utf-8")
+    log(f"lineup policy: {before_cap} eligible -> {len(merged)} published; {len(duplicate_dropped)} redundant streams removed; international exclusions {prep.get('policy_excluded',{})}")
+
     # Categories A to Z (Other last); channels A to Z inside each category;
     # same name in the same category: the playlists.txt order decides, and
     # each copy gets its playlist name added so the copies can be told apart.
@@ -1967,6 +2007,8 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
         key = e.url.split("|", 1)[0]
         rec = health_now.get(key) or {}
         info = live.get(key)
+        if key in duplicate_dropped:
+            return "BAD: alternate not published (two-stream limit)"
         if info and info.get("early"):
             return f"OK: upcoming event; playback pending, starts {info['when']}"
         if key in nw_keys:

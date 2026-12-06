@@ -1,20 +1,20 @@
 {
-  "channels": 13390,
-  "current_generic_guide_channels": 3227,
-  "current_guide_channels": 13390,
-  "current_real_guide_channels": 10163,
-  "event_description_channels": 109,
-  "event_description_known_start_channels": 100,
-  "event_description_programmes": 276,
-  "event_description_unmatched_channels": 35,
-  "guide_built_at": "2026-12-05T23:39:08+00:00",
-  "guide_channels": 23275,
-  "guide_commit": "9a445f91609b287c22c665ed68f7474cd2adb492",
-  "guide_sha256": "1a53abce88ce7f02c2b69a117eec9dbabb17884f22372f666831456a55bae874",
+  "channels": 13868,
+  "current_generic_guide_channels": 3545,
+  "current_guide_channels": 13868,
+  "current_real_guide_channels": 10323,
+  "event_description_channels": 69,
+  "event_description_known_start_channels": 63,
+  "event_description_programmes": 149,
+  "event_description_unmatched_channels": 39,
+  "guide_built_at": "2026-12-06T00:29:31+00:00",
+  "guide_channels": 23237,
+  "guide_commit": "c0d966373bb9454c59c2f6ad4cdc73706ffc347d",
+  "guide_sha256": "d90c3bd883f9c679c22f4fb376bc0b0cc907c3b17ad3299ebbfab2a66676d888",
   "invalid_intervals": 0,
-  "live_event_channels": 144,
+  "live_event_channels": 108,
   "overlaps": 0,
-  "playlist_sha256": "475c51850bcf642b9d056dad4f3543173014b24d7783a7951d938055cebfb6b5",
+  "playlist_sha256": "f85ede7e469e5541aa107fbf35fa06294b44240d0d762b73328b50381e43fb96",
   "priority_networks": [
     {
       "category_evidence": {
@@ -28,7 +28,7 @@
       "current_real": true,
       "current_stop": "2026-12-06T01:30:00+00:00",
       "current_title": "Live: College Basketball",
-      "generic_programmes": 18,
+      "generic_programmes": 19,
       "group": "General TV Networks",
       "guide_call_signs": [
         "WGN"
@@ -39,7 +39,7 @@
       "guide_verified": true,
       "id": "ch.d480ecde1499",
       "name": "CW",
-      "real_programmes": 70,
+      "real_programmes": 69,
       "source_tvg_id": "WGN-DT.us_locals1"
     },
     {
@@ -54,7 +54,7 @@
       "current_real": true,
       "current_stop": "2026-12-06T01:00:00+00:00",
       "current_title": "Live: Big Ten Championship Pregame",
-      "generic_programmes": 18,
+      "generic_programmes": 19,
       "group": "General TV Networks",
       "guide_call_signs": [
         "WFXT"
@@ -65,12 +65,38 @@
       "guide_verified": true,
       "id": "ch.a42438178ce4",
       "name": "Fox (Buddy)",
-      "real_programmes": 61,
+      "real_programmes": 60,
+      "source_tvg_id": "WFXT-DT.us_locals1"
+    },
+    {
+      "category_evidence": {
+        "canonical_name": "FOX",
+        "category": "General TV Networks",
+        "confidence": 98,
+        "reason": "canonical alias: FOX",
+        "review": false,
+        "source_group": "TV"
+      },
+      "current_real": true,
+      "current_stop": "2026-12-06T01:00:00+00:00",
+      "current_title": "Live: Big Ten Championship Pregame",
+      "generic_programmes": 19,
+      "group": "General TV Networks",
+      "guide_call_signs": [
+        "WFXT"
+      ],
+      "guide_id": "WFXT-DT.us_locals1",
+      "guide_method": "id",
+      "guide_source": "EPG doms9",
+      "guide_verified": true,
+      "id": "ch.81abafcb8669",
+      "name": "Fox (Doms9)",
+      "real_programmes": 60,
       "source_tvg_id": "WFXT-DT.us_locals1"
     }
   ],
-  "programmes": 1800587,
-  "real_guide_channels": 10349,
-  "source_commit": "d1ec9b03beb604255e8ec8279470f7900838d831",
-  "verified_at": "2026-12-05T23:43:46.925769+00:00"
+  "programmes": 1803607,
+  "real_guide_channels": 10508,
+  "source_commit": "7fad9230682b398469aefea3dbeae9fb242cdb45",
+  "verified_at": "2026-12-06T00:33:50.195527+00:00"
 }

@@ -73,7 +73,8 @@ EAST_DEFAULT={"syfy","comedy central","cartoon network","adult swim","nickelodeo
 # Known East/West feeds share an unsuffixed East identity.
 EAST_DEFAULT.update({"tcm","hallmark mystery","hallmark family","lifetime movies","metv","tv land","freeform"})
 # Every configured movie multiplex is a separate brand, with distinct East/West feeds.
-NETWORKS.update({n:n for n in CONFIG["us_movie_networks"]})
+for n in CONFIG["us_movie_networks"]:
+    NETWORKS.setdefault(n,n)
 NETWORKS.update({"paramount plus with showtime":"showtime","paramount with showtime":"showtime",
     "showtime2":"showtime 2","sho2":"showtime 2","showtime family":"showtime family zone",
     "showtime familyzone":"showtime family zone","showtime family zone":"showtime family zone",

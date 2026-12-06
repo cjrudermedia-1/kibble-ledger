@@ -1,21 +1,21 @@
 {
-  "channels": 7685,
-  "current_generic_guide_channels": 2306,
-  "current_guide_channels": 7685,
-  "current_real_guide_channels": 5379,
-  "event_description_channels": 324,
-  "event_description_known_start_channels": 323,
-  "event_description_programmes": 734,
-  "event_description_unmatched_channels": 63,
+  "channels": 7705,
+  "current_generic_guide_channels": 2304,
+  "current_guide_channels": 7705,
+  "current_real_guide_channels": 5401,
+  "event_description_channels": 315,
+  "event_description_known_start_channels": 315,
+  "event_description_programmes": 634,
+  "event_description_unmatched_channels": 53,
   "guide_built_at": "2026-12-06T14:03:03+00:00",
-  "guide_bytes": 27018762,
-  "guide_channels": 8264,
-  "guide_commit": "01b7ab7752d62a966de35b1e2f76dc6b47ce9424",
-  "guide_sha256": "023e05197e86edc5c7cf85e6d918d3f48783a805e36a1200a40476a2bb8c0649",
+  "guide_bytes": 27117354,
+  "guide_channels": 8319,
+  "guide_commit": "5cfd952449ad1eed9baed5e3ed0f88e0adfcdb02",
+  "guide_sha256": "893c8e097a0423090fd9ce1249a545dfb3863a086734b0ff3740cad3b15f82d2",
   "invalid_intervals": 0,
-  "live_event_channels": 387,
+  "live_event_channels": 368,
   "overlaps": 0,
-  "playlist_sha256": "c0c10b7862b95face814070fff40c8f41cf87d0421c9bc076b9765359132d25a",
+  "playlist_sha256": "c887e7924398b361c9a44197343f944ca78fbdc559a4311b2de4fb28f25cada3",
   "priority_networks": [
     {
       "category_evidence": {
@@ -27,8 +27,8 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-06T15:30:00+00:00",
-      "current_title": "Sunday Mass at Mercy Home",
+      "current_stop": "2026-12-06T16:30:00+00:00",
+      "current_title": "Bill Winston",
       "generic_programmes": 8,
       "group": "General TV Networks",
       "guide_call_signs": [
@@ -53,8 +53,8 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-06T16:00:00+00:00",
-      "current_title": "FOX News Sunday",
+      "current_stop": "2026-12-06T17:00:00+00:00",
+      "current_title": "Live: FOX NFL Kickoff",
       "generic_programmes": 8,
       "group": "General TV Networks",
       "guide_call_signs": [
@@ -68,10 +68,36 @@
       "name": "Fox (Buddy)",
       "real_programmes": 76,
       "source_tvg_id": "WFXT-DT.us_locals1"
+    },
+    {
+      "category_evidence": {
+        "canonical_name": "FOX",
+        "category": "General TV Networks",
+        "confidence": 98,
+        "reason": "canonical alias: FOX",
+        "review": false,
+        "source_group": "TV"
+      },
+      "current_real": true,
+      "current_stop": "2026-12-06T17:00:00+00:00",
+      "current_title": "Live: FOX NFL Kickoff",
+      "generic_programmes": 10,
+      "group": "General TV Networks",
+      "guide_call_signs": [
+        "WFXT"
+      ],
+      "guide_id": "WFXT-DT.us_locals1",
+      "guide_method": "id",
+      "guide_source": "EPG doms9",
+      "guide_verified": true,
+      "id": "ch.759c5a0b3ab1",
+      "name": "Fox (Doms9)",
+      "real_programmes": 73,
+      "source_tvg_id": "WFXT-DT.us_locals1"
     }
   ],
-  "programmes": 617542,
-  "real_guide_channels": 5395,
-  "source_commit": "499ea6249b6e82d101f2f3fe7072d4ce1730d81b",
-  "verified_at": "2026-12-06T15:01:17.973754+00:00"
+  "programmes": 621794,
+  "real_guide_channels": 5407,
+  "source_commit": "008d605d4c96f657b744bea230af2ee69f16c5a2",
+  "verified_at": "2026-12-06T16:05:02.842835+00:00"
 }

@@ -153,6 +153,17 @@ def test_execute_full_reuse_incremental():
             run.REPO_ROOT,run.SOURCES_FILE,run.OUTPUT,guide.GUIDE_OUTPUT,guide.MAP_FILE,guide.EVENTS_FILE,guide.META_FILE=saved
             os.chdir(old)
 
+def test_expired_real_keys():
+    now=dt.datetime(2026,12,6,7,tzinfo=dt.timezone.utc)
+    keys=["https://example.invalid/"+x for x in ("expired","fresh","generic","excluded")]
+    prep={"entries":[[0,'#EXTINF:-1 tvg-id="fixture",Fixture '+str(i),k,[]] for i,k in enumerate(keys)]}
+    oldmap={keys[0]:{"verified":True,"current_real_until":"2026-12-06T06:59:00+00:00"},
+            keys[1]:{"verified":True,"current_real_until":"2026-12-06T08:00:00+00:00"},
+            keys[2]:{"verified":False,"current_real_until":""},
+            keys[3]:{"verified":True,"current_real_until":"2026-12-06T06:00:00+00:00"}}
+    with patch.object(guide,"priority_network",return_value=False):
+        assert guide_sync.expired_real_keys(prep,set(keys[:3]),oldmap,now)=={keys[0]}
+
 if __name__=="__main__":
-    test_prune();test_fuzzy();test_incremental();test_schedule();test_source_cache();test_scoped_build();test_execute_full_reuse_incremental()
+    test_expired_real_keys();test_prune();test_fuzzy();test_incremental();test_schedule();test_source_cache();test_scoped_build();test_execute_full_reuse_incremental()
     print("Guide scope, idempotence, matching and time cache tests passed.")

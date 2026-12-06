@@ -20,3 +20,8 @@ Retained stream IDs and public URLs remain unchanged, but removed alternative
 IDs and changed EN titles can affect favorites or recordings. The policy audit
 lists removed IDs and selection details. Unknown region/audio cannot be proven
 from metadata alone; do not infer a country from an IP or title substring.
+
+## Stricter backup policy
+Default cap is one. A second stream is permitted only for explicitly named popular US networks, recognized US linear movie/sports networks, positively identified US sports, verified live event feeds, or Kansas City/Wichita affiliates. Continuous show/film loops and other local affiliates remain singletons. International sports remain eligible but normally singletons. Popularity list is a conservative editorial selection informed by Nielsen's 2025 total/adults 18–49 and 2025–26 season rankings; sources are in config/lineup-policy.json. These rankings do not measure individual IPTV reliability.
+
+After initial compaction, selected published URLs remain incumbents. Higher speed or a single failure alone cannot cause replacement. An eligible incumbent is displaced only on sustained failure (two consecutive failed observations or expired 24-hour recording grace) with a replacement that has three consecutive passes and a recent successful check. Source disappearance, editorial exclusion or definitive VOD rejection can still remove an identity. Actual TiviMate favorites cannot be migrated remotely; never assign a removed stream's stable ID to an unrelated URL.

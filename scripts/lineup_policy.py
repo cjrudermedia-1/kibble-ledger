@@ -16,6 +16,7 @@ import taxonomy
 
 CONFIG=json.loads((Path(__file__).resolve().parent.parent/"config/lineup-policy.json").read_text())
 CAP=int(CONFIG["max_streams"])
+DEFAULT_CAP=int(CONFIG.get("default_streams",1))
 EN_PREFIX=re.compile(r"^\s*(?:\[EN\]|\(EN\)|EN(?=\s|[:|_-]))[\s:|_-]*",re.I)
 LOOP_PREFIX=re.compile(r"^\s*(?:24\s*[/x×]\s*7|24-7)\s*[:|_-]?\s*",re.I)
 QUALITY=re.compile(r"(?<!\w)(?:\d{3,4}p|[248]k|uhd\d*|fhd\d*|hd\d*|sd\d*|hevc|h\.?26[45])(?=\b|[^A-Za-z0-9])",re.I)
@@ -224,6 +225,48 @@ def identity(entry,raw=None,decision=None,guide_info=None):
         k+=":"+local["call_sign"].casefold()
     return "name:"+k+":"+reg
 
+PRIORITY={keytext(n) for n in CONFIG["priority_networks"]}
+MOVIES={keytext(n) for n in CONFIG["us_movie_networks"]}
+US_SPORTS={keytext(n) for n in CONFIG["us_sport_networks"]}
+
+def family_limit(identity_key,rows,raw_by_key,decisions,guide_map):
+    """One stable stream by default; backup slots require positive evidence."""
+    if identity_key.startswith("loop:"):
+        return DEFAULT_CAP,"continuous programme"
+    for _,e in rows:
+        k=e.url.split("|",1)[0]
+        raw=raw_by_key.get(k,e)
+        d=decisions.get(e.attr("tvg-id"),{})
+        g=d.get("source_group",raw.attr("group-title"))
+        category=str(d.get("category") or e.attr("group-title"))
+        published_group=e.attr("group-title")
+        info=guide_map.get(k,{}) or {}
+        if loop(raw.name,g):continue
+        if category in ("Local Stations - Kansas City","Local Stations - Wichita") or published_group in ("Local Stations - Kansas City","Local Stations - Wichita") or d.get("geography",{}).get("dma") in ("Kansas City","Wichita"):
+            return CAP,"priority local market"
+        # An always-on channel temporarily airing a live match does not gain
+        # a backup slot unless its underlying channel qualifies separately.
+        if (taxonomy.is_event_name(raw.name) or (e.attr("x-event-feed")=="yes" and e.attr("x-event-status") in ("upcoming","in_progress","delayed"))) and published_group.startswith("Live:"):
+            return CAP,"live event"
+        name=clean(raw.name,e.attr("source"))
+        n=keytext(re.sub(r"\b(?:west|east|eastern|pacific)\b"," ",name,flags=re.I))
+        network=NETWORKS.get(n,n)
+        reg=country(raw.attr("tvg-id"))
+        guide_reg=country(info.get("guide_id","")) if info.get("verified") else ""
+        foreign=reg in COUNTRIES or guide_reg in COUNTRIES or bool(REGION.search(name) or REGION.search(g) or FOREIGN_PREFIX.search(name))
+        if foreign:continue
+        if identity_key.startswith("station:") or category.startswith("Local Stations"):
+            continue  # non-priority-market affiliates are singletons
+        if identity_key.startswith("network:"):
+            network=identity_key.split(":")[1]
+        if network in PRIORITY:return CAP,"popular US network"
+        if network in MOVIES or n in MOVIES:return CAP,"US movie network"
+        if category.startswith("Sports") or published_group.startswith(("Sports","Live:")):
+            known=network in US_SPORTS or n in US_SPORTS or any(n.startswith(s+" ") for s in US_SPORTS if s not in {"fox sports","nbc sports","espn"})
+            us=(reg=="us" or guide_reg=="us" or bool(re.search(r"\b(?:US|USA|United States)\b",raw.name+" "+g,re.I)) or d.get("geography",{}).get("country")=="US")
+            if known or us:return CAP,"US sports network"
+    return DEFAULT_CAP,"standard channel"
+
 def select(items,raw_by_key,decisions,guide_map,health,previous,now=None):
     now=time.time() if now is None else now
     by=defaultdict(list)
@@ -246,18 +289,47 @@ def select(items,raw_by_key,decisions,guide_map,health,previous,now=None):
         d=decisions.get(e.attr("tvg-id"),{})
         by[identity(e,raw,d,guide_map.get(key(e),{}))].append((order,e))
     kept=[]; dropped={}; families=[]
+    def reliable(e):
+        rec=health.get(key(e),{});h=rec.get("h","")
+        return e.attr("group-title")!="Not Working" and h.endswith("PPP") and now-float(rec.get("ok",0))<=7200
+    def sustained_failure(e):
+        rec=health.get(key(e),{});h=rec.get("h","")
+        return h.endswith("FF") or (e.attr("group-title")=="Not Working" and now-float(rec.get("ok",0))>=24*3600)
+    def priority_real(e):
+        info=guide_map.get(key(e),{}) or {}
+        return bool(info.get("verified") and info.get("current_real_until"))
     for identity_key,rows in by.items():
         rows.sort(key=lambda item:(quality(item[1]),-item[0],key(item[1])),reverse=True)
-        winners=rows[:1]
-        if len(rows)>1 and CAP>1:
-            first=rows[0][1]; best=rows[1][1]; q=quality(best)
-            independent=[x for x in rows[1:] if host(x[1])!=host(first) and quality(x[1])[:3]==q[:3]
+        cap,cap_reason=family_limit(identity_key,rows,raw_by_key,decisions,guide_map)
+        incumbents=[x for x in rows if key(x[1]) in previous]
+        # Initial compaction ranks all existing copies. Subsequent cycles keep
+        # the selected incumbent(s), even when a different stream scores higher.
+        winners=incumbents[:cap]
+        for i,incumbent in enumerate(winners):
+            e=incumbent[1]
+            if not sustained_failure(e):continue
+            alternatives=[x for x in rows if x not in winners and reliable(x[1])]
+            if alternatives:
+                # Preserve the existing priority-network real-guide preference.
+                if keytext(clean(e.name,e.attr("source"))) in {"fox","cw","the cw"} and priority_real(e):
+                    alternatives=[x for x in alternatives if priority_real(x[1])]
+                if alternatives:winners[i]=alternatives[0]
+        if not winners:winners=rows[:1]
+        while len(winners)<cap:
+            remaining=[x for x in rows if x not in winners]
+            if not remaining:break
+            first=winners[0][1]; best=remaining[0][1]; q=quality(best)
+            independent=[x for x in remaining if host(x[1])!=host(first) and quality(x[1])[:3]==q[:3]
                          and quality(x[1])[3]>=q[3]-.15]
-            winners.append(independent[0] if independent else rows[1])
+            candidate=independent[0] if independent else remaining[0]
+            # Do not add a known failing or unchecked backup merely to fill a slot.
+            if candidate[1].attr("group-title")=="Not Working" or not health.get(key(candidate[1]),{}).get("h","").endswith("P"):
+                break
+            winners.append(candidate)
         retained={key(e) for _,e in winners}
         kept.extend(winners)
         if len(rows)>len(winners):
-            sample={"identity":identity_key,"before":len(rows),"kept":[{"id":e.attr("tvg-id"),"name":e.name,"source":e.attr("source")} for _,e in winners],"removed":[]}
+            sample={"identity":identity_key,"cap":cap,"cap_reason":cap_reason,"before":len(rows),"kept":[{"id":e.attr("tvg-id"),"name":e.name,"source":e.attr("source")} for _,e in winners],"removed":[]}
             for _,e in rows:
                 if key(e) not in retained:
                     dropped[key(e)]=identity_key

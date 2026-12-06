@@ -61,8 +61,8 @@ def test():
         health[u]={"h":hist,"ok":99999,"metrics":{"startup_s":1,"speed_ratio":3}}
         rows.append((0,e))
     kept,removed,families=lp.select(rows,raw,decisions,{},health,set(),100000)
-    assert len(kept)==13,(len(kept),families)
-    assert len(removed)==5
+    assert len(kept)==12,(len(kept),families)
+    assert len(removed)==6
     names=[e.name for _,e in kept]
     assert "Syfy (East) HD2 USA" not in names
     assert "Syfy (West) HD (Alt)" not in names
@@ -84,4 +84,45 @@ def test():
     c=entry("ABC WABC 7.2","https://three.example.org/local","Local Stations","WABC-DT2.us")
     assert lp.identity(a,decision=d)!=lp.identity(c,decision=d)
     print("Lineup policy: region, language, sports exception, loop classification, stable feed cap and reliability ranking passed.")
-if __name__=="__main__":test()
+def test_priority_and_stickiness():
+    rows=[];raw={};decisions={};health={};previous=set()
+    def add(name,slug,group,tvg,h,prior=False,now=100000,ok=None,dma=""):
+        u="https://"+slug+".example.org/live";e=entry(name,u,group,tvg)
+        raw[u]=entry(name,u,group,tvg);run.set_attr(e,"tvg-id",run.stable_id(u))
+        d={"category":group,"source_group":group,"geography":{"dma":dma} if dma else {}}
+        decisions[e.attr("tvg-id")]=d
+        health[u]={"h":h,"ok":now-10 if ok is None else ok,"metrics":{"speed_ratio":5 if "new" in slug else 2}}
+        rows.append((0,e))
+        if prior:previous.add(u)
+        return u
+    old=add("24/7: Friends","old","Comedy","","PPPPPF",True)
+    new=add("EN 24/7 | Friends","new","Comedy","","PPPPPP")
+    add("MeTV","metv1","Classic TV","MeTV.us","PPP")
+    add("MeTV HD","metv2","Classic TV","MeTV.us","PPP")
+    add("HBO","hbo1","Movie Channels","HBO.us","PPP")
+    add("HBO HD","hbo2","Movie Channels","HBO.us","PPP")
+    add("Sky Sports Main Event","sky1","Sports - General Networks","Sky.uk","PPP")
+    add("Sky Sports Main Event HD","sky2","Sports - General Networks","Sky.uk","PPP")
+    add("ESPN","espn1","Sports - General Networks","ESPN.us","PPP")
+    add("ESPN HD","espn2","Sports - General Networks","ESPN.us","PPP")
+    add("ABC WABC","ny1","Local Stations","WABC.us","PPP")
+    add("ABC WABC HD","ny2","Local Stations","WABC.us","PPP")
+    add("NBC KSHB","kc1","Local Stations - Kansas City","KSHB.us","PPP",dma="Kansas City")
+    add("NBC KSHB HD","kc2","Local Stations - Kansas City","KSHB.us","PPP",dma="Kansas City")
+    add("24/7: Star Wars","loop1","Movie Channels","","PPP")
+    add("24/7: Star Wars HD","loop2","Movie Channels","","PPP")
+    kept,_,_=lp.select(rows,raw,decisions,{},health,previous,100000)
+    keys={e.url for _,e in kept}
+    assert old in keys and new not in keys
+    assert len(kept)==12,len(kept)
+    health[old]["h"]="PPPPFF"
+    kept,_,_=lp.select(rows,raw,decisions,{},health,previous,100000)
+    keys={e.url for _,e in kept}
+    assert new in keys and old not in keys
+    # No switch to a candidate with only one successful check.
+    health[new]["h"]="P"
+    kept,_,_=lp.select(rows,raw,decisions,{},health,previous,100000)
+    assert old in {e.url for _,e in kept}
+    print("Default singleton, priority exceptions, foreign sports singleton, and recording-safe incumbent failover passed.")
+
+if __name__=="__main__":test();test_priority_and_stickiness()

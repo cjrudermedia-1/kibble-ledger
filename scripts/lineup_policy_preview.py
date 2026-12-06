@@ -49,6 +49,9 @@ def main():
     assert all(not e.attr("group-title").lower().startswith("en -") for _,e in selected)
     summary={"baseline":len(existing),"after":len(selected),"removed_total":len(existing)-len(selected),
              "international":dict(excluded),"duplicates_removed":len(dropped),"families_capped":len(families),
+             "caps_by_reason":dict(collections.Counter(f["cap_reason"] for f in families)),
+             "singleton_family_removals":sum(len(f["removed"]) for f in families if f["cap"]==1),
+             "two_slot_family_removals":sum(len(f["removed"]) for f in families if f["cap"]==2),
              "EN_or_loop_prefix_normalized":renamed,"category_changes":len(moves),"before_groups":dict(before_groups),
              "after_groups":dict(after_groups),"raw_source_matches":sum(e.url.split("|",1)[0] in raw for e in existing),
              "syfy_comedy_central":[f for f in families if "syfy" in f["identity"] or "comedy central" in f["identity"]],

@@ -1,0 +1,5 @@
+# Additional lineup compaction
+
+Published continuous television and movie titles end in (24/7). Continuous movie collections and series are grouped separately; music and ambient feeds retain their specialized groups, and temporarily failed feeds retain Not Working. EN provider groups must not escape canonical classification. Internally the old prefix format remains recognized to preserve classification and existing IDs.
+
+The publication pass compares verified real XMLTV programme sequences over twelve hours, requiring at least three distinct titles and identical start/stop boundaries. It uses compatible brand and market evidence, and does not merge different known multiplexes, local stations or event slots based on programme coincidences. Showtime multiplex aliases and East/West defaults are normalized. Singleton and priority backup limits and incumbent protections remain unchanged. The read-only CI preview uses the exact digest-verified production guide from its frozen manifest; production uses the new candidate guide or the digest-verified previous guide on reuse. A shared movie alone is not evidence of a duplicate.

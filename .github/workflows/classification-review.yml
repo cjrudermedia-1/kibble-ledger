@@ -31,6 +31,13 @@ jobs:
           python3 scripts/test_event_epg.py
           python3 scripts/test_optimization.py
           python3 scripts/test_lineup_policy.py
+      - name: Obtain digest-verified published guide
+        run: |
+          mkdir -p work
+          rev=$(python3 -c 'import json; print(json.load(open(".schedule/publication.json"))["guide_commit"])')
+          git fetch -q --depth=1 origin "$rev"
+          git show "$rev:ledger.xml.gz" > work/previous-guide.xml.gz
+          python3 -c 'import hashlib,json; assert hashlib.file_digest(open("work/previous-guide.xml.gz","rb"),"sha256").hexdigest()==json.load(open(".schedule/publication.json"))["guide_sha256"]'
       - name: Channel cleanup preview (read only)
         env:
           EVENTS_OFFLINE: "1"
@@ -60,6 +67,13 @@ jobs:
         with:
           ref: ${{ github.event.pull_request.head.sha }}
           persist-credentials: false
+      - name: Obtain digest-verified published guide
+        run: |
+          mkdir -p work
+          rev=$(python3 -c 'import json; print(json.load(open(".schedule/publication.json"))["guide_commit"])')
+          git fetch -q --depth=1 origin "$rev"
+          git show "$rev:ledger.xml.gz" > work/previous-guide.xml.gz
+          python3 -c 'import hashlib,json; assert hashlib.file_digest(open("work/previous-guide.xml.gz","rb"),"sha256").hexdigest()==json.load(open(".schedule/publication.json"))["guide_sha256"]'
       - name: Read-only upstream guide preview and timing
         env:
           EVENTS_OFFLINE: "1"

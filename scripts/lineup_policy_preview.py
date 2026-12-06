@@ -11,6 +11,7 @@ def main():
     import argparse
     parser=argparse.ArgumentParser()
     parser.add_argument("--candidate")
+    parser.add_argument("--guide",default="work/previous-guide.xml.gz")
     args=parser.parse_args()
     original_text=run.OUTPUT.read_text(encoding="utf-8")
     existing=run.parse(original_text)
@@ -40,15 +41,18 @@ def main():
             newgroup=run.live_tv_group(d["category"])
             if newgroup!=oldgroup:moves.append({"id":e.attr("tvg-id"),"name":e.name,"old":oldgroup,"new":newgroup})
             run.set_attr(e,"group-title",newgroup)
-        n=lp.display_name(e.name)
+        run.set_attr(e,"group-title",lp.published_group(original.name,e.attr("group-title"),d))
+        n=lp.published_name(e.name,e.attr("source"),lp.loop(original.name,g))
         renamed+=n!=e.name;e.rename(n)
         kept.append((source_order.get(k,0),e))
-    selected,dropped,families=lp.select(kept,raw,decisions,guide,health,{e.url.split("|",1)[0] for e in existing})
+    schedules=lp.guide_evidence(kept,args.guide)
+    selected,dropped,families=lp.select(kept,raw,decisions,guide,health,{e.url.split("|",1)[0] for e in existing},schedules=schedules)
     after_groups=collections.Counter(e.attr("group-title") for _,e in selected)
-    assert all(not lp.EN_PREFIX.match(e.name) for _,e in selected)
+    assert all(not lp.EN_PREFIX.match(e.name) and not lp.LOOP_PREFIX.match(e.name) for _,e in selected)
     assert all(not e.attr("group-title").lower().startswith("en -") for _,e in selected)
     summary={"baseline":len(existing),"after":len(selected),"removed_total":len(existing)-len(selected),
              "international":dict(excluded),"duplicates_removed":len(dropped),"families_capped":len(families),
+             "schedule_fingerprints":len(schedules),
              "caps_by_reason":dict(collections.Counter(f["cap_reason"] for f in families)),
              "singleton_family_removals":sum(len(f["removed"]) for f in families if f["cap"]==1),
              "two_slot_family_removals":sum(len(f["removed"]) for f in families if f["cap"]==2),

@@ -137,4 +137,35 @@ def test_priority_and_stickiness():
     assert lp.identity(entry("TCM (West)","https://one.example.org/test"))!=lp.identity(entry("TCM (East)","https://two.example.org/test"))
     print("Default singleton, priority exceptions, foreign sports singleton, recording-safe incumbent failover and observed aliases passed.")
 
-if __name__=="__main__":test();test_priority_and_stickiness()
+def test_epg_and_display():
+    import gzip
+    import tempfile
+    from pathlib import Path
+    assert lp.published_name("24/7: Fast and Furious Movies")=="Fast and Furious Movies (24/7)"
+    assert lp.published_name("Friends (24/7)")=="Friends (24/7)"
+    assert lp.loop_key("Friends (24/7)")==lp.loop_key("24/7: Friends")
+    assert lp.published_name("PBS [Not 24/7]")=="PBS [Not 24/7]"
+    assert lp.published_group("24/7: Friends","Comedy",{"category":"Comedy"})=="24/7 - Series"
+    assert lp.published_group("24/7: Fast and Furious Movies","Movie Channels",{"category":"Movie Channels"})=="24/7 - Movies"
+    assert lp.published_group("CNN","EN - News",{"category":"News"})=="News"
+    assert lp.identity(entry("Showtime Extreme (East)","https://a.example.org/1"))==lp.identity(entry("Showtime Extreme","https://b.example.org/1"))
+    assert lp.identity(entry("Showtime FamilyZone (East)","https://a.example.org/2"))==lp.identity(entry("Showtime Family (East)","https://b.example.org/2"))
+    assert lp.identity(entry("Showtime Extreme (West)","https://a.example.org/3"))!=lp.identity(entry("Showtime Extreme (East)","https://b.example.org/3"))
+    a=entry("Example TV","https://a.example.org/4","Entertainment","a")
+    b=entry("Example Television","https://b.example.org/4","Entertainment","b")
+    c=entry("Unrelated Channel","https://c.example.org/4","Entertainment","c")
+    rows=[(0,a),(0,b),(0,c)]
+    guides={e.url:{"verified":True,"guide_id":"Example.us"} for e in (a,b,c)}
+    health={e.url:{"h":"PPP","ok":100000} for e in (a,b,c)}
+    kept,removed,_=lp.select(rows,{}, {},guides,health,{a.url},100000,schedules={"a":"same","b":"same","c":"same"})
+    assert len(kept)==2 and b.url in removed and c.url not in removed
+    assert len(lp.select(rows,{}, {},guides,health,{a.url},100000,schedules={"a":"one","b":"two","c":"one"})[0])==3
+    with tempfile.TemporaryDirectory() as tmp:
+        path=Path(tmp)/"guide.gz"
+        xml="<tv>"+''.join(f'<programme channel="{cid}" start="202601010{i}0000 +0000" stop="202601010{i+1}0000 +0000"><title>Film {i}</title></programme>' for cid in ("a","b") for i in range(3))+"</tv>"
+        with gzip.open(path,"wt") as f:f.write(xml)
+        sig=lp.schedule_fingerprints(path,{"a","b"},1767225600)
+        assert sig["a"]==sig["b"]
+    print("Final naming, continuous groups, Showtime multiplex aliases and multi-programme EPG duplicate evidence passed.")
+
+if __name__=="__main__":test();test_priority_and_stickiness();test_epg_and_display()

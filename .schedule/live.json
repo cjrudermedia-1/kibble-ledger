@@ -179,6 +179,26 @@
 "title": "F1 Grand Prix Sunday",
 "verified": true
 },
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40072.ts": {
+"base": "Phoenix Suns (PXM)\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [
+"Arizona's Family 3TV",
+"Suns Live"
+],
+"confidence": 98,
+"event_id": "401937096",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-06T20:30:00+00:00",
+"programme_title": "Phoenix Suns @ Houston Rockets",
+"start": "2026-12-06T20:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-07T00:00:00+00:00",
+"title": "Phoenix Suns @ Houston Rockets",
+"verified": true
+},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/48858.ts": {
 "base": "DAZN 2 Spain\u24e7 FHD",
 "broadcast_match": "",
@@ -492,11 +512,11 @@
 "feed": false,
 "label": "Live: Rugby - United Rugby Championship",
 "method": "verified live guide",
-"programme_start": "2026-12-06T06:45:00+00:00",
+"programme_start": "2026-12-06T15:30:00+00:00",
 "programme_title": "United Rugby Championship",
-"start": "2026-12-06T06:45:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-06T08:30:00+00:00",
+"start": "2026-12-06T15:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-06T17:15:00+00:00",
 "title": "United Rugby Championship",
 "verified": true
 },
@@ -595,6 +615,26 @@
 "title": "Udinese at Juventus",
 "verified": true
 },
+"https://admin2.formaturamaxi.com.br/nba.m3u8": {
+"base": "Phoenix Suns vs Houston Rockets - Dec 06 (2:30 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Arizona's Family 3TV",
+"Suns Live"
+],
+"confidence": 98,
+"event_id": "401937096",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T20:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Phoenix Suns at Houston Rockets",
+"verified": true
+},
 "https://admin2.formaturamaxi.com.br/nfl2.m3u8": {
 "base": "Jacksonville Jaguars vs Chicago Bears - Dec 06 (12:00 PM CT) (Stream 2)",
 "broadcast_match": "",
@@ -688,6 +728,26 @@
 "status": "upcoming",
 "stop": "",
 "title": "Detroit Lions at Atlanta Falcons",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/nhl.m3u8": {
+"base": "San Jose Sharks vs Pittsburgh Penguins - Dec 06 (2:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC Sports BA",
+"NHL Net"
+],
+"confidence": 98,
+"event_id": "401892871",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "San Jose Sharks at Pittsburgh Penguins",
 "verified": true
 },
 "https://admin2.formaturamaxi.com.br/prem.m3u8": {
@@ -799,41 +859,7 @@
 "title": "CAF Champions League Soccer: Horoya AC vs. Pyramids FC",
 "verified": true
 },
-"https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=hGf2KZKKjzE3nxxqqohB": {
-"base": "PGA TOUR",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": true,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-06T19:10:00+00:00",
-"programme_title": "2025 Hero World Challenge - Final Round",
-"start": "2026-12-06T19:10:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-06T22:45:00+00:00",
-"title": "2025 Hero World Challenge - Final Round",
-"verified": true
-},
 "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=irjx_k-FaWiN86Yz1Sn-": {
-"base": "PGA TOUR",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-06T19:10:00+00:00",
-"programme_title": "2025 Hero World Challenge - Final Round",
-"start": "2026-12-06T19:10:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-06T22:45:00+00:00",
-"title": "2025 Hero World Challenge - Final Round",
-"verified": true
-},
-"https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=ZbzehsyvBPkA4ZhNeVrx": {
 "base": "PGA TOUR",
 "broadcast_match": "",
 "broadcast_networks": [],
@@ -857,6 +883,57 @@
 "confidence": 95,
 "event_id": "",
 "feed": true,
+"label": "Live: Golf - PGA Tour",
+"method": "verified live guide",
+"programme_start": "2026-12-06T19:10:00+00:00",
+"programme_title": "2025 Hero World Challenge - Final Round",
+"start": "2026-12-06T19:10:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-06T22:45:00+00:00",
+"title": "2025 Hero World Challenge - Final Round",
+"verified": true
+},
+"https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=bsSaydGPs-co12UmRY1b": {
+"base": "PGA TOUR",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": true,
+"label": "Live: Golf - PGA Tour",
+"method": "verified live guide",
+"programme_start": "2026-12-06T19:10:00+00:00",
+"programme_title": "2025 Hero World Challenge - Final Round",
+"start": "2026-12-06T19:10:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-06T22:45:00+00:00",
+"title": "2025 Hero World Challenge - Final Round",
+"verified": true
+},
+"https://jmp2.uk/stvp-GB300036IM": {
+"base": "PGA Tour",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Golf - PGA Tour",
+"method": "verified live guide",
+"programme_start": "2026-12-06T19:10:00+00:00",
+"programme_title": "2025 Hero World Challenge - Final Round",
+"start": "2026-12-06T19:10:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-06T22:45:00+00:00",
+"title": "2025 Hero World Challenge - Final Round",
+"verified": true
+},
+"https://jmp2.uk/stvp-KRBD3100007WB": {
+"base": "PGA Tour",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
 "label": "Live: Golf - PGA Tour",
 "method": "verified live guide",
 "programme_start": "2026-12-06T19:10:00+00:00",
@@ -1113,6 +1190,26 @@
 "title": "Parma at AC Milan",
 "verified": true
 },
+"https://khala.futvivosk.com/global/disney28/index.m3u8?token=c45aafacbe6281b6729ff303555fe1722d8817d9-dd-1796562012-1796508012": {
+"base": "[LaLiga] Atl\u00e9tico Madrid vs Real Betis | Disney + (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN Deportes",
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882784",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Real Betis at Atl\u00e9tico Madrid",
+"verified": true
+},
 "https://khala.futvivosk.com/global/disney4/index.m3u8?token=adf0fc3391f78f405060d3d20fef6e24896c4f7e-af-1796562011-1796508011": {
 "base": "[2. Bundesliga] St. Pauli vs Heidenheim | Disney + (STRMXHD)",
 "broadcast_match": "",
@@ -1246,6 +1343,26 @@
 "title": "Fulham at Everton",
 "verified": true
 },
+"https://khala.futvivosk.com/global/espn2/index.m3u8?token=9909730f9dfd2b219615595094b637c20fda6499-78-1796562013-1796508013": {
+"base": "[LaLiga] Atl\u00e9tico Madrid vs Real Betis | ESPN 2 (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN Deportes",
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882784",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Real Betis at Atl\u00e9tico Madrid",
+"verified": true
+},
 "https://khala.futvivosk.com/global/espn2/index.m3u8?token=a5b0d07ab9b6a8707e28372e2c04989216ade937-0b-1796562016-1796508016": {
 "base": "[Bundesliga] Schalke 04 vs Borussia Dortmund | ESPN 2 (STRMXHD)",
 "broadcast_match": "",
@@ -1302,6 +1419,26 @@
 "status": "upcoming",
 "stop": "",
 "title": "Udinese at Juventus",
+"verified": true
+},
+"https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=6f30278125113575d3110613a4ff41204b81fcb2-c3-1796562013-1796508013": {
+"base": "[LaLiga] Atl\u00e9tico Madrid vs Real Betis | ESPN 2 AR (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN Deportes",
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882784",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Real Betis at Atl\u00e9tico Madrid",
 "verified": true
 },
 "https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=da065f1ac36a685a3c041b0eb29ef9456f22cfd2-19-1796562009-1796508009": {
@@ -1478,6 +1615,26 @@
 "title": "Real Madrid at Athletic Club",
 "verified": true
 },
+"https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=a934fb331c86c80049ec68b266c0d75b190eb072-ad-1796562013-1796508013": {
+"base": "[LaLiga] Atl\u00e9tico Madrid vs Real Betis | ESPN Deportes (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN Deportes",
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882784",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Real Betis at Atl\u00e9tico Madrid",
+"verified": true
+},
 "https://khala.futvivosk.com/global/espnplus1/index.m3u8?token=2be6967b724bbaca3fb3294134a7b7d699c0504e-13-1796562012-1796508012": {
 "base": "[LaLiga] Osasuna vs Elche | ESPN + (STRMXHD)",
 "broadcast_match": "",
@@ -1538,6 +1695,46 @@
 "title": "Valencia at Getafe",
 "verified": true
 },
+"https://khala.futvivosk.com/global/espnplus4/index.m3u8?token=343cb39fc7aa3329e1d52d7999ab8fd999a608d3-7d-1796562013-1796508013": {
+"base": "[LaLiga] Atl\u00e9tico Madrid vs Real Betis | ESPN + (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN Deportes",
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882784",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Real Betis at Atl\u00e9tico Madrid",
+"verified": true
+},
+"https://khala.futvivosk.com/global/nba1/index.m3u8?token=9b1a13d1ffb14711cfbedb5455612e22139892f2-ee-1796562020-1796508020": {
+"base": "[NBA] Phoenix Suns vs Houston Rockets | NBA League Pass 1 (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Arizona's Family 3TV",
+"Suns Live"
+],
+"confidence": 98,
+"event_id": "401937096",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T20:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Phoenix Suns at Houston Rockets",
+"verified": true
+},
 "https://khala.futvivosk.com/global/telemundo/index.m3u8?token=6673499b4ef54f424f6f72e0488c4f23b7e97f14-70-1796562016-1796508016": {
 "base": "[Bundesliga] Schalke 04 vs Borussia Dortmund | Telemundo (STRMXHD)",
 "broadcast_match": "",
@@ -1579,6 +1776,23 @@
 },
 "https://live-manifest.production-public.tubi.io/live/5efa4318-2569-4979-97b9-ad984427ba37/playlist.m3u8": {
 "base": "PGA TOUR",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Golf - PGA Tour",
+"method": "verified live guide",
+"programme_start": "2026-12-06T19:10:00+00:00",
+"programme_title": "2025 Hero World Challenge - Final Round",
+"start": "2026-12-06T19:10:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-06T22:45:00+00:00",
+"title": "2025 Hero World Challenge - Final Round",
+"verified": true
+},
+"https://pb-783hpus5r91wv.akamaized.net/playlist.m3u8": {
+"base": "PGA Tour (1080p) [Geo-blocked]",
 "broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 95,
@@ -1911,6 +2125,26 @@
 "status": "upcoming",
 "stop": "2026-12-06T14:00:00+00:00",
 "title": "EFL Championship",
+"verified": true
+},
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89082": {
+"base": "[NBA] PHOENIX SUNS",
+"broadcast_match": "",
+"broadcast_networks": [
+"Arizona's Family 3TV",
+"Suns Live"
+],
+"confidence": 98,
+"event_id": "401937096",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-06T20:30:00+00:00",
+"programme_title": "Phoenix Suns @ Houston Rockets",
+"start": "2026-12-06T20:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-07T00:00:00+00:00",
+"title": "Phoenix Suns @ Houston Rockets",
 "verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/2184": {
@@ -2317,6 +2551,26 @@
 "title": "F1 Grand Prix Sunday",
 "verified": true
 },
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89082": {
+"base": "NBA Phoenix Suns",
+"broadcast_match": "",
+"broadcast_networks": [
+"Arizona's Family 3TV",
+"Suns Live"
+],
+"confidence": 98,
+"event_id": "401937096",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-06T20:30:00+00:00",
+"programme_title": "Phoenix Suns @ Houston Rockets",
+"start": "2026-12-06T20:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-07T00:00:00+00:00",
+"title": "Phoenix Suns @ Houston Rockets",
+"verified": true
+},
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89090": {
 "base": "Premier Sports 2 HD UK",
 "broadcast_match": "",
@@ -2351,6 +2605,26 @@
 "status": "upcoming",
 "stop": "",
 "title": "Torino at Genoa",
+"verified": true
+},
+"https://tedesco.formaturamaxi.com.br/nba.m3u8": {
+"base": "Phoenix Suns vs Houston Rockets - Dec 06 (2:30 PM CT) (Stream 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Arizona's Family 3TV",
+"Suns Live"
+],
+"confidence": 98,
+"event_id": "401937096",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T20:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Phoenix Suns at Houston Rockets",
 "verified": true
 },
 "https://tedesco.formaturamaxi.com.br/nbcsn.m3u8": {
@@ -2466,6 +2740,46 @@
 "status": "upcoming",
 "stop": "",
 "title": "Washington Commanders at Tennessee Titans",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/5010.ts": {
+"base": "NHL: PITTSBURGH PENGUINS 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC Sports BA",
+"NHL Net"
+],
+"confidence": 98,
+"event_id": "401892871",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: San Jose Sharks at Pittsburgh Penguins at 12/06/2026 2:00 PM CT",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/5011.ts": {
+"base": "NHL: SAN JOSE SHARKS 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC Sports BA",
+"NHL Net"
+],
+"confidence": 98,
+"event_id": "401892871",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: San Jose Sharks at Pittsburgh Penguins at 12/06/2026 2:00 PM CT",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/5022.ts": {

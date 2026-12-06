@@ -8,7 +8,12 @@ import lineup_policy as lp
 import events
 
 def main():
-    existing=run.parse(run.OUTPUT.read_text(encoding="utf-8"))
+    import argparse
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--candidate")
+    args=parser.parse_args()
+    original_text=run.OUTPUT.read_text(encoding="utf-8")
+    existing=run.parse(original_text)
     raw={}; source_order={}
     sources=run.read_sources()
     for i,(title,url) in enumerate(sources):
@@ -51,5 +56,9 @@ def main():
     out=Path("work/lineup-policy-preview");out.mkdir(parents=True,exist_ok=True)
     (out/"summary.json").write_text(json.dumps(summary,indent=2,ensure_ascii=False))
     (out/"details.json").write_text(json.dumps({"excluded":examples,"duplicates":families,"moves":moves},ensure_ascii=False))
+    if args.candidate:
+        candidate=Path(args.candidate);candidate.parent.mkdir(parents=True,exist_ok=True)
+        selected.sort(key=lambda row:(categories.sort_key(row[1].attr("group-title")),categories.name_key(row[1].name),row[0]))
+        candidate.write_text(original_text.splitlines()[0]+"\n"+"\n".join(e.render() for _,e in selected)+"\n")
     print(json.dumps(summary,indent=2,ensure_ascii=False))
 if __name__=="__main__":main()

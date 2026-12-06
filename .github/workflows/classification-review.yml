@@ -63,7 +63,10 @@ jobs:
       - name: Read-only upstream guide preview and timing
         env:
           EVENTS_OFFLINE: "1"
-        run: time python3 scripts/snapshot_audit.py --refresh-guide --out work/guide-preview
+        run: |
+          python3 scripts/lineup_policy_preview.py --candidate work/policy-candidate.m3u
+          time python3 scripts/snapshot_audit.py --playlist work/policy-candidate.m3u --refresh-guide --out work/guide-preview
+          rm -f work/policy-candidate.m3u
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         if: always()
         with:

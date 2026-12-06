@@ -1522,6 +1522,8 @@ def _live_pass(prep: dict, merged: list, results: dict) -> dict[str, dict]:
             if norm(events.taxonomy.plain_name(events.central_label(e.name,now))) != norm(events.taxonomy.plain_name(events.central_label(prev["base"],now))):
                 prev=None
         decision = prep.get("decisions",{}).get(stable_id(key),{})
+        if lineup_policy.loop(e.name,decision.get("source_group","")):
+            continue  # continuous programme loops are never verified live fixtures
         ev = events.find_event(e.name, listings.get(key), sched, now, decision.get("source_group",""))
         include = ended = False
         if ev and ev.get("verified") and ev.get("confidence",0) >= 95:

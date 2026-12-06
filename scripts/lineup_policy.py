@@ -19,7 +19,7 @@ CAP=int(CONFIG["max_streams"])
 EN_PREFIX=re.compile(r"^\s*(?:\[EN\]|\(EN\)|EN(?=\s|[:|_-]))[\s:|_-]*",re.I)
 LOOP_PREFIX=re.compile(r"^\s*(?:24\s*[/x×]\s*7|24-7)\s*[:|_-]?\s*",re.I)
 QUALITY=re.compile(r"(?<!\w)(?:\d{3,4}p|[248]k|uhd\d*|fhd\d*|hd\d*|sd\d*|hevc|h\.?26[45])(?=\b|[^A-Za-z0-9])",re.I)
-FLAGS=re.compile(r"\[\s*(?:geo.blocked|not\s+24/7|offline|online)\s*\]|\(\s*(?:alt(?:ernate)?|backup|stream\s+\d+|source\s+\d+)\s*\)",re.I)
+FLAGS=re.compile(r"\[\s*(?:geo.blocked|not\s+24/7|offline|online)\s*\]|\(\s*(?:alt(?:ernate)?|backup|bkup|stream\s+\d+|source\s+\d+|epg)\s*\)",re.I)
 COUNTRIES=set("uk gb ca au nz ie mx ar br cl co pe ve uy py bo ec cr do cu gt hn ni pa sv es fr de it pt nl be ch at pl ru ua ro hu cz sk si hr rs ba bg gr tr se no dk fi is in pk bd lk np af ir iq sa ae qa om kw bh jo lb sy ps il eg ma dz tn ly sd et ng gh ke za zw cn hk tw jp kr kp vn th my sg id ph kh la mm mn kz uz ge am az by lt lv ee cy mt lu mc ad md al mk za latam eu".split())
 LANG_GROUP=re.compile(r"^\s*(?:es|spa|esp|fr|fre|fra|de|ger|du|nl|por|pt|hin|hi|ar|ara|it|ru|tr|pl|zh|cn|ko|ja|jp|ur|pa|bn|ta|te|vi|th)\s*[-:|]",re.I)
 LANG_WORDS=re.compile(r"\b(?:en espa[nñ]ol|espa[nñ]ol|spanish|hindi|arabic|portuguese|french|german|italian|russian|korean|japanese|mandarin|cantonese|urdu|punjabi|bengali|tamil|telugu|vietnamese|turkish|polish)\b",re.I)
@@ -41,7 +41,7 @@ NETWORKS={
  "hbo signature":"hbo signature","hbo comedy":"hbo comedy","hbo zone":"hbo zone",
  "showtime":"showtime","starz":"starz","cinemax":"cinemax",
  "hallmark channel":"hallmark channel","hallmark":"hallmark channel",
- "history":"history","history channel":"history","a e":"a e","ae":"a e",
+ "history":"history","history channel":"history","a e":"a e","a and e":"a e","ae":"a e",
  "food network":"food network","hgtv":"hgtv","tlc":"tlc","bravo":"bravo",
  "lifetime":"lifetime","e":"e","e entertainment":"e",
  "discovery channel":"discovery channel","discovery":"discovery channel",
@@ -86,6 +86,8 @@ def clean(name,source=""):
     n=re.sub(r"^\s*(?:US|USA|United States)\s*[:|_-]\s*","",n,flags=re.I)
     n=re.sub(r"\s*\(\s*(?:US|USA|United States)\s*\)\s*$"," ",n,flags=re.I)
     n=re.sub(r"\s+(?:USA|United States)\s*$"," ",n,flags=re.I)
+    if not LOOP_PREFIX.match(n):
+        n=re.sub(r"\s+(?:US|EPG)\s*$"," ",n,flags=re.I)
     return " ".join(n.split())
 
 def loop_key(name,source=""):
@@ -97,7 +99,14 @@ def loop_key(name,source=""):
         "the a team":"the a team","the fresh prince of belair":"fresh prince of bel air",
         "dr who":"doctor who","ink masters":"ink master","star trek 1966":"star trek the original series",
         "v 2009":"v 2009","the ren and stimpy show":"the ren and stimpy show"}
-    return aliases.get(n,n)
+    n=aliases.get(n,n)
+    films={"a nightmare on elm street","austin powers","back to the future","beverly hills cop",
+           "despicable me","die hard","ghostbusters","harry potter","home alone","ice age",
+           "indiana jones","john wick","jurassic park","mad max","night at the museum",
+           "planet of the apes","rocky","shrek","toy story","the matrix","the lord of the rings"}
+    if n.endswith(" movies") and n[:-7] in films:n=n[:-7]
+    if n=="avenger movies":n="avengers movies"
+    return n
 LOOP_GENRES={}
 for category,titles in CONFIG["loop_genres"].items():
     for title in titles:
@@ -196,6 +205,15 @@ def identity(entry,raw=None,decision=None,guide_info=None):
             if station:network+=":"+station.casefold()
         return "network:"+network+":"+feed+":"+reg
     k=keytext(name)
+    # Explicit affiliate call sign, network and subchannel (where given) are
+    # stronger than a provider's market-prefix spelling. Never merge services
+    # on different digital subchannels or different network affiliations.
+    if str(decision.get("category","")).startswith("Local Stations") or re.search(r"\blocal\b",group,re.I):
+        station=re.search(r"\b(ABC|CBS|NBC|FOX|PBS|CW|MNT|MY|IND|ION)\s+([KW][A-Z]{3})(?:[- ](?:DT|TV|LD|CD))?(?=\b)",name,re.I)
+        if station and station[2].upper()!="WEST":
+            sub=re.search(r"(?:\b\d{1,2}\.(\d{1,2})\b|(?:-DT|-LD|-CD)(\d+)\b)",name+" "+raw.attr("tvg-id"),re.I)
+            number=(sub[1] or sub[2]) if sub else "1"
+            return "station:"+station[1].casefold()+":"+station[2].casefold()+":"+number
     # Generic placeholders/numbered channels may have unrelated programming.
     if not k or re.fullmatch(r"(?:channel|tv|stream|feed|live|event|sports?)\s*\d*",k):
         return "unique:"+entry.url.split("|",1)[0]

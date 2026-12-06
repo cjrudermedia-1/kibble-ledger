@@ -96,6 +96,18 @@ def write_json(path,obj):
     path.parent.mkdir(parents=True,exist_ok=True)
     path.write_text(json.dumps(obj,sort_keys=True,separators=(",",":"))+"\n")
 
+def expired_real_keys(prep, selected, oldmap, now):
+    affected=set()
+    for _,e in run.prep_entries(prep):
+        key=e.url.split("|",1)[0]
+        if key not in selected:continue
+        prior=oldmap.get(key,{})
+        coverage=events.parse_iso(prior.get("current_real_until",""))
+        priority=guide.priority_network(e.name,e.attr("tvg-id"))
+        if (priority or prior.get("verified")) and (not coverage or coverage<=now):
+            affected.add(key)
+    return affected
+
 def execute(work):
     work=Path(work)
     prep=json.loads((work/"prep.json").read_text())
@@ -115,14 +127,11 @@ def execute(work):
     # A missing/invalid cache or expired evidence causes a full rebuild.
     inventory=set(oldplan.get("emitted",[])) if old_ok and "emitted" in oldplan else previous
     mode,affected=choose_mode(oldplan if old_ok else {},gh,records,selected,inventory,oldmap,oldmeta,time.time())
-    # A priority network's missing real coverage must be retried promptly.
-    now=events.utcnow()
+    # Refresh selected channels whose previously verified real coverage expired,
+    # not just priority networks. Otherwise unchanged identities can degrade to
+    # generic coverage until the next full refresh.
     if mode!="full":
-        for _,e in run.prep_entries(prep):
-            if guide.priority_network(e.name,e.attr("tvg-id")):
-                key=e.url.split("|",1)[0]
-                coverage=events.parse_iso(oldmap.get(key,{}).get("current_real_until",""))
-                if not coverage or coverage<=now:affected.add(key)
+        affected.update(expired_real_keys(prep, selected, oldmap, events.utcnow()))
         if affected:mode="incremental"
     run.log(f"guide plan: {mode}; {len(selected)} likely publishable; {len(affected)} identities to refresh")
     if mode=="reuse":return False

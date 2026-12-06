@@ -66,11 +66,16 @@ def main():
         # proposed candidate, keeping any rejected legacy entries in the audit.
         candidate=directory/"candidate.m3u"
         candidate_entries=[e for e in entries if run.input_safety.public_url(e.url.split("|",1)[0]) and e.name and e.attr("group-title")]
-        rejected=[e.attr("tvg-id") for e in entries if e not in candidate_entries]
+        accepted={e.attr("tvg-id") for e in candidate_entries}
+        rejected=[e.attr("tvg-id") for e in entries if e.attr("tvg-id") not in accepted]
         if rejected:
             print("Legacy entries rejected by publication hygiene:",json.dumps(rejected))
         header=raw.decode("utf-8-sig").splitlines()[0]
         candidate.write_text(header+"\n"+"\n".join(e.render() for e in candidate_entries)+"\n",encoding="utf-8")
+        # The current public playlist may contain final Live event metadata.
+        # Exercise the same final overlay as production before strict validation.
+        import event_epg
+        event_epg.overlay(candidate,gd.GUIDE_OUTPUT,prune=True)
         pair_validation=vp.validate(candidate,gd.GUIDE_OUTPUT,strict=True)
         pair_validation["legacy_entries_rejected"]=len(rejected)
         candidate.unlink()

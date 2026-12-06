@@ -1,4 +1,40 @@
 {
+"http://193.47.62.50/hls/FTTTTA.m3u8": {
+"base": "Heerenveen vs SC Cambuur [6:15 AM CT]",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401875524",
+"feed": true,
+"label": "Live: Soccer - Eredivisie",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T11:15:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "SC Cambuur at Heerenveen",
+"verified": true
+},
+"http://193.47.62.50/hls/FTTTTAAAAA.m3u8": {
+"base": "Genoa vs Torino [6:30 AM CT]",
+"broadcast_match": "",
+"broadcast_networks": [
+"CBSSN"
+],
+"confidence": 98,
+"event_id": "401875017",
+"feed": true,
+"label": "Live: Soccer - Serie A",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T11:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Torino at Genoa",
+"verified": true
+},
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5de94dacb394a300099fa22a/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2ac630-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=6c2b7359-0375-4f34-996b-4fb9429ead78": {
 "base": "PGA Tour",
 "broadcast_match": "",
@@ -48,23 +84,6 @@
 "status": "upcoming",
 "stop": "2026-12-06T14:00:00+00:00",
 "title": "EFL Championship",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/102248.ts": {
-"base": "SKY Sport 2 NZ\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Racing - Formula 2",
-"method": "verified live guide",
-"programme_start": "2026-12-06T09:10:00+00:00",
-"programme_title": "FIA Formula 2 Championship",
-"start": "2026-12-06T09:10:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-06T10:30:00+00:00",
-"title": "FIA Formula 2 Championship",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/104698.ts": {
@@ -319,25 +338,6 @@
 "title": "NFL (T26/27): Cleveland Browns - Cincinnati Bengals",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/48881.ts": {
-"base": "DAZN 2 Spain\u24e7 FHD HEVC",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fox"
-],
-"confidence": 98,
-"event_id": "401873095",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-06T18:00:00+00:00",
-"programme_title": "NFL (T26/27): New York Giants - San Francisco 49ers",
-"start": "2026-12-06T18:00:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-06T21:30:00+00:00",
-"title": "NFL (T26/27): New York Giants - San Francisco 49ers",
-"verified": true
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/63364.ts": {
 "base": "Arizona Cardinals (PXM)\u24e7",
 "broadcast_match": "",
@@ -395,25 +395,6 @@
 "title": "Buffalo Bills @ New England Patriots",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/63368.ts": {
-"base": "Carolina Panthers (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"CBS"
-],
-"confidence": 98,
-"event_id": "401873106",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-06T21:25:00+00:00",
-"programme_title": "Carolina Panthers @ Minnesota Vikings",
-"start": "2026-12-06T21:25:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-07T00:55:00+00:00",
-"title": "Carolina Panthers @ Minnesota Vikings",
-"verified": true
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/63369.ts": {
 "base": "Chicago Bears (PXM)\u24e7",
 "broadcast_match": "",
@@ -435,6 +416,25 @@
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/63370.ts": {
 "base": "Cincinnati Bengals (PXM)\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [
+"CBS"
+],
+"confidence": 98,
+"event_id": "401873097",
+"feed": false,
+"label": "Live: Football - NFL",
+"method": "schedule + guide",
+"programme_start": "2026-12-06T18:00:00+00:00",
+"programme_title": "Cincinnati Bengals @ Cleveland Browns",
+"start": "2026-12-06T18:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-06T21:30:00+00:00",
+"title": "Cincinnati Bengals @ Cleveland Browns",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/63371.ts": {
+"base": "Cleveland Browns (PXM)\u24e7",
 "broadcast_match": "",
 "broadcast_networks": [
 "CBS"
@@ -1100,25 +1100,6 @@
 "title": "Live NFL Bills @ Patriots",
 "verified": true
 },
-"https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88c/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODhjOjE3OTY1NjM4MDYxNjA6Y2RubGl2ZXR2LnR2OjIwOTFjZDRjODgyODE5NWIuYjgwNmNmOWYzZjc3ODhiMTRkMTE1ZWZjOWI5MDBkZjUzY2RlNTIzZmVkOTJkMTMxNDAxMDM2Y2UyMWMzOTcwYw": {
-"base": "Sky Sports Football",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fox"
-],
-"confidence": 98,
-"event_id": "401873095",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-06T17:30:00+00:00",
-"programme_title": "Live NFL 49ers @ Giants",
-"start": "2026-12-06T18:00:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-06T21:25:00+00:00",
-"title": "Live NFL 49ers @ Giants",
-"verified": true
-},
 "https://d10xbgdha1yz8s.cloudfront.net/10001/99991785/hls/playlist.m3u8?ads.xumo_channelId=99991785&ads._fw_ifa_type=&ads._fw_did=7e95810c-cd9d-4e00-9474-3cd739f8f335&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=BeInSportsESP&ads.csid=xumo_web_BeInSportsESP_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2642&ads.xumo_contentName=BeInSportsESP&ads.xumo_providerId=2642&ads.xumo_providerName=BeInSportsESP&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991785&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=": {
 "base": "beIN SPORTS XTRA en Espa\u00f1ol",
 "broadcast_match": "",
@@ -1189,6 +1170,23 @@
 "title": "CAF Champions League Soccer: Horoya AC vs. Pyramids FC",
 "verified": true
 },
+"https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=hGf2KZKKjzE3nxxqqohB": {
+"base": "PGA TOUR",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": true,
+"label": "Live: Golf - PGA Tour",
+"method": "verified live guide",
+"programme_start": "2026-12-06T19:10:00+00:00",
+"programme_title": "2025 Hero World Challenge - Final Round",
+"start": "2026-12-06T19:10:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-06T22:45:00+00:00",
+"title": "2025 Hero World Challenge - Final Round",
+"verified": true
+},
 "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=irjx_k-FaWiN86Yz1Sn-": {
 "base": "PGA TOUR",
 "broadcast_match": "",
@@ -1221,6 +1219,23 @@
 "status": "upcoming",
 "stop": "2026-12-06T18:00:00+00:00",
 "title": "Horoya AS vs Pyramids FC",
+"verified": true
+},
+"https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=ZbzehsyvBPkA4ZhNeVrx": {
+"base": "PGA TOUR",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Golf - PGA Tour",
+"method": "verified live guide",
+"programme_start": "2026-12-06T19:10:00+00:00",
+"programme_title": "2025 Hero World Challenge - Final Round",
+"start": "2026-12-06T19:10:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-06T22:45:00+00:00",
+"title": "2025 Hero World Challenge - Final Round",
 "verified": true
 },
 "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=x-K2owDfFfyQiRG1aYHx": {
@@ -2217,6 +2232,25 @@
 "title": "Horoya AS vs Pyramids FC",
 "verified": true
 },
+"https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615": {
+"base": "21:00 06/12 Everton vs Fulham | Bong da | Premier League | BLV BLV Xoi Gac | Main",
+"broadcast_match": "",
+"broadcast_networks": [
+"Peacock"
+],
+"confidence": 98,
+"event_id": "401879212",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T14:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Fulham at Everton",
+"verified": true
+},
 "https://pb-5pdyic0cu7tri.akamaized.net/NBA.m3u8": {
 "base": "The NBA Channel (1080p) [Geo-blocked]",
 "broadcast_match": "",
@@ -2818,40 +2852,6 @@
 "status": "upcoming",
 "stop": "2026-12-06T13:00:00+00:00",
 "title": "EFL Championship",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/2189": {
-"base": "Sky Sports F1 FHD2 UK",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Racing - Formula 2",
-"method": "verified live guide",
-"programme_start": "2026-12-06T09:10:00+00:00",
-"programme_title": "FIA Formula 2 Championship",
-"start": "2026-12-06T09:10:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-06T10:30:00+00:00",
-"title": "FIA Formula 2 Championship",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/2190": {
-"base": "Sky Sports F1 FHD UK",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Racing - Formula 2",
-"method": "verified live guide",
-"programme_start": "2026-12-06T09:10:00+00:00",
-"programme_title": "FIA Formula 2 Championship",
-"start": "2026-12-06T09:10:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-06T10:30:00+00:00",
-"title": "FIA Formula 2 Championship",
 "verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/3142": {

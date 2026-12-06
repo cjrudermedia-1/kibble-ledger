@@ -322,6 +322,14 @@ jobs:
           git fetch -q origin +refs/heads/main:refs/remotes/origin/main
           python3 scripts/publication_guard.py '${{ needs.fetch.outputs.revision }}' origin/main
 
+      - name: Obtain verified prior guide for schedule deduplication on reuse
+        if: needs.guide.outputs.built != 'true'
+        run: |
+          mkdir -p work
+          rev=$(python3 -c 'import json; print(json.load(open(".schedule/publication.json"))["guide_commit"])')
+          git fetch -q --depth=1 origin "$rev"
+          git show "$rev:ledger.xml.gz" > work/previous-guide.xml.gz
+          python3 -c 'import hashlib,json; assert hashlib.file_digest(open("work/previous-guide.xml.gz","rb"),"sha256").hexdigest()==json.load(open(".schedule/publication.json"))["guide_sha256"]'
       - name: Build candidate (read-only)
         env:
           GUIDE_URL: https://raw.githubusercontent.com/${{ github.repository }}/guide/ledger.xml.gz

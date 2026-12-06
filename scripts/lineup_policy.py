@@ -19,6 +19,7 @@ CAP=int(CONFIG["max_streams"])
 DEFAULT_CAP=int(CONFIG.get("default_streams",1))
 EN_PREFIX=re.compile(r"^\s*(?:\[EN\]|\(EN\)|EN(?=\s|[:|_-]))[\s:|_-]*",re.I)
 LOOP_PREFIX=re.compile(r"^\s*(?:24\s*[/x×]\s*7|24-7)\s*[:|_-]?\s*",re.I)
+LOOP_SUFFIX=re.compile(r"\s*\(\s*24\s*[/x×]\s*7\s*\)\s*$",re.I)
 QUALITY=re.compile(r"(?<!\w)(?:\d{3,4}p|[248]k|uhd\d*|fhd\d*|shd\d*|lhd\d*|hd\d*|sd\d*|hevc|h\.?26[45])(?=\b|[^A-Za-z0-9])",re.I)
 FLAGS=re.compile(r"\[\s*(?:geo.blocked|not\s+24/7|offline|online)\s*\]|\(\s*(?:alt(?:ernate)?|backup|bkup|stream\s+\d+|source\s+\d+|epg)\s*\)",re.I)
 COUNTRIES=set("uk gb ca au nz ie mx ar br cl co pe ve uy py bo ec cr do cu gt hn ni pa sv es fr de it pt nl be ch at pl ru ua ro hu cz sk si hr rs ba bg gr tr se no dk fi is in pk bd lk np af ir iq sa ae qa om kw bh jo lb sy ps il eg ma dz tn ly sd et ng gh ke za zw cn hk tw jp kr kp vn th my sg id ph kh la mm mn kz uz ge am az by lt lv ee cy mt lu mc ad md al mk za latam eu".split())
@@ -71,6 +72,16 @@ NETWORKS={
 EAST_DEFAULT={"syfy","comedy central","cartoon network","adult swim","nickelodeon","nick jr","disney channel","disney xd","disney junior","tbs","tnt","trutv","usa network","fx","fxx","fxm","amc","hbo","hbo 2","hbo family","hbo signature","hbo comedy","hbo zone","showtime","starz","cinemax","hallmark channel","history","a e","food network","hgtv","tlc","bravo","lifetime","e","discovery channel","national geographic","nat geo wild","investigation discovery","travel channel","paramount network","mtv","vh1","bet"}
 # Known East/West feeds share an unsuffixed East identity.
 EAST_DEFAULT.update({"tcm","hallmark mystery","hallmark family","lifetime movies","metv","tv land","freeform"})
+# Every configured movie multiplex is a separate brand, with distinct East/West feeds.
+NETWORKS.update({n:n for n in CONFIG["us_movie_networks"]})
+NETWORKS.update({"paramount plus with showtime":"showtime","paramount with showtime":"showtime",
+    "showtime2":"showtime 2","sho2":"showtime 2","showtime family":"showtime family zone",
+    "showtime familyzone":"showtime family zone","showtime family zone":"showtime family zone",
+    "showtime shoxbet":"showtime shoxbet","shoxbet":"showtime shoxbet",
+    "showtime extreme":"showtime extreme","showtime next":"showtime next",
+    "showtime showcase":"showtime showcase","showtime women":"showtime women"})
+EAST_DEFAULT.update(NETWORKS.get(n,n) for n in CONFIG["us_movie_networks"])
+EAST_DEFAULT.add("showtime shoxbet")
 def keytext(name):
     # Preserve digits, years, regional editions, +1, seasons and subchannels.
     name=unicodedata.normalize("NFKD",name.casefold()).replace("&"," and ").replace("+"," plus ")
@@ -80,13 +91,35 @@ def keytext(name):
 
 def display_name(name):
     n=EN_PREFIX.sub("",name)
+    if LOOP_SUFFIX.search(n):
+        n="24/7: "+LOOP_SUFFIX.sub("",n).strip()
     if LOOP_PREFIX.match(n):
         return "24/7: "+LOOP_PREFIX.sub("",n).strip()
     return n.strip() or name
 
 def loop(name,group=""):
     n=EN_PREFIX.sub("",name)
-    return bool(LOOP_PREFIX.match(n) or re.search(r"^(?:en\s*-\s*24/7|english\s+24x7)(?:\s|$)",group,re.I))
+    return bool(LOOP_PREFIX.match(n) or LOOP_SUFFIX.search(n) or re.search(r"^(?:(?:en\s*-\s*)?24/7|english\s+24x7)(?:\s|$)",group,re.I))
+
+def published_name(name,source="",force_loop=False):
+    n=display_name(name)
+    if not force_loop and not LOOP_PREFIX.match(n):return n
+    n=LOOP_PREFIX.sub("",n).strip()
+    # Provider/source suffixes may be retained; the 24/7 marker is always last.
+    n=LOOP_SUFFIX.sub("",n).strip()
+    return n+" (24/7)"
+
+def published_group(name,group,decision):
+    source_group=decision.get("source_group","")
+    genre=decision.get("category",group)
+    if loop(name,source_group) or loop(name,group):
+        # Keep music/ambient loops separate; all TV/film loops have dedicated groups.
+        if genre in ("Music","Ambient & Relaxation"):return genre if group!="Not Working" else group
+        if group=="Not Working":return group
+        return "24/7 - Movies" if genre in ("Movie Channels","Movies","24/7 - Movies") or re.search(r"\bmovies?\b",loop_key(name)+" "+source_group,re.I) else "24/7 - Series"
+    if re.match(r"^\s*EN\s*-",group,re.I):
+        return genre if genre and not re.match(r"^\s*EN\s*-",genre,re.I) else "Other"
+    return group
 
 def clean(name,source=""):
     n=display_name(name).replace("ⓧ","").replace("Ⓧ","")
@@ -239,7 +272,7 @@ def identity(entry,raw=None,decision=None,guide_info=None):
     return "name:"+k+":"+reg
 
 PRIORITY={keytext(n) for n in CONFIG["priority_networks"]}
-MOVIES={keytext(n) for n in CONFIG["us_movie_networks"]}
+MOVIES={NETWORKS.get(keytext(n),keytext(n)) for n in CONFIG["us_movie_networks"]}|{"showtime shoxbet"}
 US_SPORTS={keytext(n) for n in CONFIG["us_sport_networks"]}
 
 def family_limit(identity_key,rows,raw_by_key,decisions,guide_map):
@@ -280,7 +313,83 @@ def family_limit(identity_key,rows,raw_by_key,decisions,guide_map):
             if known or us:return CAP,"US sports network"
     return DEFAULT_CAP,"standard channel"
 
-def select(items,raw_by_key,decisions,guide_map,health,previous,now=None):
+def schedule_fingerprints(path,ids,now=None):
+    """Use actual XMLTV programme boundaries/titles, never one shared programme."""
+    import datetime as dt
+    import gzip
+    import xml.etree.ElementTree as ET
+    import hashlib
+    import input_safety
+    from guide import parse_time
+    from event_epg import GENERIC
+    now=dt.datetime.fromtimestamp(time.time() if now is None else now,dt.timezone.utc)
+    start=now.replace(minute=0,second=0,microsecond=0)
+    end=start+dt.timedelta(hours=12)
+    records=defaultdict(list)
+    # Published XML is UTC-normalized, but parse offsets for correctness.
+    with input_safety.BoundedXML(gzip.open(path,"rb")) as f:
+        root=None; depth=0
+        for event,el in ET.iterparse(f,events=("start","end")):
+            if event=="start":
+                depth+=1
+                if depth==1:
+                    root=el
+                    if root.tag!="tv":raise ValueError("Invalid guide root")
+                continue
+            if depth==2:
+                cid=el.get("channel","")
+                if el.tag=="programme" and cid in ids:
+                    st=parse_time(el.get("start","")); en=parse_time(el.get("stop",""))
+                    title=keytext(el.findtext("title") or "")
+                    if st and en and st<end and en>start and title and not any(GENERIC in "".join(d.itertext()) for d in el.findall("desc")):
+                        records[cid].append((st.isoformat(),en.isoformat(),title))
+                root.remove(el);el.clear()
+            depth-=1
+    return {cid:hashlib.sha256(json.dumps(sorted(rows),separators=(",",":")).encode()).hexdigest()
+            for cid,rows in records.items() if len(rows)>=3 and len({row[2] for row in rows})>=3}
+
+def guide_evidence(items,path=None,now=None):
+    """Use generated guide, or the digest-verified previous publication on reuse."""
+    import hashlib
+    if path is None:
+        path=Path("ledger.xml.gz")
+        if not path.is_file():
+            path=Path("work/previous-guide.xml.gz")
+            if not path.is_file():return {}
+            try:
+                manifest=json.loads(Path(".schedule/publication.json").read_text())
+                if hashlib.file_digest(path.open("rb"),"sha256").hexdigest()!=manifest.get("guide_sha256"):return {}
+            except (OSError,ValueError):return {}
+    if not Path(path).is_file():return {}
+    return schedule_fingerprints(path,{e.attr("tvg-id") for _,e in items},now)
+
+def schedule_family(e,raw,d,info,signature):
+    """Only corroborated schedule matches with compatible branding; never local or event slots."""
+    if not signature or not info.get("verified"):return None
+    group=d.get("source_group",raw.attr("group-title"))
+    category=str(d.get("category",e.attr("group-title")))
+    if loop(raw.name,group) or category.startswith("Local") or taxonomy.is_event_name(raw.name):return None
+    if info.get("guide_call_signs"):return None
+    n=clean(raw.name,e.attr("source"))
+    reg=country(raw.attr("tvg-id")) or country(info.get("guide_id",""))
+    feed="west" if re.search(r"\b(?:west|pacific)\b",n,re.I) or re.search(r"(?:pacific|west)\.",raw.attr("tvg-id"),re.I) else "east" if re.search(r"\b(?:east|eastern)\b",n,re.I) else ""
+    base=keytext(re.sub(r"\b(?:west|pacific|east|eastern)\b"," ",n,flags=re.I))
+    network=NETWORKS.get(base)
+    if network:
+        # Never collapse distinct known multiplexes or distinct feeds.
+        brand=network
+        if not feed and network in EAST_DEFAULT:feed="east"
+    else:
+        tokens=base.split()
+        if not tokens or len(tokens[0])<4 or tokens[0] in {"channel","live","sports","news","movie","movies","music","local","united"}:return None
+        # Require matching verified guide identity in addition to the schedule
+        # for unrecognized brands; a shared movie is not sufficient.
+        gid=info.get("guide_id","").casefold()
+        if not gid:return None
+        brand=tokens[0]+":"+gid
+    return (brand,feed,reg or "us",signature)
+
+def select(items,raw_by_key,decisions,guide_map,health,previous,now=None,schedules=None):
     now=time.time() if now is None else now
     by=defaultdict(list)
     def key(e):return e.url.split("|",1)[0]
@@ -297,10 +406,30 @@ def select(items,raw_by_key,decisions,guide_map,health,previous,now=None):
                 int(recent),min(len(hist),6),int(key(e) in previous),
                 -float(metrics.get("startup_s",999)),float(metrics.get("speed_ratio",0)),float(metrics.get("download_mbps",0)))
     def host(e):return (urlsplit(key(e)).hostname or "").lower()
+    # Name-based families are the primary identity. Actual EPG evidence can
+    # join otherwise separate spelling variants, without changing any channel ID.
+    schedules=schedules or {}
+    aliases={}
+    def find(k):
+        while k in aliases:k=aliases[k]
+        return k
+    evidence={}
     for order,e in items:
         raw=raw_by_key.get(key(e),e)
         d=decisions.get(e.attr("tvg-id"),{})
-        by[identity(e,raw,d,guide_map.get(key(e),{}))].append((order,e))
+        info=guide_map.get(key(e),{}) or {}
+        ident=identity(e,raw,d,info)
+        by[ident].append((order,e))
+        sig=schedule_family(e,raw,d,info,schedules.get(e.attr("tvg-id")))
+        if sig is not None:
+            if sig in evidence:
+                a,b=find(evidence[sig]),find(ident)
+                if a!=b:aliases[b]=a
+            else:evidence[sig]=ident
+    if aliases:
+        combined=defaultdict(list)
+        for ident,rows in by.items():combined[find(ident)].extend(rows)
+        by=combined
     kept=[]; dropped={}; families=[]
     def reliable(e):
         rec=health.get(key(e),{});h=rec.get("h","")

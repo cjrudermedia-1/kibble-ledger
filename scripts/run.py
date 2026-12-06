@@ -1927,8 +1927,10 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
     raw_by_key={e.url.split("|",1)[0]:e for _,e in prep_entries(prep)}
     previous_keys={e.url.split("|",1)[0] for e in previous.values()}
     before_cap=len(merged)
+    schedules=lineup_policy.guide_evidence(merged)
+    log(f"lineup policy: {len(schedules)} verified multi-programme schedule fingerprints")
     merged,duplicate_dropped,duplicate_families=lineup_policy.select(merged,raw_by_key,
-        prep.get("decisions",{}),epg_map,load_health() if CHECK_LINKS else {},previous_keys)
+        prep.get("decisions",{}),epg_map,load_health() if CHECK_LINKS else {},previous_keys,schedules=schedules)
     published_keys={e.url.split("|",1)[0] for _,e in merged}
     nw_keys.intersection_update(published_keys)
     live={k:v for k,v in live.items() if k in published_keys}
@@ -1963,6 +1965,9 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
         d=prep.get("decisions",{}).get(stable_id(key),{})
         e.rename(normalized_channel_name(e,live.get(key),d))
         e.rename(events.taxonomy.local_display_name(e.name,d))
+        raw=raw_by_key.get(key,e)
+        set_attr(e,"group-title",lineup_policy.published_group(raw.name,entry_group(e),d))
+        e.rename(lineup_policy.published_name(e.name,e.attr("source"),lineup_policy.loop(raw.name,d.get("source_group",""))))
     merged.sort(key=lambda item: (categories.sort_key(entry_group(item[1])),
                                   categories.name_key(item[1].name), item[0]))
     kept = [0] * len(sources)

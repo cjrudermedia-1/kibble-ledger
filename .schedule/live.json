@@ -18,39 +18,75 @@
 "title": "Almer\u00eda at Castell\u00f3n",
 "verified": true
 },
-"http://193.47.62.55/hls/JTTTQQQ.m3u8": {
-"base": "[Italy Serie A] Lazio vs Atalanta (FAWA)",
+"http://193.47.62.55/hls/HYHYHYHYA.m3u8": {
+"base": "[Ligue 1 France] Rennes vs Brest (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 98,
-"event_id": "401875029",
+"event_id": "401876380",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Soccer - Ligue 1",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-06T14:00:00+00:00",
-"status": "completed",
+"start": "2026-12-06T16:15:00+00:00",
+"status": "in_progress",
 "stop": "",
-"title": "Atalanta at Lazio",
-"verified": false
+"title": "Brest at Stade Rennais",
+"verified": true
 },
-"http://193.47.62.55/hls/diiiAAAQQQ.m3u8": {
-"base": "[Ligue 1 France] Troyes vs Lyon (FAWA)",
+"http://193.47.62.55/hls/K8888.m3u8": {
+"base": "[Portugal Primeira Liga] Estrela vs Gil Vicente (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 98,
-"event_id": "401876377",
+"event_id": "401885383",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Soccer - Primeira Liga",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-06T14:00:00+00:00",
-"status": "completed",
+"start": "2026-12-06T15:30:00+00:00",
+"status": "in_progress",
 "stop": "",
-"title": "Lyon at Troyes",
-"verified": false
+"title": "Gil Vicente at Estrela",
+"verified": true
+},
+"http://193.47.62.55/hls/K8888A.m3u8": {
+"base": "[Portugal Primeira Liga] Rio Ave vs Casa Pia (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401885378",
+"feed": true,
+"label": "Live: Soccer - Primeira Liga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T15:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Casa Pia at Rio Ave",
+"verified": true
+},
+"http://193.47.62.55/hls/SGGGGA.m3u8": {
+"base": "[German Bundesliga] Elversberg vs Stuttgart (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Fandango"
+],
+"confidence": 98,
+"event_id": "401884710",
+"feed": true,
+"label": "Live: Soccer - Bundesliga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T16:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "VfB Stuttgart at SV Elversberg",
+"verified": true
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5de94dacb394a300099fa22a/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2ac630-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=6c2b7359-0375-4f34-996b-4fb9429ead78": {
 "base": "PGA Tour",
@@ -494,6 +530,23 @@
 "status": "upcoming",
 "stop": "2026-12-06T21:30:00+00:00",
 "title": "NFL (T26/27): New York Giants - San Francisco 49ers",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/63360.ts": {
+"base": "NFL Network (PXM)\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Football - NFL",
+"method": "verified live guide",
+"programme_start": "2026-12-07T04:30:00+00:00",
+"programme_title": "NFL GameDay Final",
+"start": "2026-12-07T04:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-07T05:30:00+00:00",
+"title": "NFL GameDay Final",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/63364.ts": {
@@ -1028,26 +1081,6 @@
 "title": "Valencia at Getafe",
 "verified": true
 },
-"https://1.ftlly.com:443/espn/mono.m3u8?token=46efc88c6cbff8850e9113323be03b8e050addba-7b-1796579127-1796561127": {
-"base": "[Premier League] Tottenham Hotspur vs Arsenal | ESPN (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC",
-"Tele"
-],
-"confidence": 98,
-"event_id": "401879209",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Arsenal at Tottenham Hotspur",
-"verified": true
-},
 "https://10.ftlly.com:443/dsports/mono.m3u8?token=80cb287b94652ce9b4e8467163367088b15f9139-d9-1796579115-1796561115": {
 "base": "[LaLiga] Getafe vs Valencia | DSports (TVF90)",
 "broadcast_match": "",
@@ -1086,45 +1119,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Real Betis at Atl\u00e9tico Madrid",
-"verified": true
-},
-"https://14.ftlly.com:443/espn/mono.m3u8?token=b3949279e95343e9810eb49b274944adfc06d704-6-1796579127-1796561127": {
-"base": "[Premier League] Tottenham Hotspur vs Arsenal | ESPN AR\u2503OP2 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC",
-"Tele"
-],
-"confidence": 98,
-"event_id": "401879209",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Arsenal at Tottenham Hotspur",
-"verified": true
-},
-"https://14.ftlly.com:443/espn2/mono.m3u8?token=32396bedaf650a0c8a272c3a2eb5246cc64f48eb-ab-1796579116-1796561116": {
-"base": "[Serie A] Juventus vs Udinese | ESPN 2 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401875006",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T17:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Udinese at Juventus",
 "verified": true
 },
 "https://14.ftlly.com:443/espndeportes/mono.m3u8?token=3b2b6a0617f861f311db5350f7697ffeaf51bb3d-e9-1796579116-1796561116": {
@@ -1187,25 +1181,6 @@
 "title": "Real Betis at Atl\u00e9tico Madrid",
 "verified": true
 },
-"https://2.ftlly.com:443/espn2/mono.m3u8?token=a082c5bb6db2f7b3a25c2057761525f9352024e8-b7-1796579117-1796561117": {
-"base": "[Serie A] Juventus vs Udinese | ESPN 2 | OP2 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401875006",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T17:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Udinese at Juventus",
-"verified": true
-},
 "https://2.ftlly.com:443/espn2/mono.m3u8?token=e08981eefd43295705fe6538994b56b95697f476-a9-1796579131-1796561131": {
 "base": "[LaLiga] Atl\u00e9tico Madrid vs Real Betis | ESPN 2 (TVF90)",
 "broadcast_match": "",
@@ -1246,25 +1221,6 @@
 "title": "Real Betis at Atl\u00e9tico Madrid",
 "verified": true
 },
-"https://3.ftlly.com:443/espn2/mono.m3u8?token=297f0a7c40bed8f6846c54f55773487dbc7ad084-98-1796579117-1796561117": {
-"base": "[Serie A] Juventus vs Udinese | ESPN 2 | OP3 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401875006",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T17:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Udinese at Juventus",
-"verified": true
-},
 "https://3.ftlly.com:443/espndeportes/mono.m3u8?token=d902cabb433badcb9b8ba36662bd92c1ea8f33ca-fd-1796579133-1796561133": {
 "base": "[LaLiga] Atl\u00e9tico Madrid vs Real Betis | ESPN Deportes  | OP3 (TVF90)",
 "broadcast_match": "",
@@ -1303,26 +1259,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Valencia at Getafe",
-"verified": true
-},
-"https://4.ftlly.com:443/espn/mono.m3u8?token=15f5decf9765e38763d4c82b10bb655cf2aa3458-56-1796579127-1796561127": {
-"base": "[Premier League] Tottenham Hotspur vs Arsenal | ESPN AR\u2503OP3 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC",
-"Tele"
-],
-"confidence": 98,
-"event_id": "401879209",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Arsenal at Tottenham Hotspur",
 "verified": true
 },
 "https://4.ftlly.com:443/espndeportes/mono.m3u8?token=7efe22e8a58768d7af4c4c3abad3746dcf1b9717-14-1796579116-1796561116": {
@@ -1380,81 +1316,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Monterrey at Guadalajara",
-"verified": true
-},
-"https://65.envivosenhd.beer:443/disney14/mono.m3u8?token=d337107e2ad5d945ce533672e3683062f48e0c0f-75-1796579111-1796561111": {
-"base": "[Ligue 1] Rennes vs Brest 1 (STRMX723)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401876380",
-"feed": true,
-"label": "Live: Soccer - Ligue 1",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T16:15:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Brest at Stade Rennais",
-"verified": true
-},
-"https://65.envivosenhd.beer:443/disney15/mono.m3u8?token=9fa5f63bf8ae7f89e76a68cc8a48ff1d6a21445c-c4-1796579111-1796561111": {
-"base": "[Premier League] Tottenham Hotspur vs Arsenal 1 (STRMX723)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC",
-"Tele"
-],
-"confidence": 98,
-"event_id": "401879209",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Arsenal at Tottenham Hotspur",
-"verified": true
-},
-"https://65.envivosenhd.beer:443/disney16/mono.m3u8?token=6508ecf917271aca9c8eaef89b6ea9f6310bd0b0-e2-1796579112-1796561112": {
-"base": "[Bundesliga] Elversberg vs Stuttgart 1 (STRMX723)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884710",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "VfB Stuttgart at SV Elversberg",
-"verified": true
-},
-"https://65.envivosenhd.beer:443/disney17/mono.m3u8?token=e76ef6fd22700124133dea63dc017018d0542ffc-20-1796579112-1796561112": {
-"base": "[Serie A] Juventus vs Udinese 1 (STRMX723)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401875006",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T17:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Udinese at Juventus",
 "verified": true
 },
 "https://65.envivosenhd.beer:443/disney18/mono.m3u8?token=70bfaad463673cee5f71168943144404427cf221-3e-1796579113-1796561113": {
@@ -1555,46 +1416,6 @@
 "title": "Valencia at Getafe",
 "verified": true
 },
-"https://65.envivosenhd.beer:443/espn/mono.m3u8?token=09be0543725773e2ea1e82c542a7c810ee771cfb-4d-1796579111-1796561111": {
-"base": "[Premier League] Tottenham Hotspur vs Arsenal 5 (STRMX723)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC",
-"Tele"
-],
-"confidence": 98,
-"event_id": "401879209",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Arsenal at Tottenham Hotspur",
-"verified": true
-},
-"https://65.envivosenhd.beer:443/espn1cl/mono.m3u8?token=d44d372b44a8e3bce6f42e1ed208eb46d2d299b9-c1-1796579111-1796561111": {
-"base": "[Premier League] Tottenham Hotspur vs Arsenal 3 (STRMX723)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC",
-"Tele"
-],
-"confidence": 98,
-"event_id": "401879209",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Arsenal at Tottenham Hotspur",
-"verified": true
-},
 "https://65.envivosenhd.beer:443/espn2/mono.m3u8?token=30afacda2fb2c622c65ee37cbd4e3bdbd9bcd610-88-1796579114-1796561114": {
 "base": "[LaLiga] Atl\u00e9tico Madrid vs Real Betis 5 (STRMX723)",
 "broadcast_match": "",
@@ -1615,25 +1436,6 @@
 "title": "Real Betis at Atl\u00e9tico Madrid",
 "verified": true
 },
-"https://65.envivosenhd.beer:443/espn2/mono.m3u8?token=d81e63fc8084d45cabb68a381c17865718404312-91-1796579112-1796561112": {
-"base": "[Serie A] Juventus vs Udinese 4 (STRMX723)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401875006",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T17:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Udinese at Juventus",
-"verified": true
-},
 "https://65.envivosenhd.beer:443/espn2/mono.m3u8?token=fe86a866391c64a094b8a9991e1a09e4b07395c2-c9-1796579116-1796561116": {
 "base": "[NFL] Texans vs Steelers 3 (STRMX723)",
 "broadcast_match": "",
@@ -1651,25 +1453,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Houston Texans at Pittsburgh Steelers",
-"verified": true
-},
-"https://65.envivosenhd.beer:443/espn2ar/mono.m3u8?token=5f204001974573f5393c14ff85abaa4ed0ba6bae-75-1796579112-1796561112": {
-"base": "[Serie A] Juventus vs Udinese 3 (STRMX723)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401875006",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T17:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Udinese at Juventus",
 "verified": true
 },
 "https://65.envivosenhd.beer:443/espn2ar/mono.m3u8?token=6ea77c9a0ba80d31a266d0df9914afd30ccc8e3c-4b-1796579116-1796561116": {
@@ -1750,25 +1533,6 @@
 "title": "Real Betis at Atl\u00e9tico Madrid",
 "verified": true
 },
-"https://65.envivosenhd.beer:443/espn2cl/mono.m3u8?token=fe92e183a8b27a93c1cbea096920e0aaf42a9773-8e-1796579112-1796561112": {
-"base": "[Serie A] Juventus vs Udinese 2 (STRMX723)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401875006",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T17:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Udinese at Juventus",
-"verified": true
-},
 "https://65.envivosenhd.beer:443/espn5/mono.m3u8?token=352e44942ccffbc3db575a8cd06a5541b0b4e736-e2-1796579113-1796561113": {
 "base": "[NFL] 49ers vs Giants 1 (STRMX723)",
 "broadcast_match": "",
@@ -1843,26 +1607,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Miami Dolphins at Denver Broncos",
-"verified": true
-},
-"https://65.envivosenhd.beer:443/espnar/mono.m3u8?token=34ffc3a5a1535c7cc13decaa1b0ddb537a8c49a3-38-1796579111-1796561111": {
-"base": "[Premier League] Tottenham Hotspur vs Arsenal 4 (STRMX723)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC",
-"Tele"
-],
-"confidence": 98,
-"event_id": "401879209",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Arsenal at Tottenham Hotspur",
 "verified": true
 },
 "https://65.envivosenhd.beer:443/espndeportes/mono.m3u8?token=38f6c255198e8b47d46ab52f305c2cfd0584d1b4-58-1796579114-1796561114": {
@@ -2021,42 +1765,6 @@
 "title": "Miami Dolphins at Denver Broncos",
 "verified": true
 },
-"https://65.envivosenhd.beer:443/foxone5/mono.m3u8?token=92f841c5e225c2b628d2a138f742ad5476ad358a-92-1796579111-1796561111": {
-"base": "[Ligue 1] Rennes vs Brest 2 (STRMX723)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401876380",
-"feed": true,
-"label": "Live: Soccer - Ligue 1",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T16:15:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Brest at Stade Rennais",
-"verified": true
-},
-"https://65.envivosenhd.beer:443/foxone6/mono.m3u8?token=d2abacf2d5de8ef9bbe597883ccee95fa18b6df8-2e-1796579112-1796561112": {
-"base": "[Bundesliga] Elversberg vs Stuttgart 2 (STRMX723)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884710",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "VfB Stuttgart at SV Elversberg",
-"verified": true
-},
 "https://65.envivosenhd.beer:443/foxone7/mono.m3u8?token=aa7e583e9f98cc1f94713554b4762423c5d860ba-f3-1796579114-1796561114": {
 "base": "[Ligue 1] Olympique Marseille vs Nice 2 (STRMX723)",
 "broadcast_match": "",
@@ -2167,46 +1875,6 @@
 "title": "Albacete at Ceuta",
 "verified": true
 },
-"https://65.envivosenhd.beer:443/max1/mono.m3u8?token=77f358262683a2db9fa1c618dd1cac3bc38e561b-73-1796579111-1796561111": {
-"base": "[Premier League] Tottenham Hotspur vs Arsenal 2 (STRMX723)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC",
-"Tele"
-],
-"confidence": 98,
-"event_id": "401879209",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Arsenal at Tottenham Hotspur",
-"verified": true
-},
-"https://65.envivosenhd.beer:443/telemundo/mono.m3u8?token=4e1eaaf0fe94de3e134e0cc007d0f723e49b5671-48-1796579112-1796561112": {
-"base": "[Premier League] Tottenham Hotspur vs Arsenal 6 (STRMX723)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC",
-"Tele"
-],
-"confidence": 98,
-"event_id": "401879209",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Arsenal at Tottenham Hotspur",
-"verified": true
-},
 "https://65.envivosenhd.beer:443/telemundo/mono.m3u8?token=7d1258569810a138ce5fbfb4dd6c163ceb0651c2-15-1796579113-1796561113": {
 "base": "[Serie A] Milan vs Parma 2 (STRMX723)",
 "broadcast_match": "",
@@ -2299,25 +1967,6 @@
 "title": "Monterrey at Guadalajara",
 "verified": true
 },
-"https://9.ftlly.com:443/espn2/mono.m3u8?token=4db054bbbbc9e68bfba21df90c21d9eeb3b502ac-64-1796579117-1796561117": {
-"base": "[Serie A] Juventus vs Udinese | ESPN 2 | HD (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401875006",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T17:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Udinese at Juventus",
-"verified": true
-},
 "https://9.ftlly.com:443/telemundo/mono.m3u8?token=8a1c07495ce70a0679ed7a73946731a1bf4e1d4d-34-1796579124-1796561124": {
 "base": "[Liga MX] Guadalajara vs Monterrey | Telemundo (TVF90)",
 "broadcast_match": "",
@@ -2333,81 +1982,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Monterrey at Guadalajara",
-"verified": true
-},
-"https://93.domhsd.com:443/disney14/mono.m3u8?token=38e6fd8ca54677251d5e1466039e3963f78b09bc-ea-1796579110-1796561110": {
-"base": "[Ligue 1] Rennes vs Brest 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401876380",
-"feed": true,
-"label": "Live: Soccer - Ligue 1",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T16:15:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Brest at Stade Rennais",
-"verified": true
-},
-"https://93.domhsd.com:443/disney15/mono.m3u8?token=af74d6f701cea91eb7b4bdd380aa4e72eef40e1e-2f-1796579111-1796561111": {
-"base": "[Premier League] Tottenham Hotspur vs Arsenal 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC",
-"Tele"
-],
-"confidence": 98,
-"event_id": "401879209",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Arsenal at Tottenham Hotspur",
-"verified": true
-},
-"https://93.domhsd.com:443/disney16/mono.m3u8?token=a41bd2f1315c5c84fc554ed7d231c70f48e6228d-c4-1796579111-1796561111": {
-"base": "[Bundesliga] Elversberg vs Stuttgart 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884710",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "VfB Stuttgart at SV Elversberg",
-"verified": true
-},
-"https://93.domhsd.com:443/disney17/mono.m3u8?token=b1403db211c9826e05256a50c2cc63b68381d662-54-1796579111-1796561111": {
-"base": "[Serie A] Juventus vs Udinese 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401875006",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T17:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Udinese at Juventus",
 "verified": true
 },
 "https://93.domhsd.com:443/disney18/mono.m3u8?token=a69a00d28c3cb58047f7f1e39e793c5674b07845-6e-1796579113-1796561113": {
@@ -2486,45 +2060,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Valencia at Getafe",
-"verified": true
-},
-"https://93.domhsd.com:443/espn/mono.m3u8?token=06aa3f7dc55c7f8196124138f61be77bcd13da04-f4-1796579111-1796561111": {
-"base": "[Premier League] Tottenham Hotspur vs Arsenal 3 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC",
-"Tele"
-],
-"confidence": 98,
-"event_id": "401879209",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Arsenal at Tottenham Hotspur",
-"verified": true
-},
-"https://93.domhsd.com:443/espn2/mono.m3u8?token=11f811679dd1442788270765254abd6d9f8fac86-27-1796579111-1796561111": {
-"base": "[Serie A] Juventus vs Udinese 2 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401875006",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T17:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Udinese at Juventus",
 "verified": true
 },
 "https://93.domhsd.com:443/espn2/mono.m3u8?token=423535f109a2adcb904a852f9433088147bf8139-7b-1796579116-1796561116": {
@@ -2813,26 +2348,6 @@
 "title": "Albacete at Ceuta",
 "verified": true
 },
-"https://93.domhsd.com:443/max1/mono.m3u8?token=2dcb732ceb7764ddac66e244afa189eff5d19d94-1-1796579111-1796561111": {
-"base": "[Premier League] Tottenham Hotspur vs Arsenal 2 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC",
-"Tele"
-],
-"confidence": 98,
-"event_id": "401879209",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Arsenal at Tottenham Hotspur",
-"verified": true
-},
 "https://93.domhsd.com:443/telemundo/mono.m3u8?token=47b7a9bc2713408def4a92150f887026a8dcef23-a0-1796579113-1796561113": {
 "base": "[Serie A] Milan vs Parma 2 (STP)",
 "broadcast_match": "",
@@ -2869,26 +2384,6 @@
 "title": "Monterrey at Guadalajara",
 "verified": true
 },
-"https://93.domhsd.com:443/telemundo/mono.m3u8?token=bba95aa2fde27960ef34af55a1d85c57df7a4f08-bc-1796579111-1796561111": {
-"base": "[Premier League] Tottenham Hotspur vs Arsenal 4 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC",
-"Tele"
-],
-"confidence": 98,
-"event_id": "401879209",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Arsenal at Tottenham Hotspur",
-"verified": true
-},
 "https://93.domhsd.com:443/universo/mono.m3u8?token=387d0cc755fd871653c4d3b94f84db55df9da363-99-1796579116-1796561116": {
 "base": "[NFL] Texans vs Steelers 2 (STP)",
 "broadcast_match": "",
@@ -2906,25 +2401,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Houston Texans at Pittsburgh Steelers",
-"verified": true
-},
-"https://a2lja3m.fubo18.com:443/disney2/mono.m3u8?token=189436bd6235c5ff0c6e22eeac54fa78f82313a5-b7-1796579115-1796561115": {
-"base": "[Serie A] Juventus vs Udinese | Espa\u00f1ol 2 (LA18)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401875006",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T17:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Udinese at Juventus",
 "verified": true
 },
 "https://admin.formaturamaxi.com.br/fana4.m3u8": {
@@ -2978,25 +2454,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Detroit Lions at Atlanta Falcons",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/beinhk.m3u8": {
-"base": "Juventus vs Udinese - Dec 06 (11:00 AM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401875006",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T17:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Udinese at Juventus",
 "verified": true
 },
 "https://admin2.formaturamaxi.com.br/darts.m3u8": {
@@ -3352,99 +2809,8 @@
 "title": "Buffalo Bills vs. New England Patriots NFL Football In-Game Live Gameday",
 "verified": true
 },
-"https://b2ZmaWNpYWw.fubo18.com:443/dsportsar/mono.m3u8?token=7da949cd53624af3fe87f39fa4955ba86630e7b6-45-1796579115-1796561115": {
-"base": "[LaLiga] Getafe vs Valencia | Espa\u00f1ol 1 (LA18)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882782",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T17:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Valencia at Getafe",
-"verified": true
-},
-"https://bgvnzw5k.fubo18.com:443/dsports_op2/mono.m3u8?token=043648fc6215331c45887a723d74dd1f6d4d0b94-1e-1796579115-1796561115": {
-"base": "[LaLiga] Getafe vs Valencia | Espa\u00f1ol 2 (LA18)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882782",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T17:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Valencia at Getafe",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/61958/load-playlist": {
-"base": "[HD] Lazio vs Atalanta \u2014 In Progress (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401875029",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T14:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Atalanta at Lazio",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/61962/load-playlist": {
-"base": "[HD] Newcastle United vs Sunderland \u2014 In Progress (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401878748",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T14:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Sunderland at Newcastle United",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/61963/load-playlist": {
-"base": "[HD] Everton vs Fulham \u2014 In Progress (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401879212",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T14:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Fulham at Everton",
-"verified": false
-},
 "https://chatgpt.hereisman.net/playlist/61964/load-playlist": {
-"base": "[HD] Athletic Club vs Real Madrid \u2014 9:15 AM CT Dec 6 (Source 1)",
+"base": "[HD] Athletic Club vs Real Madrid \u2014 In Progress (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN Deportes",
@@ -3463,7 +2829,7 @@
 "title": "Real Madrid at Athletic Club",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/61969/load-playlist": {
+"https://chatgpt.hereisman.net/playlist/61970/load-playlist": {
 "base": "[HD] New York Giants vs San Francisco 49ers \u2014 12:00 PM CT Dec 6 (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -3482,7 +2848,7 @@
 "title": "San Francisco 49ers at New York Giants",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/61971/load-playlist": {
+"https://chatgpt.hereisman.net/playlist/61972/load-playlist": {
 "base": "[HD] Tennessee Titans vs Washington Commanders \u2014 12:00 PM CT Dec 6 (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -3518,6 +2884,160 @@
 "status": "upcoming",
 "stop": "",
 "title": "Cincinnati Bengals at Cleveland Browns",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/61976/load-playlist": {
+"base": "[HD] Atlanta Falcons vs Detroit Lions \u2014 12:00 PM CT Dec 6 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"CBS"
+],
+"confidence": 98,
+"event_id": "401873098",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T18:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Detroit Lions at Atlanta Falcons",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/61977/load-playlist": {
+"base": "[HD] Chicago Bears vs Jacksonville Jaguars \u2014 12:00 PM CT Dec 6 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Fox"
+],
+"confidence": 98,
+"event_id": "401873100",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T18:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Jacksonville Jaguars at Chicago Bears",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/61979/load-playlist": {
+"base": "[HD] Tampa Bay Buccaneers vs Los Angeles Chargers \u2014 12:00 PM CT Dec 6 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"CBS"
+],
+"confidence": 98,
+"event_id": "401873101",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T18:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Los Angeles Chargers at Tampa Bay Buccaneers",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/61982/load-playlist": {
+"base": "[HD] New Orleans Saints vs Green Bay Packers \u2014 12:00 PM CT Dec 6 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Fox"
+],
+"confidence": 98,
+"event_id": "401873099",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T18:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Green Bay Packers at New Orleans Saints",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/61984/load-playlist-multi": {
+"base": "[LaLiga] Athletic Club vs Real Madrid (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN Deportes",
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882785",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T15:15:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Real Madrid at Athletic Club",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/61985/load-playlist": {
+"base": "[HD] Tottenham Hotspur vs Arsenal \u2014 10:30 AM CT Dec 6 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC",
+"Tele"
+],
+"confidence": 98,
+"event_id": "401879209",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T16:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Arsenal at Tottenham Hotspur",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/61986/load-playlist": {
+"base": "[HD] Notre Dame Fighting Irish vs Florida State Seminoles \u2014 11:00 AM CT Dec 6 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ACC Network"
+],
+"confidence": 98,
+"event_id": "401918256",
+"feed": true,
+"label": "Live: Basketball - Women's College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T17:00:00+00:00",
+"status": "delayed",
+"stop": "",
+"title": "Florida State Seminoles at Notre Dame Fighting Irish",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/61987/load-playlist": {
+"base": "[HD] Ohio State Buckeyes vs Maryland Terrapins \u2014 11:00 AM CT Dec 6 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"BTN"
+],
+"confidence": 98,
+"event_id": "401921881",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T17:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Maryland Terrapins at Ohio State Buckeyes",
 "verified": true
 },
 "https://d10xbgdha1yz8s.cloudfront.net/10001/99991785/hls/playlist.m3u8?ads.xumo_channelId=99991785&ads._fw_ifa_type=&ads._fw_did=8132f070-b824-468b-8e1d-7d85d721c87c&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=BeInSportsESP&ads.csid=xumo_web_BeInSportsESP_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2642&ads.xumo_contentName=BeInSportsESP&ads.xumo_providerId=2642&ads.xumo_providerName=BeInSportsESP&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991785&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=": {
@@ -3590,23 +3110,38 @@
 "title": "CAF Champions League Soccer: Horoya AC vs. Pyramids FC",
 "verified": true
 },
-"https://dw5pdgvk.fubo18.com:443/espn2mx/mono.m3u8?token=1f0ce673bc7b5deb9f4723d9191542363365e2d2-e6-1796579115-1796561115": {
-"base": "[Serie A] Juventus vs Udinese | Espa\u00f1ol 3 (LA18)",
+"https://edge3.candyshop.st/live3/tv401876380/index.m3u8?st=Fv9d3prfubn-4HyMKjI7Ow&e=1796583613": {
+"base": "[Ligue 1] Brest vs Stade Rennais | English (STRMGATE)",
 "broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
+"broadcast_networks": [],
 "confidence": 98,
-"event_id": "401875006",
+"event_id": "401876380",
 "feed": true,
-"label": "Live: Soccer - Serie A",
+"label": "Live: Soccer - Ligue 1",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-06T17:00:00+00:00",
-"status": "upcoming",
+"start": "2026-12-06T16:15:00+00:00",
+"status": "in_progress",
 "stop": "",
-"title": "Udinese at Juventus",
+"title": "Brest at Stade Rennais",
+"verified": true
+},
+"https://edge3.candyshop.st/live3/tv401885383/index.m3u8?st=UeKk5pMeaTTBRSLYlqClVw&e=1796580008": {
+"base": "[POR 1] Gil Vicente vs Estrela | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401885383",
+"feed": true,
+"label": "Live: Soccer - Primeira Liga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T15:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Gil Vicente at Estrela",
 "verified": true
 },
 "https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=4TzVKsrpdKyNXLX454LV": {
@@ -3643,23 +3178,6 @@
 "title": "Horoya AS vs Pyramids FC",
 "verified": true
 },
-"https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=psQ9_6hn_XyyL6yxciF7": {
-"base": "PGA TOUR",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": true,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-06T19:10:00+00:00",
-"programme_title": "2025 Hero World Challenge - Final Round",
-"start": "2026-12-06T19:10:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-06T22:45:00+00:00",
-"title": "2025 Hero World Challenge - Final Round",
-"verified": true
-},
 "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=78-Ykus6cHf5DtwBMq-o": {
 "base": "PGA TOUR",
 "broadcast_match": "",
@@ -3676,43 +3194,6 @@
 "stop": "2026-12-06T22:45:00+00:00",
 "title": "2025 Hero World Challenge - Final Round",
 "verified": true
-},
-"https://ewvz.fubo18.com:443/espndeportes/mono.m3u8?token=c8794af89becb30dbdfdf9c1ef7efb896c3aec8c-68-1796579115-1796561115": {
-"base": "[LaLiga] Getafe vs Valencia | Espa\u00f1ol 3 (LA18)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882782",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T17:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Valencia at Getafe",
-"verified": true
-},
-"https://gb.futbol-tv.online/eve/index.m3u8?token=a344faefde2d55521bf5c997987e4c587429e176-a03e91b025f7a85df0c8514a123d1665-1796580006-1796565306&remote=no_check_ip": {
-"base": "[EPL] Everton vs Fulham | Main Feed (FUTBOLX)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401879212",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T14:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Fulham at Everton",
-"verified": false
 },
 "https://gb.futbol-tv.online/laz/index.m3u8?token=7877725e8ddac2740243df118cee91a5fc8b182a-07fc733a5341abc6abfc9362fd10214a-1796580006-1796565306&remote=no_check_ip": {
 "base": "[Seria A] Lazio vs Atalanta | Main Feed (FUTBOLX)",
@@ -3784,25 +3265,6 @@
 "title": "Monterrey at Guadalajara",
 "verified": true
 },
-"https://khala.futvivosk.com/global/appletv1/index.m3u8?token=326bb446d0b59ed933a3a974c38e0f7d354b8ba4-b6-1796607018-1796553018": {
-"base": "[MLS] Charlotte FC vs FC Cincinnati | Apple TV Espa\u00f1ol (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Apple TV"
-],
-"confidence": 98,
-"event_id": "401937455",
-"feed": true,
-"label": "Live: Soccer - MLS",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T17:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "FC Cincinnati at Charlotte FC",
-"verified": true
-},
 "https://khala.futvivosk.com/global/appletv3/index.m3u8?token=c3b634a00ceccdf644000e11c68cced39e8e45de-ee-1796607019-1796553019": {
 "base": "[MLS] Vancouver Whitecaps vs San Jose Earthquakes | Apple TV Espa\u00f1ol (STRMXHD)",
 "broadcast_match": "",
@@ -3820,61 +3282,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "San Jose Earthquakes at Vancouver Whitecaps",
-"verified": true
-},
-"https://khala.futvivosk.com/global/disney21/index.m3u8?token=11f06f795a1ef0e5334f855469074e7603da588b-f3-1796607017-1796553017": {
-"base": "[Ligue 1] Rennes vs Brest | Disney + (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401876380",
-"feed": true,
-"label": "Live: Soccer - Ligue 1",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T16:15:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Brest at Stade Rennais",
-"verified": true
-},
-"https://khala.futvivosk.com/global/disney22/index.m3u8?token=2d02c1d4ebe1b22abd29a3d4dfb058b20c5e24e1-9b-1796607018-1796553018": {
-"base": "[Bundesliga] Elversberg vs Stuttgart | Disney + (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884710",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "VfB Stuttgart at SV Elversberg",
-"verified": true
-},
-"https://khala.futvivosk.com/global/disney24/index.m3u8?token=ed7bfa9137e56516d9701034e19326f62e564f0c-67-1796607010-1796553010": {
-"base": "[Serie A] Juventus vs Udinese | Disney + (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401875006",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T17:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Udinese at Juventus",
 "verified": true
 },
 "https://khala.futvivosk.com/global/disney25/index.m3u8?token=a5bb1e173447bd69143baba79060eb303a68779d-1b-1796607011-1796553011": {
@@ -3974,25 +3381,6 @@
 "title": "Houston Texans at Pittsburgh Steelers",
 "verified": true
 },
-"https://khala.futvivosk.com/global/espn2/index.m3u8?token=5b3cc5a8de8131433421b06d2040d94e87d8602f-25-1796607010-1796553010": {
-"base": "[Serie A] Juventus vs Udinese | ESPN 2 (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401875006",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T17:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Udinese at Juventus",
-"verified": true
-},
 "https://khala.futvivosk.com/global/espn2/index.m3u8?token=f162563db3401bf2857c1069004c78ad1d7c8f53-5b-1796607014-1796553014": {
 "base": "[LaLiga] Atl\u00e9tico Madrid vs Real Betis | ESPN 2 (STRMXHD)",
 "broadcast_match": "",
@@ -4011,25 +3399,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Real Betis at Atl\u00e9tico Madrid",
-"verified": true
-},
-"https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=14e819e9a840e893466027f54df589e6275141e6-b7-1796607010-1796553010": {
-"base": "[Serie A] Juventus vs Udinese | ESPN 2 AR (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401875006",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T17:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Udinese at Juventus",
 "verified": true
 },
 "https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=6296bcc0e2c52688e24b3d3644ad7d9b3af50679-bd-1796607014-1796553014": {
@@ -4434,56 +3803,22 @@
 "title": "Horoya AS vs Pyramids FC",
 "verified": true
 },
-"https://live01-cn-ali.kdptepw.cn/live/03881356_tsc.m3u8": {
-"base": "[English Premier League] Everton vs Fulham 2 (FAWA)",
+"https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615": {
+"base": "09:07 07/12 Guadalajara Chivas vs Monterrey | Bong da | Liga MX | BLV BLV Xoi Gac | Main",
 "broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 98,
-"event_id": "401879212",
+"event_id": "401931987",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Soccer - Liga MX",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-06T14:00:00+00:00",
-"status": "completed",
+"start": "2026-12-07T02:07:00+00:00",
+"status": "upcoming",
 "stop": "",
-"title": "Fulham at Everton",
-"verified": false
-},
-"https://live01-cn-ali.kdptepw.cn/live/10472662_tsc.m3u8": {
-"base": "[English Premier League] Newcastle United vs Sunderland 2 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401878748",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T14:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Sunderland at Newcastle United",
-"verified": false
-},
-"https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615": {
-"base": "21:00 06/12 Lazio vs Atalanta | Bong da | Serie A | BLV BLV Kho Cay | Main",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401875029",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T14:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Atalanta at Lazio",
-"verified": false
+"title": "Monterrey at Guadalajara",
+"verified": true
 },
 "https://pb-5pdyic0cu7tri.akamaized.net/NBA.m3u8": {
 "base": "The NBA Channel (1080p) [Geo-blocked]",
@@ -4497,12 +3832,12 @@
 "programme_start": "2026-12-06T16:59:00+00:00",
 "programme_title": "Race for the Emirates NBA Cup",
 "start": "2026-12-06T16:59:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-06T17:30:00+00:00",
 "title": "Race for the Emirates NBA Cup",
 "verified": true
 },
-"https://pl.playlist6.space/playlist/61969/simplefuturetower92/caxi": {
+"https://pl.playlist6.space/playlist/61970/simplefuturetower92/caxi": {
 "base": "[HD] New York Giants vs San Francisco 49ers \u2014 12:00 PM CT Dec 6 (Source 2)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -4521,7 +3856,7 @@
 "title": "San Francisco 49ers at New York Giants",
 "verified": true
 },
-"https://pl.playlist6.space/playlist/61971/simplefuturetower92/caxi": {
+"https://pl.playlist6.space/playlist/61972/simplefuturetower92/caxi": {
 "base": "[HD] Tennessee Titans vs Washington Commanders \u2014 12:00 PM CT Dec 6 (Source 2)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -4557,6 +3892,133 @@
 "status": "upcoming",
 "stop": "",
 "title": "Cincinnati Bengals at Cleveland Browns",
+"verified": true
+},
+"https://pl.playlist6.space/playlist/61976/simplefuturetower92/caxi": {
+"base": "[HD] Atlanta Falcons vs Detroit Lions \u2014 12:00 PM CT Dec 6 (Source 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"CBS"
+],
+"confidence": 98,
+"event_id": "401873098",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T18:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Detroit Lions at Atlanta Falcons",
+"verified": true
+},
+"https://pl.playlist6.space/playlist/61977/simplefuturetower92/caxi": {
+"base": "[HD] Chicago Bears vs Jacksonville Jaguars \u2014 12:00 PM CT Dec 6 (Source 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Fox"
+],
+"confidence": 98,
+"event_id": "401873100",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T18:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Jacksonville Jaguars at Chicago Bears",
+"verified": true
+},
+"https://pl.playlist6.space/playlist/61979/simplefuturetower92/caxi": {
+"base": "[HD] Tampa Bay Buccaneers vs Los Angeles Chargers \u2014 12:00 PM CT Dec 6 (Source 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"CBS"
+],
+"confidence": 98,
+"event_id": "401873101",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T18:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Los Angeles Chargers at Tampa Bay Buccaneers",
+"verified": true
+},
+"https://pl.playlist6.space/playlist/61982/simplefuturetower92/caxi": {
+"base": "[HD] New Orleans Saints vs Green Bay Packers \u2014 12:00 PM CT Dec 6 (Source 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Fox"
+],
+"confidence": 98,
+"event_id": "401873099",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-06T18:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Green Bay Packers at New Orleans Saints",
+"verified": true
+},
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/2424": {
+"base": "NFL Network HD",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Football - NFL",
+"method": "verified live guide",
+"programme_start": "2026-12-07T04:30:00+00:00",
+"programme_title": "NFL GameDay Final",
+"start": "2026-12-07T04:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-07T05:30:00+00:00",
+"title": "NFL GameDay Final",
+"verified": true
+},
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/3067": {
+"base": "NFL Network Canada",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Football - NFL",
+"method": "verified live guide",
+"programme_start": "2026-12-07T04:30:00+00:00",
+"programme_title": "NFL GameDay Final",
+"start": "2026-12-07T04:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-07T05:30:00+00:00",
+"title": "NFL GameDay Final",
+"verified": true
+},
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/3670": {
+"base": "NFL Network HD (bkup)",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Football - NFL",
+"method": "verified live guide",
+"programme_start": "2026-12-07T04:30:00+00:00",
+"programme_title": "NFL GameDay Final",
+"start": "2026-12-07T04:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-07T05:30:00+00:00",
+"title": "NFL GameDay Final",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390428": {
@@ -5029,7 +4491,7 @@
 "programme_start": "2026-12-06T16:50:00+00:00",
 "programme_title": "Juventus vs. Udinese",
 "start": "2026-12-06T17:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-06T18:50:00+00:00",
 "title": "Juventus vs. Udinese",
 "verified": true
@@ -5310,6 +4772,74 @@
 "status": "upcoming",
 "stop": "2026-12-07T02:30:00+00:00",
 "title": "Washington Wizards @ New York Knicks",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/2424": {
+"base": "NFL Network SD US",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Football - NFL",
+"method": "verified live guide",
+"programme_start": "2026-12-07T04:30:00+00:00",
+"programme_title": "NFL GameDay Final",
+"start": "2026-12-07T04:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-07T05:30:00+00:00",
+"title": "NFL GameDay Final",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/3067": {
+"base": "NFL Network CA",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Football - NFL",
+"method": "verified live guide",
+"programme_start": "2026-12-07T04:30:00+00:00",
+"programme_title": "NFL GameDay Final",
+"start": "2026-12-07T04:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-07T05:30:00+00:00",
+"title": "NFL GameDay Final",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/3670": {
+"base": "NFL Network HD2 US",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Football - NFL",
+"method": "verified live guide",
+"programme_start": "2026-12-07T04:30:00+00:00",
+"programme_title": "NFL GameDay Final",
+"start": "2026-12-07T04:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-07T05:30:00+00:00",
+"title": "NFL GameDay Final",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/3754": {
+"base": "NFL Network HD US",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Football - NFL",
+"method": "verified live guide",
+"programme_start": "2026-12-07T04:30:00+00:00",
+"programme_title": "NFL GameDay Final",
+"start": "2026-12-07T04:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-07T05:30:00+00:00",
+"title": "NFL GameDay Final",
 "verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390428": {
@@ -5768,6 +5298,23 @@
 "title": "Green Bay Packers @ New Orleans Saints",
 "verified": true
 },
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/401125": {
+"base": "NFL TNF:",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Football - NFL",
+"method": "verified live guide",
+"programme_start": "2026-12-07T04:30:00+00:00",
+"programme_title": "NFL GameDay Final",
+"start": "2026-12-07T04:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-07T05:30:00+00:00",
+"title": "NFL GameDay Final",
+"verified": true
+},
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/4221": {
 "base": "ESPN 2 HD MX",
 "broadcast_match": "",
@@ -5782,7 +5329,7 @@
 "programme_start": "2026-12-06T16:50:00+00:00",
 "programme_title": "Juventus vs. Udinese",
 "start": "2026-12-06T17:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-06T18:50:00+00:00",
 "title": "Juventus vs. Udinese",
 "verified": true
@@ -7287,78 +6834,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Los Angeles Chargers at Tampa Bay Buccaneers",
-"verified": true
-},
-"https://ym9yzq.fubo18.com:443/disney1/mono.m3u8?token=c04579e4b9cde9888a57a6e301fd0a1fbbf6e633-12-1796579114-1796561114": {
-"base": "[Bundesliga] Elversberg vs Stuttgart | Espa\u00f1ol 1 (LA18)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884710",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "VfB Stuttgart at SV Elversberg",
-"verified": true
-},
-"https://ym9yzq.fubo18.com:443/disney19/mono.m3u8?token=7696f492b8e571e3209984ac37a368d9483c77d5-67-1796579114-1796561114": {
-"base": "[Ligue 1] Rennes vs Brest | Espa\u00f1ol 1 (LA18)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401876380",
-"feed": true,
-"label": "Live: Soccer - Ligue 1",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T16:15:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Brest at Stade Rennais",
-"verified": true
-},
-"https://ym9yzq.fubo18.com:443/espn2/mono.m3u8?token=311c15e5b326695332ecdde32b0e458ac7c4fe53-f-1796579114-1796561114": {
-"base": "[Serie A] Juventus vs Udinese | Espa\u00f1ol 1 (LA18)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401875006",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T17:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Udinese at Juventus",
-"verified": true
-},
-"https://yxdlc29tzq.fubo18.com:443/beinsportes/mono.m3u8?token=d2e1806bb77e3fa3173c64b7d8e77f59947ea614-25-1796579114-1796561114": {
-"base": "[Ligue 1] Rennes vs Brest | Espa\u00f1ol 2 (LA18)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401876380",
-"feed": true,
-"label": "Live: Soccer - Ligue 1",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T16:15:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Brest at Stade Rennais",
 "verified": true
 }
 }

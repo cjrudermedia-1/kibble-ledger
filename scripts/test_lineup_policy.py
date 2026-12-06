@@ -123,6 +123,18 @@ def test_priority_and_stickiness():
     health[new]["h"]="P"
     kept,_,_=lp.select(rows,raw,decisions,{},health,previous,100000)
     assert old in {e.url for _,e in kept}
-    print("Default singleton, priority exceptions, foreign sports singleton, and recording-safe incumbent failover passed.")
+    # Real catalog variants: equivalent branding and quality labels.
+    for a,b in [
+        ("MS NOW HD1 US","USA | MSNBCⓧ (Backup)"),
+        ("Fox News Channel","Fox News HD"),
+        ("TCM (East) SHD","Turner Classic Movies"),
+        ("Hallmark Mystery (East) FHD","Hallmark Movies & Mysteries"),
+        ("NFL Red Zone (PXM)ⓧ","NFL RedZone UHD"),
+        ("MeTV (East) HD","Me TV")]:
+        first=entry(a,"https://one.example.org/test",tvg="")
+        second=entry(b,"https://two.example.org/test",tvg="")
+        assert lp.identity(first)==lp.identity(second),(a,b,lp.identity(first),lp.identity(second))
+    assert lp.identity(entry("TCM (West)","https://one.example.org/test"))!=lp.identity(entry("TCM (East)","https://two.example.org/test"))
+    print("Default singleton, priority exceptions, foreign sports singleton, recording-safe incumbent failover and observed aliases passed.")
 
 if __name__=="__main__":test();test_priority_and_stickiness()

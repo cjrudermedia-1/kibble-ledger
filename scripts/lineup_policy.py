@@ -19,7 +19,7 @@ CAP=int(CONFIG["max_streams"])
 DEFAULT_CAP=int(CONFIG.get("default_streams",1))
 EN_PREFIX=re.compile(r"^\s*(?:\[EN\]|\(EN\)|EN(?=\s|[:|_-]))[\s:|_-]*",re.I)
 LOOP_PREFIX=re.compile(r"^\s*(?:24\s*[/x×]\s*7|24-7)\s*[:|_-]?\s*",re.I)
-QUALITY=re.compile(r"(?<!\w)(?:\d{3,4}p|[248]k|uhd\d*|fhd\d*|hd\d*|sd\d*|hevc|h\.?26[45])(?=\b|[^A-Za-z0-9])",re.I)
+QUALITY=re.compile(r"(?<!\w)(?:\d{3,4}p|[248]k|uhd\d*|fhd\d*|shd\d*|lhd\d*|hd\d*|sd\d*|hevc|h\.?26[45])(?=\b|[^A-Za-z0-9])",re.I)
 FLAGS=re.compile(r"\[\s*(?:geo.blocked|not\s+24/7|offline|online)\s*\]|\(\s*(?:alt(?:ernate)?|backup|bkup|stream\s+\d+|source\s+\d+|epg)\s*\)",re.I)
 COUNTRIES=set("uk gb ca au nz ie mx ar br cl co pe ve uy py bo ec cr do cu gt hn ni pa sv es fr de it pt nl be ch at pl ru ua ro hu cz sk si hr rs ba bg gr tr se no dk fi is in pk bd lk np af ir iq sa ae qa om kw bh jo lb sy ps il eg ma dz tn ly sd et ng gh ke za zw cn hk tw jp kr kp vn th my sg id ph kh la mm mn kz uz ge am az by lt lv ee cy mt lu mc ad md al mk za latam eu".split())
 LANG_GROUP=re.compile(r"^\s*(?:es|spa|esp|fr|fre|fra|de|ger|du|nl|por|pt|hin|hi|ar|ara|it|ru|tr|pl|zh|cn|ko|ja|jp|ur|pa|bn|ta|te|vi|th)\s*[-:|]",re.I)
@@ -52,13 +52,25 @@ NETWORKS={
  "travel channel":"travel channel","the travel channel":"travel channel",
  "fox sports 1":"fs1","fs1":"fs1","fox sports 2":"fs2","fs2":"fs2",
  "espn":"espn","espn 2":"espn2","espn2":"espn2",
- "cnn":"cnn","msnbc":"msnbc","cnbc":"cnbc","fox news":"fox news",
+ "cnn":"cnn","msnbc":"ms now","ms now":"ms now","msnow":"ms now","cnbc":"cnbc",
+ "fox news":"fox news","fox news channel":"fox news",
+ "tcm":"tcm","turner classic movies":"tcm",
+ "hallmark mystery":"hallmark mystery","hallmark movies and mysteries":"hallmark mystery","hallmark movies mysteries":"hallmark mystery",
+ "hallmark family":"hallmark family","lifetime movie network":"lifetime movies","lmn":"lifetime movies","lifetime movies":"lifetime movies",
+ "nfl red zone":"nfl redzone","nfl redzone":"nfl redzone",
+ "nfl network":"nfl network","nba tv":"nba tv","mlb network":"mlb network","nhl network":"nhl network",
+ "espn u":"espnu","espnu":"espnu","espn news":"espnews","espnews":"espnews",
+ "metv":"metv","me tv":"metv","grit":"grit","insp":"insp","ion television":"ion","ion":"ion","bounce tv":"bounce","bounce":"bounce",
+ "tv land":"tv land","tvland":"tv land","freeform":"freeform",
+ "a and e network":"a e","national geographic channel":"national geographic",
  "paramount network":"paramount network","mtv":"mtv","vh1":"vh1","bet":"bet",
  "cw":"cw","the cw":"cw","fox":"fox","abc":"abc","cbs":"cbs","nbc":"nbc","pbs":"pbs"
 }
 # The usual unsuffixed national feed maps to East for explicitly time-shifted
 # US cable networks, never for an ambiguous local affiliate or a separate FAST brand.
 EAST_DEFAULT={"syfy","comedy central","cartoon network","adult swim","nickelodeon","nick jr","disney channel","disney xd","disney junior","tbs","tnt","trutv","usa network","fx","fxx","fxm","amc","hbo","hbo 2","hbo family","hbo signature","hbo comedy","hbo zone","showtime","starz","cinemax","hallmark channel","history","a e","food network","hgtv","tlc","bravo","lifetime","e","discovery channel","national geographic","nat geo wild","investigation discovery","travel channel","paramount network","mtv","vh1","bet"}
+# Known East/West feeds share an unsuffixed East identity.
+EAST_DEFAULT.update({"tcm","hallmark mystery","hallmark family","lifetime movies","metv","tv land","freeform"})
 def keytext(name):
     # Preserve digits, years, regional editions, +1, seasons and subchannels.
     name=unicodedata.normalize("NFKD",name.casefold()).replace("&"," and ").replace("+"," plus ")
@@ -89,6 +101,7 @@ def clean(name,source=""):
     n=re.sub(r"\s+(?:USA|United States)\s*$"," ",n,flags=re.I)
     if not LOOP_PREFIX.match(n):
         n=re.sub(r"\s+(?:US|EPG)\s*$"," ",n,flags=re.I)
+        n=re.sub(r"^(NFL\s+Red\s*Zone)\s*\(PXM\)\s*$",r"\1",n,flags=re.I)
     return " ".join(n.split())
 
 def loop_key(name,source=""):

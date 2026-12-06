@@ -28,6 +28,18 @@ jobs:
           bash -n scripts/publish_pair.sh
           python3 scripts/test_atomic_publish.py
           python3 scripts/test_pipeline.py
+          python3 scripts/test_event_epg.py
+          python3 scripts/test_optimization.py
+          python3 scripts/test_lineup_policy.py
+      - name: Channel cleanup preview (read only)
+        env:
+          EVENTS_OFFLINE: "1"
+        run: python3 scripts/lineup_policy_preview.py
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: lineup-policy-preview
+          path: work/lineup-policy-preview/
+          retention-days: 30
       - name: Before and after snapshot audit
         if: always()
         env:
@@ -48,10 +60,13 @@ jobs:
         with:
           ref: ${{ github.event.pull_request.head.sha }}
           persist-credentials: false
-      - name: Read-only upstream guide preview
+      - name: Read-only upstream guide preview and timing
         env:
           EVENTS_OFFLINE: "1"
-        run: python3 scripts/snapshot_audit.py --refresh-guide --out work/guide-preview
+        run: |
+          python3 scripts/lineup_policy_preview.py --candidate work/policy-candidate.m3u
+          time python3 scripts/snapshot_audit.py --playlist work/policy-candidate.m3u --refresh-guide --out work/guide-preview
+          rm -f work/policy-candidate.m3u
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         if: always()
         with:
@@ -76,6 +91,9 @@ jobs:
           bash -n scripts/publish_pair.sh
           python3 scripts/test_atomic_publish.py
           python3 scripts/test_pipeline.py
+          python3 scripts/test_event_epg.py
+          python3 scripts/test_optimization.py
+          python3 scripts/test_lineup_policy.py
 
   preference-source-preview:
     if: github.event_name == 'pull_request' && startsWith(github.head_ref, 'review/lineup-preferences')

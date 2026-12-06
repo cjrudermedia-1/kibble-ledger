@@ -1,6 +1,8 @@
 name: sync
+run-name: sync (${{ github.event.inputs.trigger || github.event_name }})
 
-# Runs every 30 minutes. Two timers, so one missing a beat does not matter:
+# Runs a lightweight check every 30 minutes and a comprehensive sync hourly.
+# Two timers, so one missing a beat does not matter:
 #   - an outside timer (cron-job.org) that starts this workflow with
 #     trigger=timer, and
 #   - GitHub's own schedule (:07 and :37), which GitHub runs best-effort.
@@ -43,7 +45,8 @@ env:
   WINDOW: "6"
   MAX_FAILS: "1"
   RETRY_FAILURES: "1"
-  PER_HOST: "8"
+  PER_HOST: "8"  # at most four shards per hostname, max 32 concurrent probes
+  COMPACT_GUIDE: "1"
   LINK_WORKERS: "48"
   LINK_BUDGET: "1200"
   SKIP_LABELS: ""
@@ -69,6 +72,7 @@ jobs:
       shards: ${{ steps.plan.outputs.shards }}
       matrix: ${{ steps.plan.outputs.matrix }}
       revision: ${{ steps.revision.outputs.sha }}
+      mode: ${{ steps.gate.outputs.mode }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -95,6 +99,14 @@ jobs:
           else
             echo "proceed=true" >> "$GITHUB_OUTPUT"
           fi
+          full=$(python3 -c 'import json; from pathlib import Path; p=Path(".schedule/sync-state.json"); print(json.loads(p.read_text()).get("last_full_started",0) if p.exists() else 0)' 2>/dev/null || echo 0)
+          [[ "$full" =~ ^[0-9]{1,12}$ ]] || full=0
+          full_age=$(( $(date +%s) - 10#$full ))
+          if { [ "$EVENT" = "schedule" ] || [ "$TRIGGER" = "timer" ]; } && [ "$full_age" -ge 0 ] && [ "$full_age" -lt 3300 ]; then
+            echo "mode=light" >> "$GITHUB_OUTPUT"
+          else
+            echo "mode=full" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Offline regression and publication safety tests
         if: steps.gate.outputs.proceed == 'true'
@@ -107,10 +119,14 @@ jobs:
           python3 scripts/test_atomic_publish.py
           python3 scripts/test_pipeline.py
           python3 scripts/test_event_epg.py
+          python3 scripts/test_optimization.py
+          python3 scripts/test_lineup_policy.py
 
       - name: Fetch and merge sources
         id: plan
         if: steps.gate.outputs.proceed == 'true'
+        env:
+          SYNC_MODE: ${{ steps.gate.outputs.mode }}
         run: |
           set -euo pipefail
           count=$(python3 scripts/run.py --stage fetch --work work | tail -n 1)
@@ -187,10 +203,10 @@ jobs:
           if-no-files-found: ignore
 
   guide:
-    needs: fetch
-    if: needs.fetch.result == 'success' && needs.fetch.outputs.proceed == 'true'
+    needs: [fetch, check]
+    if: always() && !cancelled() && needs.fetch.result == 'success' && needs.fetch.outputs.proceed == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     outputs:
       built: ${{ steps.build.outputs.built }}
     steps:
@@ -204,11 +220,45 @@ jobs:
         with:
           name: prep
 
-      - name: Build guide
-        id: build
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        continue-on-error: true
+        with:
+          pattern: results-*
+          path: work
+          merge-multiple: true
+
+      - name: Obtain last verified guide
         run: |
-          python3 scripts/guide.py --work work
+          if git fetch -q --depth=1 origin +refs/heads/guide:refs/remotes/origin/guide; then
+            git show origin/guide:ledger.xml.gz > work/previous-guide.xml.gz || rm -f work/previous-guide.xml.gz
+          fi
+
+      - name: EPG cache key
+        id: cache_key
+        run: echo "key=ledger-epg-v1-$(date -u +%Y%m%d%H)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        id: epg_cache
+        continue-on-error: true
+        with:
+          path: work/epg-cache
+          key: ${{ steps.cache_key.outputs.key }}
+          restore-keys: ledger-epg-v1-
+
+      - name: Build or incrementally refresh guide
+        id: build
+        env:
+          EPG_SOURCE_CACHE: work/epg-cache
+        run: |
+          python3 scripts/guide_sync.py --work work
           if [ -f work/guide-built ]; then echo "built=true" >> "$GITHUB_OUTPUT"; fi
+
+      - uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        if: steps.build.outputs.built == 'true' && steps.epg_cache.outputs.cache-hit != 'true'
+        continue-on-error: true
+        with:
+          path: work/epg-cache
+          key: ${{ steps.cache_key.outputs.key }}
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         if: steps.build.outputs.built == 'true'
@@ -219,6 +269,7 @@ jobs:
             ledger.xml.gz
             .schedule/epg-map.json
             .schedule/guide-meta.json
+            .schedule/guide-plan.json
             .schedule/events.json
           retention-days: 1
 
@@ -263,6 +314,7 @@ jobs:
           test -s .schedule/epg-map.json
           test -s .schedule/events.json
           test -s .schedule/guide-meta.json
+          test -s .schedule/guide-plan.json
           gzip -t ledger.xml.gz
 
       - name: Recheck current editorial inputs

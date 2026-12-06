@@ -1,21 +1,21 @@
 {
-  "channels": 7485,
-  "current_generic_guide_channels": 2772,
-  "current_guide_channels": 7485,
-  "current_real_guide_channels": 4713,
-  "event_description_channels": 106,
-  "event_description_known_start_channels": 105,
-  "event_description_programmes": 354,
+  "channels": 7515,
+  "current_generic_guide_channels": 2288,
+  "current_guide_channels": 7515,
+  "current_real_guide_channels": 5227,
+  "event_description_channels": 152,
+  "event_description_known_start_channels": 149,
+  "event_description_programmes": 439,
   "event_description_unmatched_channels": 26,
-  "guide_built_at": "2026-12-06T03:08:55+00:00",
-  "guide_bytes": 28890535,
+  "guide_built_at": "2026-12-06T10:01:13+00:00",
+  "guide_bytes": 27933563,
   "guide_channels": 8015,
-  "guide_commit": "13b92a3291a6a32527c8183d0cf6a911657f3f96",
-  "guide_sha256": "8e016e9c95883546c0a040e22b02cbda8863b5c3967b4625fea345733f4c1b04",
+  "guide_commit": "43709091f0c33196486ae89f67266c453a6fdf39",
+  "guide_sha256": "172f325e681874ef8a9aea6307a3fda5c15ab7ead60061df3e23217558442c54",
   "invalid_intervals": 0,
-  "live_event_channels": 132,
+  "live_event_channels": 178,
   "overlaps": 0,
-  "playlist_sha256": "b19bcd2d75e679189ae9422ecc1cddc7265911c268b43ca622eb88c53342bc0b",
+  "playlist_sha256": "3ad003fa34a957925c638e9390e33b349ac9b70855eb22758c597d8cc4131542",
   "priority_networks": [
     {
       "category_evidence": {
@@ -27,9 +27,9 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-06T09:00:00+00:00",
-      "current_title": "Ready for a safer shower? Enjoy a one-day bath remodel with Jacuzzi.",
-      "generic_programmes": 0,
+      "current_stop": "2026-12-06T10:30:00+00:00",
+      "current_title": "Under Eye Bags? SOLUTION!",
+      "generic_programmes": 4,
       "group": "General TV Networks",
       "guide_call_signs": [
         "WGN"
@@ -40,7 +40,7 @@
       "guide_verified": true,
       "id": "ch.d480ecde1499",
       "name": "CW",
-      "real_programmes": 94,
+      "real_programmes": 92,
       "source_tvg_id": "WGN-DT.us_locals1"
     },
     {
@@ -53,9 +53,9 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-06T09:00:00+00:00",
-      "current_title": "Whacked Out Sports",
-      "generic_programmes": 0,
+      "current_stop": "2026-12-06T11:00:00+00:00",
+      "current_title": "Under Eye Bags? SOLUTION!",
+      "generic_programmes": 4,
       "group": "General TV Networks",
       "guide_call_signs": [
         "WFXT"
@@ -66,12 +66,38 @@
       "guide_verified": true,
       "id": "ch.a42438178ce4",
       "name": "Fox (Buddy)",
-      "real_programmes": 81,
+      "real_programmes": 82,
+      "source_tvg_id": "WFXT-DT.us_locals1"
+    },
+    {
+      "category_evidence": {
+        "canonical_name": "FOX",
+        "category": "General TV Networks",
+        "confidence": 98,
+        "reason": "canonical alias: FOX",
+        "review": false,
+        "source_group": "TV"
+      },
+      "current_real": true,
+      "current_stop": "2026-12-06T11:00:00+00:00",
+      "current_title": "Under Eye Bags? SOLUTION!",
+      "generic_programmes": 4,
+      "group": "General TV Networks",
+      "guide_call_signs": [
+        "WFXT"
+      ],
+      "guide_id": "WFXT-DT.us_locals1",
+      "guide_method": "id",
+      "guide_source": "EPG doms9",
+      "guide_verified": true,
+      "id": "ch.8c81205f565d",
+      "name": "Fox (Doms9)",
+      "real_programmes": 82,
       "source_tvg_id": "WFXT-DT.us_locals1"
     }
   ],
-  "programmes": 591772,
-  "real_guide_channels": 5804,
-  "source_commit": "20c23cf447dfcf25f7e3f6809a441d0780f7cae5",
-  "verified_at": "2026-12-06T08:58:20.795896+00:00"
+  "programmes": 597583,
+  "real_guide_channels": 5260,
+  "source_commit": "bf73a32ecea6b10c94c1e9b477fbf9ded15b8b59",
+  "verified_at": "2026-12-06T10:05:26.620197+00:00"
 }

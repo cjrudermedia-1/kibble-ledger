@@ -1,21 +1,4 @@
 {
-"http://193.47.62.41/hls/VRVRVRAAQQQQA.m3u8": {
-"base": "[Italy Serie A] Venezia vs Sassuolo (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401875011",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-07T17:30:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Sassuolo at Venezia",
-"verified": false
-},
 "http://193.47.62.50/hls/F666Q.m3u8": {
 "base": "[Italy Serie A] Fiorentina vs Cagliari (FAWA)",
 "broadcast_match": "",
@@ -50,7 +33,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-07T20:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "",
 "title": "M\u00e1laga at Sevilla",
 "verified": true
@@ -67,7 +50,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-07T20:15:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Moreirense at Alverca",
 "verified": true
@@ -90,23 +73,6 @@
 "stop": "",
 "title": "Notts County at Guiseley",
 "verified": true
-},
-"http://193.47.62.59/hls/FRFRFRAA.m3u8": {
-"base": "[Spanish Segunda Liga] Cordoba vs Las Palmas (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401883098",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-07T17:30:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Las Palmas at C\u00f3rdoba",
-"verified": false
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/104699.ts": {
 "base": "DAZN 1 Spain\u24e7 FHD HEVC",
@@ -759,6 +725,28 @@
 "title": "Dallas Cowboys at Seattle Seahawks",
 "verified": true
 },
+"https://admin2.formaturamaxi.com.br/nhl.m3u8": {
+"base": "Colorado Avalanche vs New York Islanders - Dec 07 (12:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"NHL Net",
+"MSGSN",
+"Altitude Sports"
+],
+"confidence": 98,
+"event_id": "401892877",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-07T18:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Colorado Avalanche at New York Islanders",
+"verified": true
+},
 "https://amgx0019-amagicontentplu-sportsgridnetwork-tcl-ideo-dpenc.amagi.tv/playlist/amgx0019-amagicontentplu-sportsgridnetwork-tcl-ideo/playlist.m3u8?ap=1&app_bundle=REPLACE_ME&app_name=REPLACE_ME&app_store_url=REPLACE_ME&brand_name=TCL&cb=1796618581&channel_name=SportsGrid&coppa=0&device%5Bdid%5D=REPLACE_ME&device%5Bdnt%5D=REPLACE_ME&device_make=REPLACE_ME&device_model=REPLACE_ME&gdpr=0&gdpr_consent=0&gender=REPLACE_ME&genre=REPLACE_ME&ic=IAB17&ifa_type=REPLACEME&mute=0&network_name=TCL&placement=1&schain=REPLACE_ME&skip=0&url=REPLACE_ME&us_privacy=1YN-": {
 "base": "SportsGrid",
 "broadcast_match": "",
@@ -799,40 +787,6 @@
 "title": "Live NFL Cowboys @ Seahawks",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62078/load-playlist": {
-"base": "[HD] Venezia vs Sassuolo \u2014 In Progress (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401875011",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-07T17:30:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Sassuolo at Venezia",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62078/load-playlist-multi": {
-"base": "[Serie A] Venezia vs Sassuolo (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401875011",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-07T17:30:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Sassuolo at Venezia",
-"verified": false
-},
 "https://chatgpt.hereisman.net/playlist/62079/load-playlist": {
 "base": "[NHL] New York Islanders vs Colorado Avalanche (iSTRMEAST)",
 "broadcast_match": "",
@@ -855,8 +809,46 @@
 "title": "Colorado Avalanche at New York Islanders",
 "verified": true
 },
+"https://chatgpt.hereisman.net/playlist/62080/load-playlist": {
+"base": "[HD] Fiorentina vs Cagliari \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401875107",
+"feed": true,
+"label": "Live: Soccer - Serie A",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-07T19:45:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Cagliari at Fiorentina",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62080/load-playlist-multi": {
+"base": "[Serie A] Fiorentina vs Cagliari (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401875107",
+"feed": true,
+"label": "Live: Soccer - Serie A",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-07T19:45:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Cagliari at Fiorentina",
+"verified": true
+},
 "https://chatgpt.hereisman.net/playlist/62081/load-playlist": {
-"base": "[HD] Sevilla vs M\u00e1laga CF \u2014 2:00 PM CT Dec 7 (Source 1)",
+"base": "[HD] Sevilla vs M\u00e1laga CF \u2014 In Progress (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN Deportes",
@@ -870,7 +862,27 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-07T20:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
+"stop": "",
+"title": "M\u00e1laga at Sevilla",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62081/load-playlist-multi": {
+"base": "[LaLiga] Sevilla vs M\u00e1laga CF (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN Deportes",
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882778",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-07T20:00:00+00:00",
+"status": "in_progress",
 "stop": "",
 "title": "M\u00e1laga at Sevilla",
 "verified": true
@@ -895,8 +907,48 @@
 "title": "Dallas Cowboys vs. Seattle Seahawks NFL Football In-Game Live Monday Night Gameday",
 "verified": true
 },
+"https://gb.futbol-tv.online/sevi/index.m3u8?token=300c7c1c3c3f14ffe7839ca171c5e523487f3938-bc6a6a61929e327e3355f6b1d01e6cde-1796686207-1796671507&remote=no_check_ip": {
+"base": "[Laliga] Sevilla vs Malaga | Main Feed (FUTBOLX)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN Deportes",
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882778",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-07T20:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "M\u00e1laga at Sevilla",
+"verified": true
+},
 "https://jmp2.uk/rok-62f1cd0d4c395a2a8ab72cff688666a0.m3u8": {
 "base": "SPORTSGRID",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN",
+"ABC"
+],
+"confidence": 98,
+"event_id": "401873108",
+"feed": false,
+"label": "Live: Football - NFL",
+"method": "schedule + guide",
+"programme_start": "2026-12-08T01:00:00+00:00",
+"programme_title": "Dallas Cowboys vs. Seattle Seahawks NFL Football In-Game Live Monday Night Gameday",
+"start": "2026-12-08T01:15:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-08T03:00:00+00:00",
+"title": "Dallas Cowboys vs. Seattle Seahawks NFL Football In-Game Live Monday Night Gameday",
+"verified": true
+},
+"https://jmp2.uk/stvp-USBA300031OT": {
+"base": "SportsGrid",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN",
@@ -1099,6 +1151,26 @@
 "title": "Colorado Avalanche at New York Islanders",
 "verified": true
 },
+"https://live01-cn-ali.kdptepw.cn/live/05460957_tsc.m3u8": {
+"base": "[Spanish La Liga] Sevilla vs Malaga 2 (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN Deportes",
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882778",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-07T20:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "M\u00e1laga at Sevilla",
+"verified": true
+},
 "https://live01-cn-ali.kdptepw.cn/live/08732867_tsc.m3u8": {
 "base": "[Italy Serie A] Venezia vs Sassuolo 2 (FAWA)",
 "broadcast_match": "",
@@ -1115,6 +1187,67 @@
 "stop": "",
 "title": "Sassuolo at Venezia",
 "verified": false
+},
+"https://live01-cn-ali.kdptepw.cn/live/10472662_tsc.m3u8": {
+"base": "[Italy Serie A] Fiorentina vs Cagliari 2 (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401875107",
+"feed": true,
+"label": "Live: Soccer - Serie A",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-07T19:45:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Cagliari at Fiorentina",
+"verified": true
+},
+"https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615": {
+"base": "03:00 08/12 Sevilla vs Malaga | Bong da | La Liga | BLV BLV Kho Cay | Main",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN Deportes",
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882778",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-07T20:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "M\u00e1laga at Sevilla",
+"verified": true
+},
+"https://node-7a1d2f4c.mlb9.com/6b176bb0.eeefba1fi5c3b601d.1d738.0e21e06b/free.live.sportsnet/master.m3u8": {
+"base": "[NHL] Colorado Avalanche vs New York Islanders (MP66)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"NHL Net",
+"MSGSN",
+"Altitude Sports"
+],
+"confidence": 98,
+"event_id": "401892877",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-07T18:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Colorado Avalanche at New York Islanders",
+"verified": true
 },
 "https://pb-5pdyic0cu7tri.akamaized.net/NBA.m3u8": {
 "base": "The NBA Channel (1080p) [Geo-blocked]",
@@ -1760,6 +1893,25 @@
 "title": "Dallas Cowboys at Seattle Seahawks",
 "verified": true
 },
+"https://tedesco.formaturamaxi.com.br/tnt.m3u8": {
+"base": "Guiseley vs Notts County - Dec 07 (1:30 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401933801",
+"feed": true,
+"label": "Live: Soccer - FA Cup",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-07T19:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Notts County at Guiseley",
+"verified": true
+},
 "https://temp.formaturamaxi.com.br/nhl2.m3u8": {
 "base": "Columbus Blue Jackets vs Tampa Bay Lightning - Dec 07 (6:00 PM CT)",
 "broadcast_match": "",
@@ -2046,7 +2198,27 @@
 "title": "Next game: Charlotte Hornets at Toronto Raptors at 12/07/2026 6:30 PM CT",
 "verified": true
 },
-"https://webcast-origin.b-cdn.net/bcdn_token=8D9T7zC6nEPOvmmdW6Sn0g-00TOgsE78YagfVfjSdwo&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEDgb7MlFEdOtBGWGKxpzO4%2F&expires=1796662929/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEDgb7MlFEdOtBGWGKxpzO4/88.m3u8": {
+"https://webcast-origin.b-cdn.net/bcdn_token=5AxQ0o3hyfYSu7jPlswrJczqoe2qinn4ijfW3pwZURE&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFolP7eA9_VD-4bwC-VhQjq%2F&expires=1796675527/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFolP7eA9_VD-4bwC-VhQjq/235.m3u8": {
+"base": "[NFL] Cowboys vs Seahawks (WEBCAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN",
+"ABC"
+],
+"confidence": 98,
+"event_id": "401873108",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-08T01:15:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Dallas Cowboys at Seattle Seahawks",
+"verified": true
+},
+"https://webcast-origin.b-cdn.net/bcdn_token=FR2ihyse6RUVMLAxyIH5dGgZBmXVUUmOFfaxM05Q5t0&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEDgb7MlFEdOtBGWGKxpzO4%2F&expires=1796675529/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEDgb7MlFEdOtBGWGKxpzO4/88.m3u8": {
 "base": "[NHL] Capitals vs Canucks (WEBCAST)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -2066,7 +2238,7 @@
 "title": "Washington Capitals at Vancouver Canucks",
 "verified": true
 },
-"https://webcast-origin.b-cdn.net/bcdn_token=Ay19YyXBPYZmayHpXrX2KGUST8hXTA8NRuxAZDfYqjY&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGwuZWmyPa1CrRKhIeFNtjM%2F&expires=1796662928/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGwuZWmyPa1CrRKhIeFNtjM/175.m3u8": {
+"https://webcast-origin.b-cdn.net/bcdn_token=UoTJmdwca0Qz-Xlj3O8_ZJ6GU7rJqn20K69MQ70nc7c&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGwuZWmyPa1CrRKhIeFNtjM%2F&expires=1796675528/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGwuZWmyPa1CrRKhIeFNtjM/175.m3u8": {
 "base": "[NHL] Devils vs Rangers (WEBCAST)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -2085,26 +2257,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "New Jersey Devils at New York Rangers",
-"verified": true
-},
-"https://webcast-origin.b-cdn.net/bcdn_token=CipZfCZDBpyNHLuTxxypAWvNK3exZ0q39V921Y-cEXo&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFolP7eA9_VD-4bwC-VhQjq%2F&expires=1796662928/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFolP7eA9_VD-4bwC-VhQjq/235.m3u8": {
-"base": "[NFL] Cowboys vs Seahawks (WEBCAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN",
-"ABC"
-],
-"confidence": 98,
-"event_id": "401873108",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-08T01:15:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Dallas Cowboys at Seattle Seahawks",
 "verified": true
 }
 }

@@ -1,21 +1,21 @@
 {
-  "channels": 7662,
-  "current_generic_guide_channels": 2392,
-  "current_guide_channels": 7662,
-  "current_real_guide_channels": 5270,
-  "event_description_channels": 146,
-  "event_description_known_start_channels": 143,
-  "event_description_programmes": 381,
-  "event_description_unmatched_channels": 25,
-  "guide_built_at": "2026-12-06T21:12:54+00:00",
-  "guide_bytes": 25614537,
-  "guide_channels": 8369,
-  "guide_commit": "5438c159fb5c106574b1a41e0283319e55127935",
-  "guide_sha256": "bb4d64510d897ede005c93706a90a826266062726010f412ab9d818993c82708",
+  "channels": 7597,
+  "current_generic_guide_channels": 1771,
+  "current_guide_channels": 7597,
+  "current_real_guide_channels": 5826,
+  "event_description_channels": 113,
+  "event_description_known_start_channels": 112,
+  "event_description_programmes": 274,
+  "event_description_unmatched_channels": 32,
+  "guide_built_at": "2026-12-07T00:02:05+00:00",
+  "guide_bytes": 25837305,
+  "guide_channels": 8316,
+  "guide_commit": "bb66e3690aaf8648410c8494b77cfdefaf1d8f00",
+  "guide_sha256": "0704a5c4f79f9f74357b4ae57d980471b158ea47a92257736c3203aeebc6723e",
   "invalid_intervals": 0,
-  "live_event_channels": 171,
+  "live_event_channels": 145,
   "overlaps": 0,
-  "playlist_sha256": "8d6490ac8c56cf246795966396151d79c661bb89c67a8dadab5ea4764b4e3feb",
+  "playlist_sha256": "b1c383055bafc0b6fcc53922ffcbf20c62eb3aed4f39e352dd880e8de00e8f5e",
   "priority_networks": [
     {
       "category_evidence": {
@@ -27,9 +27,9 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-06T23:00:00+00:00",
-      "current_title": "Live: College Basketball",
-      "generic_programmes": 15,
+      "current_stop": "2026-12-07T00:30:00+00:00",
+      "current_title": "Trivial Pursuit",
+      "generic_programmes": 18,
       "group": "General TV Networks",
       "guide_call_signs": [
         "WGN"
@@ -40,7 +40,7 @@
       "guide_verified": true,
       "id": "ch.d480ecde1499",
       "name": "CW",
-      "real_programmes": 72,
+      "real_programmes": 70,
       "source_tvg_id": "WGN-DT.us_locals1"
     },
     {
@@ -53,9 +53,9 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-06T23:00:00+00:00",
-      "current_title": "Justice Rules",
-      "generic_programmes": 15,
+      "current_stop": "2026-12-07T00:30:00+00:00",
+      "current_title": "Animal Control",
+      "generic_programmes": 18,
       "group": "General TV Networks",
       "guide_call_signs": [
         "WFXT"
@@ -66,12 +66,38 @@
       "guide_verified": true,
       "id": "ch.a42438178ce4",
       "name": "Fox (Buddy)",
-      "real_programmes": 69,
+      "real_programmes": 67,
+      "source_tvg_id": "WFXT-DT.us_locals1"
+    },
+    {
+      "category_evidence": {
+        "canonical_name": "FOX",
+        "category": "General TV Networks",
+        "confidence": 98,
+        "reason": "canonical alias: FOX",
+        "review": false,
+        "source_group": "TV"
+      },
+      "current_real": true,
+      "current_stop": "2026-12-07T00:30:00+00:00",
+      "current_title": "Animal Control",
+      "generic_programmes": 18,
+      "group": "General TV Networks",
+      "guide_call_signs": [
+        "WFXT"
+      ],
+      "guide_id": "WFXT-DT.us_locals1",
+      "guide_method": "id",
+      "guide_source": "EPG doms9",
+      "guide_verified": true,
+      "id": "ch.eeb297e37621",
+      "name": "Fox (Doms9)",
+      "real_programmes": 67,
       "source_tvg_id": "WFXT-DT.us_locals1"
     }
   ],
-  "programmes": 620765,
-  "real_guide_channels": 5276,
-  "source_commit": "6641cfebadd9335e97f8675a1b9188a47a1a48a3",
-  "verified_at": "2026-12-06T22:59:20.186975+00:00"
+  "programmes": 615515,
+  "real_guide_channels": 5857,
+  "source_commit": "1915d9e26fdaaae941fb45b95f99b086ed22a14f",
+  "verified_at": "2026-12-07T00:06:08.947234+00:00"
 }

@@ -1,21 +1,21 @@
 {
-  "channels": 7389,
-  "current_generic_guide_channels": 3057,
-  "current_guide_channels": 7389,
-  "current_real_guide_channels": 4332,
-  "event_description_channels": 9,
-  "event_description_known_start_channels": 8,
-  "event_description_programmes": 23,
-  "event_description_unmatched_channels": 4,
+  "channels": 7343,
+  "current_generic_guide_channels": 2273,
+  "current_guide_channels": 7343,
+  "current_real_guide_channels": 5070,
+  "event_description_channels": 6,
+  "event_description_known_start_channels": 6,
+  "event_description_programmes": 6,
+  "event_description_unmatched_channels": 1,
   "guide_built_at": "2026-12-07T00:02:05+00:00",
-  "guide_bytes": 25513531,
-  "guide_channels": 7961,
-  "guide_commit": "b55f0e66fc6a3463d33f69e6d6eace66540d50c5",
-  "guide_sha256": "666aa599abcbcff449e2257b53e8495a19f2d28753fb209aee230c94f1ba51eb",
+  "guide_bytes": 25217401,
+  "guide_channels": 7899,
+  "guide_commit": "441077d70b14cf8e9ad5959c1aee40916b97f71d",
+  "guide_sha256": "4aacd00a75a0996cf9486b043ca24f624a7f277af3c5b0f9f4fd3603d6fc808e",
   "invalid_intervals": 0,
-  "live_event_channels": 13,
+  "live_event_channels": 7,
   "overlaps": 0,
-  "playlist_sha256": "9447dcc500a058dc4b7599b6b2feacd76fd42369914265e4f07fd7944b3b465c",
+  "playlist_sha256": "d51f7f44bececb942bc0f3f1e95136877dfd87aeeef0aaa03e1f160727530ad3",
   "priority_networks": [
     {
       "category_evidence": {
@@ -27,8 +27,8 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-07T05:00:00+00:00",
-      "current_title": "GN Sports Weekend",
+      "current_stop": "2026-12-07T06:00:00+00:00",
+      "current_title": "Young Sheldon",
       "generic_programmes": 18,
       "group": "General TV Networks",
       "guide_call_signs": [
@@ -53,8 +53,8 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-07T05:05:00+00:00",
-      "current_title": "Hot Topics With Judge Joe",
+      "current_stop": "2026-12-07T06:35:00+00:00",
+      "current_title": "Boston 25 News at 10PM",
       "generic_programmes": 18,
       "group": "General TV Networks",
       "guide_call_signs": [
@@ -68,10 +68,36 @@
       "name": "Fox (Buddy)",
       "real_programmes": 67,
       "source_tvg_id": "WFXT-DT.us_locals1"
+    },
+    {
+      "category_evidence": {
+        "canonical_name": "FOX",
+        "category": "General TV Networks",
+        "confidence": 98,
+        "reason": "canonical alias: FOX",
+        "review": false,
+        "source_group": "TV"
+      },
+      "current_real": true,
+      "current_stop": "2026-12-07T06:35:00+00:00",
+      "current_title": "Boston 25 News at 10PM",
+      "generic_programmes": 0,
+      "group": "General TV Networks",
+      "guide_call_signs": [
+        "WFXT"
+      ],
+      "guide_id": "WFXT-DT.us_locals1",
+      "guide_method": "id",
+      "guide_source": "EPG doms9",
+      "guide_verified": true,
+      "id": "ch.5d36f1ebcc03",
+      "name": "Fox (Doms9)",
+      "real_programmes": 85,
+      "source_tvg_id": "WFXT-DT.us_locals1"
     }
   ],
-  "programmes": 589183,
-  "real_guide_channels": 5386,
-  "source_commit": "1f23830a138da2d841ac33e5a207f80cf675cd18",
-  "verified_at": "2026-12-07T05:00:03.331150+00:00"
+  "programmes": 587575,
+  "real_guide_channels": 5092,
+  "source_commit": "0d12922e96bc5dfbd17eed2ae20b5b816b0960d3",
+  "verified_at": "2026-12-07T05:58:12.555015+00:00"
 }

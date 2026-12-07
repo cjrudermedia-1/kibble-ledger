@@ -1,21 +1,4 @@
 {
-"http://193.47.62.55/hls/XZXZXZAA.m3u8": {
-"base": "[MLS League] Vancouver Whitecaps vs San Jose Earthquakes (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401937447",
-"feed": true,
-"label": "Live: Soccer - MLS",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-06T23:30:00+00:00",
-"status": "unverified",
-"stop": "",
-"title": "San Jose Earthquakes at Vancouver Whitecaps",
-"verified": false
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/104699.ts": {
 "base": "DAZN 1 Spain\u24e7 FHD HEVC",
 "broadcast_match": "",
@@ -101,22 +84,27 @@
 "title": "Carolina Panthers @ Minnesota Vikings",
 "verified": false
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/91794.ts": {
-"base": "Super Sports CH 454\u24e7",
+"https://admin2.formaturamaxi.com.br/nhl.m3u8": {
+"base": "Colorado Avalanche vs New York Islanders - Dec 07 (12:00 PM CT)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"ESPN+",
+"NHL Net",
+"MSGSN",
+"Altitude Sports"
+],
 "confidence": 98,
-"event_id": "401892875",
+"event_id": "401892877",
 "feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-07T01:00:00+00:00",
-"programme_title": "NHL: Winnipeg Jets at Anaheim Ducks",
-"start": "2026-12-07T01:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-07T04:30:00+00:00",
-"title": "NHL: Winnipeg Jets at Anaheim Ducks",
-"verified": false
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-07T18:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Colorado Avalanche at New York Islanders",
+"verified": true
 },
 "https://khala.futvivosk.com/global/disney2/index.m3u8?token=79c24e994fb313fc948de4f3cc8c9d0f80c569e1-38-1796659208-1796605208": {
 "base": "[Serie A] Venezia vs Sassuolo | Disney + (STRMXHD)",
@@ -351,25 +339,6 @@
 "title": "Race for the Emirates NBA Cup",
 "verified": true
 },
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/4221": {
-"base": "MX Espn 2 HD",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401875011",
-"feed": false,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + guide",
-"programme_start": "2026-12-07T17:20:00+00:00",
-"programme_title": "Venezia vs. Sassuolo",
-"start": "2026-12-07T17:30:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-07T19:30:00+00:00",
-"title": "Venezia vs. Sassuolo",
-"verified": true
-},
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/4221": {
 "base": "ESPN 2 HD MX",
 "broadcast_match": "",
@@ -389,7 +358,26 @@
 "title": "Venezia vs. Sassuolo",
 "verified": true
 },
-"https://tedesco.formaturamaxi.com.br/cbssn.m3u8": {
+"https://tedesco.formaturamaxi.com.br/foot.m3u8": {
+"base": "Guiseley vs Notts County - Dec 07 (1:30 PM CT) (Stream 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401933801",
+"feed": true,
+"label": "Live: Soccer - FA Cup",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-07T19:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Notts County at Guiseley",
+"verified": true
+},
+"https://tedesco.formaturamaxi.com.br/golazo.m3u8": {
 "base": "Venezia vs Sassuolo - Dec 07 (11:30 AM CT)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -408,7 +396,7 @@
 "title": "Sassuolo at Venezia",
 "verified": true
 },
-"https://tedesco.formaturamaxi.com.br/foot.m3u8": {
+"https://tedesco.formaturamaxi.com.br/tnt.m3u8": {
 "base": "Guiseley vs Notts County - Dec 07 (1:30 PM CT)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -425,28 +413,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Notts County at Guiseley",
-"verified": true
-},
-"https://temp.formaturamaxi.com.br/nhl.m3u8": {
-"base": "Colorado Avalanche vs New York Islanders - Dec 07 (12:00 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"NHL Net",
-"MSGSN",
-"Altitude Sports"
-],
-"confidence": 98,
-"event_id": "401892877",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-07T18:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Colorado Avalanche at New York Islanders",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/4995.ts": {

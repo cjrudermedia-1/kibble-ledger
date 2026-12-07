@@ -1,6 +1,7 @@
 """Bounded, disposable validated XMLTV source cache; never trusted without parsing."""
 import hashlib
 import json
+import math
 import os
 import shutil
 import time
@@ -31,12 +32,31 @@ def valid(blob,data,age):
                 and blob.stat().st_size<=128*1024*1024)
     except (OSError,ValueError,TypeError,AttributeError):return False
 
+def retry_after(data):
+    """Treat corrupt disposable cooldown metadata as absent."""
+    try:
+        value=float(data.get("retry_after",0))
+        return value if math.isfinite(value) else 0
+    except (TypeError,ValueError,OverflowError):
+        return 0
+
+def restore_validated(url,dest):
+    """Restore only a bounded previously parsed copy; caller must parse again."""
+    blob,record=paths(url)
+    if not blob or not valid(blob,meta(record),STALE):
+        return False
+    try:
+        shutil.copyfile(blob,dest)
+        return True
+    except OSError:
+        return False
+
 def obtain(url,dest,download):
     blob,record=paths(url)
     data=meta(record)
     if blob and valid(blob,data,FRESH):
         shutil.copyfile(blob,dest);return "cached"
-    if record and data.get("retry_after",0)>time.time():
+    if record and retry_after(data)>time.time():
         if valid(blob,data,STALE):
             shutil.copyfile(blob,dest);return "cached"
         raise RuntimeError("EPG source in temporary validation cooldown")
@@ -69,7 +89,7 @@ def trim(root):
         total-=p.stat().st_size;p.unlink(missing_ok=True)
         p.with_suffix(".json").unlink(missing_ok=True)
     for p in root.glob("*.json"):
-        if not p.with_suffix(".xml").exists() and meta(p).get("retry_after",0)<time.time():
+        if not p.with_suffix(".xml").exists() and retry_after(meta(p))<time.time():
             p.unlink(missing_ok=True)
 
 def remember(url,source,kind):

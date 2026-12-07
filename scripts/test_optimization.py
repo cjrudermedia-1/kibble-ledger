@@ -87,6 +87,58 @@ def test_source_cache():
         except RuntimeError:pass
         else:raise AssertionError("Malformed source did not cool down")
 
+def test_cache_resilience_and_current_match():
+    import json
+    with tempfile.TemporaryDirectory() as tmp:
+        root=Path(tmp);old=os.getcwd();os.chdir(root)
+        saved=(run.REPO_ROOT,guide.GUIDE_OUTPUT,guide.MAP_FILE,guide.EVENTS_FILE,guide.META_FILE)
+        try:
+            run.REPO_ROOT=root
+            guide.GUIDE_OUTPUT=Path("out.gz");guide.MAP_FILE=Path("map.json");guide.EVENTS_FILE=Path("events.json");guide.META_FILE=Path("meta.json")
+            now=dt.datetime.now(dt.timezone.utc)
+            key="https://example.invalid/stream"
+            url="https://example.invalid/guide"
+            def fixture(a,b,title):
+                return ('<tv><channel id="fixture"><display-name>Fixture Channel</display-name></channel>'
+                        f'<programme channel="fixture" start="{a:%Y%m%d%H%M%S} +0000" stop="{b:%Y%m%d%H%M%S} +0000"><title>{title}</title></programme></tv>')
+            current=fixture(now-dt.timedelta(hours=1),now+dt.timedelta(hours=2),"Current listing")
+            future=fixture(now+dt.timedelta(hours=1),now+dt.timedelta(hours=2),"Future listing")
+            prep={"sources":[["Test","local.m3u"]],"source_epg":{},"entries":[[0,'#EXTINF:-1 tvg-id="fixture",Fixture Channel',key,[]]]}
+            with patch.dict(os.environ,{"EPG_SOURCE_CACHE":str(root/"cache")}):
+                blob,record=guide_cache.paths(url)
+                blob.parent.mkdir()
+                blob.write_text(current)
+                fetched=time.time()-guide_cache.FRESH-1
+                guide_cache.write_meta(record,{"fetched":fetched,"retry_after":"corrupt"})
+                def malformed(url,dest,conditional=None):
+                    dest.write_text("<tv><broken>")
+                    return {}
+                with patch.object(guide,"download",side_effect=malformed) as download:
+                    guide.build(prep,[("EPG Fixture",url)])
+                    assert download.call_count==1
+                assert json.loads(guide.MAP_FILE.read_text())[key]["current_real_until"]
+                assert blob.read_text()==current
+                assert guide_cache.meta(record)["fetched"]==fetched
+                assert guide_cache.retry_after(guide_cache.meta(record))>time.time()
+                guide_cache.write_meta(record,{"fetched":time.time()-guide_cache.STALE-1})
+                assert not guide_cache.restore_validated(url,root/"target")
+                for bad in (None,[],{}, "bad", "NaN", "Infinity"):
+                    assert guide_cache.retry_after({"retry_after":bad})==0
+                orphan=root/"cache"/"orphan.json"
+                orphan.write_text('{"retry_after":null}')
+                guide_cache.trim(orphan.parent)
+                assert not orphan.exists()
+            Path("future.xml").write_text(future)
+            Path("current.xml").write_text(current)
+            guide.build(prep,[("EPG Future","future.xml"),("EPG Current","current.xml")])
+            mapping=json.loads(guide.MAP_FILE.read_text())[key]
+            assert mapping["current_real_until"], mapping
+            parsed=ET.fromstring(gzip.decompress(guide.GUIDE_OUTPUT.read_bytes()))
+            assert any(p.findtext("title")=="Current listing" for p in parsed.findall("programme"))
+        finally:
+            run.REPO_ROOT,guide.GUIDE_OUTPUT,guide.MAP_FILE,guide.EVENTS_FILE,guide.META_FILE=saved
+            os.chdir(old)
+
 def test_scoped_build():
     with tempfile.TemporaryDirectory() as tmp:
         root=Path(tmp);old=os.getcwd();os.chdir(root)
@@ -165,5 +217,5 @@ def test_expired_real_keys():
         assert guide_sync.expired_real_keys(prep,set(keys[:3]),oldmap,now)=={keys[0]}
 
 if __name__=="__main__":
-    test_expired_real_keys();test_prune();test_fuzzy();test_incremental();test_schedule();test_source_cache();test_scoped_build();test_execute_full_reuse_incremental()
+    test_expired_real_keys();test_prune();test_fuzzy();test_incremental();test_schedule();test_source_cache();test_cache_resilience_and_current_match();test_scoped_build();test_execute_full_reuse_incremental()
     print("Guide scope, idempotence, matching and time cache tests passed.")

@@ -691,28 +691,36 @@ def build(prep: dict, epg_lines: list[tuple[str, str]], emit_keys=None, allow_em
                 note(f"guide: could not load {url} (its channels used the next guide): {errors[url][:200]}")
                 source_stats.append((url, "failed", 0, 0, ""))
                 continue
-            try:
-                index = Index(read_channels(path), provider_namespace(url + " " + next((lbl for lbl,u in epg_lines if u==url),"")))
-            except Exception as err:
-                note = run.warn if url in {u for _, u in epg_lines} else log
-                note(f"guide: could not read {url} (not a valid XMLTV file?): {str(err)[:200]}")
-                guide_cache.reject(url,cached.get(url))
-                source_stats.append((url, "unreadable", 0, 0, ""))
-                continue
-            tentative: dict[str, tuple[str, str]] = {}
-            for c in todo:
-                # Fuzzy confidence (80) is below the production acceptance floor (85).
-                m = index.match(c["tvg"], c["name"], c["key"], allow_fuzzy=False)
-                if m:
-                    tentative[c["key"]] = m
-            wanted = {cid for cid, _ in tentative.values()}
-            span: list = []
-            try:
-                progs = read_programmes(path, wanted, win_start, win_end, span)
-            except Exception as err:
-                log(f"guide: could not read listings in {url}: {err}")
-                guide_cache.reject(url,cached.get(url))
-                source_stats.append((url,"unreadable listings",0,0,""))
+            # A newly downloaded malformed source must not discard a still
+            # eligible last-known-good copy for the entire current build.
+            # The fallback is parsed again with the same bounded XML readers.
+            parsed = False
+            while True:
+                try:
+                    index = Index(read_channels(path), provider_namespace(url + " " + next((lbl for lbl,u in epg_lines if u==url),"")))
+                    tentative: dict[str, tuple[str, str]] = {}
+                    for c in todo:
+                        # Fuzzy confidence (80) is below the production acceptance floor (85).
+                        m = index.match(c["tvg"], c["name"], c["key"], allow_fuzzy=False)
+                        if m:
+                            tentative[c["key"]] = m
+                    wanted = {cid for cid, _ in tentative.values()}
+                    span: list = []
+                    progs = read_programmes(path, wanted, win_start, win_end, span)
+                    parsed = True
+                    break
+                except Exception as err:
+                    note = run.warn if url in {u for _, u in epg_lines} else log
+                    note(f"guide: could not read {url} (not a valid XMLTV file?): {str(err)[:200]}")
+                    kind = cached.get(url)
+                    guide_cache.reject(url,kind)
+                    if isinstance(kind,dict) and kind.get("kind")=="fresh" and guide_cache.restore_validated(url,path):
+                        cached[url] = "cached"
+                        log(f"guide: retrying {url} with last validated cached copy")
+                        continue
+                    source_stats.append((url,"unreadable",0,0,""))
+                    break
+            if not parsed:
                 continue
             guide_cache.remember(url,path,cached.get(url))
             first_t = parse_time(span[0][0]) if span else None
@@ -752,9 +760,11 @@ def build(prep: dict, epg_lines: list[tuple[str, str]], emit_keys=None, allow_em
         if priority:
             # Same-station evidence is mandatory, including mapped numeric IDs.
             hits=[h for h in hits if callsigns(h[1][0],*channel_meta[(h[0],h[1][0])].names)=={priority["call_sign"]}]
-        def rank(hit):
+        def evidence_rank(hit):
             url,(_,method)=hit
             return (bool(current_coverage.get((c["key"],url))) if priority else False,MATCH_CONFIDENCE[method])
+        def rank(hit):
+            return (*evidence_rank(hit), bool(current_coverage.get((c["key"],hit[0]))))
         hits.sort(key=rank,reverse=True)
         if hits:
             url, (cid, method) = hits[0]
@@ -763,7 +773,9 @@ def build(prep: dict, epg_lines: list[tuple[str, str]], emit_keys=None, allow_em
             sig = (callsigns(cid,*meta.names),subchannel_signature(cid,*meta.names),feed_signature(cid,*meta.names),country_signature(cid,*meta.names))
             conflict = False
             for other_url,(other_id,other_method) in hits[1:]:
-                if rank((other_url,(other_id,other_method))) != rank((url,(cid,method))):
+                # Preserve abstention for conflicting equally strong identities,
+                # even when only one source has a programme airing right now.
+                if evidence_rank((other_url,(other_id,other_method))) != evidence_rank((url,(cid,method))):
                     break
                 other = channel_meta[(other_url,other_id)]
                 alt = (callsigns(other_id,*other.names),subchannel_signature(other_id,*other.names),feed_signature(other_id,*other.names),country_signature(other_id,*other.names))

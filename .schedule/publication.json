@@ -1,21 +1,21 @@
 {
-  "channels": 7396,
-  "current_generic_guide_channels": 2253,
-  "current_guide_channels": 7396,
-  "current_real_guide_channels": 5143,
-  "event_description_channels": 103,
-  "event_description_known_start_channels": 103,
-  "event_description_programmes": 241,
-  "event_description_unmatched_channels": 8,
+  "channels": 7399,
+  "current_generic_guide_channels": 2258,
+  "current_guide_channels": 7399,
+  "current_real_guide_channels": 5141,
+  "event_description_channels": 106,
+  "event_description_known_start_channels": 104,
+  "event_description_programmes": 249,
+  "event_description_unmatched_channels": 6,
   "guide_built_at": "2026-12-07T15:02:25+00:00",
-  "guide_bytes": 24480622,
-  "guide_channels": 7777,
-  "guide_commit": "ac5633ce7102bebfdcf69bdb976566bfc032696a",
-  "guide_sha256": "af3f06248591f519d509a5d23e31ddacd6fd9f1b17ea672641f23d47014f361f",
+  "guide_bytes": 24524336,
+  "guide_channels": 7785,
+  "guide_commit": "cc68e34a6aeac038dcc363746893e69acafa4702",
+  "guide_sha256": "355565d87c3ce22fa35c4836ef3b7d81d7e84657fdd82117f05cfcfae4c79b6a",
   "invalid_intervals": 0,
-  "live_event_channels": 111,
+  "live_event_channels": 112,
   "overlaps": 0,
-  "playlist_sha256": "53d733973a167a7a6e9c11bc012587c1f03ba14900d25095398672ae4892be5a",
+  "playlist_sha256": "01178c7f8837a9830dad484d0296b4a806179bc860a3c69942ca6efd780b253c",
   "priority_networks": [
     {
       "category_evidence": {
@@ -27,8 +27,8 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-07T16:00:00+00:00",
-      "current_title": "Live: WGN Morning News",
+      "current_stop": "2026-12-07T17:00:00+00:00",
+      "current_title": "Daytime Chicago",
       "generic_programmes": 9,
       "group": "General TV Networks",
       "guide_call_signs": [
@@ -53,8 +53,34 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-07T16:00:00+00:00",
-      "current_title": "Live: Boston 25 Morning News at 10AM",
+      "current_stop": "2026-12-07T17:00:00+00:00",
+      "current_title": "Live: Boston 25 Morning News at 11AM",
+      "generic_programmes": 9,
+      "group": "General TV Networks",
+      "guide_call_signs": [
+        "WFXT"
+      ],
+      "guide_id": "WFXT-DT.us_locals1",
+      "guide_method": "id",
+      "guide_source": "EPG doms9",
+      "guide_verified": true,
+      "id": "ch.a42438178ce4",
+      "name": "Fox (Buddy)",
+      "real_programmes": 73,
+      "source_tvg_id": "WFXT-DT.us_locals1"
+    },
+    {
+      "category_evidence": {
+        "canonical_name": "FOX",
+        "category": "General TV Networks",
+        "confidence": 98,
+        "reason": "canonical alias: FOX",
+        "review": false,
+        "source_group": "TV"
+      },
+      "current_real": true,
+      "current_stop": "2026-12-07T17:00:00+00:00",
+      "current_title": "Live: Boston 25 Morning News at 11AM",
       "generic_programmes": 9,
       "group": "General TV Networks",
       "guide_call_signs": [
@@ -70,8 +96,8 @@
       "source_tvg_id": "WFXT-DT.us_locals1"
     }
   ],
-  "programmes": 584458,
-  "real_guide_channels": 5159,
-  "source_commit": "7e7012bd01eebecf229c9b59b4e5749388a47fc8",
-  "verified_at": "2026-12-07T15:05:35.738705+00:00"
+  "programmes": 585083,
+  "real_guide_channels": 5158,
+  "source_commit": "17a31fb7e3e219ef783768e5ce565e3666c56539",
+  "verified_at": "2026-12-07T16:03:26.634908+00:00"
 }

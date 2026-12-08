@@ -1,22 +1,48 @@
 {
-  "channels": 7386,
-  "current_generic_guide_channels": 2232,
-  "current_guide_channels": 7386,
-  "current_real_guide_channels": 5154,
-  "event_description_channels": 108,
-  "event_description_known_start_channels": 108,
-  "event_description_programmes": 277,
-  "event_description_unmatched_channels": 5,
+  "channels": 7395,
+  "current_generic_guide_channels": 2311,
+  "current_guide_channels": 7395,
+  "current_real_guide_channels": 5084,
+  "event_description_channels": 109,
+  "event_description_known_start_channels": 109,
+  "event_description_programmes": 283,
+  "event_description_unmatched_channels": 7,
   "guide_built_at": "2026-12-08T14:04:55+00:00",
-  "guide_bytes": 24684706,
-  "guide_channels": 7861,
-  "guide_commit": "3deb8db849b997bd8c6c77619cc599368c9f3892",
-  "guide_sha256": "93452e649b5f47101aa11625b996a31625c63a2d5d82bcac8f33a9580ccd6bce",
+  "guide_bytes": 24752592,
+  "guide_channels": 7877,
+  "guide_commit": "540df0fc43c54a974a7f463ad9ceb104dc40ab2b",
+  "guide_sha256": "dac19318736469372a3434c2619c22f08667f389b8ef807bfa8d19307bce4b57",
   "invalid_intervals": 0,
-  "live_event_channels": 113,
+  "live_event_channels": 116,
   "overlaps": 0,
-  "playlist_sha256": "7f4b04ebf7c84d770e990911c1b53e2e312b4e5728a2f2befb0831b165be6d2b",
+  "playlist_sha256": "96161d54a22ed02d55d179b265e739fac6e7fc67887ad2c7070f0ef3dbc86a9a",
   "priority_networks": [
+    {
+      "category_evidence": {
+        "canonical_name": "CW",
+        "category": "General TV Networks",
+        "confidence": 98,
+        "reason": "canonical alias: CW",
+        "review": false,
+        "source_group": "TV"
+      },
+      "current_real": true,
+      "current_stop": "2026-12-08T18:00:00+00:00",
+      "current_title": "Live: WGN Midday News",
+      "generic_programmes": 8,
+      "group": "General TV Networks",
+      "guide_call_signs": [
+        "WGN"
+      ],
+      "guide_id": "WGN-DT.us_locals1",
+      "guide_method": "id",
+      "guide_source": "EPG doms9",
+      "guide_verified": true,
+      "id": "ch.d480ecde1499",
+      "name": "CW",
+      "real_programmes": 83,
+      "source_tvg_id": "WGN-DT.us_locals1"
+    },
     {
       "category_evidence": {
         "canonical_name": "FOX",
@@ -27,8 +53,8 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-08T17:00:00+00:00",
-      "current_title": "Live: Boston 25 Morning News at 11AM",
+      "current_stop": "2026-12-08T18:00:00+00:00",
+      "current_title": "Live: Boston 25 News at Noon",
       "generic_programmes": 8,
       "group": "General TV Networks",
       "guide_call_signs": [
@@ -44,8 +70,8 @@
       "source_tvg_id": "WFXT-DT.us_locals1"
     }
   ],
-  "programmes": 587503,
-  "real_guide_channels": 5211,
-  "source_commit": "40095abad31149c18b256cfe996347c41b5b95bf",
-  "verified_at": "2026-12-08T16:03:04.178272+00:00"
+  "programmes": 590304,
+  "real_guide_channels": 5161,
+  "source_commit": "074c82a3ff1b9b3d7a80d9dacc9e78a68e5aecfc",
+  "verified_at": "2026-12-08T17:03:07.088450+00:00"
 }

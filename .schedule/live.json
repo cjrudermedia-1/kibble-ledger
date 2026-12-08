@@ -1,60 +1,4 @@
 {
-"http://193.47.62.41/hls/F3333.m3u8": {
-"base": "[NBA Basketball] Indiana Pacers vs Miami Heat (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401937103",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-08T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Miami Heat at Indiana Pacers",
-"verified": false
-},
-"http://193.47.62.44/hls/F3333Q.m3u8": {
-"base": "[NBA Basketball] New Orleans Pelicans vs Golden State Warriors (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401937106",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Golden State Warriors at New Orleans Pelicans",
-"verified": true
-},
-"http://193.47.62.44/hls/F3333QQQ.m3u8": {
-"base": "[NBA Basketball] Toronto Raptors vs Charlotte Hornets (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
-"confidence": 98,
-"event_id": "401937104",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-08T00:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Charlotte Hornets at Toronto Raptors",
-"verified": true
-},
 "http://193.47.62.44/hls/vssssAA.m3u8": {
 "base": "[NHL Hockey] New York Rangers vs New Jersey Devils (FAWA)",
 "broadcast_match": "",
@@ -71,25 +15,6 @@
 "stop": "",
 "title": "New Jersey Devils at New York Rangers",
 "verified": false
-},
-"http://193.47.62.59/hls/F3333QQ.m3u8": {
-"base": "[NBA Basketball] Chicago Bulls vs Brooklyn Nets (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN (YES)"
-],
-"confidence": 98,
-"event_id": "401937105",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Brooklyn Nets at Chicago Bulls",
-"verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/104699.ts": {
 "base": "DAZN 1 Spain\u24e7 FHD HEVC",
@@ -148,141 +73,22 @@
 "title": "NFL (T26/27): Seattle Seahawks - Dallas Cowboys",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/1256.ts": {
-"base": "USA | Sports Grid\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN",
-"ABC"
-],
-"confidence": 98,
-"event_id": "401873108",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-08T01:00:00+00:00",
-"programme_title": "Dallas Cowboys vs. Seattle Seahawks NFL Football In-Game Live Monday Night Gameday",
-"start": "2026-12-08T01:15:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-08T03:00:00+00:00",
-"title": "Dallas Cowboys vs. Seattle Seahawks NFL Football In-Game Live Monday Night Gameday",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/37346.ts": {
-"base": "New Orleans Pelicans (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401937106",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-08T01:00:00+00:00",
-"programme_title": "Golden State Warriors @ New Orleans Pelicans",
-"start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-08T04:30:00+00:00",
-"title": "Golden State Warriors @ New Orleans Pelicans",
-"verified": true
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40068.ts": {
 "base": "Toronto Raptors (PXM)\u24e7",
 "broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401937104",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + guide",
 "programme_start": "2026-12-08T00:30:00+00:00",
 "programme_title": "Charlotte Hornets @ Toronto Raptors",
 "start": "2026-12-08T00:30:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "2026-12-08T04:00:00+00:00",
 "title": "Charlotte Hornets @ Toronto Raptors",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40077.ts": {
-"base": "Chicago Bulls (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN (YES)"
-],
-"confidence": 98,
-"event_id": "401937105",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-08T01:00:00+00:00",
-"programme_title": "Brooklyn Nets @ Chicago Bulls",
-"start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-08T04:30:00+00:00",
-"title": "Brooklyn Nets @ Chicago Bulls",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40078.ts": {
-"base": "Charlotte Hornets (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
-"confidence": 98,
-"event_id": "401937104",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-08T00:30:00+00:00",
-"programme_title": "Charlotte Hornets @ Toronto Raptors",
-"start": "2026-12-08T00:30:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-08T04:00:00+00:00",
-"title": "Charlotte Hornets @ Toronto Raptors",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40079.ts": {
-"base": "Brooklyn Nets (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN (YES)"
-],
-"confidence": 98,
-"event_id": "401937105",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-08T01:00:00+00:00",
-"programme_title": "Brooklyn Nets @ Chicago Bulls",
-"start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-08T04:30:00+00:00",
-"title": "Brooklyn Nets @ Chicago Bulls",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40088.ts": {
-"base": "Golden State Warriors (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401937106",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-08T01:00:00+00:00",
-"programme_title": "Golden State Warriors @ New Orleans Pelicans",
-"start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-08T04:30:00+00:00",
-"title": "Golden State Warriors @ New Orleans Pelicans",
-"verified": true
+"verified": false
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/48858.ts": {
 "base": "DAZN 2 Spain\u24e7 FHD",
@@ -398,26 +204,6 @@
 "title": "Dallas Cowboys @ Seattle Seahawks",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/78546.ts": {
-"base": "USA | SportsGrid\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN",
-"ABC"
-],
-"confidence": 98,
-"event_id": "401873108",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-08T01:00:00+00:00",
-"programme_title": "Dallas Cowboys vs. Seattle Seahawks NFL Football In-Game Live Monday Night Gameday",
-"start": "2026-12-08T01:15:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-08T03:00:00+00:00",
-"title": "Dallas Cowboys vs. Seattle Seahawks NFL Football In-Game Live Monday Night Gameday",
-"verified": true
-},
 "http://stream.bottledesk.net/p/AQNASgYGemc/index.m3u8": {
 "base": "Sky Sports Action",
 "broadcast_match": "",
@@ -461,80 +247,19 @@
 "https://admin2.formaturamaxi.com.br/nba2.m3u8": {
 "base": "Charlotte Hornets vs Toronto Raptors - Dec 07 (6:30 PM CT)",
 "broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401937104",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-08T00:30:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Charlotte Hornets at Toronto Raptors",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/nba3.m3u8": {
-"base": "Brooklyn Nets vs Chicago Bulls - Dec 07 (7:00 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN (YES)"
-],
-"confidence": 98,
-"event_id": "401937105",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Brooklyn Nets at Chicago Bulls",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/nba4.m3u8": {
-"base": "Golden State Warriors vs New Orleans Pelicans - Dec 07 (7:00 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401937106",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Golden State Warriors at New Orleans Pelicans",
-"verified": true
-},
-"https://amgx0019-amagicontentplu-sportsgridnetwork-tcl-ideo-dpenc.amagi.tv/playlist/amgx0019-amagicontentplu-sportsgridnetwork-tcl-ideo/playlist.m3u8?ap=1&app_bundle=REPLACE_ME&app_name=REPLACE_ME&app_store_url=REPLACE_ME&brand_name=TCL&cb=1796665056&channel_name=SportsGrid&coppa=0&device%5Bdid%5D=REPLACE_ME&device%5Bdnt%5D=REPLACE_ME&device_make=REPLACE_ME&device_model=REPLACE_ME&gdpr=0&gdpr_consent=0&gender=REPLACE_ME&genre=REPLACE_ME&ic=IAB17&ifa_type=REPLACEME&mute=0&network_name=TCL&placement=1&schain=REPLACE_ME&skip=0&url=REPLACE_ME&us_privacy=1YN-": {
-"base": "SportsGrid",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN",
-"ABC"
-],
-"confidence": 98,
-"event_id": "401873108",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-08T01:00:00+00:00",
-"programme_title": "Dallas Cowboys vs. Seattle Seahawks NFL Football In-Game Live Monday Night Gameday",
-"start": "2026-12-08T01:15:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-08T03:00:00+00:00",
-"title": "Dallas Cowboys vs. Seattle Seahawks NFL Football In-Game Live Monday Night Gameday",
-"verified": true
+"verified": false
 },
 "https://candyshop.st/live3/tv401873108/index.m3u8?st=0c41ZNa7gpHBIKOQvgCsPw&e=1796702408": {
 "base": "[NFL] Dallas Cowboys vs Seattle Seahawks | English (STRMGATE)",
@@ -559,24 +284,19 @@
 "https://candyshop.st/live3/tv401892878/index.m3u8?st=oS7f9a7y5gwQTCGAo1aFLA&e=1796707817": {
 "base": "[NHL] Columbus Blue Jackets vs Tampa Bay Lightning | English (STRMGATE)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"CBJNHL",
-"WWHO",
-"The Spot - MTN"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401892878",
 "feed": true,
-"label": "Live: Hockey - NHL",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-08T00:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Columbus Blue Jackets at Tampa Bay Lightning",
-"verified": true
+"verified": false
 },
 "https://candyshop.st/live3/tv401892880/index.m3u8?st=h6BZ8MZYnE0BS_VY22D_OA&e=1796704208": {
 "base": "[NHL] Washington Capitals vs Vancouver Canucks | English (STRMGATE)",
@@ -596,62 +316,6 @@
 "status": "in_progress",
 "stop": "",
 "title": "Washington Capitals at Vancouver Canucks",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62086/load-playlist": {
-"base": "[NBA] Indiana Pacers vs Miami Heat (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401937103",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-08T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Miami Heat at Indiana Pacers",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62090/load-playlist": {
-"base": "[NHL] New York Rangers vs New Jersey Devils (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892879",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-08T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "New Jersey Devils at New York Rangers",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62098/load-playlist": {
-"base": "[NHL] Tampa Bay Lightning vs Columbus Blue Jackets (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"CBJNHL",
-"WWHO",
-"The Spot - MTN"
-],
-"confidence": 98,
-"event_id": "401892878",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-08T00:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Columbus Blue Jackets at Tampa Bay Lightning",
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62106/load-playlist": {
@@ -674,156 +338,22 @@
 "title": "Dallas Cowboys at Seattle Seahawks",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62112/load-playlist": {
-"base": "[HD] Toronto Raptors vs Charlotte Hornets \u2014 In Progress (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
-"confidence": 98,
-"event_id": "401937104",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-08T00:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Charlotte Hornets at Toronto Raptors",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62114/load-playlist": {
-"base": "[NCAA Men] McNeese St. vs Incarnate Word (iSTRMEAST)",
+"https://chatgpt.hereisman.net/playlist/62116/load-playlist": {
+"base": "[NBA] New Orleans Pelicans vs Golden State Warriors (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 98,
-"event_id": "401924994",
+"event_id": "401937106",
 "feed": true,
 "label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-08T00:30:00+00:00",
+"start": "2026-12-08T01:00:00+00:00",
 "status": "completed",
 "stop": "",
-"title": "Incarnate Word Cardinals at McNeese Cowboys",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62116/load-playlist": {
-"base": "[NBA] New Orleans Pelicans vs Golden State Warriors (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401937106",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
 "title": "Golden State Warriors at New Orleans Pelicans",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62117/load-playlist": {
-"base": "[NCAA Women] Houston Cougars vs Montana State Bobcats (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401923483",
-"feed": false,
-"label": "Live: Basketball - Women's College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Montana State Bobcats at Houston Cougars",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62118/load-playlist": {
-"base": "[HD] Chicago Bulls vs Brooklyn Nets \u2014 In Progress (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN (YES)"
-],
-"confidence": 98,
-"event_id": "401937105",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Brooklyn Nets at Chicago Bulls",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62120/load-playlist": {
-"base": "[NBA] Toronto Raptors vs Charlotte Hornets (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
-"confidence": 98,
-"event_id": "401937104",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-08T00:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Charlotte Hornets at Toronto Raptors",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62121/load-playlist": {
-"base": "[NCAA Men] Ole Miss vs William & Mary (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"SECN+"
-],
-"confidence": 98,
-"event_id": "401918458",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "William & Mary Tribe at Ole Miss Rebels",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62122/load-playlist": {
-"base": "[NBA] Chicago Bulls vs Brooklyn Nets (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN (YES)"
-],
-"confidence": 98,
-"event_id": "401937105",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Brooklyn Nets at Chicago Bulls",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/62124/load-playlist": {
 "base": "[NCAA Men] Oklahoma vs Alabama St. (iSTRMEAST)",
@@ -864,45 +394,6 @@
 "title": "Washington Capitals at Vancouver Canucks",
 "verified": true
 },
-"https://dbrb49pjoymg4.cloudfront.net/10001/99951586/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951586&ads.xumo_streamId=99951586&ads.channelId=99951586&ads.channelName=SportsGrid&ads.caid=SportsGrid&ads.csid=xumo_web_SportsGrid_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4520&ads.xumo_contentName=SportsGrid&ads.xumo_providerId=4520&ads.xumo_providerName=SportsGrid&ads.asnw=&ads.xumo_channelName=SportsGrid&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=c9d91a2d-f079-4d55-ac4d-709e03cd8a56&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo": {
-"base": "SportsGrid",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN",
-"ABC"
-],
-"confidence": 98,
-"event_id": "401873108",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-08T01:00:00+00:00",
-"programme_title": "Dallas Cowboys vs. Seattle Seahawks NFL Football In-Game Live Monday Night Gameday",
-"start": "2026-12-08T01:15:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-08T03:00:00+00:00",
-"title": "Dallas Cowboys vs. Seattle Seahawks NFL Football In-Game Live Monday Night Gameday",
-"verified": true
-},
-"https://edge1.candyshop.st/live3/tv401937104/index.m3u8?st=Xy2aBJcVrdikxwVG_Edw4g&e=1796698813": {
-"base": "[NBA] Charlotte Hornets vs Toronto Raptors | English (STRMGATE)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
-"confidence": 98,
-"event_id": "401937104",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-08T00:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Charlotte Hornets at Toronto Raptors",
-"verified": true
-},
 "https://hej.futbolx.ryzn.pro/cow/index.m3u8?token=61f78220a2622d13d695ba027aeb53b89c4b9e4b-92deb18314fda992895d9f5653bcadd8-1796706009-1796691309&remote=no_check_ip": {
 "base": "[NFL] Cowboys @ Seahawks | Main Feed (FUTBOLX)",
 "broadcast_match": "",
@@ -926,21 +417,19 @@
 "https://jk.futbolx.ryzn.pro/hor/index.m3u8?token=4a17e717379b9e0c51df2d9d0acfec985ffae386-6cae987e5a92f3fe733f97b02391125b-1796706009-1796691309&remote=no_check_ip": {
 "base": "[NBA] Hornets vs Raptors | Main Feed (FUTBOLX)",
 "broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401937104",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-08T00:30:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Charlotte Hornets at Toronto Raptors",
-"verified": true
+"verified": false
 },
 "https://jk.futbolx.ryzn.pro/mia/index.m3u8?token=0d76407226a214e4314c637e8c8427a210f323bc-4ca27eaa3019eb75bb8ad007f94bf8fd-1796704208-1796689508&remote=no_check_ip": {
 "base": "[NBA] Heat vs Pacers | Main Feed (FUTBOLX)",
@@ -962,81 +451,36 @@
 "https://jk.futbolx.ryzn.pro/nets/index.m3u8?token=4bdde9c75bc6b7d42b14dd335e854c1727eccf2a-21ba844baa075c776ac7642d4057537a-1796706009-1796691309&remote=no_check_ip": {
 "base": "[NBA] Nets vs Bulls | Main Feed (FUTBOLX)",
 "broadcast_match": "",
-"broadcast_networks": [
-"DAZN (YES)"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401937105",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Brooklyn Nets at Chicago Bulls",
-"verified": true
+"verified": false
 },
 "https://jk.futbolx.ryzn.pro/warr/index.m3u8?token=c001a3b325a3f4ff283b19efeab87fc17e0b0323-409e1650fad3e1ab34f0adba709c0cbd-1796706009-1796691309&remote=no_check_ip": {
 "base": "[NBA] Warriors vs Pelicans | Main Feed (FUTBOLX)",
 "broadcast_match": "",
-"broadcast_networks": [
-"GCSEN",
-"Pelicans.com"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401937106",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Golden State Warriors at New Orleans Pelicans",
-"verified": true
-},
-"https://jmp2.uk/rok-62f1cd0d4c395a2a8ab72cff688666a0.m3u8": {
-"base": "SPORTSGRID",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN",
-"ABC"
-],
-"confidence": 98,
-"event_id": "401873108",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-08T01:00:00+00:00",
-"programme_title": "Dallas Cowboys vs. Seattle Seahawks NFL Football In-Game Live Monday Night Gameday",
-"start": "2026-12-08T01:15:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-08T03:00:00+00:00",
-"title": "Dallas Cowboys vs. Seattle Seahawks NFL Football In-Game Live Monday Night Gameday",
-"verified": true
-},
-"https://jmp2.uk/stvp-USBA300031OT": {
-"base": "SportsGrid",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN",
-"ABC"
-],
-"confidence": 98,
-"event_id": "401873108",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-08T01:00:00+00:00",
-"programme_title": "Dallas Cowboys vs. Seattle Seahawks NFL Football In-Game Live Monday Night Gameday",
-"start": "2026-12-08T01:15:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-08T03:00:00+00:00",
-"title": "Dallas Cowboys vs. Seattle Seahawks NFL Football In-Game Live Monday Night Gameday",
-"verified": true
+"verified": false
 },
 "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/690b76a1-eed6-4f86-ad1a-ed6ac3fa9f3a/master.m3u8": {
 "base": "[NHL Hockey] Vancouver Canucks vs Washington Capitals (FAWA)",
@@ -1058,180 +502,73 @@
 "title": "Washington Capitals at Vancouver Canucks",
 "verified": true
 },
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/90ba7832-dd09-48eb-a526-ce2f1d700f54/master.m3u8": {
-"base": "[NHL Hockey] Tampa Bay Lightning vs Columbus Blue Jackets (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"CBJNHL",
-"WWHO",
-"The Spot - MTN"
-],
-"confidence": 98,
-"event_id": "401892878",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-08T00:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Columbus Blue Jackets at Tampa Bay Lightning",
-"verified": true
-},
 "https://live01-cn-ali.kdptepw.cn/live/09436024_tsc.m3u8": {
 "base": "New Orleans Pelicans vs Golden State Warriors - CH 2 [8:00 PM CT]",
 "broadcast_match": "",
-"broadcast_networks": [
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401937106",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Golden State Warriors at New Orleans Pelicans",
-"verified": true
-},
-"https://live01-cn-ali.kdptepw.cn/live/10826800_tsc.m3u8": {
-"base": "[NBA Basketball] Toronto Raptors vs Charlotte Hornets 2 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
-"confidence": 98,
-"event_id": "401937104",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-08T00:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Charlotte Hornets at Toronto Raptors",
-"verified": true
-},
-"https://live01-cn-ali.kdptepw.cn/live/11524668_tsc.m3u8": {
-"base": "[NBA Basketball] Indiana Pacers vs Miami Heat 2 (FAWA)",
-"broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 98,
-"event_id": "401937103",
+"event_id": "401937106",
 "feed": true,
 "label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-08T00:00:00+00:00",
+"start": "2026-12-08T01:00:00+00:00",
 "status": "completed",
 "stop": "",
-"title": "Miami Heat at Indiana Pacers",
+"title": "Golden State Warriors at New Orleans Pelicans",
 "verified": false
-},
-"https://live01-cn-ali.kdptepw.cn/live/41433024_tsc.m3u8": {
-"base": "Chicago Bulls vs Brooklyn Nets - CH 2 [8:00 PM CT]",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN (YES)"
-],
-"confidence": 98,
-"event_id": "401937105",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Brooklyn Nets at Chicago Bulls",
-"verified": true
 },
 "https://node-5d763f4c.mlb9.com/6b17c00f.08f8e4a4i5c3b601d.1cdce.e8d1532f/free.live.nba/master.m3u8": {
 "base": "[NBA] Charlotte Hornets vs Toronto Raptors (MP66)",
 "broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401937104",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-08T00:30:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Charlotte Hornets at Toronto Raptors",
-"verified": true
+"verified": false
 },
 "https://node-5d763f4c.mlb9.com/6b17c718.22f98a77i5c3b601d.1cde4.a159f19b/free.live.nba/master.m3u8": {
 "base": "[NBA] Golden State Warriors vs New Orleans Pelicans (MP66)",
 "broadcast_match": "",
-"broadcast_networks": [
-"GCSEN",
-"Pelicans.com"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401937106",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Golden State Warriors at New Orleans Pelicans",
-"verified": true
+"verified": false
 },
 "https://node-5d763f4c.mlb9.com/6b17c718.55c3526ei5c3b601d.1cdd1.c6b18fe0/free.live.nba/master.m3u8": {
 "base": "[NBA] Brooklyn Nets vs Chicago Bulls (MP66)",
 "broadcast_match": "",
-"broadcast_networks": [
-"DAZN (YES)"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401937105",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Brooklyn Nets at Chicago Bulls",
-"verified": true
-},
-"https://node-88894cb5.mlb9.com/6b17d528.8ae7fdf2i5c3b601d.1db1d.6e68e1d2/free.live.sportsnet/master.m3u8": {
-"base": "[NHL] Washington Capitals vs Vancouver Canucks (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MNMT"
-],
-"confidence": 98,
-"event_id": "401892880",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-08T02:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Washington Capitals at Vancouver Canucks",
-"verified": true
+"verified": false
 },
 "https://node-c899cd92.mlb9.com/6b17b90d.da727667i5c3b601d.1cdbc.bb54b645/free.live.nba/master.m3u8": {
 "base": "[NBA] Miami Heat vs Indiana Pacers (MP66)",
@@ -1415,122 +752,6 @@
 "title": "Washington Capitals at Vancouver Canucks",
 "verified": true
 },
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89062": {
-"base": "[NBA] BROOKLYN NETS",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN (YES)"
-],
-"confidence": 98,
-"event_id": "401937105",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-08T01:00:00+00:00",
-"programme_title": "Brooklyn Nets @ Chicago Bulls",
-"start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-08T04:30:00+00:00",
-"title": "Brooklyn Nets @ Chicago Bulls",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89063": {
-"base": "[NBA] CHARLOTTE HORNETS",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
-"confidence": 98,
-"event_id": "401937104",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-08T00:30:00+00:00",
-"programme_title": "Charlotte Hornets @ Toronto Raptors",
-"start": "2026-12-08T00:30:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-08T04:00:00+00:00",
-"title": "Charlotte Hornets @ Toronto Raptors",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89064": {
-"base": "[NBA] CHICAGO BULLS",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN (YES)"
-],
-"confidence": 98,
-"event_id": "401937105",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-08T01:00:00+00:00",
-"programme_title": "Brooklyn Nets @ Chicago Bulls",
-"start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-08T04:30:00+00:00",
-"title": "Brooklyn Nets @ Chicago Bulls",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89077": {
-"base": "[NBA] NEW ORLEANS PELICANS",
-"broadcast_match": "",
-"broadcast_networks": [
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401937106",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-08T01:00:00+00:00",
-"programme_title": "Golden State Warriors @ New Orleans Pelicans",
-"start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-08T04:30:00+00:00",
-"title": "Golden State Warriors @ New Orleans Pelicans",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89086": {
-"base": "[NBA] TORONTO RAPTORS",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
-"confidence": 98,
-"event_id": "401937104",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-08T00:30:00+00:00",
-"programme_title": "Charlotte Hornets @ Toronto Raptors",
-"start": "2026-12-08T00:30:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-08T04:00:00+00:00",
-"title": "Charlotte Hornets @ Toronto Raptors",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/92887": {
-"base": "[NBA] GOLDEN STATE WARRIORS",
-"broadcast_match": "",
-"broadcast_networks": [
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401937106",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-08T01:00:00+00:00",
-"programme_title": "Golden State Warriors @ New Orleans Pelicans",
-"start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-08T04:30:00+00:00",
-"title": "Golden State Warriors @ New Orleans Pelicans",
-"verified": true
-},
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/2424": {
 "base": "NFL Network SD US",
 "broadcast_match": "",
@@ -1656,177 +877,22 @@
 "title": "NFL GameDay Final",
 "verified": true
 },
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/629721": {
-"base": "Sports Grid FHD",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN",
-"ABC"
-],
-"confidence": 98,
-"event_id": "401873108",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-08T01:00:00+00:00",
-"programme_title": "Dallas Cowboys vs. Seattle Seahawks NFL Football In-Game Live Monday Night Gameday",
-"start": "2026-12-08T01:15:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-08T03:00:00+00:00",
-"title": "Dallas Cowboys vs. Seattle Seahawks NFL Football In-Game Live Monday Night Gameday",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89062": {
-"base": "NBA Brooklyn Nets",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN (YES)"
-],
-"confidence": 98,
-"event_id": "401937105",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-08T01:00:00+00:00",
-"programme_title": "Brooklyn Nets @ Chicago Bulls",
-"start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-08T04:30:00+00:00",
-"title": "Brooklyn Nets @ Chicago Bulls",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89063": {
-"base": "NBA Charlotte Hornets",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
-"confidence": 98,
-"event_id": "401937104",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-08T00:30:00+00:00",
-"programme_title": "Charlotte Hornets @ Toronto Raptors",
-"start": "2026-12-08T00:30:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-08T04:00:00+00:00",
-"title": "Charlotte Hornets @ Toronto Raptors",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89064": {
-"base": "NBA Chicago Bulls",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN (YES)"
-],
-"confidence": 98,
-"event_id": "401937105",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-08T01:00:00+00:00",
-"programme_title": "Brooklyn Nets @ Chicago Bulls",
-"start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-08T04:30:00+00:00",
-"title": "Brooklyn Nets @ Chicago Bulls",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89077": {
-"base": "NBA New Orleans Pelicans",
-"broadcast_match": "",
-"broadcast_networks": [
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401937106",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-08T01:00:00+00:00",
-"programme_title": "Golden State Warriors @ New Orleans Pelicans",
-"start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-08T04:30:00+00:00",
-"title": "Golden State Warriors @ New Orleans Pelicans",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89086": {
-"base": "NBA Toronto Raptors",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
-"confidence": 98,
-"event_id": "401937104",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-08T00:30:00+00:00",
-"programme_title": "Charlotte Hornets @ Toronto Raptors",
-"start": "2026-12-08T00:30:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-08T04:00:00+00:00",
-"title": "Charlotte Hornets @ Toronto Raptors",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/92887": {
-"base": "NBA Golden State Warriors",
-"broadcast_match": "",
-"broadcast_networks": [
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401937106",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-08T01:00:00+00:00",
-"programme_title": "Golden State Warriors @ New Orleans Pelicans",
-"start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-08T04:30:00+00:00",
-"title": "Golden State Warriors @ New Orleans Pelicans",
-"verified": true
-},
-"https://tedesco.formaturamaxi.com.br/nba.m3u8": {
-"base": "Miami Heat vs Indiana Pacers - Dec 07 (6:00 PM CT) (Stream 2)",
+"https://tedesco.formaturamaxi.com.br/nba3.m3u8": {
+"base": "Brooklyn Nets vs Chicago Bulls - Dec 07 (7:00 PM CT) (Stream 2)",
 "broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 98,
-"event_id": "401937103",
+"event_id": "401937105",
 "feed": true,
 "label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-08T00:00:00+00:00",
+"start": "2026-12-08T01:00:00+00:00",
 "status": "completed",
 "stop": "",
-"title": "Miami Heat at Indiana Pacers",
-"verified": false
-},
-"https://tedesco.formaturamaxi.com.br/nba3.m3u8": {
-"base": "Brooklyn Nets vs Chicago Bulls - Dec 07 (7:00 PM CT) (Stream 2)",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN (YES)"
-],
-"confidence": 98,
-"event_id": "401937105",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-08T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
 "title": "Brooklyn Nets at Chicago Bulls",
-"verified": true
+"verified": false
 },
 "https://tedesco.formaturamaxi.com.br/nfl.m3u8": {
 "base": "Dallas Cowboys vs Seattle Seahawks - Dec 07 (7:15 PM CT) (Stream 2)",
@@ -1851,23 +917,18 @@
 "https://tedesco.formaturamaxi.com.br/nhl2.m3u8": {
 "base": "Columbus Blue Jackets vs Tampa Bay Lightning - Dec 07 (6:00 PM CT)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"CBJNHL",
-"WWHO",
-"The Spot - MTN"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401892878",
 "feed": true,
-"label": "Live: Hockey - NHL",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-08T00:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Columbus Blue Jackets at Tampa Bay Lightning",
-"verified": true
+"verified": false
 }
 }

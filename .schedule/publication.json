@@ -1,21 +1,21 @@
 {
-  "channels": 7319,
-  "current_generic_guide_channels": 2265,
-  "current_guide_channels": 7319,
-  "current_real_guide_channels": 5054,
-  "event_description_channels": 8,
-  "event_description_known_start_channels": 7,
-  "event_description_programmes": 13,
-  "event_description_unmatched_channels": 14,
+  "channels": 7295,
+  "current_generic_guide_channels": 2246,
+  "current_guide_channels": 7295,
+  "current_real_guide_channels": 5049,
+  "event_description_channels": 1,
+  "event_description_known_start_channels": 1,
+  "event_description_programmes": 1,
+  "event_description_unmatched_channels": 6,
   "guide_built_at": "2026-12-08T05:01:44+00:00",
-  "guide_bytes": 24050194,
-  "guide_channels": 7833,
-  "guide_commit": "7eb7bee230fa2c067cc53f4c2c64ae92d160c119",
-  "guide_sha256": "2788afd554f4818f113000167cb22f6248d3378ccd0561cdb174cf81f6afe72a",
+  "guide_bytes": 24064743,
+  "guide_channels": 7805,
+  "guide_commit": "eb3c26edf8d53e7fe48be18726e0cd10e6176cee",
+  "guide_sha256": "06021d69b53440ad972420f9abcfdaa6d6e1711699af852222b68101690ff68b",
   "invalid_intervals": 0,
-  "live_event_channels": 22,
+  "live_event_channels": 7,
   "overlaps": 0,
-  "playlist_sha256": "056633a6d1c1c91449a21aa14395a6a59f5e1667cde22c334cd827c5d98c0161",
+  "playlist_sha256": "326f4abadd0354c53118586583cff2b8fc00dbeb2d32128dd5f540a7111b8a62",
   "priority_networks": [
     {
       "category_evidence": {
@@ -27,8 +27,8 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-08T05:30:00+00:00",
-      "current_title": "Young Sheldon",
+      "current_stop": "2026-12-08T06:30:00+00:00",
+      "current_title": "Two and a Half Men",
       "generic_programmes": 23,
       "group": "General TV Networks",
       "guide_call_signs": [
@@ -53,8 +53,8 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-08T05:35:00+00:00",
-      "current_title": "InvestigateTV+",
+      "current_stop": "2026-12-08T06:30:00+00:00",
+      "current_title": "Boston 25 News at 10PM",
       "generic_programmes": 23,
       "group": "General TV Networks",
       "guide_call_signs": [
@@ -68,10 +68,36 @@
       "name": "Fox (Buddy)",
       "real_programmes": 60,
       "source_tvg_id": "WFXT-DT.us_locals1"
+    },
+    {
+      "category_evidence": {
+        "canonical_name": "FOX",
+        "category": "General TV Networks",
+        "confidence": 98,
+        "reason": "canonical alias: FOX",
+        "review": false,
+        "source_group": "TV"
+      },
+      "current_real": true,
+      "current_stop": "2026-12-08T06:30:00+00:00",
+      "current_title": "Boston 25 News at 10PM",
+      "generic_programmes": 24,
+      "group": "General TV Networks",
+      "guide_call_signs": [
+        "WFXT"
+      ],
+      "guide_id": "WFXT-DT.us_locals1",
+      "guide_method": "id",
+      "guide_source": "EPG doms9",
+      "guide_verified": true,
+      "id": "ch.81f95105b2ce",
+      "name": "Fox (Doms9)",
+      "real_programmes": 59,
+      "source_tvg_id": "WFXT-DT.us_locals1"
     }
   ],
-  "programmes": 587972,
-  "real_guide_channels": 5108,
-  "source_commit": "b48574c9d00187475c098b923d82bac46e53bf78",
-  "verified_at": "2026-12-08T05:06:48.903018+00:00"
+  "programmes": 585917,
+  "real_guide_channels": 5078,
+  "source_commit": "9c9c3a702a4610ca27b8266539b181c97ffe908e",
+  "verified_at": "2026-12-08T06:05:05.307058+00:00"
 }

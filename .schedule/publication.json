@@ -1,21 +1,21 @@
 {
-  "channels": 7395,
-  "current_generic_guide_channels": 2311,
-  "current_guide_channels": 7395,
-  "current_real_guide_channels": 5084,
+  "channels": 7404,
+  "current_generic_guide_channels": 2263,
+  "current_guide_channels": 7404,
+  "current_real_guide_channels": 5141,
   "event_description_channels": 109,
   "event_description_known_start_channels": 109,
-  "event_description_programmes": 283,
-  "event_description_unmatched_channels": 7,
+  "event_description_programmes": 282,
+  "event_description_unmatched_channels": 5,
   "guide_built_at": "2026-12-08T14:04:55+00:00",
-  "guide_bytes": 24752592,
-  "guide_channels": 7877,
-  "guide_commit": "540df0fc43c54a974a7f463ad9ceb104dc40ab2b",
-  "guide_sha256": "dac19318736469372a3434c2619c22f08667f389b8ef807bfa8d19307bce4b57",
+  "guide_bytes": 24804786,
+  "guide_channels": 7884,
+  "guide_commit": "c4f79454b14e42c50674402cd8539be066186dd7",
+  "guide_sha256": "d570b45953a4f4677bcce517951efd05c3014101f94740ffb82e71bb3a7458b9",
   "invalid_intervals": 0,
-  "live_event_channels": 116,
+  "live_event_channels": 114,
   "overlaps": 0,
-  "playlist_sha256": "96161d54a22ed02d55d179b265e739fac6e7fc67887ad2c7070f0ef3dbc86a9a",
+  "playlist_sha256": "3bf046abbfa4a671d64798d18d42aad0ab78e43bae1580eddb58cf733bd3644e",
   "priority_networks": [
     {
       "category_evidence": {
@@ -68,10 +68,36 @@
       "name": "Fox (Buddy)",
       "real_programmes": 75,
       "source_tvg_id": "WFXT-DT.us_locals1"
+    },
+    {
+      "category_evidence": {
+        "canonical_name": "FOX",
+        "category": "General TV Networks",
+        "confidence": 98,
+        "reason": "canonical alias: FOX",
+        "review": false,
+        "source_group": "TV"
+      },
+      "current_real": true,
+      "current_stop": "2026-12-08T18:00:00+00:00",
+      "current_title": "Live: Boston 25 News at Noon",
+      "generic_programmes": 12,
+      "group": "General TV Networks",
+      "guide_call_signs": [
+        "WFXT"
+      ],
+      "guide_id": "WFXT-DT.us_locals1",
+      "guide_method": "id",
+      "guide_source": "EPG doms9",
+      "guide_verified": true,
+      "id": "ch.f82f578f8ae8",
+      "name": "Fox (Doms9)",
+      "real_programmes": 72,
+      "source_tvg_id": "WFXT-DT.us_locals1"
     }
   ],
-  "programmes": 590304,
-  "real_guide_channels": 5161,
-  "source_commit": "074c82a3ff1b9b3d7a80d9dacc9e78a68e5aecfc",
-  "verified_at": "2026-12-08T17:03:07.088450+00:00"
+  "programmes": 590726,
+  "real_guide_channels": 5149,
+  "source_commit": "bc7492c29dd157305590c0c18e892252c2077b13",
+  "verified_at": "2026-12-08T17:59:53.462483+00:00"
 }

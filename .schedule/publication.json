@@ -1,48 +1,22 @@
 {
-  "channels": 7293,
-  "current_generic_guide_channels": 1569,
-  "current_guide_channels": 7293,
-  "current_real_guide_channels": 5724,
-  "event_description_channels": 19,
-  "event_description_known_start_channels": 19,
-  "event_description_programmes": 171,
-  "event_description_unmatched_channels": 1,
+  "channels": 7298,
+  "current_generic_guide_channels": 1571,
+  "current_guide_channels": 7298,
+  "current_real_guide_channels": 5727,
+  "event_description_channels": 17,
+  "event_description_known_start_channels": 17,
+  "event_description_programmes": 136,
+  "event_description_unmatched_channels": 0,
   "guide_built_at": "2026-12-08T07:07:54+00:00",
-  "guide_bytes": 25938243,
-  "guide_channels": 7816,
-  "guide_commit": "e4bdba93070499928aae244dc29e8ad794872a3f",
-  "guide_sha256": "4c4c78fdd28e0949468f4045024e772909e1c9f053531f893d19d9a2e4b32a73",
+  "guide_bytes": 25953767,
+  "guide_channels": 7819,
+  "guide_commit": "c1b0336fc1895661f11b239c5e7e072041aecc88",
+  "guide_sha256": "5b16be3a912a69ca6d87b43afc005e1ae82f9e3cd65e7ff015797e1be0edca71",
   "invalid_intervals": 0,
-  "live_event_channels": 20,
+  "live_event_channels": 17,
   "overlaps": 0,
-  "playlist_sha256": "3659b61f5560d605544f882cb01fd0ef22357dc222a472c17d7c4173912b7c45",
+  "playlist_sha256": "5245081b2d845baa2a0ba9a422ac52dd109e0eff8beae69b93d652835910ab3d",
   "priority_networks": [
-    {
-      "category_evidence": {
-        "canonical_name": "CW",
-        "category": "General TV Networks",
-        "confidence": 98,
-        "reason": "canonical alias: CW",
-        "review": false,
-        "source_group": "TV"
-      },
-      "current_real": true,
-      "current_stop": "2026-12-08T09:30:00+00:00",
-      "current_title": "Ideal Prostate+ Provides Safe Natural Relief",
-      "generic_programmes": 1,
-      "group": "General TV Networks",
-      "guide_call_signs": [
-        "WGN"
-      ],
-      "guide_id": "WGN-DT.us_locals1",
-      "guide_method": "id",
-      "guide_source": "EPG doms9",
-      "guide_verified": true,
-      "id": "ch.d480ecde1499",
-      "name": "CW",
-      "real_programmes": 95,
-      "source_tvg_id": "WGN-DT.us_locals1"
-    },
     {
       "category_evidence": {
         "canonical_name": "FOX",
@@ -53,8 +27,8 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-08T09:30:00+00:00",
-      "current_title": "Boston 25 News at 10PM",
+      "current_stop": "2026-12-08T11:00:00+00:00",
+      "current_title": "Live: Boston 25 Morning News at 5AM",
       "generic_programmes": 1,
       "group": "General TV Networks",
       "guide_call_signs": [
@@ -68,10 +42,36 @@
       "name": "Fox (Buddy)",
       "real_programmes": 84,
       "source_tvg_id": "WFXT-DT.us_locals1"
+    },
+    {
+      "category_evidence": {
+        "canonical_name": "FOX",
+        "category": "General TV Networks",
+        "confidence": 98,
+        "reason": "canonical alias: FOX",
+        "review": false,
+        "source_group": "TV"
+      },
+      "current_real": true,
+      "current_stop": "2026-12-08T11:00:00+00:00",
+      "current_title": "Live: Boston 25 Morning News at 5AM",
+      "generic_programmes": 4,
+      "group": "General TV Networks",
+      "guide_call_signs": [
+        "WFXT"
+      ],
+      "guide_id": "WFXT-DT.us_locals1",
+      "guide_method": "id",
+      "guide_source": "EPG doms9",
+      "guide_verified": true,
+      "id": "ch.8ff2716da1a8",
+      "name": "Fox (Doms9)",
+      "real_programmes": 80,
+      "source_tvg_id": "WFXT-DT.us_locals1"
     }
   ],
-  "programmes": 589290,
-  "real_guide_channels": 5728,
-  "source_commit": "37a86713ec526718e7371938d7b4c6b5fd877f9d",
-  "verified_at": "2026-12-08T09:00:49.760764+00:00"
+  "programmes": 589617,
+  "real_guide_channels": 5733,
+  "source_commit": "55c105e5e6750766a702e8d56c7b605dcdc5d091",
+  "verified_at": "2026-12-08T10:04:41.235612+00:00"
 }

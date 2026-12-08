@@ -1,21 +1,4 @@
 {
-"http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5ced7d5df64be98e07ed47b6/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a5105-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=6477ef85-3680-442c-94d8-27197903b1f6": {
-"base": "NFL Channel",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "verified live guide",
-"programme_start": "2026-12-08T18:01:00+00:00",
-"programme_title": "NFL Race to the End Zone",
-"start": "2026-12-08T18:01:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-08T18:19:00+00:00",
-"title": "NFL Race to the End Zone",
-"verified": true
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/37328.ts": {
 "base": "Atlanta Hawks (PXM)\u24e7",
 "broadcast_match": "",
@@ -83,6 +66,26 @@
 "confidence": 98,
 "event_id": "401937080",
 "feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-09T02:30:00+00:00",
+"programme_title": "San Antonio Spurs @ Memphis Grizzlies",
+"start": "2026-12-09T02:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-09T06:00:00+00:00",
+"title": "San Antonio Spurs @ Memphis Grizzlies",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40080.ts": {
+"base": "Memphis Grizzlies (PXM)\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [
+"Prime Video",
+"ERADM"
+],
+"confidence": 98,
+"event_id": "401937080",
+"feed": true,
 "label": "Live: Basketball - NBA",
 "method": "schedule + guide",
 "programme_start": "2026-12-09T02:30:00+00:00",
@@ -1060,7 +1063,26 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62128/load-playlist": {
-"base": "[HD] Villarreal vs Sabah FK \u2014 11:45 AM CT Dec 8 (Source 1)",
+"base": "[HD] Villarreal vs Sabah FK \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401915372",
+"feed": true,
+"label": "Live: Soccer - Champions League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-08T17:45:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Sabah FK at Villarreal",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62128/load-playlist-multi": {
+"base": "[UEFA Champions League] Villarreal vs Sabah FK (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "Paramount+"
@@ -1097,6 +1119,44 @@
 "status": "upcoming",
 "stop": "",
 "title": "New York Rangers at Carolina Hurricanes",
+"verified": true
+},
+"https://edge.candyshop.st/live3/tv401915290/index.m3u8?st=oxg5AX8z0dd_XKvsAxwbiQ&e=1796763610": {
+"base": "[UEFA Champions League] Feyenoord Rotterdam vs Viking FK | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401915290",
+"feed": true,
+"label": "Live: Soccer - Champions League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-08T17:45:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Feyenoord Rotterdam at Viking FK",
+"verified": true
+},
+"https://edge2.candyshop.st/live3/tv401915372/index.m3u8?st=9brpdqcc16btsBOVkxBZqA&e=1796763610": {
+"base": "[UEFA Champions League] Sabah FK vs Villarreal | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401915372",
+"feed": true,
+"label": "Live: Soccer - Champions League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-08T17:45:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Sabah FK at Villarreal",
 "verified": true
 },
 "https://khala.futvivosk.com/global/amazon1/index.m3u8?token=a897567f3731451b6c549d790113a20ce8bd1a0a-2e-1796779812-1796725812": {
@@ -1312,23 +1372,6 @@
 "title": "Manchester City at Barcelona",
 "verified": true
 },
-"https://live-manifest.production-public.tubi.io/live/79123cfa-756c-4d5e-9f66-26755a4cd5c8/playlist.m3u8": {
-"base": "NFL Channel",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "verified live guide",
-"programme_start": "2026-12-08T18:02:00+00:00",
-"programme_title": "NFL Race to the End Zone",
-"start": "2026-12-08T18:02:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-08T18:20:00+00:00",
-"title": "NFL Race to the End Zone",
-"verified": true
-},
 "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615": {
 "base": "03:00 09/12 AS Roma vs Sporting CP | Bong da | UEFA Champions League | BLV BLV Xoi Gac | Main",
 "broadcast_match": "",
@@ -1366,23 +1409,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Manchester City at Barcelona",
-"verified": true
-},
-"https://pb-we3ltka9xobj6.akamaized.net/master.m3u8": {
-"base": "NFL Channel (1080p) [Geo-blocked]",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "verified live guide",
-"programme_start": "2026-12-08T18:02:00+00:00",
-"programme_title": "NFL Race to the End Zone",
-"start": "2026-12-08T18:02:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-08T18:20:00+00:00",
-"title": "NFL Race to the End Zone",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/4221": {
@@ -1564,6 +1590,27 @@
 "status": "upcoming",
 "stop": "2026-12-09T03:30:00+00:00",
 "title": "Nashville Predators at Calgary Flames",
+"verified": true
+},
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/509725": {
+"base": "NHL Carolina Hurricanes",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"MSG",
+"CARNHL"
+],
+"confidence": 98,
+"event_id": "401892885",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "2026-12-09T00:00:00+00:00",
+"programme_title": "New York Rangers at Carolina Hurricanes",
+"start": "2026-12-09T00:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-09T02:30:00+00:00",
+"title": "New York Rangers at Carolina Hurricanes",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/509728": {

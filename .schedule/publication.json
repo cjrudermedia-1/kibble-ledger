@@ -1,21 +1,21 @@
 {
-  "channels": 7421,
-  "current_generic_guide_channels": 2367,
-  "current_guide_channels": 7421,
-  "current_real_guide_channels": 5054,
-  "event_description_channels": 57,
-  "event_description_known_start_channels": 57,
-  "event_description_programmes": 242,
-  "event_description_unmatched_channels": 29,
+  "channels": 7434,
+  "current_generic_guide_channels": 2359,
+  "current_guide_channels": 7434,
+  "current_real_guide_channels": 5075,
+  "event_description_channels": 46,
+  "event_description_known_start_channels": 46,
+  "event_description_programmes": 171,
+  "event_description_unmatched_channels": 53,
   "guide_built_at": "2026-12-08T21:05:55+00:00",
-  "guide_bytes": 24395878,
-  "guide_channels": 7970,
-  "guide_commit": "74bbb3687ba24722e76c8f11ed3bb0406d2c32f0",
-  "guide_sha256": "b083bffb44b5359bd690b16d1316a880337b184e0ecf64a0b565865e91e8fd54",
+  "guide_bytes": 24423230,
+  "guide_channels": 7992,
+  "guide_commit": "ea14e7ede90dbf52f4e296ebdb84b64074ac83e3",
+  "guide_sha256": "f2f55a7b08004dd01f57efc96365886d40812d1df1431f72f14bb051bb179ab1",
   "invalid_intervals": 0,
-  "live_event_channels": 86,
+  "live_event_channels": 99,
   "overlaps": 0,
-  "playlist_sha256": "62bbf63bfa5527f18dbc8ac8fd9d650c822c5b02bef3b89ff90f794a53d7cb9c",
+  "playlist_sha256": "67da0386afb8e80f122a9e1fea7f769758e5d030f5648a0ff66ff00938f2310a",
   "priority_networks": [
     {
       "category_evidence": {
@@ -68,10 +68,36 @@
       "name": "Fox (Buddy)",
       "real_programmes": 69,
       "source_tvg_id": "WFXT-DT.us_locals1"
+    },
+    {
+      "category_evidence": {
+        "canonical_name": "FOX",
+        "category": "General TV Networks",
+        "confidence": 98,
+        "reason": "canonical alias: FOX",
+        "review": false,
+        "source_group": "TV"
+      },
+      "current_real": true,
+      "current_stop": "2026-12-09T02:02:00+00:00",
+      "current_title": "Best Medicine",
+      "generic_programmes": 18,
+      "group": "General TV Networks",
+      "guide_call_signs": [
+        "WFXT"
+      ],
+      "guide_id": "WFXT-DT.us_locals1",
+      "guide_method": "id",
+      "guide_source": "EPG doms9",
+      "guide_verified": true,
+      "id": "ch.f730aa947e15",
+      "name": "Fox (Doms9)",
+      "real_programmes": 66,
+      "source_tvg_id": "WFXT-DT.us_locals1"
     }
   ],
-  "programmes": 598961,
-  "real_guide_channels": 5072,
-  "source_commit": "80d884d245f3de11f6c07818b5a2c4d2dc4b574c",
-  "verified_at": "2026-12-09T01:05:29.254544+00:00"
+  "programmes": 600658,
+  "real_guide_channels": 5075,
+  "source_commit": "2feddbcdcadfe5601588df0bf9dc0b4f51e17f2f",
+  "verified_at": "2026-12-09T01:58:41.510541+00:00"
 }

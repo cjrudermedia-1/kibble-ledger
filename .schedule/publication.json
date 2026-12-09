@@ -1,21 +1,21 @@
 {
-  "channels": 7397,
-  "current_generic_guide_channels": 2267,
-  "current_guide_channels": 7397,
-  "current_real_guide_channels": 5130,
-  "event_description_channels": 55,
-  "event_description_known_start_channels": 55,
-  "event_description_programmes": 106,
-  "event_description_unmatched_channels": 8,
+  "channels": 7402,
+  "current_generic_guide_channels": 2329,
+  "current_guide_channels": 7402,
+  "current_real_guide_channels": 5073,
+  "event_description_channels": 42,
+  "event_description_known_start_channels": 42,
+  "event_description_programmes": 140,
+  "event_description_unmatched_channels": 21,
   "guide_built_at": "2026-12-08T21:05:55+00:00",
-  "guide_bytes": 24351564,
-  "guide_channels": 7983,
-  "guide_commit": "410a7a3f290934c65e23ae0088b442007aa7513f",
-  "guide_sha256": "364062f05379dcce9a728150fb8b2d615e7b11b821ed20726bffe1132f6e6d76",
+  "guide_bytes": 24371951,
+  "guide_channels": 8036,
+  "guide_commit": "2122e529ed98e43e8cfd750a91612b4c3a69f7c0",
+  "guide_sha256": "b19c5e7702f0db633e7fa375b7ce9622fbdeb90a23d581f69763206d5f9f8274",
   "invalid_intervals": 0,
   "live_event_channels": 63,
   "overlaps": 0,
-  "playlist_sha256": "84346a886cbe2d692a0c1e7f7ab4d59991cf40691e81d0c819ddb650f76b74ac",
+  "playlist_sha256": "5e91e43b6a745e9fe013a219919293cd8496e9326be357a6a6f9945d3b57d810",
   "priority_networks": [
     {
       "category_evidence": {
@@ -27,7 +27,7 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-09T00:00:00+00:00",
+      "current_stop": "2026-12-09T00:45:00+00:00",
       "current_title": "Live: WGN Evening News",
       "generic_programmes": 15,
       "group": "General TV Networks",
@@ -53,8 +53,8 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-09T00:00:00+00:00",
-      "current_title": "Live: Boston 25 News at 6PM",
+      "current_stop": "2026-12-09T00:30:00+00:00",
+      "current_title": "Entertainment Tonight",
       "generic_programmes": 15,
       "group": "General TV Networks",
       "guide_call_signs": [
@@ -68,10 +68,36 @@
       "name": "Fox (Buddy)",
       "real_programmes": 69,
       "source_tvg_id": "WFXT-DT.us_locals1"
+    },
+    {
+      "category_evidence": {
+        "canonical_name": "FOX",
+        "category": "General TV Networks",
+        "confidence": 98,
+        "reason": "canonical alias: FOX",
+        "review": false,
+        "source_group": "TV"
+      },
+      "current_real": true,
+      "current_stop": "2026-12-09T00:30:00+00:00",
+      "current_title": "Entertainment Tonight",
+      "generic_programmes": 18,
+      "group": "General TV Networks",
+      "guide_call_signs": [
+        "WFXT"
+      ],
+      "guide_id": "WFXT-DT.us_locals1",
+      "guide_method": "id",
+      "guide_source": "EPG doms9",
+      "guide_verified": true,
+      "id": "ch.f730aa947e15",
+      "name": "Fox (Doms9)",
+      "real_programmes": 66,
+      "source_tvg_id": "WFXT-DT.us_locals1"
     }
   ],
-  "programmes": 599963,
-  "real_guide_channels": 5136,
-  "source_commit": "3f4ed3362535e591aa6b97338623f9aa304e64c8",
-  "verified_at": "2026-12-08T23:05:37.655626+00:00"
+  "programmes": 604013,
+  "real_guide_channels": 5123,
+  "source_commit": "823d073a6506ae59ef0c897e02b1606809b79b6d",
+  "verified_at": "2026-12-09T00:04:29.457223+00:00"
 }

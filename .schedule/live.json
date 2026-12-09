@@ -1,4 +1,24 @@
 {
+"http://193.47.62.41/hls/AAAAAAQ.m3u8": {
+"base": "[NCAA Basketball] Alabama vs Houston (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN",
+"ERADM"
+],
+"confidence": 98,
+"event_id": "401906764",
+"feed": false,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-08T23:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Alabama Crimson Tide at Houston Cougars",
+"verified": true
+},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/37328.ts": {
 "base": "Atlanta Hawks (PXM)\u24e7",
 "broadcast_match": "",
@@ -14,7 +34,7 @@
 "programme_start": "2026-12-09T00:00:00+00:00",
 "programme_title": "Boston Celtics @ Atlanta Hawks",
 "start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-09T03:30:00+00:00",
 "title": "Boston Celtics @ Atlanta Hawks",
 "verified": true
@@ -92,7 +112,7 @@
 "programme_start": "2026-12-09T00:00:00+00:00",
 "programme_title": "NHL: New York Rangers at Carolina Hurricanes",
 "start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-09T03:30:00+00:00",
 "title": "NHL: New York Rangers at Carolina Hurricanes",
 "verified": true
@@ -112,7 +132,7 @@
 "programme_start": "2026-12-09T00:00:00+00:00",
 "programme_title": "NHL: Philadelphia Flyers at Winnipeg Jets",
 "start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-09T03:30:00+00:00",
 "title": "NHL: Philadelphia Flyers at Winnipeg Jets",
 "verified": true
@@ -138,26 +158,6 @@
 "title": "NHL: Colorado Avalanche at St. Louis Blues",
 "verified": true
 },
-"https://93.domhsd.com:443/nba01/mono.m3u8?token=92941662fae225edb5a697ec8ad88edc4f58009e-b-1796771715-1796753715": {
-"base": "[NBA] Celtics vs Hawks 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Prime Video",
-"ERADM"
-],
-"confidence": 98,
-"event_id": "401937079",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Boston Celtics at Atlanta Hawks",
-"verified": true
-},
 "https://93.domhsd.com:443/nba02/mono.m3u8?token=052f46492fbaebe6ddf8127968049cea1d40ff14-fe-1796771715-1796753715": {
 "base": "[NBA] Spurs vs Grizzlies 1 (STP)",
 "broadcast_match": "",
@@ -176,26 +176,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "San Antonio Spurs at Memphis Grizzlies",
-"verified": true
-},
-"https://99.envivos85x.beer:443/amazon1/mono.m3u8?token=a3c2fc300574c4b50b83867726f75fc36b50476b-7d-1796771716-1796753716": {
-"base": "[NBA] Celtics vs Hawks 1 (STRMX723)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Prime Video",
-"ERADM"
-],
-"confidence": 98,
-"event_id": "401937079",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Boston Celtics at Atlanta Hawks",
 "verified": true
 },
 "https://99.envivos85x.beer:443/amazon2/mono.m3u8?token=6dc02484c5e2bb1f2e1263aace1af440ba708a9f-23-1796771716-1796753716": {
@@ -218,26 +198,6 @@
 "title": "San Antonio Spurs at Memphis Grizzlies",
 "verified": true
 },
-"https://admin.formaturamaxi.com.br/nba.m3u8": {
-"base": "Boston Celtics vs Atlanta Hawks - Dec 08 (6:00 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Prime Video",
-"ERADM"
-],
-"confidence": 98,
-"event_id": "401937079",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Boston Celtics at Atlanta Hawks",
-"verified": true
-},
 "https://admin2.formaturamaxi.com.br/nba2.m3u8": {
 "base": "San Antonio Spurs vs Memphis Grizzlies - Dec 08 (8:30 PM CT)",
 "broadcast_match": "",
@@ -258,8 +218,243 @@
 "title": "San Antonio Spurs at Memphis Grizzlies",
 "verified": true
 },
-"https://admin2.formaturamaxi.com.br/nhl.m3u8": {
-"base": "Vegas Golden Knights vs Montreal Canadiens - Dec 08 (6:00 PM CT)",
+"https://candyshop.st/live3/tv401937079/index.m3u8?st=cbeRadDMx2jrE-ZswLFn4A&e=1796783409": {
+"base": "[NBA] Boston Celtics vs Atlanta Hawks | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Prime Video",
+"ERADM"
+],
+"confidence": 98,
+"event_id": "401937079",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-09T00:00:00+00:00",
+"status": "delayed",
+"stop": "",
+"title": "Boston Celtics at Atlanta Hawks",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62142/load-playlist": {
+"base": "[NCAA Women] Rutgers Scarlet Knights vs Seton Hall Pirates (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"BTN"
+],
+"confidence": 98,
+"event_id": "401913012",
+"feed": false,
+"label": "Live: Basketball - Women's College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-08T23:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Seton Hall Pirates at Rutgers Scarlet Knights",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62146/load-playlist": {
+"base": "[HD] Alabama Crimson Tide vs Houston Cougars \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN",
+"ERADM"
+],
+"confidence": 98,
+"event_id": "401906764",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-08T23:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Alabama Crimson Tide at Houston Cougars",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62147/load-playlist": {
+"base": "[HD] Winthrop Eagles vs Bob Jones Bruins \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401925713",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-08T23:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Bob Jones Bruins at Winthrop Eagles",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62148/load-playlist": {
+"base": "[HD] St. John's Red Storm vs Wagner Seahawks \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401920684",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-08T23:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Wagner Seahawks at St. John's Red Storm",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62149/load-playlist": {
+"base": "[HD] Connecticut Huskies vs Mississippi Valley State Delta Devils \u2014 6:00 PM CT Dec 8 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"truTV"
+],
+"confidence": 98,
+"event_id": "401920688",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-09T00:00:00+00:00",
+"status": "delayed",
+"stop": "",
+"title": "Mississippi Valley State Delta Devils at UConn Huskies",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62151/load-playlist": {
+"base": "[HD] Minnesota Golden Gophers vs Illinois Fighting Illini \u2014 6:00 PM CT Dec 8 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Peacock"
+],
+"confidence": 98,
+"event_id": "401921883",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-09T00:00:00+00:00",
+"status": "delayed",
+"stop": "",
+"title": "Illinois Fighting Illini at Minnesota Golden Gophers",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62152/load-playlist": {
+"base": "[HD] Florida Panthers vs Boston Bruins \u2014 6:00 PM CT Dec 8 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"Scripps Sports",
+"NESN"
+],
+"confidence": 98,
+"event_id": "401892883",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-09T00:00:00+00:00",
+"status": "delayed",
+"stop": "",
+"title": "Boston Bruins at Florida Panthers",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62153/load-playlist": {
+"base": "[HD] Winnipeg Jets vs Philadelphia Flyers \u2014 6:00 PM CT Dec 8 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"NBC Sports Phil"
+],
+"confidence": 98,
+"event_id": "401892887",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-09T00:00:00+00:00",
+"status": "delayed",
+"stop": "",
+"title": "Philadelphia Flyers at Winnipeg Jets",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62155/load-playlist": {
+"base": "[HD] Uab Blazers vs Belmont Bruins \u2014 6:00 PM CT Dec 8 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPNU"
+],
+"confidence": 98,
+"event_id": "401919024",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-09T00:00:00+00:00",
+"status": "delayed",
+"stop": "",
+"title": "Belmont Bruins at UAB Blazers",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62156/load-playlist": {
+"base": "[HD] Carolina Hurricanes vs New York Rangers \u2014 6:00 PM CT Dec 8 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"MSG",
+"CARNHL"
+],
+"confidence": 98,
+"event_id": "401892885",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-09T00:00:00+00:00",
+"status": "delayed",
+"stop": "",
+"title": "New York Rangers at Carolina Hurricanes",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62162/load-playlist": {
+"base": "[HD] Virginia Cavaliers vs Bethune-Cookman Wildcats \u2014 6:00 PM CT Dec 8 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ACC Network"
+],
+"confidence": 98,
+"event_id": "401920431",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-09T00:00:00+00:00",
+"status": "delayed",
+"stop": "",
+"title": "Bethune-Cookman Wildcats at Virginia Cavaliers",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62164/load-playlist": {
+"base": "[HD] Montr\u00e9al Canadiens vs Vegas Golden Knights \u2014 6:00 PM CT Dec 8 (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+",
@@ -273,13 +468,13 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "",
 "title": "Vegas Golden Knights at Montreal Canadiens",
 "verified": true
 },
-"https://admin2.formaturamaxi.com.br/nhl4.m3u8": {
-"base": "New York Rangers vs Carolina Hurricanes - Dec 08 (6:00 PM CT)",
+"https://edge2.candyshop.st/live3/tv401892885/index.m3u8?st=c3e1vFL1awk6gmq9kh4Jww&e=1796783408": {
+"base": "[NHL] New York Rangers vs Carolina Hurricanes | English (STRMGATE)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+",
@@ -294,49 +489,30 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "New York Rangers at Carolina Hurricanes",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62142/load-playlist": {
-"base": "[HD] Rutgers Scarlet Knights vs Seton Hall Pirates \u2014 5:00 PM CT Dec 8 (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"BTN"
-],
-"confidence": 98,
-"event_id": "401913012",
-"feed": true,
-"label": "Live: Basketball - Women's College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-08T23:00:00+00:00",
 "status": "delayed",
 "stop": "",
-"title": "Seton Hall Pirates at Rutgers Scarlet Knights",
+"title": "New York Rangers at Carolina Hurricanes",
 "verified": true
 },
-"https://dw5pdgvk.fubo18.com:443/disney8/mono.m3u8?token=0bb239422e5b934f0435e11fa9294bafaa7e9765-5c-1796080515-1796062515": {
-"base": "[NHL] New York Rangers vs Carolina Hurricanes | Espa\u00f1ol 1 (LA18)",
+"https://edge3.candyshop.st/live3/tv401892883/index.m3u8?st=MVTBvs5wzwAjVlVYTh4SiA&e=1796783408": {
+"base": "[NHL] Boston Bruins vs Florida Panthers | English (STRMGATE)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+",
-"MSG",
-"CARNHL"
+"Scripps Sports",
+"NESN"
 ],
 "confidence": 98,
-"event_id": "401892885",
+"event_id": "401892883",
 "feed": true,
 "label": "Live: Hockey - NHL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "",
-"title": "New York Rangers at Carolina Hurricanes",
+"title": "Boston Bruins at Florida Panthers",
 "verified": true
 },
 "https://gb.futbol-tv.online/athens/index.m3u8?token=896e4ef85fb0d458143a6113039ae9daaba07c36-de124cffd3a8c8d1a290cfb221fbacd6-1796774409-1796759709&remote=no_check_ip": {
@@ -354,23 +530,6 @@
 "status": "completed",
 "stop": "",
 "title": "Galatasaray at AEK Athens",
-"verified": false
-},
-"https://gb.futbol-tv.online/napo/index.m3u8?token=eb72512e7cfda9dffcfe9fc1e3f1b9bd954e0cf6-984cc9d611a36290b0d4dbfd6fa57306-1796774409-1796759709&remote=no_check_ip": {
-"base": "[UCL] Napoli vs Club Brugge | Main Feed (FUTBOLX)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401915287",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-08T20:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Club Brugge at Napoli",
 "verified": false
 },
 "https://jk.futbolx.ryzn.pro/ar/index.m3u8?token=b28d8b19d9231da2fc63e3978c9d4777d82a915f-529465e4988b5b4cfcec457eb35389b7-1796774408-1796759708&remote=no_check_ip": {
@@ -407,26 +566,6 @@
 "title": "Manchester City at Barcelona",
 "verified": false
 },
-"https://khala.futvivosk.com/global/amazon1/index.m3u8?token=c771f54181ef168c4a0ad94661ff9c2137587145-23-1796799617-1796745617": {
-"base": "[NBA Cup] Boston Celtics vs Atlanta Hawks | Prime Video (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Prime Video",
-"ERADM"
-],
-"confidence": 98,
-"event_id": "401937079",
-"feed": true,
-"label": "Live: Basketball - NBA Cup",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Boston Celtics at Atlanta Hawks",
-"verified": true
-},
 "https://khala.futvivosk.com/global/amazon2/index.m3u8?token=647650f70eb8edb2d5333c99528b4bbdc74845c0-7d-1796799617-1796745617": {
 "base": "[NBA Cup] San Antonio Spurs vs Memphis Grizzlies | Prime Video (STRMXHD)",
 "broadcast_match": "",
@@ -445,26 +584,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "San Antonio Spurs at Memphis Grizzlies",
-"verified": true
-},
-"https://khala.futvivosk.com/global/nba1/index.m3u8?token=3539cadb294e37a887ccb53fc61365d61b2580a2-4e-1796799617-1796745617": {
-"base": "[NBA Cup] Boston Celtics vs Atlanta Hawks | NBA League Pass 1 (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Prime Video",
-"ERADM"
-],
-"confidence": 98,
-"event_id": "401937079",
-"feed": true,
-"label": "Live: Basketball - NBA Cup",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Boston Celtics at Atlanta Hawks",
 "verified": true
 },
 "https://khala.futvivosk.com/global/nba2/index.m3u8?token=4a6baa11f55d12466c35aa995568ea8f7724811b-b5-1796799617-1796745617": {
@@ -523,7 +642,7 @@
 "programme_start": "2026-12-09T00:00:00+00:00",
 "programme_title": "Boston Bruins at Florida Panthers",
 "start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-09T02:30:00+00:00",
 "title": "Boston Bruins at Florida Panthers",
 "verified": true
@@ -563,7 +682,7 @@
 "programme_start": "2026-12-09T00:00:00+00:00",
 "programme_title": "Philadelphia Flyers at Winnipeg Jets",
 "start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-09T02:30:00+00:00",
 "title": "Philadelphia Flyers at Winnipeg Jets",
 "verified": true
@@ -583,7 +702,7 @@
 "programme_start": "2026-12-09T00:00:00+00:00",
 "programme_title": "Philadelphia Flyers at Winnipeg Jets",
 "start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-09T02:30:00+00:00",
 "title": "Philadelphia Flyers at Winnipeg Jets",
 "verified": true
@@ -604,7 +723,7 @@
 "programme_start": "2026-12-09T00:00:00+00:00",
 "programme_title": "Boston Bruins at Florida Panthers",
 "start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-09T02:30:00+00:00",
 "title": "Boston Bruins at Florida Panthers",
 "verified": true
@@ -684,7 +803,7 @@
 "programme_start": "2026-12-09T00:00:00+00:00",
 "programme_title": "New York Rangers at Carolina Hurricanes",
 "start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-09T02:30:00+00:00",
 "title": "New York Rangers at Carolina Hurricanes",
 "verified": true
@@ -704,7 +823,7 @@
 "programme_start": "2026-12-09T00:00:00+00:00",
 "programme_title": "Vegas Golden Knights at Montreal Canadiens",
 "start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-09T02:30:00+00:00",
 "title": "Vegas Golden Knights at Montreal Canadiens",
 "verified": true
@@ -724,7 +843,7 @@
 "programme_start": "2026-12-09T00:00:00+00:00",
 "programme_title": "Anaheim Ducks at Ottawa Senators",
 "start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-09T02:30:00+00:00",
 "title": "Anaheim Ducks at Ottawa Senators",
 "verified": true
@@ -765,7 +884,7 @@
 "programme_start": "2026-12-09T00:00:00+00:00",
 "programme_title": "New York Rangers at Carolina Hurricanes",
 "start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-09T02:30:00+00:00",
 "title": "New York Rangers at Carolina Hurricanes",
 "verified": true
@@ -804,7 +923,7 @@
 "programme_start": "2026-12-09T00:00:00+00:00",
 "programme_title": "Boston Celtics @ Atlanta Hawks",
 "start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-09T03:30:00+00:00",
 "title": "Boston Celtics @ Atlanta Hawks",
 "verified": true
@@ -824,7 +943,7 @@
 "programme_start": "2026-12-09T00:00:00+00:00",
 "programme_title": "Boston Celtics @ Atlanta Hawks",
 "start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-09T03:30:00+00:00",
 "title": "Boston Celtics @ Atlanta Hawks",
 "verified": true
@@ -904,7 +1023,7 @@
 "programme_start": "2026-12-09T00:00:00+00:00",
 "programme_title": "Boston Celtics @ Atlanta Hawks",
 "start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-09T03:30:00+00:00",
 "title": "Boston Celtics @ Atlanta Hawks",
 "verified": true
@@ -924,7 +1043,7 @@
 "programme_start": "2026-12-09T00:00:00+00:00",
 "programme_title": "Boston Celtics @ Atlanta Hawks",
 "start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-09T03:30:00+00:00",
 "title": "Boston Celtics @ Atlanta Hawks",
 "verified": true
@@ -969,87 +1088,6 @@
 "title": "San Antonio Spurs @ Memphis Grizzlies",
 "verified": true
 },
-"https://tedesco.formaturamaxi.com.br/nba.m3u8": {
-"base": "Boston Celtics vs Atlanta Hawks - Dec 08 (6:00 PM CT) (Stream 2)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Prime Video",
-"ERADM"
-],
-"confidence": 98,
-"event_id": "401937079",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Boston Celtics at Atlanta Hawks",
-"verified": true
-},
-"https://tedesco.formaturamaxi.com.br/nhl2.m3u8": {
-"base": "Anaheim Ducks vs Ottawa Senators - Dec 08 (6:00 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Prime Video (Local)"
-],
-"confidence": 98,
-"event_id": "401892882",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Anaheim Ducks at Ottawa Senators",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/4989.ts": {
-"base": "NHL: ANAHEIM DUCKS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Prime Video (Local)"
-],
-"confidence": 98,
-"event_id": "401892882",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Anaheim Ducks at Ottawa Senators at 12/08/2026 6:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/4990.ts": {
-"base": "NHL: BOSTON BRUINS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Scripps Sports",
-"NESN"
-],
-"confidence": 98,
-"event_id": "401892883",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Boston Bruins at Florida Panthers at 12/08/2026 6:00 PM CT",
-"verified": true
-},
 "https://vt-ip.vodep39240327.workers.dev/4992.ts": {
 "base": "NHL: CALGARY FLAMES 4K",
 "broadcast_match": "",
@@ -1068,27 +1106,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: Nashville Predators at Calgary Flames at 12/08/2026 7:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/4993.ts": {
-"base": "NHL: CAROLINA HURRICANES 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSG",
-"CARNHL"
-],
-"confidence": 98,
-"event_id": "401892885",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: New York Rangers at Carolina Hurricanes at 12/08/2026 6:00 PM CT",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/4994.ts": {
@@ -1151,27 +1168,6 @@
 "title": "Next game: Edmonton Oilers at Minnesota Wild at 12/08/2026 7:00 PM CT",
 "verified": true
 },
-"https://vt-ip.vodep39240327.workers.dev/5000.ts": {
-"base": "NHL: FLORIDA PANTHERS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Scripps Sports",
-"NESN"
-],
-"confidence": 98,
-"event_id": "401892883",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Boston Bruins at Florida Panthers at 12/08/2026 6:00 PM CT",
-"verified": true
-},
 "https://vt-ip.vodep39240327.workers.dev/5002.ts": {
 "base": "NHL: MINNESOTA WILD 4K",
 "broadcast_match": "",
@@ -1189,26 +1185,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: Edmonton Oilers at Minnesota Wild at 12/08/2026 7:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5003.ts": {
-"base": "NHL: MONTREAL CANADIENS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Scripps Sports"
-],
-"confidence": 98,
-"event_id": "401892881",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Vegas Golden Knights at Montreal Canadiens at 12/08/2026 6:00 PM CT",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/5004.ts": {
@@ -1229,67 +1205,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: Nashville Predators at Calgary Flames at 12/08/2026 7:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5007.ts": {
-"base": "NHL: NEW YORK RANGERS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSG",
-"CARNHL"
-],
-"confidence": 98,
-"event_id": "401892885",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: New York Rangers at Carolina Hurricanes at 12/08/2026 6:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5008.ts": {
-"base": "NHL: OTTAWA SENATORS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Prime Video (Local)"
-],
-"confidence": 98,
-"event_id": "401892882",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Anaheim Ducks at Ottawa Senators at 12/08/2026 6:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5009.ts": {
-"base": "NHL: PHILADELPHIA FLYERS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"NBC Sports Phil"
-],
-"confidence": 98,
-"event_id": "401892887",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Philadelphia Flyers at Winnipeg Jets at 12/08/2026 6:00 PM CT",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/5010.ts": {
@@ -1377,26 +1292,6 @@
 "title": "Next game: Colorado Avalanche at St. Louis Blues at 12/08/2026 7:00 PM CT",
 "verified": true
 },
-"https://vt-ip.vodep39240327.workers.dev/5020.ts": {
-"base": "NHL: WINNIPEG JETS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"NBC Sports Phil"
-],
-"confidence": 98,
-"event_id": "401892887",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Philadelphia Flyers at Winnipeg Jets at 12/08/2026 6:00 PM CT",
-"verified": true
-},
 "https://webcast-origin.b-cdn.net/bcdn_token=DS1kbE2Fjy-0UvJvwDx5X0cpV8Teh2DaY7NVXonk2GY&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG0FFZbz0ur9jCT7HGsSmfs%2F&expires=1796761930/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG0FFZbz0ur9jCT7HGsSmfs/99.m3u8": {
 "base": "[NHL] Blackhawks vs Penguins (WEBCAST)",
 "broadcast_match": "",
@@ -1436,89 +1331,6 @@
 "title": "Edmonton Oilers at Minnesota Wild",
 "verified": true
 },
-"https://webcast-origin.b-cdn.net/bcdn_token=RqIv3WslV1NrhNVQME5hxhFdpyvYHJYkyKrCHrnr0cE&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhF4tv4QUEipWRQWS2zEeu5l%2F&expires=1796761928/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhF4tv4QUEipWRQWS2zEeu5l/92.m3u8": {
-"base": "[NHL] Rangers vs Hurricanes (WEBCAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSG",
-"CARNHL"
-],
-"confidence": 98,
-"event_id": "401892885",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "New York Rangers at Carolina Hurricanes",
-"verified": true
-},
-"https://webcast-origin.b-cdn.net/bcdn_token=S_cNJGBKU2_QrKmzZ_KIidKsjdhFujiBAZisObs5FsU&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEqoypxI6RyqjWVn_LKwsBe%2F&expires=1796761928/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEqoypxI6RyqjWVn_LKwsBe/94.m3u8": {
-"base": "[NHL] Flyers vs Jets (WEBCAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"NBC Sports Phil"
-],
-"confidence": 98,
-"event_id": "401892887",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Philadelphia Flyers at Winnipeg Jets",
-"verified": true
-},
-"https://webcast-origin.b-cdn.net/bcdn_token=SuSfa4gVwkIJecnuc7C-2e1zHoFnnKfX7Ie3EPvBqfI&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEJI3erZTUQr_clOo-4iLLi%2F&expires=1796761929/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEJI3erZTUQr_clOo-4iLLi/170.m3u8": {
-"base": "[NHL] Bruins vs Panthers (WEBCAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Scripps Sports",
-"NESN"
-],
-"confidence": 98,
-"event_id": "401892883",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Boston Bruins at Florida Panthers",
-"verified": true
-},
-"https://webcast-origin.b-cdn.net/bcdn_token=aEQ9a60Q53HDwwRDjhM3is7uuYqeZQHNqs5-3B5PfZ4&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGwuZWmyPa1CrRKhIeFNtjM%2F&expires=1796070728/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGwuZWmyPa1CrRKhIeFNtjM/175.m3u8": {
-"base": "[NHL] Hurricanes vs Rangers (WEBCAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSG",
-"CARNHL"
-],
-"confidence": 98,
-"event_id": "401892885",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "New York Rangers at Carolina Hurricanes",
-"verified": true
-},
 "https://webcast-origin.b-cdn.net/bcdn_token=g9py-8xr06KtLhDOd_4dMCjTzarkJjEXNtLsQP-n8XE&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHjyqzVD3OO_O4bVu-oxuOW%2F&expires=1796761931/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHjyqzVD3OO_O4bVu-oxuOW/91.m3u8": {
 "base": "[NHL] Predators vs Flames (WEBCAST)",
 "broadcast_match": "",
@@ -1537,26 +1349,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Nashville Predators at Calgary Flames",
-"verified": true
-},
-"https://webcast-origin.b-cdn.net/bcdn_token=jz7nYgKG0DhQwXNCrJMqIP_kCfryNh9b1yY9S9vBMYU&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGkfQ_lFH5sJIifxNoW519s%2F&expires=1796761929/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGkfQ_lFH5sJIifxNoW519s/102.m3u8": {
-"base": "[NHL] Ducks vs Senators (WEBCAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Prime Video (Local)"
-],
-"confidence": 98,
-"event_id": "401892882",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-09T00:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Anaheim Ducks at Ottawa Senators",
 "verified": true
 },
 "https://webcast-origin.b-cdn.net/bcdn_token=w2IFiF5sSE4twybDmmL8r3VXt23gE7K_mtYOzc0cZ5Y&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGfDhVDA-nZk44I-shtei40%2F&expires=1796761931/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGfDhVDA-nZk44I-shtei40/103.m3u8": {

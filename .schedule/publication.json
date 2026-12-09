@@ -1,21 +1,21 @@
 {
-  "channels": 7402,
-  "current_generic_guide_channels": 2329,
-  "current_guide_channels": 7402,
-  "current_real_guide_channels": 5073,
-  "event_description_channels": 42,
-  "event_description_known_start_channels": 42,
-  "event_description_programmes": 140,
-  "event_description_unmatched_channels": 21,
+  "channels": 7421,
+  "current_generic_guide_channels": 2367,
+  "current_guide_channels": 7421,
+  "current_real_guide_channels": 5054,
+  "event_description_channels": 57,
+  "event_description_known_start_channels": 57,
+  "event_description_programmes": 242,
+  "event_description_unmatched_channels": 29,
   "guide_built_at": "2026-12-08T21:05:55+00:00",
-  "guide_bytes": 24371951,
-  "guide_channels": 8036,
-  "guide_commit": "2122e529ed98e43e8cfd750a91612b4c3a69f7c0",
-  "guide_sha256": "b19c5e7702f0db633e7fa375b7ce9622fbdeb90a23d581f69763206d5f9f8274",
+  "guide_bytes": 24395878,
+  "guide_channels": 7970,
+  "guide_commit": "74bbb3687ba24722e76c8f11ed3bb0406d2c32f0",
+  "guide_sha256": "b083bffb44b5359bd690b16d1316a880337b184e0ecf64a0b565865e91e8fd54",
   "invalid_intervals": 0,
-  "live_event_channels": 63,
+  "live_event_channels": 86,
   "overlaps": 0,
-  "playlist_sha256": "5e91e43b6a745e9fe013a219919293cd8496e9326be357a6a6f9945d3b57d810",
+  "playlist_sha256": "62bbf63bfa5527f18dbc8ac8fd9d650c822c5b02bef3b89ff90f794a53d7cb9c",
   "priority_networks": [
     {
       "category_evidence": {
@@ -27,8 +27,8 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-09T00:45:00+00:00",
-      "current_title": "Live: WGN Evening News",
+      "current_stop": "2026-12-09T03:00:00+00:00",
+      "current_title": "Live: WWE NXT",
       "generic_programmes": 15,
       "group": "General TV Networks",
       "guide_call_signs": [
@@ -53,8 +53,8 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-09T00:30:00+00:00",
-      "current_title": "Entertainment Tonight",
+      "current_stop": "2026-12-09T02:02:00+00:00",
+      "current_title": "Best Medicine",
       "generic_programmes": 15,
       "group": "General TV Networks",
       "guide_call_signs": [
@@ -68,36 +68,10 @@
       "name": "Fox (Buddy)",
       "real_programmes": 69,
       "source_tvg_id": "WFXT-DT.us_locals1"
-    },
-    {
-      "category_evidence": {
-        "canonical_name": "FOX",
-        "category": "General TV Networks",
-        "confidence": 98,
-        "reason": "canonical alias: FOX",
-        "review": false,
-        "source_group": "TV"
-      },
-      "current_real": true,
-      "current_stop": "2026-12-09T00:30:00+00:00",
-      "current_title": "Entertainment Tonight",
-      "generic_programmes": 18,
-      "group": "General TV Networks",
-      "guide_call_signs": [
-        "WFXT"
-      ],
-      "guide_id": "WFXT-DT.us_locals1",
-      "guide_method": "id",
-      "guide_source": "EPG doms9",
-      "guide_verified": true,
-      "id": "ch.f730aa947e15",
-      "name": "Fox (Doms9)",
-      "real_programmes": 66,
-      "source_tvg_id": "WFXT-DT.us_locals1"
     }
   ],
-  "programmes": 604013,
-  "real_guide_channels": 5123,
-  "source_commit": "823d073a6506ae59ef0c897e02b1606809b79b6d",
-  "verified_at": "2026-12-09T00:04:29.457223+00:00"
+  "programmes": 598961,
+  "real_guide_channels": 5072,
+  "source_commit": "80d884d245f3de11f6c07818b5a2c4d2dc4b574c",
+  "verified_at": "2026-12-09T01:05:29.254544+00:00"
 }

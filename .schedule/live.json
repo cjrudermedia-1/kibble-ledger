@@ -114,23 +114,6 @@
 "title": "Dinamo Zagreb at Stade Rennais",
 "verified": true
 },
-"http://193.47.62.55/hls/IMMMAAA.m3u8": {
-"base": "[UEFA Conference League] Kairat Almaty vs Univ Craiova (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401915737",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-10T15:30:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Universitatea Craiova at Kairat Almaty",
-"verified": false
-},
 "http://193.47.62.55/hls/NFFFFAAAQQ.m3u8": {
 "base": "[UEFA Conference League] Lincoln Red Imps vs Midtjylland (FAWA)",
 "broadcast_match": "",
@@ -293,7 +276,7 @@
 "programme_start": "2026-12-10T18:30:00+00:00",
 "programme_title": "2026 Next Gen ATP Finals",
 "start": "2026-12-10T18:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-10T22:30:00+00:00",
 "title": "2026 Next Gen ATP Finals",
 "verified": true
@@ -629,6 +612,23 @@
 "status": "upcoming",
 "stop": "2026-12-11T03:30:00+00:00",
 "title": "Indiana Pacers @ Washington Wizards",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40085.ts": {
+"base": "Detroit Pistons (PXM)\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401938680",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-11T00:00:00+00:00",
+"programme_title": "Detroit Pistons @ Philadelphia 76ers",
+"start": "2026-12-11T00:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-11T03:30:00+00:00",
+"title": "Detroit Pistons @ Philadelphia 76ers",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40086.ts": {
@@ -972,27 +972,6 @@
 "status": "upcoming",
 "stop": "2026-12-11T03:30:00+00:00",
 "title": "NHL: Boston Bruins at Tampa Bay Lightning",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/91795.ts": {
-"base": "Super Sports CH 455\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MINNHL",
-"CBJNHL"
-],
-"confidence": 98,
-"event_id": "401892900",
-"feed": false,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-11T00:00:00+00:00",
-"programme_title": "NHL: Minnesota Wild at Columbus Blue Jackets",
-"start": "2026-12-11T00:00:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-11T03:30:00+00:00",
-"title": "NHL: Minnesota Wild at Columbus Blue Jackets",
 "verified": true
 },
 "https://1.ftlly.com:443/espn/mono.m3u8?token=6f557b804965fe4323ad30b3a2966d23e3021889-d5-1796924709-1796906709": {
@@ -2276,6 +2255,25 @@
 "title": "Sunderland at AC Milan",
 "verified": true
 },
+"https://admin.formaturamaxi.com.br/juve.m3u8": {
+"base": "Juventus vs Hapoel Be'er Sheva - Dec 10 (11:45 AM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401915499",
+"feed": true,
+"label": "Live: Soccer - Europa League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-10T17:45:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Juventus at Hapoel Be'er",
+"verified": true
+},
 "https://admin.formaturamaxi.com.br/nba12.m3u8": {
 "base": "Minnesota Timberwolves vs Sacramento Kings - Dec 10 (9:00 PM CT)",
 "broadcast_match": "",
@@ -2609,7 +2607,7 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62266/load-playlist": {
-"base": "[HD] Olympique de Marseille vs Celta Vigo \u2014 11:45 AM CT Dec 10 (Source 1)",
+"base": "[HD] Olympique de Marseille vs Celta Vigo \u2014 In Progress (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
 "CBSSN",
@@ -2626,6 +2624,121 @@
 "status": "in_progress",
 "stop": "",
 "title": "Celta Vigo at Marseille",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62266/load-playlist-multi": {
+"base": "[UEFA Europa League] Olympique de Marseille vs Celta Vigo (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"CBSSN",
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401915495",
+"feed": true,
+"label": "Live: Soccer - Europa League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-10T17:45:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Celta Vigo at Marseille",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62267/load-playlist-multi": {
+"base": "[UEFA Europa League] Hapoel Be'er Sheva vs Juventus (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401915499",
+"feed": true,
+"label": "Live: Soccer - Europa League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-10T17:45:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Juventus at Hapoel Be'er",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62268/load-playlist": {
+"base": "[HD] Riga FC vs Atalanta \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401915734",
+"feed": true,
+"label": "Live: Soccer - Conference League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-10T17:45:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Atalanta at Riga FC",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62268/load-playlist-multi": {
+"base": "[UEFA Conference League] Riga FC vs Atalanta (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401915734",
+"feed": true,
+"label": "Live: Soccer - Conference League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-10T17:45:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Atalanta at Riga FC",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62270/load-playlist": {
+"base": "[HD] Omonia Nicosia vs Celtic \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401915498",
+"feed": true,
+"label": "Live: Soccer - Europa League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-10T17:45:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Celtic at Omonia Nicosia",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62270/load-playlist-multi": {
+"base": "[UEFA Europa League] Omonia Nicosia vs Celtic (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401915498",
+"feed": true,
+"label": "Live: Soccer - Europa League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-10T17:45:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Celtic at Omonia Nicosia",
 "verified": true
 },
 "https://dbrb49pjoymg4.cloudfront.net/10001/99951586/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951586&ads.xumo_streamId=99951586&ads.channelId=99951586&ads.channelName=SportsGrid&ads.caid=SportsGrid&ads.csid=xumo_web_SportsGrid_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4520&ads.xumo_contentName=SportsGrid&ads.xumo_providerId=4520&ads.xumo_providerName=SportsGrid&ads.asnw=&ads.xumo_channelName=SportsGrid&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=35fdd275-d13c-48c5-92a4-ee8fcdfa4474&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo": {
@@ -2645,6 +2758,26 @@
 "status": "upcoming",
 "stop": "2026-12-11T03:00:00+00:00",
 "title": "In-Game Live Thursday Night Gameday Minnesota Vikings vs. New England Patriots NFL Football",
+"verified": true
+},
+"https://edge2.candyshop.st/live3/tv401915495/index.m3u8?st=DbSrvUguJCepGk0ZlTbifw&e=1796936411": {
+"base": "[UEFA Europa League] Celta Vigo vs Marseille | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [
+"CBSSN",
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401915495",
+"feed": true,
+"label": "Live: Soccer - Europa League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-10T17:45:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Celta Vigo at Marseille",
 "verified": true
 },
 "https://jmp2.uk/rok-62f1cd0d4c395a2a8ab72cff688666a0.m3u8": {
@@ -3613,11 +3746,11 @@
 "feed": false,
 "label": "Live: Tennis - ATP",
 "method": "verified live guide",
-"programme_start": "2026-12-10T13:00:00+00:00",
+"programme_start": "2026-12-10T18:30:00+00:00",
 "programme_title": "2026 Next Gen ATP Finals",
-"start": "2026-12-10T13:00:00+00:00",
+"start": "2026-12-10T18:30:00+00:00",
 "status": "in_progress",
-"stop": "2026-12-10T18:30:00+00:00",
+"stop": "2026-12-10T22:30:00+00:00",
 "title": "2026 Next Gen ATP Finals",
 "verified": true
 },
@@ -3633,7 +3766,7 @@
 "programme_start": "2026-12-10T18:30:00+00:00",
 "programme_title": "2026 Next Gen ATP Finals",
 "start": "2026-12-10T18:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-10T22:30:00+00:00",
 "title": "2026 Next Gen ATP Finals",
 "verified": true
@@ -3647,11 +3780,11 @@
 "feed": false,
 "label": "Live: Tennis - ATP",
 "method": "verified live guide",
-"programme_start": "2026-12-10T13:00:00+00:00",
+"programme_start": "2026-12-10T18:30:00+00:00",
 "programme_title": "2026 Next Gen ATP Finals",
-"start": "2026-12-10T13:00:00+00:00",
+"start": "2026-12-10T18:30:00+00:00",
 "status": "in_progress",
-"stop": "2026-12-10T18:30:00+00:00",
+"stop": "2026-12-10T22:30:00+00:00",
 "title": "2026 Next Gen ATP Finals",
 "verified": true
 },
@@ -3664,11 +3797,11 @@
 "feed": false,
 "label": "Live: Tennis - ATP",
 "method": "verified live guide",
-"programme_start": "2026-12-10T13:00:00+00:00",
+"programme_start": "2026-12-10T18:30:00+00:00",
 "programme_title": "2026 Next Gen ATP Finals",
-"start": "2026-12-10T13:00:00+00:00",
+"start": "2026-12-10T18:30:00+00:00",
 "status": "in_progress",
-"stop": "2026-12-10T18:30:00+00:00",
+"stop": "2026-12-10T22:30:00+00:00",
 "title": "2026 Next Gen ATP Finals",
 "verified": true
 },

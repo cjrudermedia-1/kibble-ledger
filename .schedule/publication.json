@@ -1,48 +1,22 @@
 {
-  "channels": 7341,
-  "current_generic_guide_channels": 2332,
-  "current_guide_channels": 7341,
-  "current_real_guide_channels": 5009,
-  "event_description_channels": 20,
-  "event_description_known_start_channels": 17,
-  "event_description_programmes": 100,
-  "event_description_unmatched_channels": 34,
+  "channels": 7351,
+  "current_generic_guide_channels": 2360,
+  "current_guide_channels": 7351,
+  "current_real_guide_channels": 4991,
+  "event_description_channels": 9,
+  "event_description_known_start_channels": 9,
+  "event_description_programmes": 40,
+  "event_description_unmatched_channels": 31,
   "guide_built_at": "2026-12-10T00:05:01+00:00",
-  "guide_bytes": 25715541,
-  "guide_channels": 7937,
-  "guide_commit": "ad1089215115385bee4ec8f75a22de0b23677035",
-  "guide_sha256": "85d11f171cf02340bbda983b21e1d679b5ef2704da1143e14ff0cac7bb95e12b",
+  "guide_bytes": 25721722,
+  "guide_channels": 7919,
+  "guide_commit": "1ee79a112ea21041c95bbab04b6336e082c0e75c",
+  "guide_sha256": "46009d297a8ae2db7acbccb013306e60ab2e2910eed4dc0d5ed011233225bd03",
   "invalid_intervals": 0,
-  "live_event_channels": 54,
+  "live_event_channels": 40,
   "overlaps": 0,
-  "playlist_sha256": "aed98fe747e95f60da5b3eb73d14182102e752830fd478868222f6370de71165",
+  "playlist_sha256": "a4366323d377eb19a4b3389103f1b207338a0a88823947b31fd65d89e7ad4f9a",
   "priority_networks": [
-    {
-      "category_evidence": {
-        "canonical_name": "CW",
-        "category": "General TV Networks",
-        "confidence": 98,
-        "reason": "canonical alias: CW",
-        "review": false,
-        "source_group": "TV"
-      },
-      "current_real": true,
-      "current_stop": "2026-12-10T01:00:00+00:00",
-      "current_title": "The Point",
-      "generic_programmes": 18,
-      "group": "General TV Networks",
-      "guide_call_signs": [
-        "WGN"
-      ],
-      "guide_id": "WGN-DT.us_locals1",
-      "guide_method": "id",
-      "guide_source": "EPG doms9",
-      "guide_verified": true,
-      "id": "ch.d480ecde1499",
-      "name": "CW",
-      "real_programmes": 71,
-      "source_tvg_id": "WGN-DT.us_locals1"
-    },
     {
       "category_evidence": {
         "canonical_name": "FOX",
@@ -53,8 +27,8 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-10T01:00:00+00:00",
-      "current_title": "TMZ",
+      "current_stop": "2026-12-10T03:00:00+00:00",
+      "current_title": "99 to Beat",
       "generic_programmes": 18,
       "group": "General TV Networks",
       "guide_call_signs": [
@@ -70,8 +44,8 @@
       "source_tvg_id": "WFXT-DT.us_locals1"
     }
   ],
-  "programmes": 595283,
-  "real_guide_channels": 5017,
-  "source_commit": "70ec8a8321cb640316c8eb553fbf02b667575a04",
-  "verified_at": "2026-12-10T00:58:51.895283+00:00"
+  "programmes": 593801,
+  "real_guide_channels": 5015,
+  "source_commit": "62d331d947c6f7185fc3a759f6ed5eb2ab4b9e60",
+  "verified_at": "2026-12-10T02:07:17.700410+00:00"
 }

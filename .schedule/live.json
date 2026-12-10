@@ -1,21 +1,4 @@
 {
-"http://193.47.62.41/hls/LOLOLO.m3u8": {
-"base": "[Friendly Match] Peru vs Panama (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401936213",
-"feed": false,
-"label": "Live: Soccer - International Friendly",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-09T23:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Panama at Peru",
-"verified": true
-},
 "http://193.47.62.41/hls/LOLOLOA.m3u8": {
 "base": "[NCAA Basketball] Michigan St vs Maryland (FAWA)",
 "broadcast_match": "",
@@ -29,8 +12,8 @@
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-10T01:30:00+00:00",
-"status": "upcoming",
+"start": "2026-12-10T01:42:00+00:00",
+"status": "in_progress",
 "stop": "",
 "title": "Michigan State Spartans at Maryland Terrapins",
 "verified": true
@@ -50,6 +33,23 @@
 "status": "upcoming",
 "stop": "2026-12-10T06:30:00+00:00",
 "title": "Intl Women's Cricket: NZ V Bangladesh",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/1134.ts": {
+"base": "TSN 2\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Tennis - ATP",
+"method": "verified live guide",
+"programme_start": "2026-12-10T13:00:00+00:00",
+"programme_title": "2026 Next Gen ATP Finals",
+"start": "2026-12-10T13:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-10T17:00:00+00:00",
+"title": "2026 Next Gen ATP Finals",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40068.ts": {
@@ -109,138 +109,22 @@
 "title": "San Jose Sharks at Los Angeles Kings",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62217/load-playlist": {
-"base": "[NCAA Women] Massachusetts Lowell River Hawks vs Dartmouth Big Green (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401913819",
-"feed": false,
-"label": "Live: Basketball - Women's College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-09T23:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Dartmouth Big Green at UMass Lowell River Hawks",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62218/load-playlist": {
-"base": "[NCAA Women] Duquesne Lady Dukes vs Eastern Michigan Eagles (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401915771",
-"feed": false,
-"label": "Live: Basketball - Women's College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-09T23:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Eastern Michigan Eagles at Duquesne Dukes",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62221/load-playlist": {
-"base": "[NCAA Women] New Hampshire Wildcats vs Brown Bears (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401911666",
-"feed": false,
-"label": "Live: Basketball - Women's College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-09T23:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Brown Bears at New Hampshire Wildcats",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62222/load-playlist": {
-"base": "[NCAA Men] Georgetown vs Rider (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401909519",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-09T23:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Rider Broncs at Georgetown Hoyas",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62223/load-playlist": {
-"base": "[NCAA Women] Ohio State Buckeyes vs Grand Valley State Lakers (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"B1G+"
-],
-"confidence": 98,
-"event_id": "401927084",
-"feed": false,
-"label": "Live: Basketball - Women's College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-09T23:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Grand Valley State Lakers at Ohio State Buckeyes",
-"verified": true
-},
 "https://chatgpt.hereisman.net/playlist/62224/load-playlist": {
 "base": "[NCAA Men] Rutgers vs Michigan (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"BTN"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401921887",
 "feed": true,
-"label": "Live: Basketball - College Basketball",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-09T23:30:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Michigan Wolverines at Rutgers Scarlet Knights",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62225/load-playlist": {
-"base": "[NCAA Women] Notre Dame Fighting Irish vs Connecticut Huskies (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401911744",
-"feed": false,
-"label": "Live: Basketball - Women's College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-10T00:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "UConn Huskies at Notre Dame Fighting Irish",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/62226/load-playlist": {
 "base": "[NHL] New Jersey Devils vs Detroit Red Wings (iSTRMEAST)",
@@ -265,40 +149,36 @@
 "https://chatgpt.hereisman.net/playlist/62227/load-playlist": {
 "base": "[NCAA Men] G. Washington vs American Univ. (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401911214",
 "feed": true,
-"label": "Live: Basketball - College Basketball",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-10T00:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "American University Eagles at George Washington Revolutionaries",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/62228/load-playlist": {
 "base": "[NCAA Men] Siena vs St. Bonaventure (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401911266",
 "feed": true,
-"label": "Live: Basketball - College Basketball",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-10T00:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "St. Bonaventure Bonnies at Siena Saints",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/62229/load-playlist": {
 "base": "[NCAA Men] East Carolina vs Coastal Carolina (iSTRMEAST)",
@@ -339,25 +219,6 @@
 "title": "Jacksonville Dolphins at South Florida Bulls",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62233/load-playlist": {
-"base": "[NCAA Women] Indiana Hoosiers vs Northern Kentucky Norse (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"B1G+"
-],
-"confidence": 98,
-"event_id": "401929033",
-"feed": false,
-"label": "Live: Basketball - Women's College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-10T00:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Northern Kentucky Norse at Indiana Hoosiers",
-"verified": true
-},
 "https://chatgpt.hereisman.net/playlist/62235/load-playlist": {
 "base": "[NCAA Women] North Carolina State Wolfpack vs Jacksonville Dolphins (iSTRMEAST)",
 "broadcast_match": "",
@@ -377,46 +238,8 @@
 "title": "Jacksonville Dolphins at NC State Wolfpack",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62239/load-playlist": {
-"base": "[NCAA Women] Eastern Illinois Panthers vs Indiana State Sycamores (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401919706",
-"feed": false,
-"label": "Live: Basketball - Women's College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-10T00:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Indiana State Sycamores at Eastern Illinois Panthers",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62240/load-playlist": {
-"base": "[NCAA Women] Oklahoma Sooners vs SIU Edwardsville Cougars (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"SEC Network"
-],
-"confidence": 98,
-"event_id": "401928017",
-"feed": false,
-"label": "Live: Basketball - Women's College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-10T00:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "SIU Edwardsville Cougars at Oklahoma Sooners",
-"verified": true
-},
 "https://chatgpt.hereisman.net/playlist/62241/load-playlist": {
-"base": "[HD] Marquette Golden Eagles vs New Hampshire Wildcats \u2014 6:30 PM CT Dec 9 (Source 1)",
+"base": "[NCAA Men] Marquette vs New Hampshire (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+"
@@ -434,27 +257,8 @@
 "title": "New Hampshire Wildcats at Marquette Golden Eagles",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62242/load-playlist": {
-"base": "[HD] Stephen F Austin Lumberjacks vs Texas Arlington Mavericks \u2014 6:30 PM CT Dec 9 (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401925090",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-10T00:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "UT Arlington Mavericks at Stephen F. Austin Lumberjacks",
-"verified": true
-},
 "https://chatgpt.hereisman.net/playlist/62243/load-playlist": {
-"base": "[HD] Dallas Stars vs Toronto Maple Leafs \u2014 6:30 PM CT Dec 9 (Source 1)",
+"base": "[NHL] Dallas Stars vs Toronto Maple Leafs (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+",
@@ -474,27 +278,8 @@
 "title": "Toronto Maple Leafs at Dallas Stars",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62245/load-playlist": {
-"base": "[HD] North Alabama Lions vs Tennessee Martin Skyhawks \u2014 6:30 PM CT Dec 9 (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401926736",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-10T00:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "UT Martin Skyhawks at North Alabama Lions",
-"verified": true
-},
 "https://chatgpt.hereisman.net/playlist/62246/load-playlist": {
-"base": "[HD] Davidson Wildcats vs Campbell Fighting Camels \u2014 6:30 PM CT Dec 9 (Source 1)",
+"base": "[NCAA Men] Davidson vs Campbell (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+"
@@ -513,14 +298,14 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62247/load-playlist": {
-"base": "[HD] Tulsa Golden Hurricane vs Southern Methodist Mustangs \u2014 6:30 PM CT Dec 9 (Source 1)",
+"base": "[NCAA Women] Tulsa Golden Hurricane vs Southern Methodist Mustangs (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+"
 ],
 "confidence": 98,
 "event_id": "401915968",
-"feed": true,
+"feed": false,
 "label": "Live: Basketball - Women's College Basketball",
 "method": "schedule + event feed",
 "programme_start": "",
@@ -531,23 +316,80 @@
 "title": "SMU Mustangs at Tulsa Golden Hurricane",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62250/load-playlist": {
-"base": "[HD] Murray State Racers vs Arkansas-Pine Bluff Golden Lions \u2014 7:00 PM CT Dec 9 (Source 1)",
+"https://chatgpt.hereisman.net/playlist/62252/load-playlist": {
+"base": "[NCAA Women] Iowa Hawkeyes vs Iowa State Cyclones (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"FS1"
+],
+"confidence": 98,
+"event_id": "401917936",
+"feed": false,
+"label": "Live: Basketball - Women's College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-10T01:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Iowa State Cyclones at Iowa Hawkeyes",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62254/load-playlist": {
+"base": "[NCAA Men] Baylor vs Queens (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+"
 ],
 "confidence": 98,
-"event_id": "401927384",
+"event_id": "401909755",
 "feed": true,
 "label": "Live: Basketball - College Basketball",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-10T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
-"title": "Arkansas-Pine Bluff Golden Lions at Murray State Racers",
+"title": "Queens University Royals at Baylor Bears",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62259/load-playlist": {
+"base": "[HD] Kentucky Wildcats vs Louisville Cardinals \u2014 8:00 PM CT Dec 9 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN"
+],
+"confidence": 98,
+"event_id": "401906086",
+"feed": true,
+"label": "Live: Basketball - Women's College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-10T02:00:00+00:00",
+"status": "delayed",
+"stop": "",
+"title": "Louisville Cardinals at Kentucky Wildcats",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62260/load-playlist": {
+"base": "[HD] Boston College Eagles vs Northeastern Huskies \u2014 8:00 PM CT Dec 9 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ACC Network"
+],
+"confidence": 98,
+"event_id": "401909558",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-10T02:00:00+00:00",
+"status": "delayed",
+"stop": "",
+"title": "Northeastern Huskies at Boston College Eagles",
 "verified": true
 },
 "https://edge1.candyshop.st/live3/tv401892891/index.m3u8?st=yyCffts-hwbN8JJU5RMHCg&e=1796869807": {
@@ -652,25 +494,6 @@
 "title": "Toronto Maple Leafs at Dallas Stars",
 "verified": true
 },
-"https://pl.playlist6.space/playlist/62250/simplefuturetower92/caxi": {
-"base": "[HD] Murray State Racers vs Arkansas-Pine Bluff Golden Lions \u2014 7:00 PM CT Dec 9 (Source 2)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401927384",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-10T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Arkansas-Pine Bluff Golden Lions at Murray State Racers",
-"verified": true
-},
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/4221": {
 "base": "MX Espn 2 HD",
 "broadcast_match": "",
@@ -688,21 +511,72 @@
 "title": "Southampton vs. Burnley",
 "verified": false
 },
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/629721": {
-"base": "Sports Grid FHD",
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/2386": {
+"base": "Tennis Channel FHD US",
 "broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 95,
 "event_id": "",
 "feed": false,
-"label": "Live: Basketball",
+"label": "Live: Tennis - ATP",
 "method": "verified live guide",
-"programme_start": "2026-12-10T01:00:00+00:00",
-"programme_title": "Michigan State vs. Maryland NCAA Basketball In-Game Live Gameday",
-"start": "2026-12-10T01:00:00+00:00",
+"programme_start": "2026-12-10T13:00:00+00:00",
+"programme_title": "2026 Next Gen ATP Finals",
+"start": "2026-12-10T13:00:00+00:00",
 "status": "upcoming",
-"stop": "2026-12-10T02:00:00+00:00",
-"title": "Michigan State vs. Maryland NCAA Basketball In-Game Live Gameday",
+"stop": "2026-12-10T18:30:00+00:00",
+"title": "2026 Next Gen ATP Finals",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/3145": {
+"base": "TSN 2 HD CA",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Tennis - ATP",
+"method": "verified live guide",
+"programme_start": "2026-12-10T13:00:00+00:00",
+"programme_title": "2026 Next Gen ATP Finals",
+"start": "2026-12-10T13:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-10T17:00:00+00:00",
+"title": "2026 Next Gen ATP Finals",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/3685": {
+"base": "Tennis Channel FHD3 US",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Tennis - ATP",
+"method": "verified live guide",
+"programme_start": "2026-12-10T13:00:00+00:00",
+"programme_title": "2026 Next Gen ATP Finals",
+"start": "2026-12-10T13:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-10T18:30:00+00:00",
+"title": "2026 Next Gen ATP Finals",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/3762": {
+"base": "Tennis Channel FHD2 US",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Tennis - ATP",
+"method": "verified live guide",
+"programme_start": "2026-12-10T13:00:00+00:00",
+"programme_title": "2026 Next Gen ATP Finals",
+"start": "2026-12-10T13:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-10T18:30:00+00:00",
+"title": "2026 Next Gen ATP Finals",
 "verified": true
 },
 "https://tedesco.formaturamaxi.com.br/nhl.m3u8": {
@@ -753,15 +627,15 @@
 "confidence": 98,
 "event_id": "401936213",
 "feed": true,
-"label": "Live: Soccer - International Friendly",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-09T23:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Panama at Peru",
-"verified": true
+"verified": false
 },
 "https://vt-ip.vodep39240327.workers.dev/5001.ts": {
 "base": "NHL: LOS ANGELES KINGS 4K",

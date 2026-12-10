@@ -1,21 +1,21 @@
 {
-  "channels": 7527,
-  "current_generic_guide_channels": 2304,
-  "current_guide_channels": 7527,
-  "current_real_guide_channels": 5223,
-  "event_description_channels": 233,
-  "event_description_known_start_channels": 232,
-  "event_description_programmes": 533,
-  "event_description_unmatched_channels": 17,
+  "channels": 7539,
+  "current_generic_guide_channels": 2310,
+  "current_guide_channels": 7539,
+  "current_real_guide_channels": 5229,
+  "event_description_channels": 212,
+  "event_description_known_start_channels": 211,
+  "event_description_programmes": 451,
+  "event_description_unmatched_channels": 21,
   "guide_built_at": "2026-12-10T19:06:06+00:00",
-  "guide_bytes": 27756491,
-  "guide_channels": 8114,
-  "guide_commit": "a3e2bc21dae43587caf8dde876a750b685896887",
-  "guide_sha256": "8e68483bd8ba95e7af0f8b4fed8066ba8ed9fd80476fd427b6aaa242c5b8d254",
+  "guide_bytes": 27700511,
+  "guide_channels": 8124,
+  "guide_commit": "f1767fbf8dbc4b41a0b24a9a225e5a7f11d91754",
+  "guide_sha256": "0c251d6302506f2da46a7d6cc0c6d8b83ae57325e95991afdeecdff2c730291c",
   "invalid_intervals": 0,
-  "live_event_channels": 250,
+  "live_event_channels": 233,
   "overlaps": 0,
-  "playlist_sha256": "581352c40266e174be25fb225018ca8a7721080a875f45776ea5562f0f00d3ad",
+  "playlist_sha256": "7fb62ceee916cd4cb03490b0df92ccf15331bb7282514df06dcece7cf6d4c3f1",
   "priority_networks": [
     {
       "category_evidence": {
@@ -27,8 +27,8 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-10T20:00:00+00:00",
-      "current_title": "Spotlight Chicago",
+      "current_stop": "2026-12-10T21:00:00+00:00",
+      "current_title": "WGN Take Two",
       "generic_programmes": 13,
       "group": "General TV Networks",
       "guide_call_signs": [
@@ -42,10 +42,36 @@
       "name": "CW",
       "real_programmes": 75,
       "source_tvg_id": "WGN-DT.us_locals1"
+    },
+    {
+      "category_evidence": {
+        "canonical_name": "FOX",
+        "category": "General TV Networks",
+        "confidence": 98,
+        "reason": "canonical alias: FOX",
+        "review": false,
+        "source_group": "TV"
+      },
+      "current_real": true,
+      "current_stop": "2026-12-10T21:00:00+00:00",
+      "current_title": "Live: Boston 25 News",
+      "generic_programmes": 13,
+      "group": "General TV Networks",
+      "guide_call_signs": [
+        "WFXT"
+      ],
+      "guide_id": "WFXT-DT.us_locals1",
+      "guide_method": "id",
+      "guide_source": "EPG doms9",
+      "guide_verified": true,
+      "id": "ch.a42438178ce4",
+      "name": "Fox (Buddy)",
+      "real_programmes": 69,
+      "source_tvg_id": "WFXT-DT.us_locals1"
     }
   ],
-  "programmes": 605232,
-  "real_guide_channels": 5236,
-  "source_commit": "126de5d8c4f941da5866eb55f8077d3cd716ecc1",
-  "verified_at": "2026-12-10T19:09:49.538976+00:00"
+  "programmes": 605755,
+  "real_guide_channels": 5238,
+  "source_commit": "44409a116b1a22e9c23affc598f242c4ed7602b3",
+  "verified_at": "2026-12-10T20:02:04.430969+00:00"
 }

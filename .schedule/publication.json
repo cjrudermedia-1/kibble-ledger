@@ -1,22 +1,48 @@
 {
-  "channels": 7370,
-  "current_generic_guide_channels": 1603,
-  "current_guide_channels": 7370,
+  "channels": 7356,
+  "current_generic_guide_channels": 1589,
+  "current_guide_channels": 7356,
   "current_real_guide_channels": 5767,
-  "event_description_channels": 8,
-  "event_description_known_start_channels": 6,
-  "event_description_programmes": 32,
-  "event_description_unmatched_channels": 16,
+  "event_description_channels": 10,
+  "event_description_known_start_channels": 10,
+  "event_description_programmes": 28,
+  "event_description_unmatched_channels": 6,
   "guide_built_at": "2026-12-10T05:16:06+00:00",
-  "guide_bytes": 27811156,
-  "guide_channels": 7933,
-  "guide_commit": "df400f7e6a29a69c21fa33906038f95b08727056",
-  "guide_sha256": "da906ca5a6268ebcdd098cf03ffb59ddcf8f9baef2f944f9a8093af4cd40b1fe",
+  "guide_bytes": 27801008,
+  "guide_channels": 7913,
+  "guide_commit": "a0af105c0c484b52421a2e7acaed750ef930e0c5",
+  "guide_sha256": "7d7c5b37f80db0d32fcd28c55c76c264c431abe4f1895369742d60510a337a3e",
   "invalid_intervals": 0,
-  "live_event_channels": 24,
+  "live_event_channels": 16,
   "overlaps": 0,
-  "playlist_sha256": "98dc48bf31c08d2e28505da9de9b4f19b76944b285d33afedf1a5d8e1eebddad",
+  "playlist_sha256": "e8bb67d0e9e387ee39071c7b466b21632323a21a3831b9c2bb19bdd3f5ed3578",
   "priority_networks": [
+    {
+      "category_evidence": {
+        "canonical_name": "CW",
+        "category": "General TV Networks",
+        "confidence": 98,
+        "reason": "canonical alias: CW",
+        "review": false,
+        "source_group": "TV"
+      },
+      "current_real": true,
+      "current_stop": "2026-12-10T06:30:00+00:00",
+      "current_title": "Two and a Half Men",
+      "generic_programmes": 23,
+      "group": "General TV Networks",
+      "guide_call_signs": [
+        "WGN"
+      ],
+      "guide_id": "WGN-DT.us_locals1",
+      "guide_method": "id",
+      "guide_source": "EPG doms9",
+      "guide_verified": true,
+      "id": "ch.d480ecde1499",
+      "name": "CW",
+      "real_programmes": 65,
+      "source_tvg_id": "WGN-DT.us_locals1"
+    },
     {
       "category_evidence": {
         "canonical_name": "FOX",
@@ -27,8 +53,8 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-10T05:35:00+00:00",
-      "current_title": "InvestigateTV+",
+      "current_stop": "2026-12-10T06:30:00+00:00",
+      "current_title": "Boston 25 News at 10PM",
       "generic_programmes": 23,
       "group": "General TV Networks",
       "guide_call_signs": [
@@ -44,8 +70,8 @@
       "source_tvg_id": "WFXT-DT.us_locals1"
     }
   ],
-  "programmes": 590090,
-  "real_guide_channels": 5782,
-  "source_commit": "498f1f3c1b902dd46393a791417f4733d53b04fe",
-  "verified_at": "2026-12-10T05:19:38.383345+00:00"
+  "programmes": 588470,
+  "real_guide_channels": 5781,
+  "source_commit": "53af156bb4d971b8ccac3c5dfe6fb888878142f1",
+  "verified_at": "2026-12-10T06:01:25.516752+00:00"
 }

@@ -1,21 +1,21 @@
 {
-  "channels": 7550,
-  "current_generic_guide_channels": 2653,
-  "current_guide_channels": 7550,
-  "current_real_guide_channels": 4897,
-  "event_description_channels": 223,
-  "event_description_known_start_channels": 223,
-  "event_description_programmes": 569,
-  "event_description_unmatched_channels": 7,
+  "channels": 7549,
+  "current_generic_guide_channels": 2491,
+  "current_guide_channels": 7549,
+  "current_real_guide_channels": 5058,
+  "event_description_channels": 153,
+  "event_description_known_start_channels": 153,
+  "event_description_programmes": 634,
+  "event_description_unmatched_channels": 75,
   "guide_built_at": "2026-12-10T19:06:06+00:00",
-  "guide_bytes": 27701389,
-  "guide_channels": 8147,
-  "guide_commit": "7231a28750e847cced063d2b84bef028fae61d20",
-  "guide_sha256": "413ed718a2733d572ee5e08da85d044ff670aa7c515d4d0e1ac1cc6b8ada6439",
+  "guide_bytes": 27669429,
+  "guide_channels": 8131,
+  "guide_commit": "031ba6116ec709897fc322e1274cd04dc779c157",
+  "guide_sha256": "ed1dbee9b98a54e18ee165b28e0e828b85c02149edc151ac589a47142fb60188",
   "invalid_intervals": 0,
-  "live_event_channels": 230,
+  "live_event_channels": 228,
   "overlaps": 0,
-  "playlist_sha256": "60fe35a29dd7130adb3cf3333780099111df24c75651d92fb82c85f431bba7ff",
+  "playlist_sha256": "1f367b31f80d2f359d3a450b4c08d685a414179e57f2aaae5af6ccc4cfaec6e6",
   "priority_networks": [
     {
       "category_evidence": {
@@ -27,8 +27,8 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-11T00:00:00+00:00",
-      "current_title": "Live: WGN Evening News",
+      "current_stop": "2026-12-11T03:00:00+00:00",
+      "current_title": "Yogi's First Christmas",
       "generic_programmes": 13,
       "group": "General TV Networks",
       "guide_call_signs": [
@@ -53,8 +53,8 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-11T00:00:00+00:00",
-      "current_title": "Live: Boston 25 News at 6PM",
+      "current_stop": "2026-12-11T02:00:00+00:00",
+      "current_title": "Hell's Kitchen",
       "generic_programmes": 13,
       "group": "General TV Networks",
       "guide_call_signs": [
@@ -68,10 +68,36 @@
       "name": "Fox (Buddy)",
       "real_programmes": 69,
       "source_tvg_id": "WFXT-DT.us_locals1"
+    },
+    {
+      "category_evidence": {
+        "canonical_name": "FOX",
+        "category": "General TV Networks",
+        "confidence": 98,
+        "reason": "canonical alias: FOX",
+        "review": false,
+        "source_group": "TV"
+      },
+      "current_real": true,
+      "current_stop": "2026-12-11T02:00:00+00:00",
+      "current_title": "Hell's Kitchen",
+      "generic_programmes": 19,
+      "group": "General TV Networks",
+      "guide_call_signs": [
+        "WFXT"
+      ],
+      "guide_id": "WFXT-DT.us_locals1",
+      "guide_method": "id",
+      "guide_source": "EPG doms9",
+      "guide_verified": true,
+      "id": "ch.a9d25ae6ec9c",
+      "name": "Fox (Doms9)",
+      "real_programmes": 63,
+      "source_tvg_id": "WFXT-DT.us_locals1"
     }
   ],
-  "programmes": 607067,
-  "real_guide_channels": 5209,
-  "source_commit": "2bb1d03b2cd00b59f3e1982cdccf04796b1d8d5a",
-  "verified_at": "2026-12-10T23:59:48.224594+00:00"
+  "programmes": 606871,
+  "real_guide_channels": 5105,
+  "source_commit": "700dae12c4da11fde6dd2cc74bffedd84f438a37",
+  "verified_at": "2026-12-11T01:01:54.557194+00:00"
 }

@@ -106,22 +106,19 @@
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/60856.ts": {
 "base": "ESPN 1 Colombia\u24e7 HD",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401882771",
 "feed": true,
-"label": "Live: Soccer - LaLiga",
+"label": "Sports - Unclassified Events",
 "method": "schedule + guide",
 "programme_start": "2026-12-12T12:50:00+00:00",
 "programme_title": "Levante vs. Dep. Alav\u00e9s",
 "start": "2026-12-12T13:00:00+00:00",
-"status": "upcoming",
+"status": "unverified",
 "stop": "2026-12-12T14:55:00+00:00",
 "title": "Levante vs. Dep. Alav\u00e9s",
-"verified": true
+"verified": false
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/60914.ts": {
 "base": "FOX Sports 1 Colombia\u24e7 HD",
@@ -140,6 +137,26 @@
 "status": "upcoming",
 "stop": "2026-12-12T14:30:00+00:00",
 "title": "Stoke City vs. West Bromwich Albion",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/91794.ts": {
+"base": "Super Sports CH 454\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"The Spot - MTN"
+],
+"confidence": 98,
+"event_id": "401892911",
+"feed": false,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "2026-12-12T20:30:00+00:00",
+"programme_title": "NHL: Pittsburgh Penguins at Tampa Bay Lightning",
+"start": "2026-12-12T20:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-13T00:00:00+00:00",
+"title": "NHL: Pittsburgh Penguins at Tampa Bay Lightning",
 "verified": true
 },
 "https://admin.formaturamaxi.com.br/colo.m3u8": {
@@ -1275,24 +1292,21 @@
 "title": "Stoke City vs. West Bromwich Albion",
 "verified": true
 },
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/803": {
-"base": "ESPN Brazil",
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/629721": {
+"base": "Sports Grid FHD",
 "broadcast_match": "",
-"broadcast_networks": [
-"USA Net",
-"Tele"
-],
-"confidence": 98,
-"event_id": "401878743",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
 "feed": false,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + guide",
-"programme_start": "2026-12-12T14:50:00+00:00",
-"programme_title": "Liverpool vs. Leeds United",
-"start": "2026-12-12T15:00:00+00:00",
+"label": "Live: Football - College Football",
+"method": "verified live guide",
+"programme_start": "2026-12-12T20:00:00+00:00",
+"programme_title": "Navy vs. Army NCAA College Football In-Game Live Gameday",
+"start": "2026-12-12T20:00:00+00:00",
 "status": "upcoming",
-"stop": "2026-12-12T17:00:00+00:00",
-"title": "Liverpool vs. Leeds United",
+"stop": "2026-12-13T00:00:00+00:00",
+"title": "Navy vs. Army NCAA College Football In-Game Live Gameday",
 "verified": true
 },
 "https://tedesco.formaturamaxi.com.br/one.m3u8": {
@@ -1391,6 +1405,26 @@
 "title": "Next game: Montreal Canadiens at Columbus Blue Jackets at 12/12/2026 12:00 PM CT",
 "verified": true
 },
+"https://vt-ip.vodep39240327.workers.dev/5002.ts": {
+"base": "NHL: MINNESOTA WILD 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"MINNHL"
+],
+"confidence": 98,
+"event_id": "401892912",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T20:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Winnipeg Jets at Minnesota Wild at 12/12/2026 2:30 PM CT",
+"verified": true
+},
 "https://vt-ip.vodep39240327.workers.dev/5003.ts": {
 "base": "NHL: MONTREAL CANADIENS 4K",
 "broadcast_match": "",
@@ -1430,6 +1464,66 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: New Jersey Devils at Boston Bruins at 12/12/2026 12:00 PM CT",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/5010.ts": {
+"base": "NHL: PITTSBURGH PENGUINS 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"The Spot - MTN"
+],
+"confidence": 98,
+"event_id": "401892911",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T20:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Pittsburgh Penguins at Tampa Bay Lightning at 12/12/2026 2:30 PM CT",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/5014.ts": {
+"base": "NHL: TAMPA BAY LIGHTNING",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"The Spot - MTN"
+],
+"confidence": 98,
+"event_id": "401892911",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T20:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Pittsburgh Penguins at Tampa Bay Lightning at 12/12/2026 2:30 PM CT",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/5020.ts": {
+"base": "NHL: WINNIPEG JETS 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"MINNHL"
+],
+"confidence": 98,
+"event_id": "401892912",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T20:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Winnipeg Jets at Minnesota Wild at 12/12/2026 2:30 PM CT",
 "verified": true
 }
 }

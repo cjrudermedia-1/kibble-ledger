@@ -1,22 +1,48 @@
 {
-  "channels": 7447,
-  "current_generic_guide_channels": 2427,
-  "current_guide_channels": 7447,
-  "current_real_guide_channels": 5020,
-  "event_description_channels": 14,
-  "event_description_known_start_channels": 14,
-  "event_description_programmes": 31,
-  "event_description_unmatched_channels": 37,
+  "channels": 7442,
+  "current_generic_guide_channels": 3366,
+  "current_guide_channels": 7442,
+  "current_real_guide_channels": 4076,
+  "event_description_channels": 13,
+  "event_description_known_start_channels": 13,
+  "event_description_programmes": 29,
+  "event_description_unmatched_channels": 35,
   "guide_built_at": "2026-12-12T02:01:44+00:00",
-  "guide_bytes": 28105608,
-  "guide_channels": 7969,
-  "guide_commit": "5e1d6d271e33720ede10aaec93fe4008af20e4b5",
-  "guide_sha256": "6f231f6e9a9660affa47a529594f7c40bbfde7a045f01fc13fb429aaac749445",
+  "guide_bytes": 28141624,
+  "guide_channels": 7963,
+  "guide_commit": "71759f6eb3c8ca29cbe1a96dc815f1bb8ffb6164",
+  "guide_sha256": "975422eca418bb8fe4c6038ac958366ebe8233906d0429ee7ed70186d0108403",
   "invalid_intervals": 0,
-  "live_event_channels": 51,
+  "live_event_channels": 48,
   "overlaps": 0,
-  "playlist_sha256": "02cb324f31707e5971b652e33fec417eb77a9f57dfa374da3b595fd076cffe1f",
+  "playlist_sha256": "c66dbd3ffb8a77d20dcbe8e14e46c5d5c9c1390fb08146ec103bce1a91210df7",
   "priority_networks": [
+    {
+      "category_evidence": {
+        "canonical_name": "CW",
+        "category": "General TV Networks",
+        "confidence": 98,
+        "reason": "canonical alias: CW",
+        "review": false,
+        "source_group": "TV"
+      },
+      "current_real": true,
+      "current_stop": "2026-12-12T05:00:00+00:00",
+      "current_title": "Live: GN Sports",
+      "generic_programmes": 0,
+      "group": "General TV Networks",
+      "guide_call_signs": [
+        "WGN"
+      ],
+      "guide_id": "WGN-DT.us_locals1",
+      "guide_method": "id",
+      "guide_source": "EPG doms9",
+      "guide_verified": true,
+      "id": "ch.d480ecde1499",
+      "name": "CW",
+      "real_programmes": 91,
+      "source_tvg_id": "WGN-DT.us_locals1"
+    },
     {
       "category_evidence": {
         "canonical_name": "FOX",
@@ -27,8 +53,8 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-12T04:35:00+00:00",
-      "current_title": "Live: Boston 25 News at 11PM",
+      "current_stop": "2026-12-12T05:05:00+00:00",
+      "current_title": "National News Tonight",
       "generic_programmes": 0,
       "group": "General TV Networks",
       "guide_call_signs": [
@@ -44,8 +70,8 @@
       "source_tvg_id": "WFXT-DT.us_locals1"
     }
   ],
-  "programmes": 586896,
-  "real_guide_channels": 5025,
-  "source_commit": "cb9276e72fbdc0febcf01d984efea7c39f8464b0",
-  "verified_at": "2026-12-12T04:00:09.947631+00:00"
+  "programmes": 587043,
+  "real_guide_channels": 5023,
+  "source_commit": "1150a7b8b8f7cc701c91c812e9d8e85fa581a766",
+  "verified_at": "2026-12-12T04:59:11.551339+00:00"
 }

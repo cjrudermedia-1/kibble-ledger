@@ -1,21 +1,21 @@
 {
-  "channels": 7573,
-  "current_generic_guide_channels": 2384,
-  "current_guide_channels": 7573,
-  "current_real_guide_channels": 5189,
-  "event_description_channels": 306,
-  "event_description_known_start_channels": 305,
-  "event_description_programmes": 513,
+  "channels": 7552,
+  "current_generic_guide_channels": 2378,
+  "current_guide_channels": 7552,
+  "current_real_guide_channels": 5174,
+  "event_description_channels": 287,
+  "event_description_known_start_channels": 287,
+  "event_description_programmes": 441,
   "event_description_unmatched_channels": 34,
   "guide_built_at": "2026-12-12T20:04:18+00:00",
-  "guide_bytes": 27806631,
-  "guide_channels": 8407,
-  "guide_commit": "c41475e9426cbde16beef487873ad847c6abda0f",
-  "guide_sha256": "509fe167dbbf9f0ce60242bec127b53bd52b89acf5f2154f40617c0b98431534",
+  "guide_bytes": 27814837,
+  "guide_channels": 8401,
+  "guide_commit": "ffb671da4350875a1304f9da43780d16ae749aa4",
+  "guide_sha256": "ed60e216d19ebb8f911e9dfb3ecd07afe606c5bca15985401da203a651335e86",
   "invalid_intervals": 0,
-  "live_event_channels": 340,
+  "live_event_channels": 321,
   "overlaps": 0,
-  "playlist_sha256": "bb3ae707b45edd7ae9888e06b4565526b9f7a24ac4279464fd276c134ab2faa7",
+  "playlist_sha256": "c42e2e0b499c1522fb1856ea81be5a16ea2d3d49cf0a519beb29a3d55867b2bd",
   "priority_networks": [
     {
       "category_evidence": {
@@ -27,7 +27,7 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-12T20:45:00+00:00",
+      "current_stop": "2026-12-12T23:00:00+00:00",
       "current_title": "Live: College Basketball",
       "generic_programmes": 14,
       "group": "General TV Networks",
@@ -42,10 +42,36 @@
       "name": "CW",
       "real_programmes": 69,
       "source_tvg_id": "WGN-DT.us_locals1"
+    },
+    {
+      "category_evidence": {
+        "canonical_name": "FOX",
+        "category": "General TV Networks",
+        "confidence": 98,
+        "reason": "canonical alias: FOX",
+        "review": false,
+        "source_group": "TV"
+      },
+      "current_real": true,
+      "current_stop": "2026-12-12T21:30:00+00:00",
+      "current_title": "Live: Women's College Basketball",
+      "generic_programmes": 14,
+      "group": "General TV Networks",
+      "guide_call_signs": [
+        "WFXT"
+      ],
+      "guide_id": "WFXT-DT.us_locals1",
+      "guide_method": "id",
+      "guide_source": "EPG doms9",
+      "guide_verified": true,
+      "id": "ch.a42438178ce4",
+      "name": "Fox (Buddy)",
+      "real_programmes": 62,
+      "source_tvg_id": "WFXT-DT.us_locals1"
     }
   ],
-  "programmes": 620787,
-  "real_guide_channels": 5207,
-  "source_commit": "7c92840500ba9d744e6e2a7010e601294c7ad7a0",
-  "verified_at": "2026-12-12T20:08:17.993807+00:00"
+  "programmes": 620315,
+  "real_guide_channels": 5189,
+  "source_commit": "4deaa24829611c2bf81f5e458d8fe609854d9232",
+  "verified_at": "2026-12-12T21:04:56.419874+00:00"
 }

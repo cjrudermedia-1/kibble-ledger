@@ -2,20 +2,55 @@
 "http://193.47.62.44/hls/J888AQQ.m3u8": {
 "base": "[Italy Serie A] Lecce vs Sassuolo 1 (FAWA)",
 "broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401874982",
 "feed": true,
-"label": "Live: Soccer - Serie A",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-12T17:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Sassuolo at Lecce",
+"verified": false
+},
+"http://193.47.62.44/hls/hiii.m3u8": {
+"base": "[Portugal Primeira Liga] Maritimo vs Rio Ave (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401885371",
+"feed": true,
+"label": "Live: Soccer - Primeira Liga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T18:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Rio Ave at Maritimo",
+"verified": true
+},
+"http://38.250.174.39:8199/play/a03i/index.m3u8": {
+"base": "ESPN 4 Latin America (1080p)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN Deportes",
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882770",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + guide",
+"programme_start": "2026-12-12T17:20:00+00:00",
+"programme_title": "M\u00e1laga vs. Barcelona",
+"start": "2026-12-12T17:30:00+00:00",
+"status": "in_progress",
+"stop": "2026-12-12T19:30:00+00:00",
+"title": "M\u00e1laga vs. Barcelona",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/102248.ts": {
@@ -64,7 +99,7 @@
 "programme_start": "2026-12-12T18:00:00+00:00",
 "programme_title": "2026 Next Gen ATP Finals",
 "start": "2026-12-12T18:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-12T22:00:00+00:00",
 "title": "2026 Next Gen ATP Finals",
 "verified": true
@@ -350,25 +385,6 @@
 "title": "Minnesota Timberwolves @ Phoenix Suns",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/37347.ts": {
-"base": "New York Knicks (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC"
-],
-"confidence": 98,
-"event_id": "401910094",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T01:30:00+00:00",
-"programme_title": "New York Knicks @ Miami Heat",
-"start": "2026-12-13T01:30:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-13T05:00:00+00:00",
-"title": "New York Knicks @ Miami Heat",
-"verified": true
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/37350.ts": {
 "base": "Philadelphia 76ers (PXM)\u24e7",
 "broadcast_match": "",
@@ -384,6 +400,25 @@
 "status": "upcoming",
 "stop": "2026-12-13T04:00:00+00:00",
 "title": "Orlando Magic @ Philadelphia 76ers",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/37357.ts": {
+"base": "Washington Wizards (PXM)\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [
+"MNMT"
+],
+"confidence": 98,
+"event_id": "401910091",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-13T00:00:00+00:00",
+"programme_title": "Charlotte Hornets @ Washington Wizards",
+"start": "2026-12-13T00:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-13T03:30:00+00:00",
+"title": "Charlotte Hornets @ Washington Wizards",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40069.ts": {
@@ -613,6 +648,23 @@
 "status": "upcoming",
 "stop": "2026-12-13T06:00:00+00:00",
 "title": "Denver Nuggets @ Utah Jazz",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40210.ts": {
+"base": "SportsNet 360\u24e7 SD",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": true,
+"label": "Live: MMA - UFC",
+"method": "verified live guide",
+"programme_start": "2026-12-13T00:00:00+00:00",
+"programme_title": "UFC 335 - Prelims",
+"start": "2026-12-13T00:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-13T03:00:00+00:00",
+"title": "UFC 335 - Prelims",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/48880.ts": {
@@ -2399,46 +2451,8 @@
 "title": "Kansas vs. UConn NCAA Basketball In-Game Live Gameday",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62408/load-playlist": {
-"base": "[HD] Paris Saint-Germain vs Paris FC \u2014 In Progress (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"beIn Sports"
-],
-"confidence": 98,
-"event_id": "401876370",
-"feed": true,
-"label": "Live: Soccer - Ligue 1",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-12T16:15:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Paris FC at Paris Saint-Germain",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62408/load-playlist-multi": {
-"base": "[Ligue 1] Paris Saint-Germain vs Paris FC (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"beIn Sports"
-],
-"confidence": 98,
-"event_id": "401876370",
-"feed": true,
-"label": "Live: Soccer - Ligue 1",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-12T16:15:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Paris FC at Paris Saint-Germain",
-"verified": true
-},
 "https://chatgpt.hereisman.net/playlist/62409/load-playlist": {
-"base": "[HD] Florida Gators vs Georgia Tech Yellow Jackets \u2014 11:00 AM CT Dec 12 (Source 1)",
+"base": "[NCAA Men] Florida vs Georgia Tech (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPNU"
@@ -2457,7 +2471,7 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62410/load-playlist": {
-"base": "[HD] Boston College Eagles vs George Washington Revolutionaries \u2014 11:00 AM CT Dec 12 (Source 1)",
+"base": "[NCAA Men] Boston College vs G. Washington (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ACC Network"
@@ -2475,34 +2489,15 @@
 "title": "George Washington Revolutionaries at Boston College Eagles",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62412/load-playlist": {
-"base": "[HD] Lecce vs Sassuolo \u2014 11:00 AM CT Dec 12 (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874982",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-12T17:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Sassuolo at Lecce",
-"verified": true
-},
 "https://chatgpt.hereisman.net/playlist/62413/load-playlist": {
-"base": "[HD] Oklahoma Sooners vs Oklahoma State Cowgirls \u2014 11:00 AM CT Dec 12 (Source 1)",
+"base": "[NCAA Women] Oklahoma Sooners vs Oklahoma State Cowgirls (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN2"
 ],
 "confidence": 98,
 "event_id": "401907096",
-"feed": true,
+"feed": false,
 "label": "Live: Basketball - Women's College Basketball",
 "method": "schedule + event feed",
 "programme_start": "",
@@ -2514,7 +2509,7 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62414/load-playlist": {
-"base": "[HD] Villanova Wildcats vs Wisconsin Badgers \u2014 11:00 AM CT Dec 12 (Source 1)",
+"base": "[NCAA Men] Villanova vs Wisconsin (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "Fox"
@@ -2533,7 +2528,7 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62415/load-playlist": {
-"base": "[HD] Georgetown Hoyas vs North Carolina Tar Heels \u2014 11:00 AM CT Dec 12 (Source 1)",
+"base": "[NCAA Men] Georgetown vs North Carolina (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "Peacock"
@@ -2551,27 +2546,28 @@
 "title": "North Carolina Tar Heels at Georgetown Hoyas",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62416/load-playlist": {
-"base": "[HD] Nebraska Cornhuskers vs Texas A&M Aggies \u2014 11:00 AM CT Dec 12 (Source 1)",
+"https://chatgpt.hereisman.net/playlist/62417/load-playlist": {
+"base": "[HD] M\u00e1laga CF vs FC Barcelona \u2014 In Progress (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
-"BTN"
+"ESPN Deportes",
+"ESPN+"
 ],
 "confidence": 98,
-"event_id": "401921438",
+"event_id": "401882770",
 "feed": true,
-"label": "Live: Basketball - Women's College Basketball",
+"label": "Live: Soccer - LaLiga",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-12T17:00:00+00:00",
+"start": "2026-12-12T17:30:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "Texas A&M Aggies at Nebraska Cornhuskers",
+"title": "Barcelona at M\u00e1laga",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62417/load-playlist": {
-"base": "[HD] M\u00e1laga CF vs FC Barcelona \u2014 11:30 AM CT Dec 12 (Source 1)",
+"https://chatgpt.hereisman.net/playlist/62417/load-playlist-multi": {
+"base": "[LaLiga] M\u00e1laga CF vs FC Barcelona (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN Deportes",
@@ -2591,7 +2587,7 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62418/load-playlist": {
-"base": "[HD] George Mason Patriots vs Old Dominion Monarchs \u2014 11:30 AM CT Dec 12 (Source 1)",
+"base": "[NCAA Men] George Mason vs Old Dominion (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "USA Net"
@@ -2609,8 +2605,8 @@
 "title": "Old Dominion Monarchs at George Mason Patriots",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62419/load-playlist": {
-"base": "[HD] Manchester City vs Chelsea \u2014 11:30 AM CT Dec 12 (Source 1)",
+"https://chatgpt.hereisman.net/playlist/62419/load-playlist-multi": {
+"base": "[Premier League] Manchester City vs Chelsea (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "NBC",
@@ -2630,7 +2626,7 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62420/load-playlist": {
-"base": "[HD] Tarleton State Texans vs Missouri State Bears \u2014 12:00 PM CT Dec 12 (Source 1)",
+"base": "[HD] Tarleton State Texans vs Missouri State Bears \u2014 In Progress (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+"
@@ -2643,13 +2639,13 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-12T18:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Missouri State Bears at Tarleton State Texans",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62422/load-playlist": {
-"base": "[HD] Boston Bruins vs New Jersey Devils \u2014 12:00 PM CT Dec 12 (Source 1)",
+"https://chatgpt.hereisman.net/playlist/62421/load-playlist": {
+"base": "[HD] Boston Bruins vs New Jersey Devils \u2014 In Progress (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
 "MSGSN",
@@ -2664,13 +2660,13 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-12T18:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "New Jersey Devils at Boston Bruins",
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62424/load-playlist": {
-"base": "[HD] Columbus Blue Jackets vs Montr\u00e9al Canadiens \u2014 12:00 PM CT Dec 12 (Source 1)",
+"base": "[HD] Columbus Blue Jackets vs Montr\u00e9al Canadiens \u2014 In Progress (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+",
@@ -2684,9 +2680,143 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-12T18:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Montreal Canadiens at Columbus Blue Jackets",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62425/load-playlist": {
+"base": "[HD] High Point Panthers vs Miami (OH) RedHawks \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401911052",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T18:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Miami (OH) RedHawks at High Point Panthers",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62426/load-playlist": {
+"base": "[HD] Manchester City vs Chelsea \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC",
+"Tele"
+],
+"confidence": 98,
+"event_id": "401878742",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T17:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Chelsea at Manchester City",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62427/load-playlist": {
+"base": "[Bundesliga] Borussia M'gladbach vs Eintracht Frankfurt (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Fandango"
+],
+"confidence": 98,
+"event_id": "401884705",
+"feed": true,
+"label": "Live: Soccer - Bundesliga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T17:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Eintracht Frankfurt at Borussia M\u00f6nchengladbach",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62430/load-playlist": {
+"base": "[HD] Vanderbilt Commodores vs West Georgia Wolves \u2014 1:00 PM CT Dec 12 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"SEC Network"
+],
+"confidence": 98,
+"event_id": "401917908",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T19:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "West Georgia Wolves at Vanderbilt Commodores",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62431/load-playlist": {
+"base": "[HD] Michigan State Spartans vs Merrimack Warriors \u2014 1:00 PM CT Dec 12 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"BTN"
+],
+"confidence": 98,
+"event_id": "401924813",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T19:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Merrimack Warriors at Michigan State Spartans",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62432/load-playlist": {
+"base": "[HD] Illinois Fighting Illini vs Penn St Nittany Lions \u2014 1:00 PM CT Dec 12 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"FS1"
+],
+"confidence": 98,
+"event_id": "401921888",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T19:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Penn State Nittany Lions at Illinois Fighting Illini",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62433/load-playlist": {
+"base": "[HD] Providence Friars vs Butler Bulldogs \u2014 1:00 PM CT Dec 12 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Peacock"
+],
+"confidence": 98,
+"event_id": "401920465",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T19:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Butler Bulldogs at Providence Friars",
 "verified": true
 },
 "https://d10xbgdha1yz8s.cloudfront.net/10001/99991785/hls/playlist.m3u8?ads.xumo_channelId=99991785&ads._fw_ifa_type=&ads._fw_did=8b1392d3-9186-4fe7-8bc9-ce915441e091&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=BeInSportsESP&ads.csid=xumo_web_BeInSportsESP_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2642&ads.xumo_contentName=BeInSportsESP&ads.xumo_providerId=2642&ads.xumo_providerName=BeInSportsESP&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991785&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=": {
@@ -2780,46 +2910,66 @@
 "title": "Eintracht Frankfurt at Borussia M\u00f6nchengladbach",
 "verified": true
 },
+"https://edge.candyshop.st/live3/tv401892909/index.m3u8?st=V2hup9520cWxBIHWKbfXiQ&e=1797109226": {
+"base": "[NHL] New Jersey Devils vs Boston Bruins | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [
+"MSGSN",
+"NHL Net",
+"NESN"
+],
+"confidence": 98,
+"event_id": "401892909",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T18:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "New Jersey Devils at Boston Bruins",
+"verified": true
+},
+"https://edge.candyshop.st/live3/tv401892910/index.m3u8?st=0mNu5PlNAkVM5ea8Nij6FA&e=1797109227": {
+"base": "[NHL] Montreal Canadiens vs Columbus Blue Jackets | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"CBJNHL"
+],
+"confidence": 98,
+"event_id": "401892910",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T18:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Montreal Canadiens at Columbus Blue Jackets",
+"verified": true
+},
 "https://edge1.candyshop.st/live3/tv401874982/index.m3u8?st=yCMR9rBYqZzdKMu78clozg&e=1797105610": {
 "base": "[Serie A] Sassuolo vs Lecce | English (STRMGATE)",
 "broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401874982",
 "feed": true,
-"label": "Live: Soccer - Serie A",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-12T17:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Sassuolo at Lecce",
-"verified": true
-},
-"https://edge2.candyshop.st/live3/tv401876370/index.m3u8?st=dIszdkvm0Q8L48bFDdDVag&e=1797102008": {
-"base": "[Ligue 1] Paris FC vs Paris Saint-Germain | English (STRMGATE)",
-"broadcast_match": "",
-"broadcast_networks": [
-"beIn Sports"
-],
-"confidence": 98,
-"event_id": "401876370",
-"feed": true,
-"label": "Live: Soccer - Ligue 1",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-12T16:15:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Paris FC at Paris Saint-Germain",
-"verified": true
+"verified": false
 },
 "https://hlsdemo2.furcaloid.com/live/00584134.m3u8": {
-"base": "Manchester City vs Chelsea - CH 2 [12:30 PM CT]",
+"base": "[English Premier League] Manchester City vs Chelsea 2 (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [
 "NBC",
@@ -2838,78 +2988,25 @@
 "title": "Chelsea at Manchester City",
 "verified": true
 },
-"https://hlsdemo2.furcaloid.com/live/00584135.m3u8": {
-"base": "[English Premier League] Liverpool vs Leeds United 2 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401878743",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-12T15:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Leeds United at Liverpool",
-"verified": false
-},
-"https://hlsdemo2.furcaloid.com/live/00584138.m3u8": {
-"base": "[English Premier League] Fulham vs Brentford 2 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401879206",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-12T15:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Brentford at Fulham",
-"verified": false
-},
 "https://hlsdemo2.furcaloid.com/live/00584755.m3u8": {
 "base": "[Italy Serie A] Lecce vs Sassuolo 2 (FAWA)",
 "broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401874982",
 "feed": true,
-"label": "Live: Soccer - Serie A",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-12T17:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Sassuolo at Lecce",
-"verified": true
-},
-"https://hlsdemo2.furcaloid.com/live/00586094.m3u8": {
-"base": "[Spanish La Liga] Villarreal vs Rayo Vallecano 2 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401882767",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-12T15:15:00+00:00",
 "status": "completed",
 "stop": "",
-"title": "Rayo Vallecano at Villarreal",
+"title": "Sassuolo at Lecce",
 "verified": false
 },
 "https://hlsdemo2.furcaloid.com/live/00586322.m3u8": {
-"base": "Malaga vs FC Barcelona - CH 2 [12:30 PM CT]",
+"base": "[Spanish La Liga] Malaga vs FC Barcelona 2 (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN Deportes",
@@ -3266,27 +3363,28 @@
 "title": "Bologna at Como",
 "verified": true
 },
-"https://pl.playlist6.space/playlist/62420/simplefuturetower92/caxi": {
-"base": "[HD] Tarleton State Texans vs Missouri State Bears \u2014 12:00 PM CT Dec 12 (Source 2)",
+"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/5a58a5f0-8f4d-4b30-94cb-5961879032c6/master.m3u8": {
+"base": "[NHL Hockey] Columbus Blue Jackets vs Montreal Canadiens (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [
-"ESPN+"
+"ESPN+",
+"CBJNHL"
 ],
 "confidence": 98,
-"event_id": "401928627",
+"event_id": "401892910",
 "feed": true,
-"label": "Live: Basketball - College Basketball",
+"label": "Live: Hockey - NHL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-12T18:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
-"title": "Missouri State Bears at Tarleton State Texans",
+"title": "Montreal Canadiens at Columbus Blue Jackets",
 "verified": true
 },
-"https://pl.playlist6.space/playlist/62422/simplefuturetower92/caxi": {
-"base": "[HD] Boston Bruins vs New Jersey Devils \u2014 12:00 PM CT Dec 12 (Source 2)",
+"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/621f4beb-cbb7-4c4a-b5ee-943f5377d0b4/master.m3u8": {
+"base": "[NHL Hockey] Boston Bruins vs New Jersey Devils (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [
 "MSGSN",
@@ -3301,29 +3399,85 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-12T18:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "New Jersey Devils at Boston Bruins",
 "verified": true
 },
-"https://pl.playlist6.space/playlist/62424/simplefuturetower92/caxi": {
-"base": "[HD] Columbus Blue Jackets vs Montr\u00e9al Canadiens \u2014 12:00 PM CT Dec 12 (Source 2)",
+"https://pl.playlist6.space/playlist/62430/simplefuturetower92/caxi": {
+"base": "[HD] Vanderbilt Commodores vs West Georgia Wolves \u2014 1:00 PM CT Dec 12 (Source 2)",
 "broadcast_match": "",
 "broadcast_networks": [
-"ESPN+",
-"CBJNHL"
+"SEC Network"
 ],
 "confidence": 98,
-"event_id": "401892910",
+"event_id": "401917908",
 "feed": true,
-"label": "Live: Hockey - NHL",
+"label": "Live: Basketball - College Basketball",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-12T18:00:00+00:00",
+"start": "2026-12-12T19:00:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Montreal Canadiens at Columbus Blue Jackets",
+"title": "West Georgia Wolves at Vanderbilt Commodores",
+"verified": true
+},
+"https://pl.playlist6.space/playlist/62431/simplefuturetower92/caxi": {
+"base": "[HD] Michigan State Spartans vs Merrimack Warriors \u2014 1:00 PM CT Dec 12 (Source 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"BTN"
+],
+"confidence": 98,
+"event_id": "401924813",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T19:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Merrimack Warriors at Michigan State Spartans",
+"verified": true
+},
+"https://pl.playlist6.space/playlist/62432/simplefuturetower92/caxi": {
+"base": "[HD] Illinois Fighting Illini vs Penn St Nittany Lions \u2014 1:00 PM CT Dec 12 (Source 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"FS1"
+],
+"confidence": 98,
+"event_id": "401921888",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T19:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Penn State Nittany Lions at Illinois Fighting Illini",
+"verified": true
+},
+"https://pl.playlist6.space/playlist/62433/simplefuturetower92/caxi": {
+"base": "[HD] Providence Friars vs Butler Bulldogs \u2014 1:00 PM CT Dec 12 (Source 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Peacock"
+],
+"confidence": 98,
+"event_id": "401920465",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T19:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Butler Bulldogs at Providence Friars",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/2624": {
@@ -3431,73 +3585,26 @@
 "title": "Vancouver Canucks at Los Angeles Kings",
 "verified": true
 },
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/509714": {
-"base": "NHL Philadelphia Flyers",
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/509718": {
+"base": "NHL New Jersey Devils",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"MSGSN",
+"NHL Net",
+"NESN"
+],
 "confidence": 98,
-"event_id": "401892906",
+"event_id": "401892909",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Hockey - NHL",
 "method": "schedule + guide",
-"programme_start": "2026-12-12T00:00:00+00:00",
-"programme_title": "Calgary Flames at Philadelphia Flyers",
-"start": "2026-12-12T00:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-12T02:30:00+00:00",
-"title": "Calgary Flames at Philadelphia Flyers",
-"verified": false
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/509720": {
-"base": "NHL San Jose Sharks",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892908",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-12T03:00:00+00:00",
-"programme_title": "Los Angeles Kings at San Jose Sharks",
-"start": "2026-12-12T03:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-12T05:30:00+00:00",
-"title": "Los Angeles Kings at San Jose Sharks",
-"verified": false
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/509732": {
-"base": "NHL New York Rangers",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892905",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-12T00:00:00+00:00",
-"programme_title": "New York Rangers at Detroit Red Wings",
-"start": "2026-12-12T00:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-12T02:30:00+00:00",
-"title": "New York Rangers at Detroit Red Wings",
-"verified": false
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/509735": {
-"base": "NHL New York Islanders",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892907",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-12T00:00:00+00:00",
-"programme_title": "New York Islanders at Carolina Hurricanes",
-"start": "2026-12-12T00:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-12T02:30:00+00:00",
-"title": "New York Islanders at Carolina Hurricanes",
-"verified": false
+"programme_start": "2026-12-12T18:00:00+00:00",
+"programme_title": "New Jersey Devils at Boston Bruins",
+"start": "2026-12-12T18:00:00+00:00",
+"status": "in_progress",
+"stop": "2026-12-12T20:30:00+00:00",
+"title": "New Jersey Devils at Boston Bruins",
+"verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/509737": {
 "base": "NHL Detroit Red Wings",
@@ -4010,7 +4117,7 @@
 "programme_start": "2026-12-12T18:00:00+00:00",
 "programme_title": "2026 Next Gen ATP Finals",
 "start": "2026-12-12T18:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-12T22:00:00+00:00",
 "title": "2026 Next Gen ATP Finals",
 "verified": true
@@ -4520,7 +4627,7 @@
 "programme_start": "2026-12-12T18:00:00+00:00",
 "programme_title": "2026 Next Gen ATP Finals",
 "start": "2026-12-12T18:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-12T22:00:00+00:00",
 "title": "2026 Next Gen ATP Finals",
 "verified": true
@@ -4559,6 +4666,23 @@
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
 },
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/3685": {
+"base": "Tennis Channel FHD3 US",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": true,
+"label": "Live: Tennis - ATP",
+"method": "verified live guide",
+"programme_start": "2026-12-12T18:00:00+00:00",
+"programme_title": "2026 Next Gen ATP Finals",
+"start": "2026-12-12T18:00:00+00:00",
+"status": "in_progress",
+"stop": "2026-12-12T22:00:00+00:00",
+"title": "2026 Next Gen ATP Finals",
+"verified": true
+},
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/3762": {
 "base": "Tennis Channel FHD2 US",
 "broadcast_match": "",
@@ -4571,7 +4695,7 @@
 "programme_start": "2026-12-12T18:00:00+00:00",
 "programme_title": "2026 Next Gen ATP Finals",
 "start": "2026-12-12T18:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-12T22:00:00+00:00",
 "title": "2026 Next Gen ATP Finals",
 "verified": true
@@ -7505,47 +7629,6 @@
 "title": "Atlanta Hawks at Portland Trail Blazers",
 "verified": true
 },
-"https://tedesco.formaturamaxi.com.br/nhl.m3u8": {
-"base": "New Jersey Devils vs Boston Bruins - Dec 12 (12:00 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"MSGSN",
-"NHL Net",
-"NESN"
-],
-"confidence": 98,
-"event_id": "401892909",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-12T18:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "New Jersey Devils at Boston Bruins",
-"verified": true
-},
-"https://tedesco.formaturamaxi.com.br/nhl2.m3u8": {
-"base": "Montreal Canadiens vs Columbus Blue Jackets - Dec 12 (12:00 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"CBJNHL"
-],
-"confidence": 98,
-"event_id": "401892910",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-12T18:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Montreal Canadiens at Columbus Blue Jackets",
-"verified": true
-},
 "https://tedesco.formaturamaxi.com.br/nhl3.m3u8": {
 "base": "Pittsburgh Penguins vs Tampa Bay Lightning - Dec 12 (2:30 PM CT)",
 "broadcast_match": "",
@@ -7607,27 +7690,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: Anaheim Ducks at Buffalo Sabres at 12/12/2026 6:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/4990.ts": {
-"base": "NHL: BOSTON BRUINS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"MSGSN",
-"NHL Net",
-"NESN"
-],
-"confidence": 98,
-"event_id": "401892909",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-12T18:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: New Jersey Devils at Boston Bruins at 12/12/2026 12:00 PM CT",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/4991.ts": {
@@ -7696,26 +7758,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: Washington Capitals at Colorado Avalanche at 12/12/2026 8:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/4996.ts": {
-"base": "NHL: COLUMBUS BLUE JACKETS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"CBJNHL"
-],
-"confidence": 98,
-"event_id": "401892910",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-12T18:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Montreal Canadiens at Columbus Blue Jackets at 12/12/2026 12:00 PM CT",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/4997.ts": {
@@ -7841,26 +7883,6 @@
 "title": "Next game: Winnipeg Jets at Minnesota Wild at 12/12/2026 2:30 PM CT",
 "verified": true
 },
-"https://vt-ip.vodep39240327.workers.dev/5003.ts": {
-"base": "NHL: MONTREAL CANADIENS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"CBJNHL"
-],
-"confidence": 98,
-"event_id": "401892910",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-12T18:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Montreal Canadiens at Columbus Blue Jackets at 12/12/2026 12:00 PM CT",
-"verified": true
-},
 "https://vt-ip.vodep39240327.workers.dev/5004.ts": {
 "base": "NHL: NASHVILLE PREDATORS 4K",
 "broadcast_match": "",
@@ -7881,27 +7903,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: Nashville Predators at Seattle Kraken at 12/12/2026 9:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5005.ts": {
-"base": "NHL: NEW JERSEY DEVILS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"MSGSN",
-"NHL Net",
-"NESN"
-],
-"confidence": 98,
-"event_id": "401892909",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-12T18:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: New Jersey Devils at Boston Bruins at 12/12/2026 12:00 PM CT",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/5008.ts": {
@@ -8441,27 +8442,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Anaheim Ducks at Buffalo Sabres",
-"verified": true
-},
-"https://webcast-origin.b-cdn.net/bcdn_token=5b_XV3qkUmpC4P2-zgyPil47RdiKqJU0hXHiEH29VN8&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHAFaA0fffd_iHiSyVq4cDw%2F&expires=1797094935/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHAFaA0fffd_iHiSyVq4cDw/168.m3u8": {
-"base": "[NHL] Devils vs Bruins (WEBCAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"MSGSN",
-"NHL Net",
-"NESN"
-],
-"confidence": 98,
-"event_id": "401892909",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-12T18:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "New Jersey Devils at Boston Bruins",
 "verified": true
 },
 "https://webcast-origin.b-cdn.net/bcdn_token=66SQOfVhK3uTu76WZICt4ruILP-fJ-pMFrboWDElcU0&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFEvnHU4WCzvyFKyCgQscsg%2F&expires=1797094936/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFEvnHU4WCzvyFKyCgQscsg/171.m3u8": {

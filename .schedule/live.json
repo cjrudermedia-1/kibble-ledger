@@ -1,20 +1,24 @@
 {
-"http://193.47.62.41/hls/GDDDAAAA.m3u8": {
-"base": "[German 2 Bundesliga] SG Dynamo Dresden vs Cottbus (FAWA)",
+"http://193.47.62.41/hls/NHNHNHAA.m3u8": {
+"base": "[NBA Basketball] Memphis Grizzlies vs Milwaukee Bucks (FAWA)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"NBA TV",
+"MyMi",
+"Bucks App"
+],
 "confidence": 98,
-"event_id": "401885027",
+"event_id": "401910090",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-12T19:30:00+00:00",
-"status": "completed",
+"start": "2026-12-12T22:00:00+00:00",
+"status": "in_progress",
 "stop": "",
-"title": "Energie Cottbus at Dynamo Dresden",
-"verified": false
+"title": "Milwaukee Bucks at Memphis Grizzlies",
+"verified": true
 },
 "http://193.47.62.41/hls/YFFFAA.m3u8": {
 "base": "[Ligue 1 France] Angers vs Strasbourg (FAWA)",
@@ -524,7 +528,7 @@
 "programme_start": "2026-12-12T22:00:00+00:00",
 "programme_title": "Milwaukee Bucks @ Memphis Grizzlies",
 "start": "2026-12-12T22:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "2026-12-13T01:30:00+00:00",
 "title": "Milwaukee Bucks @ Memphis Grizzlies",
 "verified": true
@@ -601,7 +605,7 @@
 "programme_start": "2026-12-12T22:00:00+00:00",
 "programme_title": "Milwaukee Bucks @ Memphis Grizzlies",
 "start": "2026-12-12T22:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "2026-12-13T01:30:00+00:00",
 "title": "Milwaukee Bucks @ Memphis Grizzlies",
 "verified": true
@@ -695,23 +699,6 @@
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335 - Prelims",
 "verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/48880.ts": {
-"base": "DAZN 3 Spain\u24e7 FHD",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401879206",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-12T14:50:00+00:00",
-"programme_title": "Premier League (T26/27): Fulham - Brentford",
-"start": "2026-12-12T15:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-12T17:00:00+00:00",
-"title": "Premier League (T26/27): Fulham - Brentford",
-"verified": false
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/55289.ts": {
 "base": "AL | Huntsville | CBS WHNT\u24e7",
@@ -1233,6 +1220,118 @@
 "title": "Golden State Warriors at Cleveland Cavaliers",
 "verified": true
 },
+"https://93.domhsd.com/nba02/mono.m3u8?token=8b40002e327fd3121f27f0f2a36e80d2704fb7de-7-1797128137-1797110137": {
+"base": "[NBA] Washington Wizards vs Charlotte Hornets 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"MNMT"
+],
+"confidence": 98,
+"event_id": "401910091",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Charlotte Hornets at Washington Wizards",
+"verified": true
+},
+"https://93.domhsd.com/nba03/mono.m3u8?token=766ce9799ac4a2f7cc9130442d817fd204e7c043-57-1797128137-1797110137": {
+"base": "[NBA] Philadelphia 76ers vs Orlando Magic 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401910092",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T00:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Orlando Magic at Philadelphia 76ers",
+"verified": true
+},
+"https://93.domhsd.com/nba04/mono.m3u8?token=bfa9896488bd99c398ea0a9d404ac72228bc0404-f0-1797128138-1797110138": {
+"base": "[NBA] Cleveland Cavaliers vs Golden State Warriors 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401910093",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Golden State Warriors at Cleveland Cavaliers",
+"verified": true
+},
+"https://93.domhsd.com/nba06/mono.m3u8?token=4f5fb17b29f12807faf5e0e7af0279de55990930-63-1797128140-1797110140": {
+"base": "[NBA] Miami Heat vs New York Knicks 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ABC"
+],
+"confidence": 98,
+"event_id": "401910094",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T01:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "New York Knicks at Miami Heat",
+"verified": true
+},
+"https://93.domhsd.com/nba07/mono.m3u8?token=f8b73efa17ef50d4d9a01cfd87302f3a033e293c-62-1797128143-1797110143": {
+"base": "[NBA] Utah Jazz vs Denver Nuggets 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"KJZZ-TV",
+"Jazz+"
+],
+"confidence": 98,
+"event_id": "401910096",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T02:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Denver Nuggets at Utah Jazz",
+"verified": true
+},
+"https://93.domhsd.com/nba08/mono.m3u8?token=791ee1fbd7b749046915e7ba833f947a516e8ef7-60-1797128143-1797110143": {
+"base": "[NBA] Portland Trail Blazers vs Atlanta Hawks 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"KUNP 16",
+"BlazerVision"
+],
+"confidence": 98,
+"event_id": "401910097",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T03:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Atlanta Hawks at Portland Trail Blazers",
+"verified": true
+},
 "https://93.domhsd.com:443/nba02/mono.m3u8?token=7f288222825d7b39583af4d0ae933a7b8ebf2399-bf-1796087707-1796069707": {
 "base": "[NBA] Charlotte Hornets vs Washington Wizards 1 (STP)",
 "broadcast_match": "",
@@ -1446,96 +1545,43 @@
 "title": "Kansas vs. UConn NCAA Basketball In-Game Live Gameday",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62436/load-playlist": {
-"base": "[NCAA Men] Notre Dame vs Ohio State (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401916321",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-12T19:30:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Ohio State Buckeyes at Notre Dame Fighting Irish",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62437/load-playlist": {
-"base": "[NCAA Men] Arizona vs Tennessee Tech (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401909746",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-12T19:30:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Tennessee Tech Golden Eagles at Arizona Wildcats",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62440/load-playlist": {
-"base": "[NCAA Men] California vs UC Riverside (iSTRMEAST)",
+"https://candyshop.st/live3/tv401910090/index.m3u8?st=fRzcXGm8NbaAb8uP4VIIwA&e=1797121807": {
+"base": "[NBA] Milwaukee Bucks vs Memphis Grizzlies | English (STRMGATE)",
 "broadcast_match": "",
 "broadcast_networks": [
-"ACCNX"
+"NBA TV",
+"MyMi",
+"Bucks App"
 ],
 "confidence": 98,
-"event_id": "401918061",
+"event_id": "401910090",
 "feed": true,
-"label": "Live: Basketball - College Basketball",
+"label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-12T20:00:00+00:00",
+"start": "2026-12-12T22:00:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "UC Riverside Highlanders at California Golden Bears",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62441/load-playlist": {
-"base": "[NCAA Men] Texas A&M vs Florida St (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPNU"
-],
-"confidence": 98,
-"event_id": "401909701",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-12T20:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Florida State Seminoles at Texas A&M Aggies",
+"title": "Milwaukee Bucks at Memphis Grizzlies",
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62444/load-playlist": {
 "base": "[NCAA Men] Alabama vs St. John's (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401906765",
 "feed": true,
-"label": "Live: Basketball - College Basketball",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-12T20:30:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "St. John's Red Storm at Alabama Crimson Tide",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/62445/load-playlist": {
 "base": "[NHL] Minnesota Wild vs Winnipeg Jets (iSTRMEAST)",
@@ -1577,23 +1623,6 @@
 "title": "Pittsburgh Penguins at Tampa Bay Lightning",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62451/load-playlist": {
-"base": "[NCAA Men] Tulsa vs Florida A&M (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401925869",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-12T20:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Florida A&M Rattlers at Tulsa Golden Hurricane",
-"verified": false
-},
 "https://chatgpt.hereisman.net/playlist/62452/load-playlist": {
 "base": "[NCAA Men] UNLV vs Washington St. (iSTRMEAST)",
 "broadcast_match": "",
@@ -1614,7 +1643,7 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62454/load-playlist": {
-"base": "[HD] Louisiana Tech Bulldogs vs Stephen F Austin Lumberjacks \u2014 In Progress (Source 1)",
+"base": "[NCAA Men] Louisiana Tech vs SFA Lumberjacks (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+"
@@ -1632,46 +1661,8 @@
 "title": "Stephen F. Austin Lumberjacks at Louisiana Tech Bulldogs",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62455/load-playlist": {
-"base": "[HD] Furman Paladins vs North Carolina A&T Aggies \u2014 In Progress (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401921162",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-12T21:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "North Carolina A&T Aggies at Furman Paladins",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62456/load-playlist": {
-"base": "[HD] Oregon Ducks vs Indiana State Sycamores \u2014 In Progress (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"BTN"
-],
-"confidence": 98,
-"event_id": "401926074",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-12T21:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Indiana State Sycamores at Oregon Ducks",
-"verified": true
-},
 "https://chatgpt.hereisman.net/playlist/62458/load-playlist": {
-"base": "[HD] Davidson Wildcats vs South Carolina Upstate Spartans \u2014 In Progress (Source 1)",
+"base": "[NCAA Men] Davidson vs SC Upstate (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+"
@@ -1690,7 +1681,7 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62459/load-playlist": {
-"base": "[HD] South Carolina Gamecocks vs Youngstown State Penguins \u2014 In Progress (Source 1)",
+"base": "[NCAA Men] South Carolina vs Youngstown St. (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "SECN+"
@@ -1708,27 +1699,8 @@
 "title": "Youngstown State Penguins at South Carolina Gamecocks",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62461/load-playlist": {
-"base": "[HD] TCU Horned Frogs vs Clemson Tigers \u2014 3:30 PM CT Dec 12 (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPNEWS"
-],
-"confidence": 98,
-"event_id": "401918079",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-12T21:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Clemson Tigers at TCU Horned Frogs",
-"verified": true
-},
 "https://chatgpt.hereisman.net/playlist/62462/load-playlist": {
-"base": "[HD] Rutgers Scarlet Knights vs Seton Hall Pirates \u2014 3:30 PM CT Dec 12 (Source 1)",
+"base": "[HD] Rutgers Scarlet Knights vs Seton Hall Pirates \u2014 In Progress (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
 "FS1"
@@ -1746,27 +1718,8 @@
 "title": "Seton Hall Pirates at Rutgers Scarlet Knights",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62463/load-playlist": {
-"base": "[HD] Brigham Young Cougars vs Cal State Fullerton Titans \u2014 3:30 PM CT Dec 12 (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"CBSSN"
-],
-"confidence": 98,
-"event_id": "401920162",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-12T21:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Cal State Fullerton Titans at BYU Cougars",
-"verified": true
-},
 "https://chatgpt.hereisman.net/playlist/62464/load-playlist": {
-"base": "[HD] Michigan Wolverines vs Northwestern Wildcats \u2014 3:30 PM CT Dec 12 (Source 1)",
+"base": "[NCAA Men] Michigan vs NW Wildcats (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "Fox"
@@ -1785,7 +1738,7 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62465/load-playlist": {
-"base": "[HD] Fresno State Bulldogs vs San Francisco Dons \u2014 3:30 PM CT Dec 12 (Source 1)",
+"base": "[NCAA Men] Fresno St. vs San Francisco (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "USA Net"
@@ -1804,7 +1757,7 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62467/load-playlist": {
-"base": "[HD] Memphis Grizzlies vs Milwaukee Bucks \u2014 4:00 PM CT Dec 12 (Source 1)",
+"base": "[HD] Memphis Grizzlies vs Milwaukee Bucks \u2014 In Progress (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
 "NBA TV",
@@ -1819,13 +1772,13 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-12T22:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "",
 "title": "Milwaukee Bucks at Memphis Grizzlies",
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62468/load-playlist": {
-"base": "[HD] Syracuse Orange vs Mercyhurst Lakers \u2014 4:00 PM CT Dec 12 (Source 1)",
+"base": "[HD] Syracuse Orange vs Mercyhurst Lakers \u2014 In Progress (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ACC Network"
@@ -1838,9 +1791,66 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-12T22:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "",
 "title": "Mercyhurst Lakers at Syracuse Orange",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62470/load-playlist": {
+"base": "[HD] Texas Longhorns vs Miami Hurricanes \u2014 4:30 PM CT Dec 12 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN"
+],
+"confidence": 98,
+"event_id": "401906872",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T22:50:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Miami Hurricanes at Texas Longhorns",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62474/load-playlist": {
+"base": "[HD] Xavier Musketeers vs Florida International Golden Panthers \u2014 5:00 PM CT Dec 12 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"truTV"
+],
+"confidence": 98,
+"event_id": "401909549",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T23:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Florida International Panthers at Xavier Musketeers",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62477/load-playlist": {
+"base": "[HD] Kentucky Wildcats vs Louisville Cardinals \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ABC"
+],
+"confidence": 98,
+"event_id": "401918952",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T21:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Louisville Cardinals at Kentucky Wildcats",
 "verified": true
 },
 "https://d3ialx0k0mla2a.cloudfront.net/Roku_Sports_Channel.m3u8": {
@@ -1919,6 +1929,45 @@
 "status": "in_progress",
 "stop": "",
 "title": "Winnipeg Jets at Minnesota Wild",
+"verified": true
+},
+"https://edge1.candyshop.st/live3/tv401892911/index.m3u8?st=uDV-5CE3U3s9h6um7XBjxQ&e=1797116421": {
+"base": "[NHL] Pittsburgh Penguins vs Tampa Bay Lightning | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"The Spot - MTN"
+],
+"confidence": 98,
+"event_id": "401892911",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T20:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Pittsburgh Penguins at Tampa Bay Lightning",
+"verified": true
+},
+"https://edge1.candyshop.st/live3/tv600061401/index.m3u8?st=j3wUpUDfaqJxYHFYUdqVTA&e=1797121808": {
+"base": "[UFC] Roque Concei\u00e7\u00e3o vs Nilson Rojas | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "600061401",
+"feed": true,
+"label": "Live: MMA - UFC",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T22:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
 },
 "https://jmp2.uk/rok-62f1cd0d4c395a2a8ab72cff688666a0.m3u8": {
@@ -2169,6 +2218,27 @@
 "title": "Atlanta Hawks at Portland Trail Blazers",
 "verified": true
 },
+"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/373c5f66-bfbe-49da-9f4a-b40d19e28a23/master.m3u8": {
+"base": "[NBA Basketball] Memphis Grizzlies vs Milwaukee Bucks 2 (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA TV",
+"MyMi",
+"Bucks App"
+],
+"confidence": 98,
+"event_id": "401910090",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T22:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Milwaukee Bucks at Memphis Grizzlies",
+"verified": true
+},
 "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3804bfff-8338-4a46-9f8d-9070ed792867/master.m3u8": {
 "base": "[NHL Hockey] Minnesota Wild vs Winnipeg Jets (FAWA)",
 "broadcast_match": "",
@@ -2207,6 +2277,86 @@
 "status": "in_progress",
 "stop": "",
 "title": "Pittsburgh Penguins at Tampa Bay Lightning",
+"verified": true
+},
+"https://node-9b5feb01.mlb9.com/6b1e2657.39be7f7ei5c3b601d.1e4a5.57d20a53/free.live.sportsnet/master.m3u8": {
+"base": "[NHL] Winnipeg Jets vs Minnesota Wild (MP66)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"MINNHL"
+],
+"confidence": 98,
+"event_id": "401892912",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T20:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Winnipeg Jets at Minnesota Wild",
+"verified": true
+},
+"https://node-9b5feb01.mlb9.com/6b1e2657.8db20cb4i5c3b601d.1e4a6.a62fa82b/free.live.sportsnet/master.m3u8": {
+"base": "[NHL] Pittsburgh Penguins vs Tampa Bay Lightning (MP66)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"The Spot - MTN"
+],
+"confidence": 98,
+"event_id": "401892911",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T20:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Pittsburgh Penguins at Tampa Bay Lightning",
+"verified": true
+},
+"https://node-cff538bd.mlb9.com/6b1e3468.4f9135cdi5c3b601d.1e0c3.7029e921/free.live.nba/master.m3u8": {
+"base": "[NBA] Milwaukee Bucks vs Memphis Grizzlies (MP66)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA TV",
+"MyMi",
+"Bucks App"
+],
+"confidence": 98,
+"event_id": "401910090",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T22:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Milwaukee Bucks at Memphis Grizzlies",
+"verified": true
+},
+"https://pl.playlist6.space/playlist/62474/simplefuturetower92/caxi": {
+"base": "[HD] Xavier Musketeers vs Florida International Golden Panthers \u2014 5:00 PM CT Dec 12 (Source 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"truTV"
+],
+"confidence": 98,
+"event_id": "401909549",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T23:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Florida International Panthers at Xavier Musketeers",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/2624": {
@@ -2454,7 +2604,7 @@
 "programme_start": "2026-12-12T22:00:00+00:00",
 "programme_title": "Milwaukee Bucks @ Memphis Grizzlies",
 "start": "2026-12-12T22:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "2026-12-13T01:30:00+00:00",
 "title": "Milwaukee Bucks @ Memphis Grizzlies",
 "verified": true
@@ -2494,7 +2644,7 @@
 "programme_start": "2026-12-12T22:00:00+00:00",
 "programme_title": "Milwaukee Bucks @ Memphis Grizzlies",
 "start": "2026-12-12T22:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "2026-12-13T01:30:00+00:00",
 "title": "Milwaukee Bucks @ Memphis Grizzlies",
 "verified": true
@@ -4700,7 +4850,7 @@
 "programme_start": "2026-12-12T22:00:00+00:00",
 "programme_title": "Milwaukee Bucks @ Memphis Grizzlies",
 "start": "2026-12-12T22:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "2026-12-13T01:30:00+00:00",
 "title": "Milwaukee Bucks @ Memphis Grizzlies",
 "verified": true
@@ -4740,7 +4890,7 @@
 "programme_start": "2026-12-12T22:00:00+00:00",
 "programme_title": "Milwaukee Bucks @ Memphis Grizzlies",
 "start": "2026-12-12T22:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "2026-12-13T01:30:00+00:00",
 "title": "Milwaukee Bucks @ Memphis Grizzlies",
 "verified": true
@@ -6189,6 +6339,27 @@
 "status": "upcoming",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
+"verified": true
+},
+"https://tedesco.formaturamaxi.com.br/nba.m3u8": {
+"base": "Milwaukee Bucks vs Memphis Grizzlies - Dec 12 (4:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA TV",
+"MyMi",
+"Bucks App"
+],
+"confidence": 98,
+"event_id": "401910090",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-12T22:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Milwaukee Bucks at Memphis Grizzlies",
 "verified": true
 },
 "https://tedesco.formaturamaxi.com.br/nba3.m3u8": {

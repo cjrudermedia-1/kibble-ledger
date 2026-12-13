@@ -1,4 +1,23 @@
 {
+"http://193.47.62.44/hls/K111.m3u8": {
+"base": "[Ligue 1 France] Lorient vs Lille (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [
+"beIn Sports"
+],
+"confidence": 98,
+"event_id": "401876372",
+"feed": true,
+"label": "Live: Soccer - Ligue 1",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T14:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Lille at Lorient",
+"verified": true
+},
 "http://193.47.62.44/hls/LUUUAAA.m3u8": {
 "base": "[Spanish Segunda Liga] Eibar vs Gijon (FAWA)",
 "broadcast_match": "",
@@ -6,35 +25,15 @@
 "confidence": 98,
 "event_id": "401883091",
 "feed": true,
-"label": "Live: Soccer - LaLiga 2",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T13:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Sporting Gij\u00f3n at Eibar",
-"verified": true
-},
-"http://193.47.62.44/hls/LUUUAAAAQQQQQ.m3u8": {
-"base": "[Spanish La Liga] Atletico Madrid vs Valencia 1 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882776",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T13:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Valencia at Atl\u00e9tico Madrid",
-"verified": true
+"verified": false
 },
 "http://193.47.62.44/hls/M777AAA.m3u8": {
 "base": "[German 2 Bundesliga] Bochum vs Heidenheim (FAWA)",
@@ -43,32 +42,15 @@
 "confidence": 98,
 "event_id": "401885028",
 "feed": true,
-"label": "Live: Soccer - 2. Bundesliga",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T12:30:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "1. FC Heidenheim 1846 at VfL Bochum",
-"verified": true
-},
-"http://193.47.62.44/hls/M777AAAAQ.m3u8": {
-"base": "[German 2 Bundesliga] Greuther Furth vs Wolfsburg (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401885022",
-"feed": true,
-"label": "Live: Soccer - 2. Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T12:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "VfL Wolfsburg at SpVgg Greuther F\u00fcrth",
-"verified": true
+"verified": false
 },
 "http://193.47.62.44/hls/M777AAAAQQ.m3u8": {
 "base": "[German 2 Bundesliga] VfL Osnabruck vs FC St Pauli (FAWA)",
@@ -77,18 +59,57 @@
 "confidence": 98,
 "event_id": "401885021",
 "feed": true,
-"label": "Live: Soccer - 2. Bundesliga",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T12:30:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "St. Pauli at VfL Osnabruck",
+"verified": false
+},
+"http://193.47.62.44/hls/NOOOOAAAAX.m3u8": {
+"base": "Inter Milan vs Torino - CH 1 [9:00 AM CT]",
+"broadcast_match": "",
+"broadcast_networks": [
+"CBSSN",
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401874766",
+"feed": true,
+"label": "Live: Soccer - Serie A",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T14:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Torino at Internazionale",
+"verified": true
+},
+"http://193.47.62.44/hls/POOOA.m3u8": {
+"base": "Mainz vs Freiburg [9:30 AM CT]",
+"broadcast_match": "",
+"broadcast_networks": [
+"Fandango"
+],
+"confidence": 98,
+"event_id": "401884706",
+"feed": true,
+"label": "Live: Soccer - Bundesliga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T14:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "SC Freiburg at Mainz",
 "verified": true
 },
 "http://193.47.62.44/hls/Y444AAA.m3u8": {
-"base": "FC Groningen vs Feyenoord [8:30 AM CT]",
+"base": "[Dutch Eredivisie] FC Groningen vs Feyenoord (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+"
@@ -107,7 +128,7 @@
 "verified": true
 },
 "http://193.47.62.44/hls/Y444AAAA.m3u8": {
-"base": "Willem II vs ADO Den Haag [8:30 AM CT]",
+"base": "[Dutch Eredivisie] Willem II vs ADO Den Haag (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 98,
@@ -121,26 +142,6 @@
 "status": "in_progress",
 "stop": "",
 "title": "ADO Den Haag at Willem II",
-"verified": true
-},
-"http://38.250.174.39:8199/play/a03i/index.m3u8": {
-"base": "ESPN 4 Latin America (1080p)",
-"broadcast_match": "",
-"broadcast_networks": [
-"CBSSN",
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874766",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T13:50:00+00:00",
-"programme_title": "Inter vs. Torino",
-"start": "2026-12-13T14:00:00+00:00",
-"status": "delayed",
-"stop": "2026-12-13T16:00:00+00:00",
-"title": "Inter vs. Torino",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/102248.ts": {
@@ -174,7 +175,7 @@
 "programme_start": "2026-12-13T13:50:00+00:00",
 "programme_title": "Premier League (T26/27): Arsenal - Bournemouth",
 "start": "2026-12-13T14:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "2026-12-13T15:56:00+00:00",
 "title": "Premier League (T26/27): Arsenal - Bournemouth",
 "verified": true
@@ -193,7 +194,7 @@
 "programme_start": "2026-12-13T13:50:00+00:00",
 "programme_title": "Premier League (T26/27): Arsenal - Bournemouth",
 "start": "2026-12-13T14:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "2026-12-13T15:56:00+00:00",
 "title": "Premier League (T26/27): Arsenal - Bournemouth",
 "verified": true
@@ -330,7 +331,7 @@
 "programme_start": "2026-12-13T13:50:00+00:00",
 "programme_title": "Premier League (T26/27): Arsenal - Bournemouth",
 "start": "2026-12-13T14:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "2026-12-13T15:56:00+00:00",
 "title": "Premier League (T26/27): Arsenal - Bournemouth",
 "verified": true
@@ -563,25 +564,6 @@
 "title": "Houston Rockets @ Chicago Bulls",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40085.ts": {
-"base": "Detroit Pistons (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN IND"
-],
-"confidence": 98,
-"event_id": "401910100",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T22:00:00+00:00",
-"programme_title": "Detroit Pistons @ Indiana Pacers",
-"start": "2026-12-13T22:00:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-14T01:30:00+00:00",
-"title": "Detroit Pistons @ Indiana Pacers",
-"verified": true
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40210.ts": {
 "base": "SportsNet 360\u24e7 SD",
 "broadcast_match": "",
@@ -651,7 +633,7 @@
 "programme_start": "2026-12-13T13:50:00+00:00",
 "programme_title": "Premier League (T26/27): Arsenal - Bournemouth",
 "start": "2026-12-13T14:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "2026-12-13T16:20:00+00:00",
 "title": "Premier League (T26/27): Arsenal - Bournemouth",
 "verified": true
@@ -670,7 +652,7 @@
 "programme_start": "2026-12-13T14:00:00+00:00",
 "programme_title": "Premier League (T26/27): Sunderland - Nottingham Forest",
 "start": "2026-12-13T14:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "2026-12-13T16:10:00+00:00",
 "title": "Premier League (T26/27): Sunderland - Nottingham Forest",
 "verified": true
@@ -1228,6 +1210,23 @@
 "title": "Los Angeles Rams vs. San Francisco 49ers NFL Football In-Game Live Gameday",
 "verified": true
 },
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/91790.ts": {
+"base": "Super Sports CH 444\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Bowling",
+"method": "verified live guide",
+"programme_start": "2026-12-13T17:00:00+00:00",
+"programme_title": "USCBW: Bowling Green at Notre Dame",
+"start": "2026-12-13T17:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-13T19:00:00+00:00",
+"title": "USCBW: Bowling Green at Notre Dame",
+"verified": true
+},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/91794.ts": {
 "base": "Super Sports CH 454\u24e7",
 "broadcast_match": "",
@@ -1383,25 +1382,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "AC Milan at Napoli",
-"verified": true
-},
-"https://10.ftlly.com:443/universo/mono.m3u8?token=5d13a1075d29cc99edcd7cc6661a22949ea09d14-84-1797183933-1797165933": {
-"base": "[Bundesliga] Mainz 05 vs Freiburg | Universo (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884706",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T14:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "SC Freiburg at Mainz",
 "verified": true
 },
 "https://11.ftlly.com:443/dsports/mono.m3u8?token=863f9fd23c87a1da150711645c7b429534146561-8b-1797183937-1797165937": {
@@ -1602,6 +1582,25 @@
 "title": "Aston Villa at Coventry City",
 "verified": true
 },
+"https://13.ftlly.com:443/telemundo/mono.m3u8?token=64256462b3f857d7a877b404976eaa1e9cec60ac-de-1797183927-1797165927": {
+"base": "[Liga MX] Guadalajara vs Cruz Azul | Telemundo | HD (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Tele"
+],
+"confidence": 98,
+"event_id": "401938872",
+"feed": true,
+"label": "Live: Soccer - Liga MX",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T02:07:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Cruz Azul at Guadalajara",
+"verified": true
+},
 "https://13.ftlly.com:443/universo/mono.m3u8?token=c728ce9dbb26c1539a2765a5cf2d5c7dab19b694-b5-1797183920-1797165920": {
 "base": "[Premier League] Coventry City vs Aston Villa | Universo (TVF90)",
 "broadcast_match": "",
@@ -1640,6 +1639,25 @@
 "status": "upcoming",
 "stop": "",
 "title": "Osasuna at Real Madrid",
+"verified": true
+},
+"https://14.ftlly.com:443/foxdeportes/mono.m3u8?token=6a97f702e1b0744dc0abc7ab12b2a89826527ff2-fa-1797183926-1797165926": {
+"base": "[Liga MX] Guadalajara vs Cruz Azul | FOX Deportes | OP2 (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Tele"
+],
+"confidence": 98,
+"event_id": "401938872",
+"feed": true,
+"label": "Live: Soccer - Liga MX",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T02:07:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Cruz Azul at Guadalajara",
 "verified": true
 },
 "https://2.ftlly.com:443/espn/mono.m3u8?token=223f0cd466c36ad1b392aa2e6d13e9e288d64ca4-30-1797183939-1797165939": {
@@ -1752,6 +1770,25 @@
 "status": "upcoming",
 "stop": "",
 "title": "Osasuna at Real Madrid",
+"verified": true
+},
+"https://3.ftlly.com:443/foxdeportes/mono.m3u8?token=7b732fcc5d2eee012cf67ced8ac193fb44ace26d-a-1797183926-1797165926": {
+"base": "[Liga MX] Guadalajara vs Cruz Azul | FOX Deportes (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Tele"
+],
+"confidence": 98,
+"event_id": "401938872",
+"feed": true,
+"label": "Live: Soccer - Liga MX",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T02:07:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Cruz Azul at Guadalajara",
 "verified": true
 },
 "https://3.ftlly.com:443/telemundo/mono.m3u8?token=1123dfc24b3818089da09fa8a1fc8152cb352eb3-ad-1797183918-1797165918": {
@@ -1970,23 +2007,42 @@
 "title": "Aston Villa at Coventry City",
 "verified": true
 },
-"https://7.ftlly.com:443/universo/mono.m3u8?token=c45de4f795f893e1e51b649d3a730bd2886a412c-62-1797183933-1797165933": {
-"base": "[Bundesliga] Mainz 05 vs Freiburg | Universo | HD (TVF90)",
+"https://7.ftlly.com:443/foxdeportes/mono.m3u8?token=97fc1909015f082ecb0f00bbff88473938348147-3f-1797183926-1797165926": {
+"base": "[Liga MX] Guadalajara vs Cruz Azul | FOX Deportes | OP3 (TVF90)",
 "broadcast_match": "",
 "broadcast_networks": [
-"Fandango"
+"Tele"
 ],
 "confidence": 98,
-"event_id": "401884706",
+"event_id": "401938872",
 "feed": true,
-"label": "Live: Soccer - Bundesliga",
+"label": "Live: Soccer - Liga MX",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T14:30:00+00:00",
+"start": "2026-12-14T02:07:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "SC Freiburg at Mainz",
+"title": "Cruz Azul at Guadalajara",
+"verified": true
+},
+"https://7.ftlly.com:443/telemundo/mono.m3u8?token=d54862852d2cde6f23935139644cc3f03afd6fc9-6c-1797183927-1797165927": {
+"base": "[Liga MX] Guadalajara vs Cruz Azul | Telemundo (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Tele"
+],
+"confidence": 98,
+"event_id": "401938872",
+"feed": true,
+"label": "Live: Soccer - Liga MX",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T02:07:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Cruz Azul at Guadalajara",
 "verified": true
 },
 "https://8.ftlly.com:443/disney21/mono.m3u8?token=b204e95be05ca856c7183af0cc6082958b482d6e-fb-1797183920-1797165920": {
@@ -2008,23 +2064,23 @@
 "title": "Fiorentina at Parma",
 "verified": true
 },
-"https://9.ftlly.com:443/disney12/mono.m3u8?token=a9141eb6b926e1c0893fa60fc6888c20ba7240de-b3-1797183933-1797165933": {
-"base": "[Bundesliga] Mainz 05 vs Freiburg | Disney+ (TVF90)",
+"https://8.ftlly.com:443/foxdeportes/mono.m3u8?token=7a0d7cf5e2701a6b6aff59e24e0137fe9958dd5d-50-1797183926-1797165926": {
+"base": "[Liga MX] Guadalajara vs Cruz Azul | FOX Deportes | HD (TVF90)",
 "broadcast_match": "",
 "broadcast_networks": [
-"Fandango"
+"Tele"
 ],
 "confidence": 98,
-"event_id": "401884706",
+"event_id": "401938872",
 "feed": true,
-"label": "Live: Soccer - Bundesliga",
+"label": "Live: Soccer - Liga MX",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T14:30:00+00:00",
+"start": "2026-12-14T02:07:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "SC Freiburg at Mainz",
+"title": "Cruz Azul at Guadalajara",
 "verified": true
 },
 "https://9.ftlly.com:443/espn/mono.m3u8?token=9cc0fbd3e095c905246962dfd336a32dce6b7fbb-9c-1797183939-1797165939": {
@@ -2064,6 +2120,25 @@
 "status": "upcoming",
 "stop": "",
 "title": "Athletic Club at Deportivo",
+"verified": true
+},
+"https://93.domhsd.com/amazon1/mono.m3u8?token=14c7d9a3b5a800a514e88e3ee5357277978c7681-f4-1797183997-1797165997": {
+"base": "[Liga MX] Guadalajara vs Cruz Azul - Final/Vuelta 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Tele"
+],
+"confidence": 98,
+"event_id": "401938872",
+"feed": true,
+"label": "Live: Soccer - Liga MX",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T02:07:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Cruz Azul at Guadalajara",
 "verified": true
 },
 "https://93.domhsd.com/disney10/mono.m3u8?token=61e0f6784afa99adfe26fc4bdfd09b645929d145-47-1797183935-1797165935": {
@@ -2216,25 +2291,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "AC Milan at Napoli",
-"verified": true
-},
-"https://93.domhsd.com/disney9/mono.m3u8?token=0125536eb02f2429d3151e3ef6e328ab966f1c38-41-1797183933-1797165933": {
-"base": "[Bundesliga] Mainz 05 vs Freiburg 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884706",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T14:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "SC Freiburg at Mainz",
 "verified": true
 },
 "https://93.domhsd.com/espn/mono.m3u8?token=3eab6256f5faf8a6f08b17cf6c22067d4b6c5f85-a1-1797183957-1797165957": {
@@ -2468,6 +2524,25 @@
 "title": "Boston Celtics at Brooklyn Nets",
 "verified": true
 },
+"https://93.domhsd.com/telemundo/mono.m3u8?token=1c7e69dfa9525535ecd5872aa592ce8e60be478e-2d-1797183998-1797165998": {
+"base": "[Liga MX] Guadalajara vs Cruz Azul - Final/Vuelta 2 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Tele"
+],
+"confidence": 98,
+"event_id": "401938872",
+"feed": true,
+"label": "Live: Soccer - Liga MX",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T02:07:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Cruz Azul at Guadalajara",
+"verified": true
+},
 "https://93.domhsd.com/telemundo/mono.m3u8?token=c84c1b2f9281bc60ae85a39b4ba27224ce05344f-81-1797183957-1797165957": {
 "base": "[Bundesliga] Hoffenheim vs Bayern M\u00fcnchen 3 (STP)",
 "broadcast_match": "",
@@ -2526,25 +2601,6 @@
 "title": "Aston Villa at Coventry City",
 "verified": true
 },
-"https://93.domhsd.com/universo/mono.m3u8?token=aa6a74d4e45fd3eaeceef23794cb421eb2595d79-c9-1797183934-1797165934": {
-"base": "[Bundesliga] Mainz 05 vs Freiburg 2 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884706",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T14:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "SC Freiburg at Mainz",
-"verified": true
-},
 "https://93.domhsd.com:443/nba07/mono.m3u8?token=db6a8e491b7a71a6c809e006eb1c3a87fca67d94-e8-1796087708-1796069708": {
 "base": "[NBA] Sacramento Kings vs New Orleans Pelicans 1 (STP)",
 "broadcast_match": "",
@@ -2563,6 +2619,25 @@
 "status": "upcoming",
 "stop": "",
 "title": "New Orleans Pelicans at Sacramento Kings",
+"verified": true
+},
+"https://99.envivos85x.beer:443/amazon1/mono.m3u8?token=efc56b052be28289ed0c97ba8f6d8673a6e04649-aa-1797183916-1797165916": {
+"base": "[Liga MX] Guadalajara vs Cruz Azul - Final/Vuelta 1 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Tele"
+],
+"confidence": 98,
+"event_id": "401938872",
+"feed": true,
+"label": "Live: Soccer - Liga MX",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T02:07:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Cruz Azul at Guadalajara",
 "verified": true
 },
 "https://99.envivos85x.beer:443/disney10/mono.m3u8?token=7635ff3c5d3749bcdec0907277892e19de802ccf-a3-1797183910-1797165910": {
@@ -2715,25 +2790,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "AC Milan at Napoli",
-"verified": true
-},
-"https://99.envivos85x.beer:443/disney9/mono.m3u8?token=3e321fc4fc4b96c9f772aa55180eaeaf41fbd852-5-1797183909-1797165909": {
-"base": "[Bundesliga] Mainz 05 vs Freiburg 1 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884706",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T14:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "SC Freiburg at Mainz",
 "verified": true
 },
 "https://99.envivos85x.beer:443/dsportsar/mono.m3u8?token=e5f4dc090a634b6adf76576df9ee744775f85829-62-1797183912-1797165912": {
@@ -3263,25 +3319,6 @@
 "title": "Osasuna at Real Madrid",
 "verified": true
 },
-"https://99.envivos85x.beer:443/foxone3/mono.m3u8?token=2d35d0c48d5d4301ea121ff17d6d84af60f56640-31-1797183909-1797165909": {
-"base": "[Bundesliga] Mainz 05 vs Freiburg 2 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884706",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T14:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "SC Freiburg at Mainz",
-"verified": true
-},
 "https://99.envivos85x.beer:443/foxone4/mono.m3u8?token=b1fad56085c1ca71eacfe7904699e7687262557b-24-1797183911-1797165911": {
 "base": "[Ligue 1] Rennes vs Monaco 2 (STRM85X)",
 "broadcast_match": "",
@@ -3488,6 +3525,25 @@
 "title": "Bayern Munich at TSG Hoffenheim",
 "verified": true
 },
+"https://99.envivos85x.beer:443/telemundo/mono.m3u8?token=a46e6b5408bd0928349fbfdcdccc0a3873a50c69-1b-1797183916-1797165916": {
+"base": "[Liga MX] Guadalajara vs Cruz Azul - Final/Vuelta 2 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Tele"
+],
+"confidence": 98,
+"event_id": "401938872",
+"feed": true,
+"label": "Live: Soccer - Liga MX",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T02:07:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Cruz Azul at Guadalajara",
+"verified": true
+},
 "https://99.envivos85x.beer:443/telemundo_deportes/mono.m3u8?token=58ad608a2893b9e7a32dee2b9284d0e342616272-11-1797183913-1797165913": {
 "base": "[Serie A] Napoli vs Milan 5 (STRM85X)",
 "broadcast_match": "",
@@ -3525,25 +3581,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Aston Villa at Coventry City",
-"verified": true
-},
-"https://99.envivos85x.beer:443/universo/mono.m3u8?token=ed5494a128b31cf00398d0fa0964eac4d5048731-5a-1797183910-1797165910": {
-"base": "[Bundesliga] Mainz 05 vs Freiburg 3 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884706",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T14:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "SC Freiburg at Mainz",
 "verified": true
 },
 "https://admin.formaturamaxi.com.br/nfl4.m3u8": {
@@ -3636,7 +3673,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T14:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "",
 "title": "Lille at Lorient",
 "verified": true
@@ -3655,7 +3692,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T14:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "",
 "title": "Lille at Lorient",
 "verified": true
@@ -3675,7 +3712,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T14:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "",
 "title": "Torino at Internazionale",
 "verified": true
@@ -3713,7 +3750,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T14:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "",
 "title": "AFC Bournemouth at Arsenal",
 "verified": true
@@ -3947,7 +3984,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T14:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "SC Freiburg at Mainz",
 "verified": true
@@ -3966,7 +4003,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T14:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "",
 "title": "AFC Bournemouth at Arsenal",
 "verified": true
@@ -4029,6 +4066,26 @@
 "title": "New Orleans Pelicans at Sacramento Kings",
 "verified": true
 },
+"https://candyshop.st/live3/tv401874766/index.m3u8?st=zLsLJm7wpgfZf26WThLsOA&e=1797181213": {
+"base": "[Serie A] Torino vs Internazionale | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [
+"CBSSN",
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401874766",
+"feed": true,
+"label": "Live: Soccer - Serie A",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T14:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Torino at Internazionale",
+"verified": true
+},
 "https://candyshop.st/live3/tv401875512/index.m3u8?st=QUcZzqSEr94f3oMh40Or-A&e=1797177614": {
 "base": "[NED 1] ADO Den Haag vs Willem II | English (STRMGATE)",
 "broadcast_match": "",
@@ -4046,61 +4103,152 @@
 "title": "ADO Den Haag at Willem II",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62510/load-playlist": {
-"base": "[HD] Lazio vs AS Roma \u2014 In Progress (Source 1)",
+"https://candyshop.st/live3/tv401876372/index.m3u8?st=-4qiXl_JRbltTZI0Up2SGg&e=1797181213": {
+"base": "[Ligue 1] Lille vs Lorient | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [
+"beIn Sports"
+],
+"confidence": 98,
+"event_id": "401876372",
+"feed": true,
+"label": "Live: Soccer - Ligue 1",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T14:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Lille at Lorient",
+"verified": true
+},
+"https://candyshop.st/live3/tv401878745/index.m3u8?st=xoGTXFhujRGPoA7SAwTsIA&e=1797181212": {
+"base": "[Premier League] Everton vs Brighton & Hove Albion | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net"
+],
+"confidence": 98,
+"event_id": "401878745",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T14:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Everton at Brighton & Hove Albion",
+"verified": true
+},
+"https://cdnhls.xbdbotv.live/live/MTk3MjIwNTQ6dWppY2ViaXFnN2Fmazdhendla3Q3azE3Om1qeG1pNDdsanY1bmE3eTlkaHF2OXZlNg/index.m3u8": {
+"base": "21:00 13/12 [ - ] Sunderland vs Nottingham Forest [Ngoai Hang Anh] [HLS]",
+"broadcast_match": "",
+"broadcast_networks": [
+"Peacock"
+],
+"confidence": 98,
+"event_id": "401878741",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T14:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Nottingham Forest at Sunderland",
+"verified": true
+},
+"https://cdnhls.xbdbotv.live/live/MTk3MjIwNjM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnVmbGl4dTN4enc4a2lvN3IzcXF3YWo3bA/index.m3u8": {
+"base": "21:00 13/12 [ - ] Arsenal vs AFC Bournemouth [Ngoai Hang Anh] [HLS]",
+"broadcast_match": "",
+"broadcast_networks": [
+"Peacock"
+],
+"confidence": 98,
+"event_id": "401878746",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T14:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "AFC Bournemouth at Arsenal",
+"verified": true
+},
+"https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c855/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODU1OjE3OTcxODQ4MDU3MTQ6Y2RubGl2ZXR2LnR2OjQ0OTEwZTBmOGExYzM1YjQuNTJmNzhlZTQ3NDU2MDJmNDY4ZTdkZmIyNzUzYWM2MDlhN2UwOTBhYjVkZDZlMjY4ZTM1NTNjNjkwZWJhY2EwYw": {
+"base": "Sky Sports Main Event",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC"
+],
+"confidence": 98,
+"event_id": "401873122",
+"feed": false,
+"label": "Live: Football - NFL",
+"method": "schedule + guide",
+"programme_start": "2026-12-14T01:10:00+00:00",
+"programme_title": "Live NFL Bills @ Packers",
+"start": "2026-12-14T01:20:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-14T04:45:00+00:00",
+"title": "Live NFL Bills @ Packers",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62511/load-playlist": {
+"base": "[HD] Atl\u00e9tico Madrid vs Valencia \u2014 In Progress (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 98,
-"event_id": "401875007",
+"event_id": "401882776",
 "feed": true,
 "label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T11:30:00+00:00",
+"start": "2026-12-13T13:00:00+00:00",
 "status": "completed",
 "stop": "",
-"title": "AS Roma at Lazio",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62511/load-playlist": {
-"base": "[HD] Atl\u00e9tico Madrid vs Valencia \u2014 In Progress (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882776",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T13:00:00+00:00",
-"status": "in_progress",
-"stop": "",
 "title": "Valencia at Atl\u00e9tico Madrid",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/62511/load-playlist-multi": {
 "base": "[LaLiga] Atl\u00e9tico Madrid vs Valencia (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401882776",
 "feed": true,
-"label": "Live: Soccer - LaLiga",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T13:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Valencia at Atl\u00e9tico Madrid",
+"verified": false
+},
+"https://chatgpt.hereisman.net/playlist/62512/load-playlist": {
+"base": "[HD] Sunderland vs Nottingham Forest \u2014 8:00 AM CT Dec 13 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Peacock"
+],
+"confidence": 98,
+"event_id": "401878741",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T14:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Nottingham Forest at Sunderland",
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62513/load-playlist": {
@@ -4117,7 +4265,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T14:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "",
 "title": "Everton at Brighton & Hove Albion",
 "verified": true
@@ -4137,9 +4285,66 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T14:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "",
 "title": "Torino at Internazionale",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62515/load-playlist": {
+"base": "[HD] Arsenal vs Bournemouth \u2014 8:00 AM CT Dec 13 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Peacock"
+],
+"confidence": 98,
+"event_id": "401878746",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T14:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "AFC Bournemouth at Arsenal",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62516/load-playlist": {
+"base": "[HD] 1. FSV Mainz 05 vs SC Freiburg \u2014 8:30 AM CT Dec 13 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Fandango"
+],
+"confidence": 98,
+"event_id": "401884706",
+"feed": true,
+"label": "Live: Soccer - Bundesliga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T14:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "SC Freiburg at Mainz",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62520/load-playlist": {
+"base": "[HD] Washington Commanders vs Houston Texans \u2014 12:00 PM CT Dec 13 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"CBS"
+],
+"confidence": 98,
+"event_id": "401873113",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T18:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Houston Texans at Washington Commanders",
 "verified": true
 },
 "https://dbrb49pjoymg4.cloudfront.net/10001/99951586/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951586&ads.xumo_streamId=99951586&ads.channelId=99951586&ads.channelName=SportsGrid&ads.caid=SportsGrid&ads.csid=xumo_web_SportsGrid_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4520&ads.xumo_contentName=SportsGrid&ads.xumo_providerId=4520&ads.xumo_providerName=SportsGrid&ads.asnw=&ads.xumo_channelName=SportsGrid&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=5b777d92-eb76-4de4-90a8-48886d46d88f&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo": {
@@ -4181,24 +4386,23 @@
 "title": "New Orleans Pelicans at Sacramento Kings",
 "verified": true
 },
-"https://edge2.candyshop.st/live3/tv401882776/index.m3u8?st=pcZw0YlrcM69fmZdfozw8w&e=1797177611": {
-"base": "[La Liga] Valencia vs Atl\u00e9tico Madrid | English (STRMGATE)",
+"https://edge1.candyshop.st/live3/tv401884706/index.m3u8?st=3jnnTV_TQ5GmBHNC_JkOYg&e=1797181217": {
+"base": "[Bundesliga] SC Freiburg vs Mainz | English (STRMGATE)",
 "broadcast_match": "",
 "broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
+"Fandango"
 ],
 "confidence": 98,
-"event_id": "401882776",
+"event_id": "401884706",
 "feed": true,
-"label": "Live: Soccer - LaLiga",
+"label": "Live: Soccer - Bundesliga",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T13:00:00+00:00",
+"start": "2026-12-13T14:30:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "Valencia at Atl\u00e9tico Madrid",
+"title": "SC Freiburg at Mainz",
 "verified": true
 },
 "https://edge3.candyshop.st/live3/tv401875518/index.m3u8?st=2aRsnhtQrX0i4zA-jxLP6g&e=1797177614": {
@@ -4220,6 +4424,25 @@
 "title": "Feyenoord Rotterdam at FC Groningen",
 "verified": true
 },
+"https://edge3.candyshop.st/live3/tv401880096/index.m3u8?st=ntDrN5HA42uLDWEb3BBo9w&e=1797181213": {
+"base": "[ENG 2] Norwich City vs Lincoln City | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401880096",
+"feed": true,
+"label": "Live: Soccer - EFL Championship",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T14:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Norwich City at Lincoln City",
+"verified": true
+},
 "https://edge3.candyshop.st/live3/tv401883091/index.m3u8?st=zezUTMZgYMgmLYy17s_SrA&e=1797177613": {
 "base": "[ESP 2] Sporting Gij\u00f3n vs Eibar | English (STRMGATE)",
 "broadcast_match": "",
@@ -4227,14 +4450,50 @@
 "confidence": 98,
 "event_id": "401883091",
 "feed": true,
-"label": "Live: Soccer - LaLiga 2",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T13:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Sporting Gij\u00f3n at Eibar",
+"verified": false
+},
+"https://jmp2.uk/rok-51dea927355343df5a6f26545d07adc8.m3u8": {
+"base": "Swerve Women\u2019s Sports",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Basketball",
+"method": "verified live guide",
+"programme_start": "2026-12-13T15:56:46+00:00",
+"programme_title": "Basketball: Stanford vs UCLA Pac-12 Championship [Kiana Williams]",
+"start": "2026-12-13T15:56:46+00:00",
+"status": "upcoming",
+"stop": "2026-12-13T17:23:05+00:00",
+"title": "Basketball: Stanford vs UCLA Pac-12 Championship [Kiana Williams]",
+"verified": true
+},
+"https://khala.futvivosk.com/global/amazon1/index.m3u8?token=07846076bfe4220c40827ec42f10f81a81464d7b-2b-1797211815-1797157815": {
+"base": "[Liga MX] Guadalajara vs Cruz Azul | Prime Video 1 (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Tele"
+],
+"confidence": 98,
+"event_id": "401938872",
+"feed": true,
+"label": "Live: Soccer - Liga MX",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T02:07:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Cruz Azul at Guadalajara",
 "verified": true
 },
 "https://khala.futvivosk.com/global/disney11/index.m3u8?token=f0472193f425ee5e2e6bf8a3df18030ff7a692bb-d4-1797211808-1797157808": {
@@ -4406,25 +4665,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "New Orleans Pelicans at Sacramento Kings",
-"verified": true
-},
-"https://khala.futvivosk.com/global/disney9/index.m3u8?token=a54dee1302f2b61658b48b55665d849b891cd1c7-1b-1797211813-1797157813": {
-"base": "[Bundesliga] Mainz vs Freiburg | Disney + (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884706",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T14:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "SC Freiburg at Mainz",
 "verified": true
 },
 "https://khala.futvivosk.com/global/dsports/index.m3u8?token=42d0b72c34425a3226240cf7367cf27747aa99a5-bd-1797211811-1797157811": {
@@ -4835,6 +5075,25 @@
 "title": "New Orleans Pelicans at Sacramento Kings",
 "verified": true
 },
+"https://khala.futvivosk.com/global/telemundo/index.m3u8?token=ab5185016d3b63c09a5c9fde187242a227997c47-c5-1797211815-1797157815": {
+"base": "[Liga MX] Guadalajara vs Cruz Azul | Telemundo (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Tele"
+],
+"confidence": 98,
+"event_id": "401938872",
+"feed": true,
+"label": "Live: Soccer - Liga MX",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T02:07:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Cruz Azul at Guadalajara",
+"verified": true
+},
 "https://khala.futvivosk.com/global/universo/index.m3u8?token=cbdbba3cc212ddeedc23f1510c8fb783b93df6ed-35-1797211812-1797157812": {
 "base": "[Premier League] Coventry City vs Aston Villa | Universo (STRMXHD)",
 "broadcast_match": "",
@@ -4853,6 +5112,44 @@
 "status": "upcoming",
 "stop": "",
 "title": "Aston Villa at Coventry City",
+"verified": true
+},
+"https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs": {
+"base": "21:00 13/12 Arsenal vs Bournemouth | Bong da | Premier League | BLV BLV Kho Coc | Main",
+"broadcast_match": "",
+"broadcast_networks": [
+"Peacock"
+],
+"confidence": 98,
+"event_id": "401878746",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T14:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "AFC Bournemouth at Arsenal",
+"verified": true
+},
+"https://pl.playlist6.space/playlist/62520/simplefuturetower92/caxi": {
+"base": "[HD] Washington Commanders vs Houston Texans \u2014 12:00 PM CT Dec 13 (Source 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"CBS"
+],
+"confidence": 98,
+"event_id": "401873113",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T18:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Houston Texans at Washington Commanders",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390429": {
@@ -6187,6 +6484,44 @@
 "status": "upcoming",
 "stop": "2026-12-14T00:00:00+00:00",
 "title": "Toronto Raptors @ Oklahoma City Thunder",
+"verified": true
+},
+"https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558625_gqzm.m3u8?auth_key=1797173668-0-0-30d41d9d16f25b40360d8c367b884359&token=ebd680e1acc3871a&device=4&platform=rrty": {
+"base": "[English Premier League] Arsenal vs Bournemouth 3 (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Peacock"
+],
+"confidence": 98,
+"event_id": "401878746",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T14:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "AFC Bournemouth at Arsenal",
+"verified": true
+},
+"https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558642_gqzm.m3u8?auth_key=1797173668-0-0-ba45f339ae45ec162e6e41a479688982&token=90db99c9e877f660&device=4&platform=rrty": {
+"base": "[English Premier League] Sunderland vs Nottingham Forest 3 (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Peacock"
+],
+"confidence": 98,
+"event_id": "401878741",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T14:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Nottingham Forest at Sunderland",
 "verified": true
 },
 "https://sportsgrid-plex.amagi.tv/playlist.m3u8": {

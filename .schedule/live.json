@@ -1,4 +1,23 @@
 {
+"http://193.47.62.44/hls/4BBBAAAQQQQ.m3u8": {
+"base": "[Dutch Eredivisie] AZ Alkmaar vs NEC Nijmegen (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401875519",
+"feed": true,
+"label": "Live: Soccer - Eredivisie",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T15:45:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "NEC Nijmegen at AZ Alkmaar",
+"verified": true
+},
 "http://193.47.62.44/hls/E777QQQQQAA.m3u8": {
 "base": "[Spanish Segunda Liga] Granada CF vs Girona (FAWA)",
 "broadcast_match": "",
@@ -18,22 +37,41 @@
 "title": "Girona at Granada",
 "verified": true
 },
-"http://193.47.62.44/hls/Y444AAAA.m3u8": {
-"base": "[Dutch Eredivisie] Willem II vs ADO Den Haag (FAWA)",
+"http://193.47.62.44/hls/LQQQAAA.m3u8": {
+"base": "[Ligue 1 France] Rennes vs AS Monaco (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 98,
-"event_id": "401875512",
+"event_id": "401876369",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Soccer - Ligue 1",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T13:30:00+00:00",
-"status": "completed",
+"start": "2026-12-13T16:15:00+00:00",
+"status": "in_progress",
 "stop": "",
-"title": "ADO Den Haag at Willem II",
-"verified": false
+"title": "AS Monaco at Stade Rennais",
+"verified": true
+},
+"http://193.47.62.50/hls/LQQQAAAQQ.m3u8": {
+"base": "[German Bundesliga] Hoffenheim vs Bayern Munchen (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Fandango"
+],
+"confidence": 98,
+"event_id": "401884707",
+"feed": true,
+"label": "Live: Soccer - Bundesliga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T16:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Bayern Munich at TSG Hoffenheim",
+"verified": true
 },
 "http://38.250.174.39:8199/play/a03i/index.m3u8": {
 "base": "ESPN 4 Latin America (1080p)",
@@ -61,15 +99,15 @@
 "confidence": 95,
 "event_id": "",
 "feed": true,
-"label": "Live: Cricket",
+"label": "Sports - Completed Events",
 "method": "verified live guide",
 "programme_start": "2026-12-13T08:20:00+00:00",
 "programme_title": "Intl Cricket: India V Sri Lanka",
 "start": "2026-12-13T08:20:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "2026-12-13T16:30:00+00:00",
 "title": "Intl Cricket: India V Sri Lanka",
-"verified": true
+"verified": false
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/104698.ts": {
 "base": "DAZN 1 Spain\u24e7 SD",
@@ -86,7 +124,7 @@
 "programme_start": "2026-12-13T16:20:00+00:00",
 "programme_title": "Premier League (T26/27): Coventry - Aston Villa",
 "start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T18:29:00+00:00",
 "title": "Premier League (T26/27): Coventry - Aston Villa",
 "verified": true
@@ -106,7 +144,7 @@
 "programme_start": "2026-12-13T16:20:00+00:00",
 "programme_title": "Premier League (T26/27): Coventry - Aston Villa",
 "start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T18:29:00+00:00",
 "title": "Premier League (T26/27): Coventry - Aston Villa",
 "verified": true
@@ -244,7 +282,7 @@
 "programme_start": "2026-12-13T16:20:00+00:00",
 "programme_title": "Premier League (T26/27): Coventry - Aston Villa",
 "start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T18:29:00+00:00",
 "title": "Premier League (T26/27): Coventry - Aston Villa",
 "verified": true
@@ -566,7 +604,7 @@
 "programme_start": "2026-12-13T16:20:00+00:00",
 "programme_title": "Premier League (T26/27): Coventry - Aston Villa",
 "start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T18:29:00+00:00",
 "title": "Premier League (T26/27): Coventry - Aston Villa",
 "verified": true
@@ -644,7 +682,7 @@
 "programme_start": "2026-12-13T16:20:00+00:00",
 "programme_title": "Coventry City vs. Aston Villa",
 "start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T18:25:00+00:00",
 "title": "Coventry City vs. Aston Villa",
 "verified": true
@@ -1155,7 +1193,7 @@
 "programme_start": "2026-12-13T17:00:00+00:00",
 "programme_title": "USCBW: Bowling Green at Notre Dame",
 "start": "2026-12-13T17:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T19:00:00+00:00",
 "title": "USCBW: Bowling Green at Notre Dame",
 "verified": true
@@ -1219,45 +1257,6 @@
 "title": "Live NFL Chiefs @ Bengals",
 "verified": true
 },
-"https://1.ftlly.com:443/espn/mono.m3u8?token=fe21a9a060136ee53472d1e59c9a555467e385c8-33-1797183917-1797165917": {
-"base": "[Bundesliga] Hoffenheim vs Bayern M\u00fcnchen | ESPN (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884707",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Bayern Munich at TSG Hoffenheim",
-"verified": true
-},
-"https://1.ftlly.com:443/universo/mono.m3u8?token=2890b21acaebf4cf80eafc418f143e839c37a47b-d-1797183920-1797165920": {
-"base": "[Premier League] Coventry City vs Aston Villa | Universo | HD (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"USA Net",
-"Universo"
-],
-"confidence": 98,
-"event_id": "401879208",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Aston Villa at Coventry City",
-"verified": true
-},
 "https://10.ftlly.com:443/dsports/mono.m3u8?token=782405ca9bf178d523732d59a5d8ea00f8d03188-45-1797183939-1797165939": {
 "base": "[LaLiga] Real Madrid vs Osasuna | DSports | OP3 (TVF90)",
 "broadcast_match": "",
@@ -1317,104 +1316,6 @@
 "title": "Getafe at Real Sociedad",
 "verified": true
 },
-"https://11.ftlly.com:443/espn5/mono.m3u8?token=11bdb450410d50bc8d6ba449fad2d6be0b2b8151-47-1797183919-1797165919": {
-"base": "[Premier League] Coventry City vs Aston Villa | ESPN 5 | OP2 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"USA Net",
-"Universo"
-],
-"confidence": 98,
-"event_id": "401879208",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Aston Villa at Coventry City",
-"verified": true
-},
-"https://12.ftlly.com:443/disney19/mono.m3u8?token=694e2ddba882acccced7c08c206efc1f928cb451-ce-1797183919-1797165919": {
-"base": "[Premier League] Coventry City vs Aston Villa | Disney+ (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"USA Net",
-"Universo"
-],
-"confidence": 98,
-"event_id": "401879208",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Aston Villa at Coventry City",
-"verified": true
-},
-"https://13.ftlly.com:443/disney20/mono.m3u8?token=5051e51dd6a92ede616648bf35bb2fde2102b6fe-ac-1797183917-1797165917": {
-"base": "[Bundesliga] Hoffenheim vs Bayern M\u00fcnchen | Disney+ (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884707",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Bayern Munich at TSG Hoffenheim",
-"verified": true
-},
-"https://13.ftlly.com:443/espn/mono.m3u8?token=17704cde8a7dda5dd71c6621e10cfba3a12187e5-d0-1797183917-1797165917": {
-"base": "[Bundesliga] Hoffenheim vs Bayern M\u00fcnchen | ESPN AR\u2503OP3 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884707",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Bayern Munich at TSG Hoffenheim",
-"verified": true
-},
-"https://13.ftlly.com:443/espn5/mono.m3u8?token=7ee74db8713a32befbf8c8bc7f79251b1d2aa3cd-97-1797183919-1797165919": {
-"base": "[Premier League] Coventry City vs Aston Villa | ESPN 5 | HD (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"USA Net",
-"Universo"
-],
-"confidence": 98,
-"event_id": "401879208",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Aston Villa at Coventry City",
-"verified": true
-},
 "https://13.ftlly.com:443/telemundo/mono.m3u8?token=64256462b3f857d7a877b404976eaa1e9cec60ac-de-1797183927-1797165927": {
 "base": "[Liga MX] Guadalajara vs Cruz Azul | Telemundo | HD (TVF90)",
 "broadcast_match": "",
@@ -1432,26 +1333,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Cruz Azul at Guadalajara",
-"verified": true
-},
-"https://13.ftlly.com:443/universo/mono.m3u8?token=c728ce9dbb26c1539a2765a5cf2d5c7dab19b694-b5-1797183920-1797165920": {
-"base": "[Premier League] Coventry City vs Aston Villa | Universo (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"USA Net",
-"Universo"
-],
-"confidence": 98,
-"event_id": "401879208",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Aston Villa at Coventry City",
 "verified": true
 },
 "https://14.ftlly.com:443/dsports/mono.m3u8?token=604c4871844d6b18bb753507eccf7fb04daff7ce-ce-1797183938-1797165938": {
@@ -1512,59 +1393,6 @@
 "title": "AC Milan at Napoli",
 "verified": true
 },
-"https://2.ftlly.com:443/sportv/mono.m3u8?token=1f7feb8504e3f7b6c4400a4df7f4aae185e0ba95-14-1797183918-1797165918": {
-"base": "[Bundesliga] Hoffenheim vs Bayern M\u00fcnchen | Sportv BR HD (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884707",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Bayern Munich at TSG Hoffenheim",
-"verified": true
-},
-"https://3.ftlly.com:443/beinsportes/mono.m3u8?token=8fc9f145b659bff25b0d8be8b3f820c5933e7222-2f-1797183917-1797165917": {
-"base": "[Ligue 1] Rennes vs Monaco | BeIN Sports \u00d1 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401876369",
-"feed": true,
-"label": "Live: Soccer - Ligue 1",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:15:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "AS Monaco at Stade Rennais",
-"verified": true
-},
-"https://3.ftlly.com:443/disney18/mono.m3u8?token=62b09585b6bc12987a2390efaa54b11ed76cd94d-93-1797183916-1797165916": {
-"base": "[Ligue 1] Rennes vs Monaco | Disney+ (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401876369",
-"feed": true,
-"label": "Live: Soccer - Ligue 1",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:15:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "AS Monaco at Stade Rennais",
-"verified": true
-},
 "https://3.ftlly.com:443/dsports/mono.m3u8?token=0f93006367d09e04874d5f216a17412b07f08ac2-bb-1797183939-1797165939": {
 "base": "[LaLiga] Real Madrid vs Osasuna | DSports | OP2 (TVF90)",
 "broadcast_match": "",
@@ -1604,25 +1432,6 @@
 "title": "Cruz Azul at Guadalajara",
 "verified": true
 },
-"https://3.ftlly.com:443/telemundo/mono.m3u8?token=1123dfc24b3818089da09fa8a1fc8152cb352eb3-ad-1797183918-1797165918": {
-"base": "[Bundesliga] Hoffenheim vs Bayern M\u00fcnchen | Telemundo | HD (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884707",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Bayern Munich at TSG Hoffenheim",
-"verified": true
-},
 "https://5.ftlly.com:443/dsports/mono.m3u8?token=0435ea3ef5f95631b608cda921c9a451d07d5b71-6b-1797183938-1797165938": {
 "base": "[LaLiga] Real Sociedad vs Getafe | DSports | OP3 (TVF90)",
 "broadcast_match": "",
@@ -1641,83 +1450,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Getafe at Real Sociedad",
-"verified": true
-},
-"https://5.ftlly.com:443/espn5/mono.m3u8?token=eb56b2f937c3f2016ab2e407d534d62258e177a8-5-1797183919-1797165919": {
-"base": "[Premier League] Coventry City vs Aston Villa | ESPN 5 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"USA Net",
-"Universo"
-],
-"confidence": 98,
-"event_id": "401879208",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Aston Villa at Coventry City",
-"verified": true
-},
-"https://5.ftlly.com:443/sportv/mono.m3u8?token=6f8e62683422e28b7c0f548e503aa249a6f5456e-62-1797183918-1797165918": {
-"base": "[Bundesliga] Hoffenheim vs Bayern M\u00fcnchen | Sportv BR (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884707",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Bayern Munich at TSG Hoffenheim",
-"verified": true
-},
-"https://5.ftlly.com:443/telemundo/mono.m3u8?token=9c4a0124b36539d945c845ccb7b587b2822ed26a-5f-1797183918-1797165918": {
-"base": "[Bundesliga] Hoffenheim vs Bayern M\u00fcnchen | Telemundo (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884707",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Bayern Munich at TSG Hoffenheim",
-"verified": true
-},
-"https://6.ftlly.com:443/espn/mono.m3u8?token=13d5df0f5bc3e8802b4472a4917f0f88ae9ba873-8b-1797183917-1797165917": {
-"base": "[Bundesliga] Hoffenheim vs Bayern M\u00fcnchen | ESPN AR\u2503OP2 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884707",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Bayern Munich at TSG Hoffenheim",
 "verified": true
 },
 "https://65.envivosenhd.beer:443/espn2mx/mono.m3u8?token=bf99e540e4d4c6e2c71fe87f4c45372d56d78120-70-1796084110-1796066110": {
@@ -1780,26 +1512,6 @@
 "title": "Getafe at Real Sociedad",
 "verified": true
 },
-"https://7.ftlly.com:443/espn5/mono.m3u8?token=2d05cd1bf77497cb40760a063e7d6630fd95bffc-99-1797183919-1797165919": {
-"base": "[Premier League] Coventry City vs Aston Villa | ESPN 5 | OP3 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"USA Net",
-"Universo"
-],
-"confidence": 98,
-"event_id": "401879208",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Aston Villa at Coventry City",
-"verified": true
-},
 "https://7.ftlly.com:443/foxdeportes/mono.m3u8?token=97fc1909015f082ecb0f00bbff88473938348147-3f-1797183926-1797165926": {
 "base": "[Liga MX] Guadalajara vs Cruz Azul | FOX Deportes | OP3 (TVF90)",
 "broadcast_match": "",
@@ -1836,25 +1548,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Cruz Azul at Guadalajara",
-"verified": true
-},
-"https://8.ftlly.com:443/disney21/mono.m3u8?token=b204e95be05ca856c7183af0cc6082958b482d6e-fb-1797183920-1797165920": {
-"base": "[Serie A] Parma vs Fiorentina | Disney+ (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874761",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T17:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Fiorentina at Parma",
 "verified": true
 },
 "https://8.ftlly.com:443/foxdeportes/mono.m3u8?token=7a0d7cf5e2701a6b6aff59e24e0137fe9958dd5d-50-1797183926-1797165926": {
@@ -1914,81 +1607,6 @@
 "title": "Cruz Azul at Guadalajara",
 "verified": true
 },
-"https://93.domhsd.com/disney13/mono.m3u8?token=e3492457cdabce02b09a0dab2cbc59124a8f92ac-41-1797183953-1797165953": {
-"base": "[Ligue 1] Rennes vs Monaco 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401876369",
-"feed": true,
-"label": "Live: Soccer - Ligue 1",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:15:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "AS Monaco at Stade Rennais",
-"verified": true
-},
-"https://93.domhsd.com/disney14/mono.m3u8?token=485923370f4410ff75dd922ea1b758085200e90d-c0-1797183954-1797165954": {
-"base": "[Premier League] Coventry City vs Aston Villa 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"USA Net",
-"Universo"
-],
-"confidence": 98,
-"event_id": "401879208",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Aston Villa at Coventry City",
-"verified": true
-},
-"https://93.domhsd.com/disney15/mono.m3u8?token=49633d9f1023b22735d7a15360c797154f2865f3-a9-1797183956-1797165956": {
-"base": "[Bundesliga] Hoffenheim vs Bayern M\u00fcnchen 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884707",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Bayern Munich at TSG Hoffenheim",
-"verified": true
-},
-"https://93.domhsd.com/disney16/mono.m3u8?token=f581765fed88f3683e8897641cecc01bd75e4f9e-3c-1797183958-1797165958": {
-"base": "[Serie A] Parma vs Fiorentina 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874761",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T17:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Fiorentina at Parma",
-"verified": true
-},
 "https://93.domhsd.com/disney17/mono.m3u8?token=de4a2995a094b82b16e7901abe119f5305858363-14-1797183972-1797165972": {
 "base": "[Bundesliga] Werder Bremen vs Bayer Leverkusen 1 (STP)",
 "broadcast_match": "",
@@ -2046,25 +1664,6 @@
 "title": "AC Milan at Napoli",
 "verified": true
 },
-"https://93.domhsd.com/espn/mono.m3u8?token=3eab6256f5faf8a6f08b17cf6c22067d4b6c5f85-a1-1797183957-1797165957": {
-"base": "[Bundesliga] Hoffenheim vs Bayern M\u00fcnchen 2 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884707",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Bayern Munich at TSG Hoffenheim",
-"verified": true
-},
 "https://93.domhsd.com/espn/mono.m3u8?token=b8086717c4407573a83aad2098c71707c1f50e1f-90-1797183976-1797165976": {
 "base": "[Serie A] Napoli vs Milan 2 (STP)",
 "broadcast_match": "",
@@ -2082,26 +1681,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "AC Milan at Napoli",
-"verified": true
-},
-"https://93.domhsd.com/espn5/mono.m3u8?token=a4b6ce397dc0cd606818c4079bb4061f8aca049e-fb-1797183954-1797165954": {
-"base": "[Premier League] Coventry City vs Aston Villa 2 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"USA Net",
-"Universo"
-],
-"confidence": 98,
-"event_id": "401879208",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Aston Villa at Coventry City",
 "verified": true
 },
 "https://93.domhsd.com/espndeportes/mono.m3u8?token=809d3825c9f0b9bef05983da11c68d1ff84022b0-6c-1797183969-1797165969": {
@@ -2237,25 +1816,6 @@
 "title": "Cruz Azul at Guadalajara",
 "verified": true
 },
-"https://93.domhsd.com/telemundo/mono.m3u8?token=c84c1b2f9281bc60ae85a39b4ba27224ce05344f-81-1797183957-1797165957": {
-"base": "[Bundesliga] Hoffenheim vs Bayern M\u00fcnchen 3 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884707",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Bayern Munich at TSG Hoffenheim",
-"verified": true
-},
 "https://93.domhsd.com/telemundo_deportes/mono.m3u8?token=edaf3b9c94cab8e7d384128e5440c333c971e15c-70-1797183977-1797165977": {
 "base": "[Serie A] Napoli vs Milan 3 (STP)",
 "broadcast_match": "",
@@ -2273,26 +1833,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "AC Milan at Napoli",
-"verified": true
-},
-"https://93.domhsd.com/universo/mono.m3u8?token=01dda61ce0fb61b478fb444901e0cdc7560724b7-79-1797183955-1797165955": {
-"base": "[Premier League] Coventry City vs Aston Villa 3 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"USA Net",
-"Universo"
-],
-"confidence": 98,
-"event_id": "401879208",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Aston Villa at Coventry City",
 "verified": true
 },
 "https://93.domhsd.com:443/nba07/mono.m3u8?token=db6a8e491b7a71a6c809e006eb1c3a87fca67d94-e8-1796087708-1796069708": {
@@ -2332,81 +1872,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Cruz Azul at Guadalajara",
-"verified": true
-},
-"https://99.envivos85x.beer:443/disney13/mono.m3u8?token=b835f7c8b7b0cc5af205382f6dee38a97ce9f891-43-1797183911-1797165911": {
-"base": "[Ligue 1] Rennes vs Monaco 1 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401876369",
-"feed": true,
-"label": "Live: Soccer - Ligue 1",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:15:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "AS Monaco at Stade Rennais",
-"verified": true
-},
-"https://99.envivos85x.beer:443/disney14/mono.m3u8?token=7030889f902559139d10776afb0c1e31e9707029-b5-1797183911-1797165911": {
-"base": "[Premier League] Coventry City vs Aston Villa 1 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"USA Net",
-"Universo"
-],
-"confidence": 98,
-"event_id": "401879208",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Aston Villa at Coventry City",
-"verified": true
-},
-"https://99.envivos85x.beer:443/disney15/mono.m3u8?token=1f753e1af696ba213597ea43b42df933b4f8e8ac-91-1797183911-1797165911": {
-"base": "[Bundesliga] Hoffenheim vs Bayern M\u00fcnchen 1 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884707",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Bayern Munich at TSG Hoffenheim",
-"verified": true
-},
-"https://99.envivos85x.beer:443/disney16/mono.m3u8?token=58824530b66d266b580bc1b184af11a8b9d11805-2e-1797183912-1797165912": {
-"base": "[Serie A] Parma vs Fiorentina 1 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874761",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T17:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Fiorentina at Parma",
 "verified": true
 },
 "https://99.envivos85x.beer:443/disney17/mono.m3u8?token=ec9eb36f970b94f4db9ec1904d1cbec3f3c1350d-8a-1797183913-1797165913": {
@@ -2546,25 +2011,6 @@
 "title": "Getafe at Real Sociedad",
 "verified": true
 },
-"https://99.envivos85x.beer:443/espn/mono.m3u8?token=1ddeca05f37ce6091a8aa0e647ff4c76be48c722-84-1797183912-1797165912": {
-"base": "[Bundesliga] Hoffenheim vs Bayern M\u00fcnchen 3 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884707",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Bayern Munich at TSG Hoffenheim",
-"verified": true
-},
 "https://99.envivos85x.beer:443/espn/mono.m3u8?token=7a740c0e3f75ce1d327607d686b4a011ed317897-b7-1797183913-1797165913": {
 "base": "[Serie A] Napoli vs Milan 4 (STRM85X)",
 "broadcast_match": "",
@@ -2601,26 +2047,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "AC Milan at Napoli",
-"verified": true
-},
-"https://99.envivos85x.beer:443/espn1cl/mono.m3u8?token=bbae4613c8ed7fdeeb474bfc04c1cf9f6cfbee70-ce-1797183911-1797165911": {
-"base": "[Premier League] Coventry City vs Aston Villa 3 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"USA Net",
-"Universo"
-],
-"confidence": 98,
-"event_id": "401879208",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Aston Villa at Coventry City",
 "verified": true
 },
 "https://99.envivos85x.beer:443/espn2/mono.m3u8?token=d956b377eeec1d55f3bbf57daa5d575dba0b2057-97-1797183916-1797165916": {
@@ -2697,26 +2123,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Kansas City Chiefs at Cincinnati Bengals",
-"verified": true
-},
-"https://99.envivos85x.beer:443/espn5/mono.m3u8?token=c3ae9f1769cde8f8a65b330eae6927c90312e636-8d-1797183911-1797165911": {
-"base": "[Premier League] Coventry City vs Aston Villa 5 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"USA Net",
-"Universo"
-],
-"confidence": 98,
-"event_id": "401879208",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Aston Villa at Coventry City",
 "verified": true
 },
 "https://99.envivos85x.beer:443/espn5/mono.m3u8?token=fda1c60d81d43f8370f92e2258d4637fc59c178b-3b-1797183915-1797165915": {
@@ -2833,26 +2239,6 @@
 "title": "AC Milan at Napoli",
 "verified": true
 },
-"https://99.envivos85x.beer:443/espnar/mono.m3u8?token=ecfa5380ede8a9d2bf936a8955f5c56c855f6bc2-a3-1797183911-1797165911": {
-"base": "[Premier League] Coventry City vs Aston Villa 4 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"USA Net",
-"Universo"
-],
-"confidence": 98,
-"event_id": "401879208",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Aston Villa at Coventry City",
-"verified": true
-},
 "https://99.envivos85x.beer:443/espndeportes/mono.m3u8?token=c1a1717a5da6ff1d016a6bcac64c0746f9363970-6f-1797183914-1797165914": {
 "base": "[LaLiga] Real Madrid vs Osasuna 4 (STRM85X)",
 "broadcast_match": "",
@@ -2931,42 +2317,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Osasuna at Real Madrid",
-"verified": true
-},
-"https://99.envivos85x.beer:443/foxone4/mono.m3u8?token=b1fad56085c1ca71eacfe7904699e7687262557b-24-1797183911-1797165911": {
-"base": "[Ligue 1] Rennes vs Monaco 2 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401876369",
-"feed": true,
-"label": "Live: Soccer - Ligue 1",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:15:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "AS Monaco at Stade Rennais",
-"verified": true
-},
-"https://99.envivos85x.beer:443/foxone5/mono.m3u8?token=46ea4a45c63bf75ad770fce2e4c5061aa50c8cc9-29-1797183911-1797165911": {
-"base": "[Bundesliga] Hoffenheim vs Bayern M\u00fcnchen 2 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884707",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Bayern Munich at TSG Hoffenheim",
 "verified": true
 },
 "https://99.envivos85x.beer:443/foxone6/mono.m3u8?token=e24b54f4b8e7f164cd300288e36721449a22d2d9-55-1797183913-1797165913": {
@@ -3081,45 +2431,6 @@
 "title": "Boston Celtics at Brooklyn Nets",
 "verified": true
 },
-"https://99.envivos85x.beer:443/max3/mono.m3u8?token=5ccf0697722baef7aaf3525d7e20026545c0a510-64-1797183911-1797165911": {
-"base": "[Premier League] Coventry City vs Aston Villa 2 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"USA Net",
-"Universo"
-],
-"confidence": 98,
-"event_id": "401879208",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Aston Villa at Coventry City",
-"verified": true
-},
-"https://99.envivos85x.beer:443/telemundo/mono.m3u8?token=1a30707e0db93a02f92a25d6b6101cda9ba2bd5a-10-1797183912-1797165912": {
-"base": "[Bundesliga] Hoffenheim vs Bayern M\u00fcnchen 4 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884707",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Bayern Munich at TSG Hoffenheim",
-"verified": true
-},
 "https://99.envivos85x.beer:443/telemundo/mono.m3u8?token=a46e6b5408bd0928349fbfdcdccc0a3873a50c69-1b-1797183916-1797165916": {
 "base": "[Liga MX] Guadalajara vs Cruz Azul - Final/Vuelta 2 (STRM85X)",
 "broadcast_match": "",
@@ -3156,26 +2467,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "AC Milan at Napoli",
-"verified": true
-},
-"https://99.envivos85x.beer:443/universo/mono.m3u8?token=689244b7d308365d27ea543666d0f6eb9e97a9b5-c-1797183911-1797165911": {
-"base": "[Premier League] Coventry City vs Aston Villa 6 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"USA Net",
-"Universo"
-],
-"confidence": 98,
-"event_id": "401879208",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Aston Villa at Coventry City",
 "verified": true
 },
 "https://admin.formaturamaxi.com.br/nfl4.m3u8": {
@@ -3287,25 +2578,6 @@
 "stop": "",
 "title": "Lille at Lorient",
 "verified": false
-},
-"https://admin2.formaturamaxi.com.br/birm.m3u8": {
-"base": "Parma vs Fiorentina - Dec 13 (11:00 AM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874761",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T17:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Fiorentina at Parma",
-"verified": true
 },
 "https://admin2.formaturamaxi.com.br/mlb10.m3u8": {
 "base": "Los Angeles Clippers vs San Antonio Spurs - Dec 13 (6:00 PM CT)",
@@ -3522,25 +2794,6 @@
 "title": "Tampa Bay Lightning at St. Louis Blues",
 "verified": true
 },
-"https://admin2.formaturamaxi.com.br/one.m3u8": {
-"base": "Mainz 05 vs Freiburg - Dec 13 (8:30 AM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884706",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T14:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "SC Freiburg at Mainz",
-"verified": true
-},
 "https://admin2.formaturamaxi.com.br/tnt.m3u8": {
 "base": "Crystal Palace vs Manchester United - Dec 13 (1:00 PM CT)",
 "broadcast_match": "",
@@ -3599,73 +2852,44 @@
 "title": "New Orleans Pelicans at Sacramento Kings",
 "verified": true
 },
-"https://candyshop.st/live3/tv401874766/index.m3u8?st=zLsLJm7wpgfZf26WThLsOA&e=1797181213": {
-"base": "[Serie A] Torino vs Internazionale | English (STRMGATE)",
+"https://candyshop.st/live3/tv401875519/index.m3u8?st=e9nu84aBr_3KmIYktJSASw&e=1797188412": {
+"base": "[NED 1] NEC Nijmegen vs AZ Alkmaar | English (STRMGATE)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"ESPN+"
+],
 "confidence": 98,
-"event_id": "401874766",
+"event_id": "401875519",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Soccer - Eredivisie",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T14:00:00+00:00",
-"status": "completed",
+"start": "2026-12-13T15:45:00+00:00",
+"status": "in_progress",
 "stop": "",
-"title": "Torino at Internazionale",
-"verified": false
+"title": "NEC Nijmegen at AZ Alkmaar",
+"verified": true
 },
-"https://candyshop.st/live3/tv401875512/index.m3u8?st=QUcZzqSEr94f3oMh40Or-A&e=1797177614": {
-"base": "[NED 1] ADO Den Haag vs Willem II | English (STRMGATE)",
+"https://candyshop.st/live3/tv401879208/index.m3u8?st=Us_5-_EL0A8NRehX9GQ7_g&e=1797188418": {
+"base": "[Premier League] Aston Villa vs Coventry City | English (STRMGATE)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"USA Net",
+"Universo"
+],
 "confidence": 98,
-"event_id": "401875512",
+"event_id": "401879208",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Soccer - Premier League",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T13:30:00+00:00",
-"status": "completed",
+"start": "2026-12-13T16:30:00+00:00",
+"status": "in_progress",
 "stop": "",
-"title": "ADO Den Haag at Willem II",
-"verified": false
-},
-"https://candyshop.st/live3/tv401876372/index.m3u8?st=-4qiXl_JRbltTZI0Up2SGg&e=1797181213": {
-"base": "[Ligue 1] Lille vs Lorient | English (STRMGATE)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401876372",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T14:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Lille at Lorient",
-"verified": false
-},
-"https://candyshop.st/live3/tv401878745/index.m3u8?st=xoGTXFhujRGPoA7SAwTsIA&e=1797181212": {
-"base": "[Premier League] Everton vs Brighton & Hove Albion | English (STRMGATE)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401878745",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T14:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Everton at Brighton & Hove Albion",
-"verified": false
+"title": "Aston Villa at Coventry City",
+"verified": true
 },
 "https://candyshop.st/live3/tv401885374/index.m3u8?st=D9vJblJ3O9Mg-OpcS-JoAw&e=1797184809": {
 "base": "[POR 1] C.D. Nacional vs Casa Pia | English (STRMGATE)",
@@ -3701,44 +2925,6 @@
 "status": "upcoming",
 "stop": "2026-12-14T04:45:00+00:00",
 "title": "Live NFL Bills @ Packers",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62516/load-playlist": {
-"base": "[HD] 1. FSV Mainz 05 vs SC Freiburg \u2014 In Progress (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884706",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T14:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "SC Freiburg at Mainz",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62516/load-playlist-multi": {
-"base": "[Bundesliga] 1. FSV Mainz 05 vs SC Freiburg (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884706",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T14:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "SC Freiburg at Mainz",
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62521/load-playlist": {
@@ -3799,7 +2985,27 @@
 "title": "Athletic Club at Deportivo",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62526/load-playlist": {
+"https://chatgpt.hereisman.net/playlist/62524/load-playlist-multi": {
+"base": "[LaLiga] Deportivo de A Coru\u00f1a vs Athletic Club (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN Deportes",
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882774",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T15:15:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Athletic Club at Deportivo",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62525/load-playlist": {
 "base": "[HD] Cleveland Browns vs Atlanta Falcons \u2014 12:00 PM CT Dec 13 (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -3816,6 +3022,140 @@
 "status": "upcoming",
 "stop": "",
 "title": "Atlanta Falcons at Cleveland Browns",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62527/load-playlist": {
+"base": "[HD] TSG Hoffenheim vs FC Bayern M\u00fcnchen \u2014 10:30 AM CT Dec 13 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Fandango"
+],
+"confidence": 98,
+"event_id": "401884707",
+"feed": true,
+"label": "Live: Soccer - Bundesliga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T16:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Bayern Munich at TSG Hoffenheim",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62528/load-playlist": {
+"base": "[HD] Coventry City vs Aston Villa \u2014 10:30 AM CT Dec 13 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Universo"
+],
+"confidence": 98,
+"event_id": "401879208",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T16:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Aston Villa at Coventry City",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62530/load-playlist": {
+"base": "[HD] Philadelphia Eagles vs Indianapolis Colts \u2014 12:00 PM CT Dec 13 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Fox"
+],
+"confidence": 98,
+"event_id": "401873114",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T18:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Indianapolis Colts at Philadelphia Eagles",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62536/load-playlist": {
+"base": "[HD] New York Jets vs Denver Broncos \u2014 12:00 PM CT Dec 13 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"CBS"
+],
+"confidence": 98,
+"event_id": "401873112",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T18:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Denver Broncos at New York Jets",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62537/load-playlist": {
+"base": "[HD] Baltimore Ravens vs Tampa Bay Buccaneers \u2014 12:00 PM CT Dec 13 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Fox"
+],
+"confidence": 98,
+"event_id": "401873116",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T18:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Tampa Bay Buccaneers at Baltimore Ravens",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62539/load-playlist": {
+"base": "[HD] Miami Dolphins vs Chicago Bears \u2014 12:00 PM CT Dec 13 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"CBS"
+],
+"confidence": 98,
+"event_id": "401873111",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T18:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Chicago Bears at Miami Dolphins",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62542/load-playlist": {
+"base": "[HD] Carolina Panthers vs New Orleans Saints \u2014 12:00 PM CT Dec 13 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"CBS"
+],
+"confidence": 98,
+"event_id": "401873115",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T18:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "New Orleans Saints at Carolina Panthers",
 "verified": true
 },
 "https://dbrb49pjoymg4.cloudfront.net/10001/99951586/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951586&ads.xumo_streamId=99951586&ads.channelId=99951586&ads.channelName=SportsGrid&ads.caid=SportsGrid&ads.csid=xumo_web_SportsGrid_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4520&ads.xumo_contentName=SportsGrid&ads.xumo_providerId=4520&ads.xumo_providerName=SportsGrid&ads.asnw=&ads.xumo_channelName=SportsGrid&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=5b777d92-eb76-4de4-90a8-48886d46d88f&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo": {
@@ -3857,58 +3197,80 @@
 "title": "New Orleans Pelicans at Sacramento Kings",
 "verified": true
 },
-"https://edge1.candyshop.st/live3/tv401884706/index.m3u8?st=3jnnTV_TQ5GmBHNC_JkOYg&e=1797181217": {
-"base": "[Bundesliga] SC Freiburg vs Mainz | English (STRMGATE)",
+"https://edge.candyshop.st/live3/tv401876369/index.m3u8?st=fDqqQHb7hUdv7uFL_b3KYg&e=1797188417": {
+"base": "[Ligue 1] AS Monaco vs Stade Rennais | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401876369",
+"feed": true,
+"label": "Live: Soccer - Ligue 1",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T16:15:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "AS Monaco at Stade Rennais",
+"verified": true
+},
+"https://edge2.candyshop.st/live3/tv401882774/index.m3u8?st=WLaG_ccEnozHseVYUZZ15g&e=1797184809": {
+"base": "[La Liga] Athletic Club vs Deportivo | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN Deportes",
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882774",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T15:15:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Athletic Club at Deportivo",
+"verified": true
+},
+"https://edge2.candyshop.st/live3/tv401883090/index.m3u8?st=NSfXktYTqveyquLsdqRy7g&e=1797184809": {
+"base": "[ESP 2] Girona vs Granada | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401883090",
+"feed": true,
+"label": "Live: Soccer - LaLiga 2",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T15:15:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Girona at Granada",
+"verified": true
+},
+"https://edge2.candyshop.st/live3/tv401884707/index.m3u8?st=bE7pjp_5hcky7vP5SG8sFg&e=1797188419": {
+"base": "[Bundesliga] Bayern Munich vs TSG Hoffenheim | English (STRMGATE)",
 "broadcast_match": "",
 "broadcast_networks": [
 "Fandango"
 ],
 "confidence": 98,
-"event_id": "401884706",
+"event_id": "401884707",
 "feed": true,
 "label": "Live: Soccer - Bundesliga",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T14:30:00+00:00",
+"start": "2026-12-13T16:30:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "SC Freiburg at Mainz",
+"title": "Bayern Munich at TSG Hoffenheim",
 "verified": true
-},
-"https://edge3.candyshop.st/live3/tv401875518/index.m3u8?st=2aRsnhtQrX0i4zA-jxLP6g&e=1797177614": {
-"base": "[NED 1] Feyenoord Rotterdam vs FC Groningen | English (STRMGATE)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401875518",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T13:30:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Feyenoord Rotterdam at FC Groningen",
-"verified": false
-},
-"https://edge3.candyshop.st/live3/tv401880096/index.m3u8?st=ntDrN5HA42uLDWEb3BBo9w&e=1797181213": {
-"base": "[ENG 2] Norwich City vs Lincoln City | English (STRMGATE)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401880096",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T14:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Norwich City at Lincoln City",
-"verified": false
 },
 "https://jmp2.uk/rok-51dea927355343df5a6f26545d07adc8.m3u8": {
 "base": "Swerve Women\u2019s Sports",
@@ -3944,81 +3306,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Cruz Azul at Guadalajara",
-"verified": true
-},
-"https://khala.futvivosk.com/global/disney13/index.m3u8?token=804f728e8f318e2769b5e92f6a1e9b3b3fd90f02-4c-1797211813-1797157813": {
-"base": "[Ligue 1] Rennes vs M\u00f3naco | Disney + (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401876369",
-"feed": true,
-"label": "Live: Soccer - Ligue 1",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:15:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "AS Monaco at Stade Rennais",
-"verified": true
-},
-"https://khala.futvivosk.com/global/disney14/index.m3u8?token=1a2ebaa17f575618a7733d78c6dc4162400a91c4-72-1797211813-1797157813": {
-"base": "[Bundesliga] Hoffenheim vs Bayern M\u00fanich | Disney + (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884707",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Bayern Munich at TSG Hoffenheim",
-"verified": true
-},
-"https://khala.futvivosk.com/global/disney15/index.m3u8?token=f53b7336735f7f750e542b457d0db4bc2a9e30d1-bf-1797211812-1797157812": {
-"base": "[Premier League] Coventry City vs Aston Villa | Disney + (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"USA Net",
-"Universo"
-],
-"confidence": 98,
-"event_id": "401879208",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Aston Villa at Coventry City",
-"verified": true
-},
-"https://khala.futvivosk.com/global/disney16/index.m3u8?token=e67f8f0e02474550ef20ce24c9b668ec1b8574db-85-1797211809-1797157809": {
-"base": "[Serie A] Parma vs Fiorentina | Disney + (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874761",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T17:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Fiorentina at Parma",
 "verified": true
 },
 "https://khala.futvivosk.com/global/disney17/index.m3u8?token=d4654fef80d6201157e3030be8edfcf25a366fc3-c8-1797211813-1797157813": {
@@ -4158,25 +3445,6 @@
 "title": "Osasuna at Real Madrid",
 "verified": true
 },
-"https://khala.futvivosk.com/global/espn/index.m3u8?token=46b75a6d0cf722d5cfbe35eba6e2d63622f17932-f9-1797211813-1797157813": {
-"base": "[Bundesliga] Hoffenheim vs Bayern M\u00fanich | ESPN (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884707",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Bayern Munich at TSG Hoffenheim",
-"verified": true
-},
 "https://khala.futvivosk.com/global/espn/index.m3u8?token=8c86c3e317a11b2bec09b3e56c3126ce2a6c7f93-cf-1797211809-1797157809": {
 "base": "[Serie A] Napoli vs AC Milan | ESPN (STRMXHD)",
 "broadcast_match": "",
@@ -4232,26 +3500,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Kansas City Chiefs at Cincinnati Bengals",
-"verified": true
-},
-"https://khala.futvivosk.com/global/espn5/index.m3u8?token=668a5c43acf11888d076f04339d7161c1c0c922d-cc-1797211812-1797157812": {
-"base": "[Premier League] Coventry City vs Aston Villa | ESPN 5 (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"USA Net",
-"Universo"
-],
-"confidence": 98,
-"event_id": "401879208",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Aston Villa at Coventry City",
 "verified": true
 },
 "https://khala.futvivosk.com/global/espn5/index.m3u8?token=9099a42569504e0bcb88228aa332140327bc26a1-32-1797211817-1797157817": {
@@ -4525,26 +3773,6 @@
 "title": "Cruz Azul at Guadalajara",
 "verified": true
 },
-"https://khala.futvivosk.com/global/universo/index.m3u8?token=cbdbba3cc212ddeedc23f1510c8fb783b93df6ed-35-1797211812-1797157812": {
-"base": "[Premier League] Coventry City vs Aston Villa | Universo (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"USA Net",
-"Universo"
-],
-"confidence": 98,
-"event_id": "401879208",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Aston Villa at Coventry City",
-"verified": true
-},
 "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615": {
 "base": "23:15 13/12 Rennes vs Monaco | Bong da | Ligue 1 | BLV BLV Kho Cay | Main",
 "broadcast_match": "",
@@ -4557,7 +3785,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T16:15:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "AS Monaco at Stade Rennais",
 "verified": true
@@ -4620,7 +3848,7 @@
 "title": "Kansas City Chiefs at Cincinnati Bengals",
 "verified": true
 },
-"https://pl.playlist6.space/playlist/62526/simplefuturetower92/caxi": {
+"https://pl.playlist6.space/playlist/62525/simplefuturetower92/caxi": {
 "base": "[HD] Cleveland Browns vs Atlanta Falcons \u2014 12:00 PM CT Dec 13 (Source 2)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -4637,6 +3865,101 @@
 "status": "upcoming",
 "stop": "",
 "title": "Atlanta Falcons at Cleveland Browns",
+"verified": true
+},
+"https://pl.playlist6.space/playlist/62530/simplefuturetower92/caxi": {
+"base": "[HD] Philadelphia Eagles vs Indianapolis Colts \u2014 12:00 PM CT Dec 13 (Source 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Fox"
+],
+"confidence": 98,
+"event_id": "401873114",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T18:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Indianapolis Colts at Philadelphia Eagles",
+"verified": true
+},
+"https://pl.playlist6.space/playlist/62536/simplefuturetower92/caxi": {
+"base": "[HD] New York Jets vs Denver Broncos \u2014 12:00 PM CT Dec 13 (Source 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"CBS"
+],
+"confidence": 98,
+"event_id": "401873112",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T18:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Denver Broncos at New York Jets",
+"verified": true
+},
+"https://pl.playlist6.space/playlist/62537/simplefuturetower92/caxi": {
+"base": "[HD] Baltimore Ravens vs Tampa Bay Buccaneers \u2014 12:00 PM CT Dec 13 (Source 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Fox"
+],
+"confidence": 98,
+"event_id": "401873116",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T18:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Tampa Bay Buccaneers at Baltimore Ravens",
+"verified": true
+},
+"https://pl.playlist6.space/playlist/62539/simplefuturetower92/caxi": {
+"base": "[HD] Miami Dolphins vs Chicago Bears \u2014 12:00 PM CT Dec 13 (Source 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"CBS"
+],
+"confidence": 98,
+"event_id": "401873111",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T18:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Chicago Bears at Miami Dolphins",
+"verified": true
+},
+"https://pl.playlist6.space/playlist/62542/simplefuturetower92/caxi": {
+"base": "[HD] Carolina Panthers vs New Orleans Saints \u2014 12:00 PM CT Dec 13 (Source 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"CBS"
+],
+"confidence": 98,
+"event_id": "401873115",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T18:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "New Orleans Saints at Carolina Panthers",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390429": {
@@ -5171,27 +4494,6 @@
 "status": "upcoming",
 "stop": "2026-12-13T20:30:00+00:00",
 "title": "Boston Bruins at Carolina Hurricanes",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/509732": {
-"base": "NHL New York Rangers",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSG",
-"CBJNHL"
-],
-"confidence": 98,
-"event_id": "401892923",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T23:00:00+00:00",
-"programme_title": "Columbus Blue Jackets at New York Rangers",
-"start": "2026-12-13T23:00:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-14T01:30:00+00:00",
-"title": "Columbus Blue Jackets at New York Rangers",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89077": {

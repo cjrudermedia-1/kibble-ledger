@@ -1,21 +1,4 @@
 {
-"http://193.47.62.41/hls/NHNHNHAA.m3u8": {
-"base": "[NBA Basketball] Memphis Grizzlies vs Milwaukee Bucks (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910090",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-12T22:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Milwaukee Bucks at Memphis Grizzlies",
-"verified": false
-},
 "http://193.47.62.41/hls/Y444AA.m3u8": {
 "base": "[NBA Basketball] Washington Wizards vs Charlotte Hornets (FAWA)",
 "broadcast_match": "",
@@ -47,7 +30,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Golden State Warriors at Cleveland Cavaliers",
 "verified": true
@@ -124,7 +107,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T01:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "New York Knicks at Miami Heat",
 "verified": true
@@ -147,6 +130,44 @@
 "status": "upcoming",
 "stop": "",
 "title": "Denver Nuggets at Utah Jazz",
+"verified": true
+},
+"http://38.250.174.39:8199/play/a01l/index.m3u8": {
+"base": "ESPN 3 Latin America (1080p)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401875518",
+"feed": true,
+"label": "Live: Soccer - Eredivisie",
+"method": "schedule + guide",
+"programme_start": "2026-12-13T13:15:00+00:00",
+"programme_title": "FC Groningen vs. Feyenoord",
+"start": "2026-12-13T13:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-13T15:25:00+00:00",
+"title": "FC Groningen vs. Feyenoord",
+"verified": true
+},
+"http://38.250.174.39:8199/play/a03i/index.m3u8": {
+"base": "ESPN 4 Latin America (1080p)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ABC"
+],
+"confidence": 98,
+"event_id": "401910094",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-13T01:30:00+00:00",
+"programme_title": "New York Knicks vs. Miami Heat",
+"start": "2026-12-13T01:30:00+00:00",
+"status": "in_progress",
+"stop": "2026-12-13T04:00:00+00:00",
+"title": "New York Knicks vs. Miami Heat",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/102248.ts": {
@@ -229,7 +250,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -246,7 +267,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -263,7 +284,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -280,7 +301,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -297,7 +318,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -314,7 +335,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -331,7 +352,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -348,7 +369,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -367,7 +388,7 @@
 "programme_start": "2026-12-13T00:00:00+00:00",
 "programme_title": "Kansas vs. UConn NCAA Basketball In-Game Live Gameday",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T02:00:00+00:00",
 "title": "Kansas vs. UConn NCAA Basketball In-Game Live Gameday",
 "verified": true
@@ -384,7 +405,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -401,7 +422,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -571,7 +592,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "Golden State Warriors @ Cleveland Cavaliers",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T04:30:00+00:00",
 "title": "Golden State Warriors @ Cleveland Cavaliers",
 "verified": true
@@ -626,7 +647,7 @@
 "programme_start": "2026-12-13T01:30:00+00:00",
 "programme_title": "New York Knicks @ Miami Heat",
 "start": "2026-12-13T01:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T05:00:00+00:00",
 "title": "New York Knicks @ Miami Heat",
 "verified": true
@@ -643,7 +664,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "Golden State Warriors @ Cleveland Cavaliers",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T04:30:00+00:00",
 "title": "Golden State Warriors @ Cleveland Cavaliers",
 "verified": true
@@ -697,7 +718,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -714,7 +735,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -769,7 +790,7 @@
 "programme_start": "2026-12-13T00:00:00+00:00",
 "programme_title": "Kansas vs. UConn NCAA Basketball In-Game Live Gameday",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T02:00:00+00:00",
 "title": "Kansas vs. UConn NCAA Basketball In-Game Live Gameday",
 "verified": true
@@ -786,7 +807,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -803,7 +824,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -820,7 +841,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -837,7 +858,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -854,7 +875,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -942,7 +963,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "NHL: St. Louis Blues at Dallas Stars",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T04:30:00+00:00",
 "title": "NHL: St. Louis Blues at Dallas Stars",
 "verified": true
@@ -959,7 +980,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -976,7 +997,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -993,66 +1014,9 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
-"verified": true
-},
-"https://10.ftlly.com:443/espnmx/mono.m3u8?token=c21343bf8dc3f137f8d3a10467c4a2091382a992-78-1797137111-1797119111": {
-"base": "[NBA] Miami Heat vs New York Knicks | ESPN MX | OP2 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC"
-],
-"confidence": 98,
-"event_id": "401910094",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T01:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "New York Knicks at Miami Heat",
-"verified": true
-},
-"https://10.ftlly.com:443/espnmx/mono.m3u8?token=cd65b28e7a66d397fbe8b380e8635f60b30874ec-60-1797137112-1797119112": {
-"base": "[NBA] Miami Heat vs New York Knicks | ESPN MX | HD (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC"
-],
-"confidence": 98,
-"event_id": "401910094",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T01:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "New York Knicks at Miami Heat",
-"verified": true
-},
-"https://12.ftlly.com:443/nba05/mono.m3u8?token=ce9e987cdcf3b89150de50174162bf244406de80-80-1797137111-1797119111": {
-"base": "[NBA] Miami Heat vs New York Knicks | NBA (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC"
-],
-"confidence": 98,
-"event_id": "401910094",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T01:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "New York Knicks at Miami Heat",
 "verified": true
 },
 "https://12.ftlly.com:443/nba06/mono.m3u8?token=43adadcf0379701c134809152fa47618161bbc49-15-1797137112-1797119112": {
@@ -1074,44 +1038,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Minnesota Timberwolves at Phoenix Suns",
-"verified": true
-},
-"https://13.ftlly.com:443/espnmx/mono.m3u8?token=5ee2dc659a5f8299aa023392517317dd8f0b85d6-27-1797137111-1797119111": {
-"base": "[NBA] Miami Heat vs New York Knicks | ESPN MX (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC"
-],
-"confidence": 98,
-"event_id": "401910094",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T01:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "New York Knicks at Miami Heat",
-"verified": true
-},
-"https://14.ftlly.com:443/espnmx/mono.m3u8?token=97e9f525686f68b8b930b9febaf7b7ac29cb7e44-1c-1797137112-1797119112": {
-"base": "[NBA] Miami Heat vs New York Knicks | ESPN MX | OP3 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC"
-],
-"confidence": 98,
-"event_id": "401910094",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T01:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "New York Knicks at Miami Heat",
 "verified": true
 },
 "https://6.ftlly.com:443/nba08/mono.m3u8?token=43b864788014283fcdb529d0b74f316614dfc140-40-1797137118-1797119118": {
@@ -1154,59 +1080,6 @@
 "title": "Denver Nuggets at Utah Jazz",
 "verified": true
 },
-"https://9.ftlly.com:443/nba04/mono.m3u8?token=16b805b700dfd1e1c9c4ad7b2f6f751fc9798d26-da-1797137118-1797119118": {
-"base": "[NBA] Cleveland Cavaliers vs Golden State Warriors | NBA (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910093",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Golden State Warriors at Cleveland Cavaliers",
-"verified": true
-},
-"https://93.domhsd.com/nba04/mono.m3u8?token=bfa9896488bd99c398ea0a9d404ac72228bc0404-f0-1797128138-1797110138": {
-"base": "[NBA] Cleveland Cavaliers vs Golden State Warriors 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910093",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Golden State Warriors at Cleveland Cavaliers",
-"verified": true
-},
-"https://93.domhsd.com/nba06/mono.m3u8?token=4f5fb17b29f12807faf5e0e7af0279de55990930-63-1797128140-1797110140": {
-"base": "[NBA] Miami Heat vs New York Knicks 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC"
-],
-"confidence": 98,
-"event_id": "401910094",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T01:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "New York Knicks at Miami Heat",
-"verified": true
-},
 "https://93.domhsd.com/nba07/mono.m3u8?token=f8b73efa17ef50d4d9a01cfd87302f3a033e293c-62-1797128143-1797110143": {
 "base": "[NBA] Utah Jazz vs Denver Nuggets 1 (STP)",
 "broadcast_match": "",
@@ -1245,59 +1118,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Atlanta Hawks at Portland Trail Blazers",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/76ers.m3u8": {
-"base": "Golden State Warriors vs Cleveland Cavaliers - Dec 12 (7:00 PM CT) (Stream 2)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910093",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Golden State Warriors at Cleveland Cavaliers",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/nba4.m3u8": {
-"base": "Golden State Warriors vs Cleveland Cavaliers - Dec 12 (7:00 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910093",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Golden State Warriors at Cleveland Cavaliers",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/nba5.m3u8": {
-"base": "New York Knicks vs Miami Heat - Dec 12 (7:30 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC"
-],
-"confidence": 98,
-"event_id": "401910094",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T01:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "New York Knicks at Miami Heat",
 "verified": true
 },
 "https://admin2.formaturamaxi.com.br/nba6.m3u8": {
@@ -1377,28 +1197,26 @@
 "programme_start": "2026-12-13T00:00:00+00:00",
 "programme_title": "Kansas vs. UConn NCAA Basketball In-Game Live Gameday",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T02:00:00+00:00",
 "title": "Kansas vs. UConn NCAA Basketball In-Game Live Gameday",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62470/load-playlist": {
-"base": "[NCAA Men] Texas vs Miami (iSTRMEAST)",
+"https://candyshop.st/live3/tv401910093/index.m3u8?st=U2cY5ajcq7LidqHBEw-ZHg&e=1797132608": {
+"base": "[NBA] Golden State Warriors vs Cleveland Cavaliers | English (STRMGATE)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN"
-],
+"broadcast_networks": [],
 "confidence": 98,
-"event_id": "401906872",
+"event_id": "401910093",
 "feed": true,
-"label": "Live: Basketball - College Basketball",
+"label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-12T22:50:00+00:00",
+"start": "2026-12-13T01:00:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "Miami Hurricanes at Texas Longhorns",
+"title": "Golden State Warriors at Cleveland Cavaliers",
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62479/load-playlist": {
@@ -1481,6 +1299,26 @@
 "status": "in_progress",
 "stop": "",
 "title": "Missouri Tigers at Nebraska Cornhuskers",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62485/load-playlist": {
+"base": "[NHL] Toronto Maple Leafs vs Vegas Golden Knights (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"Scripps Sports"
+],
+"confidence": 98,
+"event_id": "401892914",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T00:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Vegas Golden Knights at Toronto Maple Leafs",
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62486/load-playlist": {
@@ -1566,7 +1404,7 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62490/load-playlist": {
-"base": "[HD] Philadelphia 76ers vs Orlando Magic \u2014 6:30 PM CT Dec 12 (Source 1)",
+"base": "[NBA] Philadelphia 76ers vs Orlando Magic (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 98,
@@ -1580,6 +1418,45 @@
 "status": "in_progress",
 "stop": "",
 "title": "Orlando Magic at Philadelphia 76ers",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62492/load-playlist": {
+"base": "[HD] Cleveland Cavaliers vs Golden State Warriors \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401910093",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T01:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Golden State Warriors at Cleveland Cavaliers",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62493/load-playlist": {
+"base": "[HD] Dallas Stars vs St. Louis Blues \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"Blues App",
+"BN+",
+"Prime Video (Local)"
+],
+"confidence": 98,
+"event_id": "401892918",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T01:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "St. Louis Blues at Dallas Stars",
 "verified": true
 },
 "https://d3ialx0k0mla2a.cloudfront.net/Roku_Sports_Channel.m3u8": {
@@ -1597,7 +1474,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "Grand Rapids Gold at Iowa Wolves",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "Grand Rapids Gold at Iowa Wolves",
 "verified": true
@@ -1616,7 +1493,7 @@
 "programme_start": "2026-12-13T00:00:00+00:00",
 "programme_title": "Kansas vs. UConn NCAA Basketball In-Game Live Gameday",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T02:00:00+00:00",
 "title": "Kansas vs. UConn NCAA Basketball In-Game Live Gameday",
 "verified": true
@@ -1659,6 +1536,25 @@
 "status": "in_progress",
 "stop": "",
 "title": "Charlotte Hornets at Washington Wizards",
+"verified": true
+},
+"https://edge.candyshop.st/live3/tv401910094/index.m3u8?st=ryxHcLwkrXWbYgO_aLxKtQ&e=1797134407": {
+"base": "[NBA] New York Knicks vs Miami Heat | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ABC"
+],
+"confidence": 98,
+"event_id": "401910094",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T01:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "New York Knicks at Miami Heat",
 "verified": true
 },
 "https://edge1.candyshop.st/live3/tv401892913/index.m3u8?st=G1fF4Kt4WuD2E8sVn8MuSw&e=1797129007": {
@@ -1745,6 +1641,28 @@
 "title": "Utah Mammoth at Chicago Blackhawks",
 "verified": true
 },
+"https://edge1.candyshop.st/live3/tv401892918/index.m3u8?st=A0q07WKF2Cb1LFUrIA6tfg&e=1797132607": {
+"base": "[NHL] St. Louis Blues vs Dallas Stars | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"Blues App",
+"BN+",
+"Prime Video (Local)"
+],
+"confidence": 98,
+"event_id": "401892918",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T01:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "St. Louis Blues at Dallas Stars",
+"verified": true
+},
 "https://edge1.candyshop.st/live3/tv401910092/index.m3u8?st=N7mokwebZFRj2HBmTjAr4w&e=1797130807": {
 "base": "[NBA] Orlando Magic vs Philadelphia 76ers | English (STRMGATE)",
 "broadcast_match": "",
@@ -1762,25 +1680,6 @@
 "title": "Orlando Magic at Philadelphia 76ers",
 "verified": true
 },
-"https://edge1.candyshop.st/live3/tv600061401/index.m3u8?st=j3wUpUDfaqJxYHFYUdqVTA&e=1797121808": {
-"base": "[UFC] Roque Concei\u00e7\u00e3o vs Nilson Rojas | English (STRMGATE)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "600061401",
-"feed": true,
-"label": "Live: MMA - UFC",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-12T22:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "UFC 335: Oliveira vs. Lopes",
-"verified": true
-},
 "https://jmp2.uk/rok-62f1cd0d4c395a2a8ab72cff688666a0.m3u8": {
 "base": "SPORTSGRID",
 "broadcast_match": "",
@@ -1795,7 +1694,7 @@
 "programme_start": "2026-12-13T00:00:00+00:00",
 "programme_title": "Kansas vs. UConn NCAA Basketball In-Game Live Gameday",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T02:00:00+00:00",
 "title": "Kansas vs. UConn NCAA Basketball In-Game Live Gameday",
 "verified": true
@@ -1815,7 +1714,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "Grand Rapids Gold at Iowa Wolves",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "Grand Rapids Gold at Iowa Wolves",
 "verified": true
@@ -1834,64 +1733,47 @@
 "programme_start": "2026-12-13T00:00:00+00:00",
 "programme_title": "Kansas vs. UConn NCAA Basketball In-Game Live Gameday",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T02:00:00+00:00",
 "title": "Kansas vs. UConn NCAA Basketball In-Game Live Gameday",
 "verified": true
 },
-"https://khala.futvivosk.com/global/espn2/index.m3u8?token=036c9ca93843792feffa9205199e2e4e1509c9c0-ac-1797165009-1797111009": {
-"base": "[NBA] New York Knicks vs Miami Heat | ESPN 2 (STRMXHD)",
+"https://khala.futvivosk.com/global/disney2/index.m3u8?token=58dbe0b97546ce8dfe772d5b40c8d968f2d4d82b-98-1797166808-1797112808": {
+"base": "[Serie A] Lazio vs Roma | Disney + (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
-"ABC"
+"Paramount+"
 ],
 "confidence": 98,
-"event_id": "401910094",
+"event_id": "401875007",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Live: Soccer - Serie A",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T01:30:00+00:00",
+"start": "2026-12-13T11:30:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "New York Knicks at Miami Heat",
+"title": "AS Roma at Lazio",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba4/index.m3u8?token=66012a20f694e3d2b73efe43a98526b2b8191e91-4b-1797165009-1797111009": {
-"base": "[NBA] Golden State Warriors vs Cleveland Cavaliers | NBA League Pass 4 (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910093",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Golden State Warriors at Cleveland Cavaliers",
-"verified": true
-},
-"https://khala.futvivosk.com/global/nba5/index.m3u8?token=34173d2a7d1738c7a6e1949e4f1b1e5baa859dbc-e7-1797165009-1797111009": {
-"base": "[NBA] New York Knicks vs Miami Heat | NBA League Pass 5 (STRMXHD)",
+"https://khala.futvivosk.com/global/espn/index.m3u8?token=10bf43942cd691220828770935c998782826bf3c-ae-1797166808-1797112808": {
+"base": "[Serie A] Lazio vs Roma | ESPN (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
-"ABC"
+"Paramount+"
 ],
 "confidence": 98,
-"event_id": "401910094",
+"event_id": "401875007",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Live: Soccer - Serie A",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T01:30:00+00:00",
+"start": "2026-12-13T11:30:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "New York Knicks at Miami Heat",
+"title": "AS Roma at Lazio",
 "verified": true
 },
 "https://khala.futvivosk.com/global/nba6/index.m3u8?token=6e9c989797888ac0ef105eda043a07a7e2b67a64-8e-1797165009-1797111009": {
@@ -1955,6 +1837,25 @@
 "title": "Atlanta Hawks at Portland Trail Blazers",
 "verified": true
 },
+"https://khala.futvivosk.com/global/telemundo/index.m3u8?token=65636441d500425df6a5ec47866f00312a2f117f-09-1797166808-1797112808": {
+"base": "[Serie A] Lazio vs Roma | Telemundo (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401875007",
+"feed": true,
+"label": "Live: Soccer - Serie A",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T11:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "AS Roma at Lazio",
+"verified": true
+},
 "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/1133cba8-e4b2-4aa6-8e7f-f9293203c9b4master.m3u8": {
 "base": "[NBA Basketball] Utah Jazz vs Denver Nuggets 2 (FAWA)",
 "broadcast_match": "",
@@ -1992,25 +1893,6 @@
 "status": "in_progress",
 "stop": "",
 "title": "Edmonton Oilers at Ottawa Senators",
-"verified": true
-},
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/1683a722-ab53-4a79-a490-a2adad2989b0master.m3u8": {
-"base": "[NBA Basketball] Miami Heat vs New York Knicks 2 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC"
-],
-"confidence": 98,
-"event_id": "401910094",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T01:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "New York Knicks at Miami Heat",
 "verified": true
 },
 "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/28dd8d28-da1c-4e59-9941-6329463b4498/master.m3u8": {
@@ -2056,23 +1938,6 @@
 "title": "Atlanta Hawks at Portland Trail Blazers",
 "verified": true
 },
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/4b569dee-8642-494f-99e8-aed6c91d9bf2master.m3u8": {
-"base": "[NBA Basketball] Cleveland Cavaliers vs Golden State Warriors 2 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910093",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Golden State Warriors at Cleveland Cavaliers",
-"verified": true
-},
 "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/4ca2cfcc-d9a8-433e-bbe0-45af44f661a0/master.m3u8": {
 "base": "[NHL Hockey] Dallas Stars vs St Louis Blues (FAWA)",
 "broadcast_match": "",
@@ -2090,7 +1955,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "St. Louis Blues at Dallas Stars",
 "verified": true
@@ -2282,22 +2147,63 @@
 "title": "AS Roma at Lazio",
 "verified": true
 },
-"https://node-cff538bd.mlb9.com/6b1e3468.4f9135cdi5c3b601d.1e0c3.7029e921/free.live.nba/master.m3u8": {
-"base": "[NBA] Milwaukee Bucks vs Memphis Grizzlies (MP66)",
+"https://node-025d151e.mlb9.com/6b1e5e96.f572c202i5c3b601d.1e0e6.ad7b6d7a/free.live.nba/master.m3u8": {
+"base": "[NBA] Golden State Warriors vs Cleveland Cavaliers (MP66)",
 "broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 98,
-"event_id": "401910090",
+"event_id": "401910093",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-12T22:00:00+00:00",
-"status": "completed",
+"start": "2026-12-13T01:00:00+00:00",
+"status": "in_progress",
 "stop": "",
-"title": "Milwaukee Bucks at Memphis Grizzlies",
-"verified": false
+"title": "Golden State Warriors at Cleveland Cavaliers",
+"verified": true
+},
+"https://node-8bba18be.mlb9.com/6b1e5790.a17e79d8i5c3b601d.1e7f1.d4b62fc9/free.live.sportsnet/master.m3u8": {
+"base": "[NHL] Vegas Golden Knights vs Toronto Maple Leafs (MP66)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"Scripps Sports"
+],
+"confidence": 98,
+"event_id": "401892914",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T00:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Vegas Golden Knights at Toronto Maple Leafs",
+"verified": true
+},
+"https://node-8bba18be.mlb9.com/6b1e5790.d8f55985i5c3b601d.1e7ef.0186485a/free.live.sportsnet/master.m3u8": {
+"base": "[NHL] Florida Panthers vs Detroit Red Wings (MP66)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"Scripps Sports",
+"DSN"
+],
+"confidence": 98,
+"event_id": "401892916",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T00:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Florida Panthers at Detroit Red Wings",
+"verified": true
 },
 "https://node-d1d6a0d2.mlb9.com/6b1e5088.57d18f4di5c3b601d.1e1c7.ea0ed543/free.live.nba/master.m3u8": {
 "base": "[NBA] Charlotte Hornets vs Washington Wizards (MP66)",
@@ -2330,7 +2236,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -2347,7 +2253,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -2355,19 +2261,21 @@
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/4221": {
 "base": "MX Espn 2 HD",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"ESPN+"
+],
 "confidence": 98,
-"event_id": "401880091",
+"event_id": "401875518",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Soccer - Eredivisie",
 "method": "schedule + guide",
-"programme_start": "2026-12-12T12:20:00+00:00",
-"programme_title": "Stoke City vs. West Bromwich Albion",
-"start": "2026-12-12T12:30:00+00:00",
-"status": "completed",
-"stop": "2026-12-12T14:30:00+00:00",
-"title": "Stoke City vs. West Bromwich Albion",
-"verified": false
+"programme_start": "2026-12-13T13:15:00+00:00",
+"programme_title": "FC Groningen vs. Feyenoord",
+"start": "2026-12-13T13:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-13T15:30:00+00:00",
+"title": "FC Groningen vs. Feyenoord",
+"verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/50912": {
 "base": "ND | Fargo | CBS KXJB",
@@ -2381,7 +2289,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -2398,7 +2306,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -2436,7 +2344,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -2453,7 +2361,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -2470,7 +2378,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -2487,7 +2395,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -2543,7 +2451,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "Golden State Warriors @ Cleveland Cavaliers",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T04:30:00+00:00",
 "title": "Golden State Warriors @ Cleveland Cavaliers",
 "verified": true
@@ -2582,7 +2490,7 @@
 "programme_start": "2026-12-13T01:30:00+00:00",
 "programme_title": "New York Knicks @ Miami Heat",
 "start": "2026-12-13T01:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T05:00:00+00:00",
 "title": "New York Knicks @ Miami Heat",
 "verified": true
@@ -2622,7 +2530,7 @@
 "programme_start": "2026-12-13T01:30:00+00:00",
 "programme_title": "New York Knicks @ Miami Heat",
 "start": "2026-12-13T01:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T05:00:00+00:00",
 "title": "New York Knicks @ Miami Heat",
 "verified": true
@@ -2753,7 +2661,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -2770,7 +2678,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -2787,7 +2695,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "Golden State Warriors @ Cleveland Cavaliers",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T04:30:00+00:00",
 "title": "Golden State Warriors @ Cleveland Cavaliers",
 "verified": true
@@ -2804,7 +2712,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -2821,7 +2729,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -2838,7 +2746,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -2855,7 +2763,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -2872,7 +2780,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -2889,7 +2797,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -2906,7 +2814,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -2923,7 +2831,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -2940,7 +2848,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -2957,7 +2865,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -2974,7 +2882,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -2991,7 +2899,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3008,7 +2916,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3025,7 +2933,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3042,7 +2950,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3059,7 +2967,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3076,7 +2984,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3093,7 +3001,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3110,7 +3018,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3127,7 +3035,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3144,7 +3052,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3161,7 +3069,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3178,7 +3086,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3195,7 +3103,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3212,7 +3120,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3229,7 +3137,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3246,7 +3154,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3263,7 +3171,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3280,7 +3188,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3297,7 +3205,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3314,7 +3222,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3331,7 +3239,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3365,7 +3273,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3382,7 +3290,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3399,7 +3307,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3416,7 +3324,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3433,7 +3341,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3450,7 +3358,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3467,7 +3375,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3484,7 +3392,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3501,9 +3409,28 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/4221": {
+"base": "ESPN 2 HD MX",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401875518",
+"feed": false,
+"label": "Live: Soccer - Eredivisie",
+"method": "schedule + guide",
+"programme_start": "2026-12-13T13:15:00+00:00",
+"programme_title": "FC Groningen vs. Feyenoord",
+"start": "2026-12-13T13:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-13T15:30:00+00:00",
+"title": "FC Groningen vs. Feyenoord",
 "verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/42488": {
@@ -3518,7 +3445,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3535,7 +3462,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3552,7 +3479,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3569,7 +3496,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3586,7 +3513,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3603,7 +3530,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3620,7 +3547,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3637,7 +3564,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3654,7 +3581,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3671,7 +3598,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3688,7 +3615,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3705,7 +3632,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3722,7 +3649,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3739,7 +3666,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3756,7 +3683,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3773,7 +3700,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3790,7 +3717,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3807,7 +3734,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3824,7 +3751,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3841,7 +3768,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3858,7 +3785,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3875,7 +3802,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3892,7 +3819,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3909,7 +3836,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3926,7 +3853,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3945,7 +3872,7 @@
 "programme_start": "2026-12-13T00:00:00+00:00",
 "programme_title": "Kansas vs. UConn NCAA Basketball In-Game Live Gameday",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T02:00:00+00:00",
 "title": "Kansas vs. UConn NCAA Basketball In-Game Live Gameday",
 "verified": true
@@ -3962,7 +3889,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3979,7 +3906,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -3996,7 +3923,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4013,7 +3940,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4030,7 +3957,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4047,7 +3974,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4064,7 +3991,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4081,7 +4008,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4098,7 +4025,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4115,7 +4042,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4132,7 +4059,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4149,7 +4076,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4166,7 +4093,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4183,7 +4110,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4200,7 +4127,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4217,7 +4144,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4234,7 +4161,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4251,7 +4178,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4268,7 +4195,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4285,7 +4212,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4302,7 +4229,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4319,7 +4246,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4336,7 +4263,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4353,7 +4280,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4370,7 +4297,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4387,7 +4314,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4404,7 +4331,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4421,7 +4348,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4438,7 +4365,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4455,7 +4382,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4472,7 +4399,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4489,7 +4416,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4506,7 +4433,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4523,7 +4450,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4540,7 +4467,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4557,7 +4484,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4574,7 +4501,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4591,7 +4518,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4608,7 +4535,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4625,7 +4552,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4642,7 +4569,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4659,7 +4586,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4676,7 +4603,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4693,7 +4620,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4749,7 +4676,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "Golden State Warriors @ Cleveland Cavaliers",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T04:30:00+00:00",
 "title": "Golden State Warriors @ Cleveland Cavaliers",
 "verified": true
@@ -4788,7 +4715,7 @@
 "programme_start": "2026-12-13T01:30:00+00:00",
 "programme_title": "New York Knicks @ Miami Heat",
 "start": "2026-12-13T01:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T05:00:00+00:00",
 "title": "New York Knicks @ Miami Heat",
 "verified": true
@@ -4828,7 +4755,7 @@
 "programme_start": "2026-12-13T01:30:00+00:00",
 "programme_title": "New York Knicks @ Miami Heat",
 "start": "2026-12-13T01:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T05:00:00+00:00",
 "title": "New York Knicks @ Miami Heat",
 "verified": true
@@ -4959,7 +4886,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4976,7 +4903,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -4993,7 +4920,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5010,7 +4937,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5027,7 +4954,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5044,7 +4971,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5061,7 +4988,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5078,7 +5005,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5095,7 +5022,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5112,7 +5039,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5129,7 +5056,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5146,7 +5073,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5163,7 +5090,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5180,7 +5107,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5197,7 +5124,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5214,7 +5141,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5231,7 +5158,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5248,7 +5175,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5265,7 +5192,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5282,7 +5209,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5299,7 +5226,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5316,7 +5243,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5333,7 +5260,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5350,7 +5277,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5367,7 +5294,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5384,7 +5311,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5401,7 +5328,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5418,7 +5345,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5435,7 +5362,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5452,7 +5379,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5469,7 +5396,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5486,7 +5413,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5503,7 +5430,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5520,7 +5447,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5537,7 +5464,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5554,7 +5481,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5571,7 +5498,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5588,7 +5515,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5605,7 +5532,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5622,7 +5549,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5639,7 +5566,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5656,7 +5583,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5673,7 +5600,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5690,7 +5617,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5707,7 +5634,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5724,7 +5651,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5741,7 +5668,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5758,7 +5685,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5775,7 +5702,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5792,7 +5719,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5809,7 +5736,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5826,7 +5753,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5843,7 +5770,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5860,7 +5787,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5877,7 +5804,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5894,7 +5821,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5911,7 +5838,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5928,7 +5855,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5945,7 +5872,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5962,7 +5889,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5979,7 +5906,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -5996,7 +5923,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -6013,7 +5940,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -6030,7 +5957,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -6047,7 +5974,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -6064,7 +5991,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -6081,7 +6008,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -6098,7 +6025,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -6115,7 +6042,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -6132,7 +6059,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -6149,7 +6076,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -6166,7 +6093,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -6183,7 +6110,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "Golden State Warriors @ Cleveland Cavaliers",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T04:30:00+00:00",
 "title": "Golden State Warriors @ Cleveland Cavaliers",
 "verified": true
@@ -6200,7 +6127,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -6217,7 +6144,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -6234,7 +6161,7 @@
 "programme_start": "2026-12-13T01:00:00+00:00",
 "programme_title": "UFC 335: Oliveira vs. Lopes",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-13T03:00:00+00:00",
 "title": "UFC 335: Oliveira vs. Lopes",
 "verified": true
@@ -6280,28 +6207,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: Washington Capitals at Colorado Avalanche at 12/12/2026 8:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/4997.ts": {
-"base": "NHL: DALLAS STARS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Blues App",
-"BN+",
-"Prime Video (Local)"
-],
-"confidence": 98,
-"event_id": "401892918",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: St. Louis Blues at Dallas Stars at 12/12/2026 7:00 PM CT",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/5001.ts": {
@@ -6368,28 +6273,6 @@
 "title": "Next game: Nashville Predators at Seattle Kraken at 12/12/2026 9:00 PM CT",
 "verified": true
 },
-"https://vt-ip.vodep39240327.workers.dev/5013.ts": {
-"base": "NHL: ST LOUIS BLUES 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Blues App",
-"BN+",
-"Prime Video (Local)"
-],
-"confidence": 98,
-"event_id": "401892918",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: St. Louis Blues at Dallas Stars at 12/12/2026 7:00 PM CT",
-"verified": true
-},
 "https://vt-ip.vodep39240327.workers.dev/5017.ts": {
 "base": "NHL: VANCOUVER CANUCKS 4K",
 "broadcast_match": "",
@@ -6453,23 +6336,6 @@
 "title": "Next game: Atlanta Hawks at Portland Trail Blazers at 12/12/2026 9:00 PM CT",
 "verified": true
 },
-"https://vt-ip.vodep39240327.workers.dev/5058.ts": {
-"base": "NBA: CLEVELAND CAVALIERS 4K",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910093",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Golden State Warriors at Cleveland Cavaliers at 12/12/2026 7:00 PM CT",
-"verified": true
-},
 "https://vt-ip.vodep39240327.workers.dev/5060.ts": {
 "base": "NBA: DENVER NUGGETS 4K",
 "broadcast_match": "",
@@ -6488,42 +6354,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: Denver Nuggets at Utah Jazz at 12/12/2026 8:30 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5062.ts": {
-"base": "NBA: GOLDEN STATE WARRIORS 4K",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910093",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Golden State Warriors at Cleveland Cavaliers at 12/12/2026 7:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5068.ts": {
-"base": "NBA: MIAMI HEAT 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC"
-],
-"confidence": 98,
-"event_id": "401910094",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T01:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: New York Knicks at Miami Heat at 12/12/2026 7:30 PM CT",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/5070.ts": {
@@ -6545,25 +6375,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: Minnesota Timberwolves at Phoenix Suns at 12/12/2026 8:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5072.ts": {
-"base": "NBA: NEW YORK KNICKS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC"
-],
-"confidence": 98,
-"event_id": "401910094",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T01:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: New York Knicks at Miami Heat at 12/12/2026 7:30 PM CT",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/5076.ts": {
@@ -6690,28 +6501,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Vancouver Canucks at Los Angeles Kings",
-"verified": true
-},
-"https://webcast-origin.b-cdn.net/bcdn_token=sQeb6T1jYlM2jwuOX2VLTU-COfO8Zj_o9dK3p0I-3Ak&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHUYYNXvyblTyK3-UKHJFWe%2F&expires=1797120135/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHUYYNXvyblTyK3-UKHJFWe/104.m3u8": {
-"base": "[NHL] Blues vs Stars (WEBCAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Blues App",
-"BN+",
-"Prime Video (Local)"
-],
-"confidence": 98,
-"event_id": "401892918",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "St. Louis Blues at Dallas Stars",
 "verified": true
 }
 }

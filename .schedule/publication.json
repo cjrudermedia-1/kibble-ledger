@@ -1,22 +1,48 @@
 {
-  "channels": 7530,
-  "current_generic_guide_channels": 2493,
-  "current_guide_channels": 7530,
-  "current_real_guide_channels": 5037,
-  "event_description_channels": 219,
-  "event_description_known_start_channels": 215,
-  "event_description_programmes": 352,
-  "event_description_unmatched_channels": 77,
+  "channels": 7512,
+  "current_generic_guide_channels": 2543,
+  "current_guide_channels": 7512,
+  "current_real_guide_channels": 4969,
+  "event_description_channels": 209,
+  "event_description_known_start_channels": 205,
+  "event_description_programmes": 284,
+  "event_description_unmatched_channels": 64,
   "guide_built_at": "2026-12-12T20:04:18+00:00",
-  "guide_bytes": 27629053,
-  "guide_channels": 8165,
-  "guide_commit": "5604ee1008e63ffcacf199eb561b0aa0e0828fce",
-  "guide_sha256": "f0901b372ca06919fc2b6828525e990105422ec2aa0bc3f74862d8be6de7e0f8",
+  "guide_bytes": 27631455,
+  "guide_channels": 8226,
+  "guide_commit": "d70ab1aaac2609de46626a1ff7f94f64218b7641",
+  "guide_sha256": "0b989452866c566e1552b65f8406feaa8c284ff988d38361a74f93d748151b70",
   "invalid_intervals": 0,
-  "live_event_channels": 296,
+  "live_event_channels": 273,
   "overlaps": 0,
-  "playlist_sha256": "6df05d4acdfe7ecaf10d3544735a4a0d309a0decb7752457d4a413d129d497ff",
+  "playlist_sha256": "1455c4f1bd65fa679f144c54bf3434667d79c2bea23e0cfdd375279709389659",
   "priority_networks": [
+    {
+      "category_evidence": {
+        "canonical_name": "CW",
+        "category": "General TV Networks",
+        "confidence": 98,
+        "reason": "canonical alias: CW",
+        "review": false,
+        "source_group": "TV"
+      },
+      "current_real": true,
+      "current_stop": "2026-12-13T03:00:00+00:00",
+      "current_title": "Live: WWE NXT: Tables, Ladders & Chairs",
+      "generic_programmes": 14,
+      "group": "General TV Networks",
+      "guide_call_signs": [
+        "WGN"
+      ],
+      "guide_id": "WGN-DT.us_locals1",
+      "guide_method": "id",
+      "guide_source": "EPG doms9",
+      "guide_verified": true,
+      "id": "ch.d480ecde1499",
+      "name": "CW",
+      "real_programmes": 69,
+      "source_tvg_id": "WGN-DT.us_locals1"
+    },
     {
       "category_evidence": {
         "canonical_name": "FOX",
@@ -44,8 +70,8 @@
       "source_tvg_id": "WFXT-DT.us_locals1"
     }
   ],
-  "programmes": 602061,
-  "real_guide_channels": 5055,
-  "source_commit": "e0962c0f770bd8224c275411dc3cdb29fd9aed62",
-  "verified_at": "2026-12-13T01:03:32.578814+00:00"
+  "programmes": 606808,
+  "real_guide_channels": 5021,
+  "source_commit": "7401ad0d9e0a8dc94fba11f75d461e2501c13aed",
+  "verified_at": "2026-12-13T02:01:33.421485+00:00"
 }

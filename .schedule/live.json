@@ -1,40 +1,6 @@
 {
-"http://193.47.62.41/hls/Y444AA.m3u8": {
-"base": "[NBA Basketball] Washington Wizards vs Charlotte Hornets (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910091",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Charlotte Hornets at Washington Wizards",
-"verified": false
-},
-"http://193.47.62.41/hls/Y444AAA.m3u8": {
-"base": "[NBA Basketball] Cleveland Cavaliers vs Golden State Warriors (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910093",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Golden State Warriors at Cleveland Cavaliers",
-"verified": true
-},
 "http://193.47.62.41/hls/Y444AAAA.m3u8": {
-"base": "[NBA Basketball] Phoenix Suns vs Minnesota Timberwolves (FAWA)",
+"base": "[NBA Basketball] Phoenix Suns vs Minnesota Timberwolves 1 (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [
 "Suns Live",
@@ -54,25 +20,28 @@
 "title": "Minnesota Timberwolves at Phoenix Suns",
 "verified": true
 },
-"http://193.47.62.59/hls/J666.m3u8": {
-"base": "[NBA Basketball] Philadelphia 76ers vs Orlando Magic (FAWA)",
+"http://193.47.62.41/hls/Y444AAAAA.m3u8": {
+"base": "[NBA Basketball] Portland Trail Blazers vs Atlanta Hawks 1 (FAWA)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"KUNP 16",
+"BlazerVision"
+],
 "confidence": 98,
-"event_id": "401910092",
+"event_id": "401910097",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T00:30:00+00:00",
-"status": "completed",
+"start": "2026-12-13T03:00:00+00:00",
+"status": "in_progress",
 "stop": "",
-"title": "Orlando Magic at Philadelphia 76ers",
-"verified": false
+"title": "Atlanta Hawks at Portland Trail Blazers",
+"verified": true
 },
 "http://193.47.62.59/hls/J666A.m3u8": {
-"base": "[NBA Basketball] Miami Heat vs New York Knicks (FAWA)",
+"base": "[NBA Basketball] Miami Heat vs New York Knicks 1 (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ABC"
@@ -91,7 +60,7 @@
 "verified": true
 },
 "http://193.47.62.59/hls/J666AA.m3u8": {
-"base": "[NBA Basketball] Utah Jazz vs Denver Nuggets (FAWA)",
+"base": "[NBA Basketball] Utah Jazz vs Denver Nuggets 1 (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [
 "KJZZ-TV",
@@ -127,25 +96,6 @@
 "status": "upcoming",
 "stop": "2026-12-13T15:25:00+00:00",
 "title": "FC Groningen vs. Feyenoord",
-"verified": true
-},
-"http://38.250.174.39:8199/play/a03i/index.m3u8": {
-"base": "ESPN 4 Latin America (1080p)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC"
-],
-"confidence": 98,
-"event_id": "401910094",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T01:30:00+00:00",
-"programme_title": "New York Knicks vs. Miami Heat",
-"start": "2026-12-13T01:30:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-13T04:00:00+00:00",
-"title": "New York Knicks vs. Miami Heat",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/102248.ts": {
@@ -375,23 +325,6 @@
 "title": "Denver Nuggets @ Utah Jazz",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40076.ts": {
-"base": "Cleveland Cavaliers (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910093",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T01:00:00+00:00",
-"programme_title": "Golden State Warriors @ Cleveland Cavaliers",
-"start": "2026-12-13T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-13T04:30:00+00:00",
-"title": "Golden State Warriors @ Cleveland Cavaliers",
-"verified": true
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40087.ts": {
 "base": "Miami Heat (PXM)\u24e7",
 "broadcast_match": "",
@@ -409,23 +342,6 @@
 "status": "in_progress",
 "stop": "2026-12-13T05:00:00+00:00",
 "title": "New York Knicks @ Miami Heat",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40088.ts": {
-"base": "Golden State Warriors (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910093",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T01:00:00+00:00",
-"programme_title": "Golden State Warriors @ Cleveland Cavaliers",
-"start": "2026-12-13T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-13T04:30:00+00:00",
-"title": "Golden State Warriors @ Cleveland Cavaliers",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40089.ts": {
@@ -542,26 +458,86 @@
 "title": "NHL: Nashville Predators at Seattle Kraken",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/91798.ts": {
-"base": "Super Sports CH 458\u24e7",
+"https://admin2.formaturamaxi.com.br/mlb10.m3u8": {
+"base": "New York Knicks vs Miami Heat - Dec 12 (7:30 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ABC"
+],
+"confidence": 98,
+"event_id": "401910094",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T01:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "New York Knicks at Miami Heat",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/nba6.m3u8": {
+"base": "Minnesota Timberwolves vs Phoenix Suns - Dec 12 (8:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Suns Live",
+"Arizona's Family 3TV",
+"DAZN MIN"
+],
+"confidence": 98,
+"event_id": "401910095",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T02:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Minnesota Timberwolves at Phoenix Suns",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/nba7.m3u8": {
+"base": "Denver Nuggets vs Utah Jazz - Dec 12 (8:30 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"KJZZ-TV",
+"Jazz+"
+],
+"confidence": 98,
+"event_id": "401910096",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T02:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Denver Nuggets at Utah Jazz",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/nhl13.m3u8": {
+"base": "Nashville Predators vs Seattle Kraken - Dec 12 (9:00 PM CT)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+",
-"Blues App",
-"BN+",
+"Scripps Sports",
+"KONG",
 "Prime Video (Local)"
 ],
 "confidence": 98,
-"event_id": "401892918",
-"feed": false,
+"event_id": "401892921",
+"feed": true,
 "label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T01:00:00+00:00",
-"programme_title": "NHL: St. Louis Blues at Dallas Stars",
-"start": "2026-12-13T01:00:00+00:00",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T03:00:00+00:00",
 "status": "in_progress",
-"stop": "2026-12-13T04:30:00+00:00",
-"title": "NHL: St. Louis Blues at Dallas Stars",
+"stop": "",
+"title": "Nashville Predators at Seattle Kraken",
 "verified": true
 },
 "https://candyshop.st/live3/tv401892919/index.m3u8?st=QptUOG50mPCBCyY5_wSi3Q&e=1797136211": {
@@ -587,23 +563,6 @@
 "title": "Washington Capitals at Colorado Avalanche",
 "verified": true
 },
-"https://candyshop.st/live3/tv401910093/index.m3u8?st=U2cY5ajcq7LidqHBEw-ZHg&e=1797132608": {
-"base": "[NBA] Golden State Warriors vs Cleveland Cavaliers | English (STRMGATE)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910093",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Golden State Warriors at Cleveland Cavaliers",
-"verified": true
-},
 "https://candyshop.st/live3/tv401910096/index.m3u8?st=h19uNvZcoEFrUBGZQ7-4vQ&e=1797138007": {
 "base": "[NBA] Denver Nuggets vs Utah Jazz | English (STRMGATE)",
 "broadcast_match": "",
@@ -624,159 +583,6 @@
 "title": "Denver Nuggets at Utah Jazz",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62482/load-playlist": {
-"base": "[NHL] Buffalo Sabres vs Anaheim Ducks (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892913",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Anaheim Ducks at Buffalo Sabres",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62483/load-playlist": {
-"base": "[NHL] Detroit Red Wings vs Florida Panthers (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892916",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Florida Panthers at Detroit Red Wings",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62484/load-playlist": {
-"base": "[NCAA Men] Missouri vs Nebraska (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401921690",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Missouri Tigers at Nebraska Cornhuskers",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62485/load-playlist": {
-"base": "[NHL] Toronto Maple Leafs vs Vegas Golden Knights (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892914",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Vegas Golden Knights at Toronto Maple Leafs",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62486/load-playlist": {
-"base": "[HD] Chicago Blackhawks vs Utah Mammoth \u2014 In Progress (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892917",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Utah Mammoth at Chicago Blackhawks",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62487/load-playlist": {
-"base": "[NHL] Chicago Blackhawks vs Utah Mammoth (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892917",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Utah Mammoth at Chicago Blackhawks",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62488/load-playlist": {
-"base": "[NBA] Washington Wizards vs Charlotte Hornets (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910091",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Charlotte Hornets at Washington Wizards",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62489/load-playlist": {
-"base": "[NHL] Ottawa Senators vs Edmonton Oilers (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892915",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Edmonton Oilers at Ottawa Senators",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62490/load-playlist": {
-"base": "[NBA] Philadelphia 76ers vs Orlando Magic (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910092",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T00:30:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Orlando Magic at Philadelphia 76ers",
-"verified": false
-},
 "https://chatgpt.hereisman.net/playlist/62492/load-playlist": {
 "base": "[NBA] Cleveland Cavaliers vs Golden State Warriors (iSTRMEAST)",
 "broadcast_match": "",
@@ -784,40 +590,35 @@
 "confidence": 98,
 "event_id": "401910093",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Golden State Warriors at Cleveland Cavaliers",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/62493/load-playlist": {
 "base": "[NHL] Dallas Stars vs St. Louis Blues (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Blues App",
-"BN+",
-"Prime Video (Local)"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401892918",
 "feed": true,
-"label": "Live: Hockey - NHL",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "St. Louis Blues at Dallas Stars",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/62495/load-playlist": {
-"base": "[HD] Phoenix Suns vs Minnesota Timberwolves \u2014 In Progress (Source 1)",
+"base": "[NBA] Phoenix Suns vs Minnesota Timberwolves (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "Suns Live",
@@ -838,7 +639,7 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62496/load-playlist": {
-"base": "[HD] Colorado Avalanche vs Washington Capitals \u2014 In Progress (Source 1)",
+"base": "[NHL] Colorado Avalanche vs Washington Capitals (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+",
@@ -860,26 +661,6 @@
 "title": "Washington Capitals at Colorado Avalanche",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62498/load-playlist": {
-"base": "[HD] Utah Jazz vs Denver Nuggets \u2014 In Progress (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"KJZZ-TV",
-"Jazz+"
-],
-"confidence": 98,
-"event_id": "401910096",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T02:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Denver Nuggets at Utah Jazz",
-"verified": true
-},
 "https://chatgpt.hereisman.net/playlist/62499/load-playlist": {
 "base": "[NBA] Miami Heat vs New York Knicks (iSTRMEAST)",
 "broadcast_match": "",
@@ -899,27 +680,47 @@
 "title": "New York Knicks at Miami Heat",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62501/load-playlist": {
-"base": "[HD] Miami Heat vs New York Knicks \u2014 In Progress (Source 1)",
+"https://chatgpt.hereisman.net/playlist/62502/load-playlist": {
+"base": "[NCAA Men] Creighton vs Gonzaga (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
-"ABC"
+"Fox"
 ],
 "confidence": 98,
-"event_id": "401910094",
+"event_id": "401909498",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T03:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Gonzaga Bulldogs at Creighton Bluejays",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62503/load-playlist": {
+"base": "[NBA] Portland Trail Blazers vs Atlanta Hawks (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"KUNP 16",
+"BlazerVision"
+],
+"confidence": 98,
+"event_id": "401910097",
 "feed": true,
 "label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T01:30:00+00:00",
+"start": "2026-12-13T03:00:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "New York Knicks at Miami Heat",
+"title": "Atlanta Hawks at Portland Trail Blazers",
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62504/load-playlist": {
-"base": "[HD] Los Angeles Kings vs Vancouver Canucks \u2014 9:00 PM CT Dec 12 (Source 1)",
+"base": "[NHL] Los Angeles Kings vs Vancouver Canucks (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+",
@@ -939,7 +740,7 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62505/load-playlist": {
-"base": "[HD] Seattle Kraken vs Nashville Predators \u2014 9:00 PM CT Dec 12 (Source 1)",
+"base": "[NHL] Seattle Kraken vs Nashville Predators (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+",
@@ -963,21 +764,19 @@
 "https://chatgpt.hereisman.net/playlist/62506/load-playlist": {
 "base": "[HD] Connecticut Huskies vs Kansas Jayhawks \u2014 In Progress (Source 1)",
 "broadcast_match": "",
-"broadcast_networks": [
-"Fox"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401909792",
 "feed": true,
-"label": "Live: Basketball - College Basketball",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Kansas Jayhawks at UConn Huskies",
-"verified": true
+"verified": false
 },
 "https://edge.candyshop.st/live3/tv401910094/index.m3u8?st=ryxHcLwkrXWbYgO_aLxKtQ&e=1797134407": {
 "base": "[NBA] New York Knicks vs Miami Heat | English (STRMGATE)",
@@ -998,45 +797,6 @@
 "title": "New York Knicks at Miami Heat",
 "verified": true
 },
-"https://edge1.candyshop.st/live3/tv401892918/index.m3u8?st=A0q07WKF2Cb1LFUrIA6tfg&e=1797132607": {
-"base": "[NHL] St. Louis Blues vs Dallas Stars | English (STRMGATE)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Blues App",
-"BN+",
-"Prime Video (Local)"
-],
-"confidence": 98,
-"event_id": "401892918",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "St. Louis Blues at Dallas Stars",
-"verified": true
-},
-"https://edge1.candyshop.st/live3/tv401910092/index.m3u8?st=N7mokwebZFRj2HBmTjAr4w&e=1797130807": {
-"base": "[NBA] Orlando Magic vs Philadelphia 76ers | English (STRMGATE)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910092",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T00:30:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Orlando Magic at Philadelphia 76ers",
-"verified": false
-},
 "https://edge1.candyshop.st/live3/tv401910095/index.m3u8?st=gVke2kZ1xkO17ZQcz6FuIw&e=1797136212": {
 "base": "[NBA] Minnesota Timberwolves vs Phoenix Suns | English (STRMGATE)",
 "broadcast_match": "",
@@ -1056,6 +816,87 @@
 "status": "in_progress",
 "stop": "",
 "title": "Minnesota Timberwolves at Phoenix Suns",
+"verified": true
+},
+"https://edge2.candyshop.st/live3/tv401892920/index.m3u8?st=uD3wwWh_A-O78PSVUTWtOQ&e=1797139810": {
+"base": "[NHL] Vancouver Canucks vs Los Angeles Kings | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"ABTV"
+],
+"confidence": 98,
+"event_id": "401892920",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T03:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Vancouver Canucks at Los Angeles Kings",
+"verified": true
+},
+"https://edge2.candyshop.st/live3/tv401910097/index.m3u8?st=Ddvt7VXLlg1e7W9PzdLQkg&e=1797139812": {
+"base": "[NBA] Atlanta Hawks vs Portland Trail Blazers | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [
+"KUNP 16",
+"BlazerVision"
+],
+"confidence": 98,
+"event_id": "401910097",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T03:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Atlanta Hawks at Portland Trail Blazers",
+"verified": true
+},
+"https://edge3.candyshop.st/live3/tv401892921/index.m3u8?st=yTCrui08bF_leuDggpxykA&e=1797139811": {
+"base": "[NHL] Nashville Predators vs Seattle Kraken | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"Scripps Sports",
+"KONG",
+"Prime Video (Local)"
+],
+"confidence": 98,
+"event_id": "401892921",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T03:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Nashville Predators at Seattle Kraken",
+"verified": true
+},
+"https://khala.futvivosk.com/global/disney11/index.m3u8?token=8ffd71cacbc80c9856304e538ac12dcaa15d5be4-8f-1797166807-1797112807": {
+"base": "[Eredivisie] AZ Alkmaar vs NEC Nijmegen | Disney + (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401875519",
+"feed": true,
+"label": "Live: Soccer - Eredivisie",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T15:45:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "NEC Nijmegen at AZ Alkmaar",
 "verified": true
 },
 "https://khala.futvivosk.com/global/disney2/index.m3u8?token=58dbe0b97546ce8dfe772d5b40c8d968f2d4d82b-98-1797166808-1797112808": {
@@ -1251,7 +1092,7 @@
 "verified": true
 },
 "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/1133cba8-e4b2-4aa6-8e7f-f9293203c9b4/master.m3u8": {
-"base": "Utah Jazz vs Denver Nuggets - CH 2 [9:30 PM CT]",
+"base": "[NBA Basketball] Utah Jazz vs Denver Nuggets 2 (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [
 "KJZZ-TV",
@@ -1270,25 +1111,8 @@
 "title": "Denver Nuggets at Utah Jazz",
 "verified": true
 },
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/12590f02-bfe5-42ed-970f-c8b3130b1dc0/master.m3u8": {
-"base": "[NHL Hockey] Ottawa Senators vs Edmonton Oilers (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892915",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Edmonton Oilers at Ottawa Senators",
-"verified": false
-},
 "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/1683a722-ab53-4a79-a490-a2adad2989b0/master.m3u8": {
-"base": "Miami Heat vs New York Knicks - CH 2 [8:30 PM CT]",
+"base": "[NBA Basketball] Miami Heat vs New York Knicks 2 (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ABC"
@@ -1329,47 +1153,28 @@
 "title": "Washington Capitals at Colorado Avalanche",
 "verified": true
 },
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/4b569dee-8642-494f-99e8-aed6c91d9bf2/master.m3u8": {
-"base": "Cleveland Cavaliers vs Golden State Warriors - CH 2 [8:00 PM CT]",
+"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3d1b1030-d929-4876-98ce-977ed2381b50/master.m3u8": {
+"base": "[NBA Basketball] Portland Trail Blazers vs Atlanta Hawks 2 (FAWA)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"KUNP 16",
+"BlazerVision"
+],
 "confidence": 98,
-"event_id": "401910093",
+"event_id": "401910097",
 "feed": true,
 "label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T01:00:00+00:00",
+"start": "2026-12-13T03:00:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "Golden State Warriors at Cleveland Cavaliers",
-"verified": true
-},
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/4ca2cfcc-d9a8-433e-bbe0-45af44f661a0/master.m3u8": {
-"base": "[NHL Hockey] Dallas Stars vs St Louis Blues (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Blues App",
-"BN+",
-"Prime Video (Local)"
-],
-"confidence": 98,
-"event_id": "401892918",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "St. Louis Blues at Dallas Stars",
+"title": "Atlanta Hawks at Portland Trail Blazers",
 "verified": true
 },
 "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/561827eb-6d43-40a5-86ca-f3c95a17afc9/master.m3u8": {
-"base": "Phoenix Suns vs Minnesota Timberwolves - CH 2 [9:00 PM CT]",
+"base": "[NBA Basketball] Phoenix Suns vs Minnesota Timberwolves 2 (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [
 "Suns Live",
@@ -1389,90 +1194,47 @@
 "title": "Minnesota Timberwolves at Phoenix Suns",
 "verified": true
 },
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/86ed29ed-0a84-4cd1-a3bb-4d999e5add4d/master.m3u8": {
-"base": "[NHL Hockey] Toronto Maple Leafs vs Vegas Golden Knights (FAWA)",
+"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/6b140df0-f0a9-4425-95b6-83c58d049eeb/master.m3u8": {
+"base": "[NHL Hockey] Los Angeles Kings vs Vancouver Canucks (FAWA)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"ESPN+",
+"ABTV"
+],
 "confidence": 98,
-"event_id": "401892914",
+"event_id": "401892920",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Hockey - NHL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T00:00:00+00:00",
-"status": "completed",
+"start": "2026-12-13T03:00:00+00:00",
+"status": "in_progress",
 "stop": "",
-"title": "Vegas Golden Knights at Toronto Maple Leafs",
-"verified": false
+"title": "Vancouver Canucks at Los Angeles Kings",
+"verified": true
 },
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/a9affc8e-056f-4f67-8323-75615a9be044/master.m3u8": {
-"base": "[NBA Basketball] Washington Wizards vs Charlotte Hornets 2 (FAWA)",
+"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/72bccf41-90a4-4ce8-b47c-ad4acc0385ff/master.m3u8": {
+"base": "[NHL Hockey] Seattle Kraken vs Nashville Predators (FAWA)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"ESPN+",
+"Scripps Sports",
+"KONG",
+"Prime Video (Local)"
+],
 "confidence": 98,
-"event_id": "401910091",
+"event_id": "401892921",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Hockey - NHL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T00:00:00+00:00",
-"status": "completed",
+"start": "2026-12-13T03:00:00+00:00",
+"status": "in_progress",
 "stop": "",
-"title": "Charlotte Hornets at Washington Wizards",
-"verified": false
-},
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/d577f713-5198-41b7-abeb-9b98c39c5eb3/master.m3u8": {
-"base": "[NHL Hockey] Buffalo Sabres vs Anaheim Ducks (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892913",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Anaheim Ducks at Buffalo Sabres",
-"verified": false
-},
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/f25f5eed-b571-4265-bd5b-4b214ff470ce/master.m3u8": {
-"base": "[NHL Hockey] Detroit Red Wings vs Florida Panthers (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892916",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Florida Panthers at Detroit Red Wings",
-"verified": false
-},
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/f3b55b19-56b8-4ef3-b2ba-29d6ee17ac87/master.m3u8": {
-"base": "[NHL Hockey] Chicago Blackhawks vs Utah Mammoth (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892917",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Utah Mammoth at Chicago Blackhawks",
-"verified": false
+"title": "Nashville Predators at Seattle Kraken",
+"verified": true
 },
 "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs": {
 "base": "21:00 13/12 Arsenal vs Bournemouth | Bong da | Premier League | BLV BLV Kho Coc | Main",
@@ -1519,15 +1281,15 @@
 "confidence": 98,
 "event_id": "401910093",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T01:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Golden State Warriors at Cleveland Cavaliers",
-"verified": true
+"verified": false
 },
 "https://node-025d151e.mlb9.com/6b1e6ca8.9cf287dei5c3b601d.1e0ff.623aa579/free.live.nba/master.m3u8": {
 "base": "[NBA] Minnesota Timberwolves vs Phoenix Suns (MP66)",
@@ -1550,77 +1312,84 @@
 "title": "Minnesota Timberwolves at Phoenix Suns",
 "verified": true
 },
-"https://node-88894cb5.mlb9.com/6b1e65a4.5dbf9373i5c3b601d.1e7f4.80d19bfc/free.live.sportsnet/master.m3u8": {
-"base": "[NHL] St. Louis Blues vs Dallas Stars (MP66)",
+"https://node-025d151e.mlb9.com/6b1e73b0.1956efcdi5c3b601d.1e7f5.ba54df33/free.live.sportsnet/master.m3u8": {
+"base": "[NHL] Washington Capitals vs Colorado Avalanche (MP66)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+",
-"Blues App",
-"BN+",
-"Prime Video (Local)"
+"MNMT2",
+"MNMT",
+"Altitude 2 Sports",
+"KTVD-TV (My20)"
 ],
 "confidence": 98,
-"event_id": "401892918",
+"event_id": "401892919",
 "feed": true,
 "label": "Live: Hockey - NHL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T01:00:00+00:00",
+"start": "2026-12-13T02:00:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "St. Louis Blues at Dallas Stars",
+"title": "Washington Capitals at Colorado Avalanche",
 "verified": true
 },
-"https://node-8bba18be.mlb9.com/6b1e5790.a17e79d8i5c3b601d.1e7f1.d4b62fc9/free.live.sportsnet/master.m3u8": {
-"base": "[NHL] Vegas Golden Knights vs Toronto Maple Leafs (MP66)",
+"https://node-025d151e.mlb9.com/6b1e7ab8.4e728c5bi5c3b601d.1e108.81f83ea1/free.live.nba/master.m3u8": {
+"base": "[NBA] Atlanta Hawks vs Portland Trail Blazers (MP66)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"KUNP 16",
+"BlazerVision"
+],
 "confidence": 98,
-"event_id": "401892914",
+"event_id": "401910097",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T00:00:00+00:00",
-"status": "completed",
+"start": "2026-12-13T03:00:00+00:00",
+"status": "in_progress",
 "stop": "",
-"title": "Vegas Golden Knights at Toronto Maple Leafs",
-"verified": false
+"title": "Atlanta Hawks at Portland Trail Blazers",
+"verified": true
 },
-"https://node-8bba18be.mlb9.com/6b1e5790.d8f55985i5c3b601d.1e7ef.0186485a/free.live.sportsnet/master.m3u8": {
-"base": "[NHL] Florida Panthers vs Detroit Red Wings (MP66)",
+"https://node-5d763f4c.mlb9.com/6b1e81c0.b8601720i5c3b601d.1e7f7.fe8ed37a/free.live.sportsnet/master.m3u8": {
+"base": "[NHL] Vancouver Canucks vs Los Angeles Kings (MP66)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"ESPN+",
+"ABTV"
+],
 "confidence": 98,
-"event_id": "401892916",
+"event_id": "401892920",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Hockey - NHL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T00:00:00+00:00",
-"status": "completed",
+"start": "2026-12-13T03:00:00+00:00",
+"status": "in_progress",
 "stop": "",
-"title": "Florida Panthers at Detroit Red Wings",
-"verified": false
+"title": "Vancouver Canucks at Los Angeles Kings",
+"verified": true
 },
-"https://node-d1d6a0d2.mlb9.com/6b1e5088.57d18f4di5c3b601d.1e1c7.ea0ed543/free.live.nba/master.m3u8": {
-"base": "[NBA] Charlotte Hornets vs Washington Wizards (MP66)",
+"https://node-88894cb5.mlb9.com/6b1e65a4.5dbf9373i5c3b601d.1e7f4.80d19bfc/free.live.sportsnet/master.m3u8": {
+"base": "[NHL] St. Louis Blues vs Dallas Stars (MP66)",
 "broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 98,
-"event_id": "401910091",
+"event_id": "401892918",
 "feed": true,
 "label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T00:00:00+00:00",
+"start": "2026-12-13T01:00:00+00:00",
 "status": "completed",
 "stop": "",
-"title": "Charlotte Hornets at Washington Wizards",
+"title": "St. Louis Blues at Dallas Stars",
 "verified": false
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/4221": {
@@ -1640,26 +1409,6 @@
 "status": "upcoming",
 "stop": "2026-12-13T15:30:00+00:00",
 "title": "FC Groningen vs. Feyenoord",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/509712": {
-"base": "NHL Los Angeles Kings",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"ABTV"
-],
-"confidence": 98,
-"event_id": "401892920",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T03:00:00+00:00",
-"programme_title": "Vancouver Canucks at Los Angeles Kings",
-"start": "2026-12-13T03:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-13T05:30:00+00:00",
-"title": "Vancouver Canucks at Los Angeles Kings",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/509726": {
@@ -1703,23 +1452,6 @@
 "status": "in_progress",
 "stop": "2026-12-13T06:30:00+00:00",
 "title": "Atlanta Hawks @ Portland Trail Blazers",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89065": {
-"base": "[NBA] CLEVELAND CAVALIERS",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910093",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T01:00:00+00:00",
-"programme_title": "Golden State Warriors @ Cleveland Cavaliers",
-"start": "2026-12-13T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-13T04:30:00+00:00",
-"title": "Golden State Warriors @ Cleveland Cavaliers",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89067": {
@@ -1862,23 +1594,6 @@
 "title": "Denver Nuggets @ Utah Jazz",
 "verified": true
 },
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/92887": {
-"base": "[NBA] GOLDEN STATE WARRIORS",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910093",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T01:00:00+00:00",
-"programme_title": "Golden State Warriors @ Cleveland Cavaliers",
-"start": "2026-12-13T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-13T04:30:00+00:00",
-"title": "Golden State Warriors @ Cleveland Cavaliers",
-"verified": true
-},
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/4221": {
 "base": "ESPN 2 HD MX",
 "broadcast_match": "",
@@ -1896,63 +1611,6 @@
 "status": "upcoming",
 "stop": "2026-12-13T15:30:00+00:00",
 "title": "FC Groningen vs. Feyenoord",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89060": {
-"base": "NBA Atlanta Hawks",
-"broadcast_match": "",
-"broadcast_networks": [
-"KUNP 16",
-"BlazerVision"
-],
-"confidence": 98,
-"event_id": "401910097",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T03:00:00+00:00",
-"programme_title": "Atlanta Hawks @ Portland Trail Blazers",
-"start": "2026-12-13T03:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-13T06:30:00+00:00",
-"title": "Atlanta Hawks @ Portland Trail Blazers",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89065": {
-"base": "NBA Cleveland Cavaliers",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910093",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T01:00:00+00:00",
-"programme_title": "Golden State Warriors @ Cleveland Cavaliers",
-"start": "2026-12-13T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-13T04:30:00+00:00",
-"title": "Golden State Warriors @ Cleveland Cavaliers",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89067": {
-"base": "NBA Denver Nuggets",
-"broadcast_match": "",
-"broadcast_networks": [
-"KJZZ-TV",
-"Jazz+"
-],
-"confidence": 98,
-"event_id": "401910096",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T02:30:00+00:00",
-"programme_title": "Denver Nuggets @ Utah Jazz",
-"start": "2026-12-13T02:30:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-13T06:00:00+00:00",
-"title": "Denver Nuggets @ Utah Jazz",
 "verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89074": {
@@ -2075,21 +1733,24 @@
 "title": "Denver Nuggets @ Utah Jazz",
 "verified": true
 },
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/92887": {
-"base": "NBA Golden State Warriors",
+"https://tedesco.formaturamaxi.com.br/nba8.m3u8": {
+"base": "Atlanta Hawks vs Portland Trail Blazers - Dec 12 (9:00 PM CT)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"KUNP 16",
+"BlazerVision"
+],
 "confidence": 98,
-"event_id": "401910093",
-"feed": false,
+"event_id": "401910097",
+"feed": true,
 "label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T01:00:00+00:00",
-"programme_title": "Golden State Warriors @ Cleveland Cavaliers",
-"start": "2026-12-13T01:00:00+00:00",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T03:00:00+00:00",
 "status": "in_progress",
-"stop": "2026-12-13T04:30:00+00:00",
-"title": "Golden State Warriors @ Cleveland Cavaliers",
+"stop": "",
+"title": "Atlanta Hawks at Portland Trail Blazers",
 "verified": true
 }
 }

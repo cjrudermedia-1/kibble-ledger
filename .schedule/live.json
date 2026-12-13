@@ -1,21 +1,53 @@
 {
-"http://193.47.62.50/hls/K888AAAA.m3u8": {
-"base": "Lazio vs AS Roma - CH 1 [6:30 AM CT]",
+"http://193.47.62.44/hls/M777AAA.m3u8": {
+"base": "Bochum vs Heidenheim [7:30 AM CT]",
 "broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
+"broadcast_networks": [],
 "confidence": 98,
-"event_id": "401875007",
+"event_id": "401885028",
 "feed": true,
-"label": "Live: Soccer - Serie A",
+"label": "Live: Soccer - 2. Bundesliga",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T11:30:00+00:00",
+"start": "2026-12-13T12:30:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "AS Roma at Lazio",
+"title": "1. FC Heidenheim 1846 at VfL Bochum",
+"verified": true
+},
+"http://193.47.62.44/hls/M777AAAAQ.m3u8": {
+"base": "Greuther Furth vs Wolfsburg [7:30 AM CT]",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401885022",
+"feed": true,
+"label": "Live: Soccer - 2. Bundesliga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T12:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "VfL Wolfsburg at SpVgg Greuther F\u00fcrth",
+"verified": true
+},
+"http://193.47.62.44/hls/M777AAAAQQ.m3u8": {
+"base": "VfL Osnabruck vs FC St Pauli [7:30 AM CT]",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401885021",
+"feed": true,
+"label": "Live: Soccer - 2. Bundesliga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T12:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "St. Pauli at VfL Osnabruck",
 "verified": true
 },
 "http://38.250.174.39:8199/play/a01l/index.m3u8": {
@@ -290,19 +322,22 @@
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40069.ts": {
 "base": "San Antonio Spurs (PXM)\u24e7",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"DAZN SAS",
+"ClipperVision"
+],
 "confidence": 98,
-"event_id": "401909456",
+"event_id": "401910102",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Basketball - NBA",
 "method": "schedule + guide",
-"programme_start": "2026-12-12T01:00:00+00:00",
-"programme_title": "San Antonio Spurs @ Boston Celtics",
-"start": "2026-12-12T01:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-12T04:30:00+00:00",
-"title": "San Antonio Spurs @ Boston Celtics",
-"verified": false
+"programme_start": "2026-12-14T00:00:00+00:00",
+"programme_title": "LA Clippers @ San Antonio Spurs",
+"start": "2026-12-14T00:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-14T03:30:00+00:00",
+"title": "LA Clippers @ San Antonio Spurs",
+"verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40077.ts": {
 "base": "Chicago Bulls (PXM)\u24e7",
@@ -338,6 +373,26 @@
 "status": "upcoming",
 "stop": "2026-12-13T23:30:00+00:00",
 "title": "Boston Celtics @ Brooklyn Nets",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40082.ts": {
+"base": "Los Angeles Clippers (PXM)\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN SAS",
+"ClipperVision"
+],
+"confidence": 98,
+"event_id": "401910102",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-14T00:00:00+00:00",
+"programme_title": "LA Clippers @ San Antonio Spurs",
+"start": "2026-12-14T00:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-14T03:30:00+00:00",
+"title": "LA Clippers @ San Antonio Spurs",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40083.ts": {
@@ -1213,6 +1268,26 @@
 "title": "AFC Bournemouth at Arsenal",
 "verified": true
 },
+"https://admin2.formaturamaxi.com.br/mlb10.m3u8": {
+"base": "Los Angeles Clippers vs San Antonio Spurs - Dec 13 (6:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN SAS",
+"ClipperVision"
+],
+"confidence": 98,
+"event_id": "401910102",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "LA Clippers at San Antonio Spurs",
+"verified": true
+},
 "https://admin2.formaturamaxi.com.br/nba3.m3u8": {
 "base": "Detroit Pistons vs Indiana Pacers - Dec 13 (4:00 PM CT)",
 "broadcast_match": "",
@@ -1306,6 +1381,50 @@
 "title": "Indianapolis Colts at Philadelphia Eagles",
 "verified": true
 },
+"https://admin2.formaturamaxi.com.br/nhl3.m3u8": {
+"base": "Anaheim Ducks vs Toronto Maple Leafs - Dec 13 (6:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"KCOP",
+"Prime Video (Local)",
+"Fox 11 Plus"
+],
+"confidence": 98,
+"event_id": "401892924",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Anaheim Ducks at Toronto Maple Leafs",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/nhl4.m3u8": {
+"base": "Tampa Bay Lightning vs St. Louis Blues - Dec 13 (7:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"The Spot - MTN",
+"Blues App",
+"BN+"
+],
+"confidence": 98,
+"event_id": "401892925",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Tampa Bay Lightning at St. Louis Blues",
+"verified": true
+},
 "https://admin2.formaturamaxi.com.br/one.m3u8": {
 "base": "Mainz 05 vs Freiburg - Dec 13 (8:30 AM CT)",
 "broadcast_match": "",
@@ -1382,6 +1501,63 @@
 "title": "Los Angeles Rams vs. San Francisco 49ers NFL Football In-Game Live Gameday",
 "verified": true
 },
+"https://cdnhls.xbdbotv.live/live/MTk3MTM0NzI6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2Om5lZWVxdDlpeXI4aTg0eGdqeHR6emJjYQ/index.m3u8": {
+"base": "18:30 13/12 [ - ] Lazio vs AS Roma [VDQG Y] [HLS]",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401875007",
+"feed": true,
+"label": "Live: Soccer - Serie A",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T11:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "AS Roma at Lazio",
+"verified": true
+},
+"https://cdnhls.xbdbotv.live/live/MTk3MTM0NzI6dWppY2ViaXFnN2Fmazdhendla3Q3azE3Oms4enMybms1Z2w3ZHdvcjY4OG9ybWI0YQ/index.m3u8": {
+"base": "18:30 13/12 [ - ] Lazio vs AS Roma [VDQG Y] [HLS]",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401875007",
+"feed": true,
+"label": "Live: Soccer - Serie A",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T11:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "AS Roma at Lazio",
+"verified": true
+},
+"https://cdnhls.xbdbotv.live/live/MTk3MTM0NzI6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOnJhdDBxbDQxdWc0eTN0amdwNTF6MGhndg/index.m3u8": {
+"base": "18:30 13/12 [ - ] Lazio vs AS Roma [VDQG Y] [HLS]",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401875007",
+"feed": true,
+"label": "Live: Soccer - Serie A",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T11:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "AS Roma at Lazio",
+"verified": true
+},
 "https://chatgpt.hereisman.net/playlist/62510/load-playlist": {
 "base": "[HD] Lazio vs AS Roma \u2014 In Progress (Source 1)",
 "broadcast_match": "",
@@ -1399,6 +1575,26 @@
 "status": "in_progress",
 "stop": "",
 "title": "AS Roma at Lazio",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62511/load-playlist": {
+"base": "[HD] Atl\u00e9tico Madrid vs Valencia \u2014 7:00 AM CT Dec 13 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN Deportes",
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882776",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T13:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Valencia at Atl\u00e9tico Madrid",
 "verified": true
 },
 "https://dbrb49pjoymg4.cloudfront.net/10001/99951586/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951586&ads.xumo_streamId=99951586&ads.channelId=99951586&ads.channelName=SportsGrid&ads.caid=SportsGrid&ads.csid=xumo_web_SportsGrid_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4520&ads.xumo_contentName=SportsGrid&ads.xumo_providerId=4520&ads.xumo_providerName=SportsGrid&ads.asnw=&ads.xumo_channelName=SportsGrid&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=5b777d92-eb76-4de4-90a8-48886d46d88f&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo": {
@@ -2035,6 +2231,26 @@
 "title": "Houston Rockets at Chicago Bulls",
 "verified": true
 },
+"https://khala.futvivosk.com/global/nba5/index.m3u8?token=54c3008901811894a5925cc845ac43c3f04e4517-69-1797166817-1797112817": {
+"base": "[NBA] Los Angeles Clippers vs San Antonio Spurs | NBA League Pass 5 (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN SAS",
+"ClipperVision"
+],
+"confidence": 98,
+"event_id": "401910102",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "LA Clippers at San Antonio Spurs",
+"verified": true
+},
 "https://khala.futvivosk.com/global/universo/index.m3u8?token=76c5dc07e5530d7ffea0e6dcfc215210ba73ad06-a4-1797166813-1797112813": {
 "base": "[Premier League] Coventry City vs Aston Villa | Universo (STRMXHD)",
 "broadcast_match": "",
@@ -2549,27 +2765,6 @@
 "title": "FC Groningen vs. Feyenoord",
 "verified": true
 },
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/509732": {
-"base": "NHL New York Rangers",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSG",
-"CBJNHL"
-],
-"confidence": 98,
-"event_id": "401892923",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T23:00:00+00:00",
-"programme_title": "Columbus Blue Jackets at New York Rangers",
-"start": "2026-12-13T23:00:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-14T01:30:00+00:00",
-"title": "Columbus Blue Jackets at New York Rangers",
-"verified": true
-},
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89079": {
 "base": "[NBA] OKLAHOMA CITY THUNDER",
 "broadcast_match": "",
@@ -2588,6 +2783,26 @@
 "status": "upcoming",
 "stop": "2026-12-14T00:00:00+00:00",
 "title": "Toronto Raptors @ Oklahoma City Thunder",
+"verified": true
+},
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89085": {
+"base": "[NBA] SAN ANTONIO SPURS",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN SAS",
+"ClipperVision"
+],
+"confidence": 98,
+"event_id": "401910102",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-14T00:00:00+00:00",
+"programme_title": "LA Clippers @ San Antonio Spurs",
+"start": "2026-12-14T00:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-14T03:30:00+00:00",
+"title": "LA Clippers @ San Antonio Spurs",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89086": {
@@ -3192,6 +3407,26 @@
 "title": "Toronto Raptors @ Oklahoma City Thunder",
 "verified": true
 },
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89085": {
+"base": "NBA San Antonio Spurs",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN SAS",
+"ClipperVision"
+],
+"confidence": 98,
+"event_id": "401910102",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-14T00:00:00+00:00",
+"programme_title": "LA Clippers @ San Antonio Spurs",
+"start": "2026-12-14T00:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-14T03:30:00+00:00",
+"title": "LA Clippers @ San Antonio Spurs",
+"verified": true
+},
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89086": {
 "base": "NBA Toronto Raptors",
 "broadcast_match": "",
@@ -3426,6 +3661,28 @@
 "title": "Indianapolis Colts at Philadelphia Eagles",
 "verified": true
 },
+"https://vt-ip.vodep39240327.workers.dev/4989.ts": {
+"base": "NHL: ANAHEIM DUCKS 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"KCOP",
+"Prime Video (Local)",
+"Fox 11 Plus"
+],
+"confidence": 98,
+"event_id": "401892924",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Anaheim Ducks at Toronto Maple Leafs at 12/13/2026 6:00 PM CT",
+"verified": true
+},
 "https://vt-ip.vodep39240327.workers.dev/4990.ts": {
 "base": "NHL: BOSTON BRUINS 4K",
 "broadcast_match": "",
@@ -3508,6 +3765,72 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: Columbus Blue Jackets at New York Rangers at 12/13/2026 5:00 PM CT",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/5013.ts": {
+"base": "NHL: ST LOUIS BLUES 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"The Spot - MTN",
+"Blues App",
+"BN+"
+],
+"confidence": 98,
+"event_id": "401892925",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Tampa Bay Lightning at St. Louis Blues at 12/13/2026 7:00 PM CT",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/5014.ts": {
+"base": "NHL: TAMPA BAY LIGHTNING",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"The Spot - MTN",
+"Blues App",
+"BN+"
+],
+"confidence": 98,
+"event_id": "401892925",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Tampa Bay Lightning at St. Louis Blues at 12/13/2026 7:00 PM CT",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/5015.ts": {
+"base": "NHL: TORONTO MAPLE LEAFS 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"KCOP",
+"Prime Video (Local)",
+"Fox 11 Plus"
+],
+"confidence": 98,
+"event_id": "401892924",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Anaheim Ducks at Toronto Maple Leafs at 12/13/2026 6:00 PM CT",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/5022.ts": {
@@ -4094,6 +4417,26 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: Toronto Raptors at Oklahoma City Thunder at 12/13/2026 2:30 PM CT",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/5079.ts": {
+"base": "NBA: SAN ANTONIO SPURS 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN SAS",
+"ClipperVision"
+],
+"confidence": 98,
+"event_id": "401910102",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: LA Clippers at San Antonio Spurs at 12/13/2026 6:00 PM CT",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/5080.ts": {

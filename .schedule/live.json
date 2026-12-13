@@ -1,38 +1,4 @@
 {
-"http://193.47.62.44/hls/F222A.m3u8": {
-"base": "[Italy Serie A] Napoli vs AC Milan 1 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401875028",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T19:45:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "AC Milan at Napoli",
-"verified": false
-},
-"http://193.47.62.44/hls/F222AA.m3u8": {
-"base": "[Ligue 1 France] Lyon vs Marseille (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401876368",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T19:45:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Marseille at Lyon",
-"verified": false
-},
 "http://193.47.62.44/hls/VGVGVGAAAA.m3u8": {
 "base": "[NBA Basketball] Indiana Pacers vs Detroit Pistons 1 (FAWA)",
 "broadcast_match": "",
@@ -47,7 +13,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T22:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Detroit Pistons at Indiana Pacers",
 "verified": true
@@ -55,21 +21,19 @@
 "http://193.47.62.47/hls/F222AAa.m3u8": {
 "base": "[NBA Basketball] Brooklyn Nets vs Boston Celtics (FAWA)",
 "broadcast_match": "",
-"broadcast_networks": [
-"DAZN (YES)"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401910098",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T20:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Boston Celtics at Brooklyn Nets",
-"verified": true
+"verified": false
 },
 "http://193.47.62.47/hls/F222AAaA.m3u8": {
 "base": "[Spanish Segunda Liga] Valladolid vs Tenerife (FAWA)",
@@ -88,59 +52,22 @@
 "title": "Tenerife at Real Valladolid",
 "verified": false
 },
-"http://193.47.62.47/hls/F222AAaAA.m3u8": {
-"base": "[Bolivia Division Profesional] Real Potosi vs Always Ready (FAWA)",
+"http://193.47.62.47/hls/F222AAaAAAA.m3u8": {
+"base": "[NBA Basketball] Oklahoma City Thunder vs Toronto Raptors (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 98,
-"event_id": "401938059",
+"event_id": "401910099",
 "feed": true,
 "label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T20:00:00+00:00",
+"start": "2026-12-13T20:30:00+00:00",
 "status": "completed",
 "stop": "",
-"title": "Always Ready at Real Potos\u00ed",
-"verified": false
-},
-"http://193.47.62.47/hls/F222AAaAAA.m3u8": {
-"base": "[Bolivia Division Profesional] SA Bulo Bulo vs Bolivar (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401938060",
-"feed": true,
-"label": "Live: Soccer - Bolivia Divisi\u00f3n Profesional",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T20:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Bol\u00edvar at San Antonio Bulo Bulo",
-"verified": true
-},
-"http://193.47.62.47/hls/F222AAaAAAA.m3u8": {
-"base": "[NBA Basketball] Oklahoma City Thunder vs Toronto Raptors (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [
-"KSBI",
-"Thunder App"
-],
-"confidence": 98,
-"event_id": "401910099",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T20:30:00+00:00",
-"status": "in_progress",
-"stop": "",
 "title": "Toronto Raptors at Oklahoma City Thunder",
-"verified": true
+"verified": false
 },
 "http://193.47.62.47/hls/KKKKA.m3u8": {
 "base": "[Portugal Primeira Liga] FC Porto vs Estrela (FAWA)",
@@ -149,15 +76,15 @@
 "confidence": 98,
 "event_id": "401885369",
 "feed": true,
-"label": "Live: Soccer - Primeira Liga",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T20:30:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Estrela at FC Porto",
-"verified": true
+"verified": false
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/102248.ts": {
 "base": "SKY Sport 2 NZ\u24e7",
@@ -290,25 +217,6 @@
 "title": "Los Angeles Rams vs. San Francisco 49ers NFL Football In-Game Live Gameday",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/37329.ts": {
-"base": "Boston Celtics (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN (YES)"
-],
-"confidence": 98,
-"event_id": "401910098",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T20:00:00+00:00",
-"programme_title": "Boston Celtics @ Brooklyn Nets",
-"start": "2026-12-13T20:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-13T23:30:00+00:00",
-"title": "Boston Celtics @ Brooklyn Nets",
-"verified": true
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/37346.ts": {
 "base": "New Orleans Pelicans (PXM)\u24e7",
 "broadcast_match": "",
@@ -327,46 +235,6 @@
 "status": "upcoming",
 "stop": "2026-12-14T05:30:00+00:00",
 "title": "New Orleans Pelicans @ Sacramento Kings",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/37348.ts": {
-"base": "Oklahoma City Thunder (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"KSBI",
-"Thunder App"
-],
-"confidence": 98,
-"event_id": "401910099",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T20:30:00+00:00",
-"programme_title": "Toronto Raptors @ Oklahoma City Thunder",
-"start": "2026-12-13T20:30:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-14T00:00:00+00:00",
-"title": "Toronto Raptors @ Oklahoma City Thunder",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40068.ts": {
-"base": "Toronto Raptors (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"KSBI",
-"Thunder App"
-],
-"confidence": 98,
-"event_id": "401910099",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T20:30:00+00:00",
-"programme_title": "Toronto Raptors @ Oklahoma City Thunder",
-"start": "2026-12-13T20:30:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-14T00:00:00+00:00",
-"title": "Toronto Raptors @ Oklahoma City Thunder",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40069.ts": {
@@ -421,28 +289,9 @@
 "programme_start": "2026-12-13T23:00:00+00:00",
 "programme_title": "Houston Rockets @ Chicago Bulls",
 "start": "2026-12-13T23:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T02:30:00+00:00",
 "title": "Houston Rockets @ Chicago Bulls",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40079.ts": {
-"base": "Brooklyn Nets (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN (YES)"
-],
-"confidence": 98,
-"event_id": "401910098",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T20:00:00+00:00",
-"programme_title": "Boston Celtics @ Brooklyn Nets",
-"start": "2026-12-13T20:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-13T23:30:00+00:00",
-"title": "Boston Celtics @ Brooklyn Nets",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40082.ts": {
@@ -479,7 +328,7 @@
 "programme_start": "2026-12-13T22:00:00+00:00",
 "programme_title": "Detroit Pistons @ Indiana Pacers",
 "start": "2026-12-13T22:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T01:30:00+00:00",
 "title": "Detroit Pistons @ Indiana Pacers",
 "verified": true
@@ -498,7 +347,7 @@
 "programme_start": "2026-12-13T22:00:00+00:00",
 "programme_title": "Detroit Pistons @ Indiana Pacers",
 "start": "2026-12-13T22:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T01:30:00+00:00",
 "title": "Detroit Pistons @ Indiana Pacers",
 "verified": true
@@ -783,7 +632,7 @@
 "programme_start": "2026-12-13T23:00:00+00:00",
 "programme_title": "NHL: Columbus Blue Jackets at New York Rangers",
 "start": "2026-12-13T23:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T02:30:00+00:00",
 "title": "NHL: Columbus Blue Jackets at New York Rangers",
 "verified": true
@@ -980,42 +829,6 @@
 "title": "Cruz Azul at Guadalajara",
 "verified": true
 },
-"https://93.domhsd.com/nba03/mono.m3u8?token=17d76a71d8c0c04fe03eecf7854fa8f38cbf1f8e-f2-1797203754-1797185754": {
-"base": "[NBA] Indiana Pacers vs Detroit Pistons 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN IND"
-],
-"confidence": 98,
-"event_id": "401910100",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T22:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Detroit Pistons at Indiana Pacers",
-"verified": true
-},
-"https://93.domhsd.com/nba04/mono.m3u8?token=52456ee6b0044c497471dc5dbe037b5fdf029601-7d-1797203755-1797185755": {
-"base": "[NBA] Chicago Bulls vs Houston Rockets 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T23:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Houston Rockets at Chicago Bulls",
-"verified": true
-},
 "https://93.domhsd.com/nba05/mono.m3u8?token=86ad42e59543178c06c8627028d7b1f46e8c1fab-1c-1797203767-1797185767": {
 "base": "[NBA] San Antonio Spurs vs LA Clippers 1 (STP)",
 "broadcast_match": "",
@@ -1190,6 +1003,25 @@
 "title": "Cruz Azul at Guadalajara",
 "verified": true
 },
+"https://admin2.formaturamaxi.com.br/abbiecadabri.m3u8": {
+"base": "Buffalo Bills vs Green Bay Packers - Dec 13 (7:20 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC"
+],
+"confidence": 98,
+"event_id": "401873122",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T01:20:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Buffalo Bills at Green Bay Packers",
+"verified": true
+},
 "https://admin2.formaturamaxi.com.br/mlb10.m3u8": {
 "base": "Los Angeles Clippers vs San Antonio Spurs - Dec 13 (6:00 PM CT)",
 "broadcast_match": "",
@@ -1208,61 +1040,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "LA Clippers at San Antonio Spurs",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/nas.m3u8": {
-"base": "Buffalo Bills vs Green Bay Packers - Dec 13 (7:20 PM CT) (Stream 3)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873122",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Buffalo Bills at Green Bay Packers",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/nba3.m3u8": {
-"base": "Detroit Pistons vs Indiana Pacers - Dec 13 (4:00 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN IND"
-],
-"confidence": 98,
-"event_id": "401910100",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T22:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Detroit Pistons at Indiana Pacers",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/nba4.m3u8": {
-"base": "Houston Rockets vs Chicago Bulls - Dec 13 (5:00 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T23:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Houston Rockets at Chicago Bulls",
 "verified": true
 },
 "https://admin2.formaturamaxi.com.br/nba6.m3u8": {
@@ -1286,7 +1063,7 @@
 "verified": true
 },
 "https://admin2.formaturamaxi.com.br/nflalt.m3u8": {
-"base": "Buffalo Bills vs Green Bay Packers - Dec 13 (7:20 PM CT)",
+"base": "Buffalo Bills vs Green Bay Packers - Dec 13 (7:20 PM CT) (Stream 3)",
 "broadcast_match": "",
 "broadcast_networks": [
 "NBC"
@@ -1365,7 +1142,7 @@
 "title": "New Orleans Pelicans at Sacramento Kings",
 "verified": true
 },
-"https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c855/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODU1OjE3OTcyMDI4MDU3MTU6Y2RubGl2ZXR2LnR2OjFkNjljMTUyZjY1NWExMWYuNDliMDRhNTgyOWQ1NDVlNmM4M2Y5ZWUwZjY5OGFiYWExODgzMzRjYTgxYzY2N2U2YjVlYTNhZjU1YWZlMmIzNQ": {
+"https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c855/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODU1OjE3OTcyMTE4MDU0NjQ6Y2RubGl2ZXR2LnR2OjJhOTA2NzYxZWQ0MzRmODYuNTVjOTY2N2YxMDAwMjMyNmFjZTk1NTcxYjlhMzQ0NWY4OTgwNGY3YjVmYzZmY2M4ZjY3YTRkZWQ1YTAwYTIyMw": {
 "base": "Sky Sports Main Event",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -1384,25 +1161,8 @@
 "title": "Live NFL Bills @ Packers",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62537/load-playlist": {
-"base": "[NFL] Baltimore Ravens vs Tampa Bay Buccaneers (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873116",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Tampa Bay Buccaneers at Baltimore Ravens",
-"verified": false
-},
 "https://chatgpt.hereisman.net/playlist/62566/load-playlist": {
-"base": "[HD] Seattle Seahawks vs New York Giants \u2014 3:25 PM CT Dec 13 (Source 1)",
+"base": "[NFL] Seattle Seahawks vs New York Giants (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "Fox"
@@ -1420,8 +1180,27 @@
 "title": "New York Giants at Seattle Seahawks",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62568/load-playlist": {
-"base": "[HD] San Francisco 49ers vs Los Angeles Rams \u2014 3:25 PM CT Dec 13 (Source 1)",
+"https://chatgpt.hereisman.net/playlist/62567/load-playlist": {
+"base": "[HD] Seattle Seahawks vs New York Giants \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Fox"
+],
+"confidence": 98,
+"event_id": "401873121",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T21:25:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "New York Giants at Seattle Seahawks",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62569/load-playlist": {
+"base": "[NFL] San Francisco 49ers vs Los Angeles Rams (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "Fox"
@@ -1439,272 +1218,61 @@
 "title": "Los Angeles Rams at San Francisco 49ers",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62572/load-playlist": {
-"base": "[HD] SSC Napoli vs AC Milan \u2014 In Progress (Source 1)",
+"https://chatgpt.hereisman.net/playlist/62570/load-playlist": {
+"base": "[HD] Las Vegas Raiders vs Los Angeles Chargers \u2014 In Progress (Source 1)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"CBS"
+],
 "confidence": 98,
-"event_id": "401875028",
+"event_id": "401873118",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Football - NFL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T19:45:00+00:00",
-"status": "completed",
+"start": "2026-12-13T21:05:00+00:00",
+"status": "in_progress",
 "stop": "",
-"title": "AC Milan at Napoli",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62572/load-playlist-multi": {
-"base": "[Serie A] SSC Napoli vs AC Milan (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401875028",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T19:45:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "AC Milan at Napoli",
-"verified": false
+"title": "Los Angeles Chargers at Las Vegas Raiders",
+"verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62576/load-playlist": {
 "base": "[NBA] Oklahoma City Thunder vs Toronto Raptors (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"KSBI",
-"Thunder App"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401910099",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T20:30:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Toronto Raptors at Oklahoma City Thunder",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/62580/load-playlist": {
 "base": "[NBA] Brooklyn Nets vs Boston Celtics (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"DAZN (YES)"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401910098",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T20:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Boston Celtics at Brooklyn Nets",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62581/load-playlist": {
-"base": "[HD] Oklahoma City Thunder vs Toronto Raptors \u2014 In Progress (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"KSBI",
-"Thunder App"
-],
-"confidence": 98,
-"event_id": "401910099",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T20:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Toronto Raptors at Oklahoma City Thunder",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62582/load-playlist": {
-"base": "[HD] Portland Pilots vs Eastern Washington Eagles \u2014 3:00 PM CT Dec 13 (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401917572",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T21:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Eastern Washington Eagles at Portland Pilots",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62583/load-playlist": {
-"base": "[HD] Eastern Kentucky Colonels vs Lipscomb Bisons \u2014 3:00 PM CT Dec 13 (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401920712",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T21:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Lipscomb Bisons at Eastern Kentucky Colonels",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62584/load-playlist": {
-"base": "[HD] Detroit Titans vs Cleary Cougars \u2014 3:00 PM CT Dec 13 (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401928805",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T21:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Cleary University Cougars at Detroit Mercy Titans",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62585/load-playlist": {
-"base": "[HD] Vermont Catamounts vs Northeastern Huskies \u2014 3:00 PM CT Dec 13 (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401920698",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T21:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Northeastern Huskies at Vermont Catamounts",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62586/load-playlist": {
-"base": "[HD] NJIT Highlanders vs Drexel Dragons \u2014 3:00 PM CT Dec 13 (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401920873",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T21:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Drexel Dragons at NJIT Highlanders",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62587/load-playlist": {
-"base": "[HD] Brooklyn Nets vs Boston Celtics \u2014 In Progress (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN (YES)"
-],
-"confidence": 98,
-"event_id": "401910098",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T20:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Boston Celtics at Brooklyn Nets",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62588/load-playlist": {
-"base": "[HD] Auburn Tigers vs Alabama State Hornets \u2014 3:00 PM CT Dec 13 (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"SECN+"
-],
-"confidence": 98,
-"event_id": "401920801",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T21:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Alabama State Hornets at Auburn Tigers",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62589/load-playlist": {
-"base": "[HD] California Golden Bears vs Stanford Cardinal \u2014 3:00 PM CT Dec 13 (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ACC Network"
-],
-"confidence": 98,
-"event_id": "401918263",
-"feed": true,
-"label": "Live: Basketball - Women's College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T21:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Stanford Cardinal at California Golden Bears",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62591/load-playlist": {
-"base": "[HD] North Texas Mean Green vs Texas State Bobcats \u2014 3:30 PM CT Dec 13 (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN2"
-],
-"confidence": 98,
-"event_id": "401921421",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T21:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Texas State Bobcats at North Texas Mean Green",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/62594/load-playlist": {
-"base": "[HD] Sacramento State Hornets vs Pepperdine Waves \u2014 4:00 PM CT Dec 13 (Source 1)",
+"base": "[HD] Sacramento State Hornets vs Pepperdine Waves \u2014 In Progress (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+"
@@ -1717,13 +1285,13 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T22:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Pepperdine Waves at Sacramento State Hornets",
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62595/load-playlist": {
-"base": "[HD] Loyola Maryland Greyhounds vs Central Connecticut State Blue Devils \u2014 4:00 PM CT Dec 13 (Source 1)",
+"base": "[HD] Loyola Maryland Greyhounds vs Central Connecticut State Blue Devils \u2014 In Progress (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+",
@@ -1737,9 +1305,163 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T22:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Central Connecticut Blue Devils at Loyola Maryland Greyhounds",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62596/load-playlist": {
+"base": "[HD] Arkansas Razorbacks vs Texas Arlington Mavericks \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"SECN+"
+],
+"confidence": 98,
+"event_id": "401929360",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T22:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "UT Arlington Mavericks at Arkansas Razorbacks",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62597/load-playlist": {
+"base": "[HD] Illinois State Redbirds vs North Dakota State Bison \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401927376",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T22:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "North Dakota State Bison at Illinois State Redbirds",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62598/load-playlist": {
+"base": "[HD] Indiana Pacers vs Detroit Pistons \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN IND"
+],
+"confidence": 98,
+"event_id": "401910100",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T22:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Detroit Pistons at Indiana Pacers",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62599/load-playlist": {
+"base": "[HD] Fairfield Stags vs Le Moyne Dolphins \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401919789",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T22:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Le Moyne Dolphins at Fairfield Stags",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62600/load-playlist": {
+"base": "[HD] North Carolina Tar Heels vs North Carolina State Wolfpack \u2014 5:00 PM CT Dec 13 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN"
+],
+"confidence": 98,
+"event_id": "401918261",
+"feed": true,
+"label": "Live: Basketball - Women's College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T23:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "NC State Wolfpack at North Carolina Tar Heels",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62602/load-playlist": {
+"base": "[HD] Iowa Hawkeyes vs Western Illinois Leathernecks \u2014 5:00 PM CT Dec 13 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"BTN"
+],
+"confidence": 98,
+"event_id": "401920729",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T23:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Western Illinois Leathernecks at Iowa Hawkeyes",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62603/load-playlist": {
+"base": "[HD] Virginia Cavaliers vs Navy Midshipmen \u2014 5:00 PM CT Dec 13 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ACC Network"
+],
+"confidence": 98,
+"event_id": "401916011",
+"feed": true,
+"label": "Live: Basketball - Women's College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T23:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Navy Midshipmen at Virginia Cavaliers",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62606/load-playlist": {
+"base": "[HD] New York Rangers vs Columbus Blue Jackets \u2014 5:00 PM CT Dec 13 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"MSG",
+"CBJNHL"
+],
+"confidence": 98,
+"event_id": "401892923",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T23:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Columbus Blue Jackets at New York Rangers",
 "verified": true
 },
 "https://dbrb49pjoymg4.cloudfront.net/10001/99951586/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951586&ads.xumo_streamId=99951586&ads.channelId=99951586&ads.channelName=SportsGrid&ads.caid=SportsGrid&ads.csid=xumo_web_SportsGrid_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4520&ads.xumo_contentName=SportsGrid&ads.xumo_providerId=4520&ads.xumo_providerName=SportsGrid&ads.asnw=&ads.xumo_channelName=SportsGrid&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=5b777d92-eb76-4de4-90a8-48886d46d88f&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo": {
@@ -1781,6 +1503,25 @@
 "title": "New Orleans Pelicans at Sacramento Kings",
 "verified": true
 },
+"https://edge2.candyshop.st/live3/tv401873118/index.m3u8?st=6m7jtVCyoDGiy2vpCrpSRw&e=1797206416": {
+"base": "[NFL] Los Angeles Chargers vs Las Vegas Raiders | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [
+"CBS"
+],
+"confidence": 98,
+"event_id": "401873118",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T21:05:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Los Angeles Chargers at Las Vegas Raiders",
+"verified": true
+},
 "https://edge3.candyshop.st/live3/tv401873120/index.m3u8?st=soPkXUKJIDFWTyEfsxNR7Q&e=1797206417": {
 "base": "[NFL] Los Angeles Rams vs San Francisco 49ers | English (STRMGATE)",
 "broadcast_match": "",
@@ -1800,6 +1541,25 @@
 "title": "Los Angeles Rams at San Francisco 49ers",
 "verified": true
 },
+"https://edge3.candyshop.st/live3/tv401910100/index.m3u8?st=L3pAO8lbKQPwJv5tOxGn_w&e=1797208212": {
+"base": "[NBA] Detroit Pistons vs Indiana Pacers | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN IND"
+],
+"confidence": 98,
+"event_id": "401910100",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-13T22:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Detroit Pistons at Indiana Pacers",
+"verified": true
+},
 "https://jmp2.uk/rok-51dea927355343df5a6f26545d07adc8.m3u8": {
 "base": "Swerve Women\u2019s Sports",
 "broadcast_match": "",
@@ -1812,9 +1572,29 @@
 "programme_start": "2026-12-13T22:49:11+00:00",
 "programme_title": "Softball: South Carolina vs UCLA",
 "start": "2026-12-13T22:49:11+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T01:00:24+00:00",
 "title": "Softball: South Carolina vs UCLA",
+"verified": true
+},
+"https://jmp2.uk/stvp-KR1300003KW": {
+"base": "Samsung Television Network",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA App",
+"Samsung TV Plus"
+],
+"confidence": 98,
+"event_id": "401914695",
+"feed": false,
+"label": "Live: Basketball - G League",
+"method": "schedule + guide",
+"programme_start": "2026-12-13T21:00:00+00:00",
+"programme_title": "NBA G League: Grand Rapids Gold v. Iowa Wolves",
+"start": "2026-12-13T21:00:00+00:00",
+"status": "in_progress",
+"stop": "2026-12-13T23:30:09+00:00",
+"title": "NBA G League: Grand Rapids Gold v. Iowa Wolves",
 "verified": true
 },
 "https://jmp2.uk/stvp-USBA300031OT": {
@@ -1892,42 +1672,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Buffalo Bills at Green Bay Packers",
-"verified": true
-},
-"https://khala.futvivosk.com/global/nba3/index.m3u8?token=b14d382a63d48613cddee9ae3f9342f89a8a0d59-43-1797231617-1797177617": {
-"base": "[NBA] Detroit Pistons vs Indiana Pacers | NBA League Pass 3 (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN IND"
-],
-"confidence": 98,
-"event_id": "401910100",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T22:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Detroit Pistons at Indiana Pacers",
-"verified": true
-},
-"https://khala.futvivosk.com/global/nba4/index.m3u8?token=32eca9d6b5aeb6e1ee8f10425c99bd89b5579b94-6f-1797231617-1797177617": {
-"base": "[NBA] Houston Rockets vs Chicago Bulls | NBA League Pass 4 (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T23:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Houston Rockets at Chicago Bulls",
 "verified": true
 },
 "https://khala.futvivosk.com/global/nba5/index.m3u8?token=e668c367e717aa89e6c094e3b1ced8210f1b1830-cd-1797231617-1797177617": {
@@ -2023,189 +1767,85 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T22:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Detroit Pistons at Indiana Pacers",
 "verified": true
 },
-"https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615": {
-"base": "02:45 14/12 Napoli vs AC Milan | Bong da | Serie A | BLV BLV Tam Mao | Main",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401875028",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T19:45:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "AC Milan at Napoli",
-"verified": false
-},
-"https://node-025d151e.mlb9.com/6b1f4da8.c9fc6be9i5c3b601d.1c7ca.94ebf4c6/free.live.nfl/master.m3u8": {
-"base": "[NFL] Tampa Bay Buccaneers vs Baltimore Ravens (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873116",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Tampa Bay Buccaneers at Baltimore Ravens",
-"verified": false
-},
-"https://node-59639d19.mlb9.com/6b1f4da8.3142125ai5c3b601d.1d795.e8a296c5/free.live.nfl/master.m3u8": {
-"base": "[NFL] Kansas City Chiefs vs Cincinnati Bengals (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873119",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Kansas City Chiefs at Cincinnati Bengals",
-"verified": false
-},
-"https://node-7a1d2f4c.mlb9.com/6b1f69c8.85eb2bc8i5c3b601d.1e11a.29e7dea7/free.live.nba/master.m3u8": {
-"base": "[NBA] Boston Celtics vs Brooklyn Nets (MP66)",
+"https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615": {
+"base": "09:07 14/12 Guadalajara Chivas vs Cruz Azul | Bong da | Liga MX | BLV BLV Kho Cay | Main",
 "broadcast_match": "",
 "broadcast_networks": [
-"DAZN (YES)"
+"Tele"
 ],
 "confidence": 98,
-"event_id": "401910098",
+"event_id": "401938872",
+"feed": true,
+"label": "Live: Soccer - Liga MX",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T02:07:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Cruz Azul at Guadalajara",
+"verified": true
+},
+"https://node-5d763f4c.mlb9.com/6b1f85e8.92f59431i5c3b601d.1e1e5.f499c2a0/free.live.nba/master.m3u8": {
+"base": "[NBA] Detroit Pistons vs Indiana Pacers (MP66)",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN IND"
+],
+"confidence": 98,
+"event_id": "401910100",
 "feed": true,
 "label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T20:00:00+00:00",
+"start": "2026-12-13T22:00:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "Boston Celtics at Brooklyn Nets",
+"title": "Detroit Pistons at Indiana Pacers",
 "verified": true
 },
-"https://node-88894cb5.mlb9.com/6b1f70d0.523fb718i5c3b601d.1e126.d0295bb2/free.live.nba/master.m3u8": {
-"base": "[NBA] Toronto Raptors vs Oklahoma City Thunder (MP66)",
+"https://node-88894cb5.mlb9.com/6b1f7ee3.cfe32dd2i5c3b601d.1d799.281e05ea/free.live.nfl/master.m3u8": {
+"base": "[NFL] Los Angeles Chargers vs Las Vegas Raiders (MP66)",
 "broadcast_match": "",
 "broadcast_networks": [
-"KSBI",
-"Thunder App"
+"CBS"
 ],
 "confidence": 98,
-"event_id": "401910099",
+"event_id": "401873118",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Live: Football - NFL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T20:30:00+00:00",
+"start": "2026-12-13T21:05:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "Toronto Raptors at Oklahoma City Thunder",
+"title": "Los Angeles Chargers at Las Vegas Raiders",
 "verified": true
 },
-"https://node-8bba18be.mlb9.com/6b1f4da9.26737766i5c3b601d.1c7de.6fb64319/free.live.nfl/master.m3u8": {
-"base": "[NFL] Denver Broncos vs New York Jets (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873112",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Denver Broncos at New York Jets",
-"verified": false
-},
-"https://node-8bba18be.mlb9.com/6b1f4daa.d9b6c1f3i5c3b601d.1c7e3.745a5d93/free.live.nfl/master.m3u8": {
-"base": "[NFL] Indianapolis Colts vs Philadelphia Eagles (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873114",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Indianapolis Colts at Philadelphia Eagles",
-"verified": false
-},
-"https://node-9b5feb01.mlb9.com/6b1f4da8.ed36ba1ci5c3b601d.1c7e7.d0794666/free.live.nfl/master.m3u8": {
-"base": "[NFL] Houston Texans vs Washington Commanders (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873113",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Houston Texans at Washington Commanders",
-"verified": false
-},
-"https://pl.playlist6.space/playlist/62594/simplefuturetower92/caxi": {
-"base": "[HD] Sacramento State Hornets vs Pepperdine Waves \u2014 4:00 PM CT Dec 13 (Source 2)",
+"https://node-c899cd92.mlb9.com/6b1f7ee3.e87b323ci5c3b601d.1d7a2.d661ec83/free.live.nfl/master.m3u8": {
+"base": "[NFL] Los Angeles Rams vs San Francisco 49ers (MP66)",
 "broadcast_match": "",
 "broadcast_networks": [
-"ESPN+"
+"Fox"
 ],
 "confidence": 98,
-"event_id": "401920352",
+"event_id": "401873120",
 "feed": true,
-"label": "Live: Basketball - College Basketball",
+"label": "Live: Football - NFL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T22:00:00+00:00",
-"status": "upcoming",
+"start": "2026-12-13T21:25:00+00:00",
+"status": "in_progress",
 "stop": "",
-"title": "Pepperdine Waves at Sacramento State Hornets",
-"verified": true
-},
-"https://pl.playlist6.space/playlist/62595/simplefuturetower92/caxi": {
-"base": "[HD] Loyola Maryland Greyhounds vs Central Connecticut State Blue Devils \u2014 4:00 PM CT Dec 13 (Source 2)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Patriot League TV"
-],
-"confidence": 98,
-"event_id": "401921270",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T22:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Central Connecticut Blue Devils at Loyola Maryland Greyhounds",
+"title": "Los Angeles Rams at San Francisco 49ers",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390429": {
@@ -2261,40 +1901,6 @@
 "title": "New York Giants @ Seattle Seahawks",
 "verified": true
 },
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390433": {
-"base": "NFL: Commanders",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873113",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "Houston Texans @ Washington Commanders",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "Houston Texans @ Washington Commanders",
-"verified": false
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390434": {
-"base": "NFL: Ravens",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873116",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "Tampa Bay Buccaneers @ Baltimore Ravens",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "Tampa Bay Buccaneers @ Baltimore Ravens",
-"verified": false
-},
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390435": {
 "base": "NFL: Rams",
 "broadcast_match": "",
@@ -2313,23 +1919,6 @@
 "stop": "2026-12-14T00:55:00+00:00",
 "title": "Los Angeles Rams @ San Francisco 49ers",
 "verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390438": {
-"base": "NFL: Panthers",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873115",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "New Orleans Saints @ Carolina Panthers",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "New Orleans Saints @ Carolina Panthers",
-"verified": false
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390439": {
 "base": "NFL: Packers",
@@ -2524,23 +2113,6 @@
 "title": "Buffalo Bills @ Green Bay Packers",
 "verified": true
 },
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390456": {
-"base": "NFL: Bengals",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873119",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "Kansas City Chiefs @ Cincinnati Bengals",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "Kansas City Chiefs @ Cincinnati Bengals",
-"verified": false
-},
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390458": {
 "base": "NFL: 49ers",
 "broadcast_match": "",
@@ -2560,40 +2132,6 @@
 "title": "Los Angeles Rams @ San Francisco 49ers",
 "verified": true
 },
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/401122": {
-"base": "NFL: Saints",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873115",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "New Orleans Saints @ Carolina Panthers",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "New Orleans Saints @ Carolina Panthers",
-"verified": false
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/4221": {
-"base": "MX Espn 2 HD",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401875028",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T19:30:00+00:00",
-"programme_title": "Napoli vs. Milan",
-"start": "2026-12-13T19:45:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:40:00+00:00",
-"title": "Napoli vs. Milan",
-"verified": false
-},
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/509711": {
 "base": "NHL Boston Bruins",
 "broadcast_match": "",
@@ -2610,6 +2148,27 @@
 "stop": "2026-12-13T20:30:00+00:00",
 "title": "Boston Bruins at Carolina Hurricanes",
 "verified": false
+},
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/509732": {
+"base": "NHL New York Rangers",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"MSG",
+"CBJNHL"
+],
+"confidence": 98,
+"event_id": "401892923",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "2026-12-13T23:00:00+00:00",
+"programme_title": "Columbus Blue Jackets at New York Rangers",
+"start": "2026-12-13T23:00:00+00:00",
+"status": "in_progress",
+"stop": "2026-12-14T01:30:00+00:00",
+"title": "Columbus Blue Jackets at New York Rangers",
+"verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89077": {
 "base": "[NBA] NEW ORLEANS PELICANS",
@@ -2629,26 +2188,6 @@
 "status": "upcoming",
 "stop": "2026-12-14T05:30:00+00:00",
 "title": "New Orleans Pelicans @ Sacramento Kings",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89079": {
-"base": "[NBA] OKLAHOMA CITY THUNDER",
-"broadcast_match": "",
-"broadcast_networks": [
-"KSBI",
-"Thunder App"
-],
-"confidence": 98,
-"event_id": "401910099",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T20:30:00+00:00",
-"programme_title": "Toronto Raptors @ Oklahoma City Thunder",
-"start": "2026-12-13T20:30:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-14T00:00:00+00:00",
-"title": "Toronto Raptors @ Oklahoma City Thunder",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89084": {
@@ -2689,26 +2228,6 @@
 "status": "upcoming",
 "stop": "2026-12-14T03:30:00+00:00",
 "title": "LA Clippers @ San Antonio Spurs",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89086": {
-"base": "[NBA] TORONTO RAPTORS",
-"broadcast_match": "",
-"broadcast_networks": [
-"KSBI",
-"Thunder App"
-],
-"confidence": 98,
-"event_id": "401910099",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T20:30:00+00:00",
-"programme_title": "Toronto Raptors @ Oklahoma City Thunder",
-"start": "2026-12-13T20:30:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-14T00:00:00+00:00",
-"title": "Toronto Raptors @ Oklahoma City Thunder",
 "verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/2386": {
@@ -2798,40 +2317,6 @@
 "title": "New York Giants @ Seattle Seahawks",
 "verified": true
 },
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390433": {
-"base": "NFL: Washington Commanders",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873113",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "Houston Texans @ Washington Commanders",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "Houston Texans @ Washington Commanders",
-"verified": false
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390434": {
-"base": "NFL: Baltimore Ravens",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873116",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "Tampa Bay Buccaneers @ Baltimore Ravens",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "Tampa Bay Buccaneers @ Baltimore Ravens",
-"verified": false
-},
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390435": {
 "base": "NFL: Los Angeles Rams",
 "broadcast_match": "",
@@ -2903,25 +2388,6 @@
 "stop": "2026-12-13T21:30:00+00:00",
 "title": "Denver Broncos @ New York Jets",
 "verified": false
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390443": {
-"base": "NFL: New York Giants",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fox"
-],
-"confidence": 98,
-"event_id": "401873121",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T21:25:00+00:00",
-"programme_title": "New York Giants @ Seattle Seahawks",
-"start": "2026-12-13T21:25:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-14T00:55:00+00:00",
-"title": "New York Giants @ Seattle Seahawks",
-"verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390444": {
 "base": "NFL: Atlanta Falcons",
@@ -3044,23 +2510,6 @@
 "title": "Buffalo Bills @ Green Bay Packers",
 "verified": true
 },
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390456": {
-"base": "NFL: Cincinnati Bengals",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873119",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "Kansas City Chiefs @ Cincinnati Bengals",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "Kansas City Chiefs @ Cincinnati Bengals",
-"verified": false
-},
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390458": {
 "base": "NFL: San Francisco 49ers",
 "broadcast_match": "",
@@ -3079,23 +2528,6 @@
 "stop": "2026-12-14T00:55:00+00:00",
 "title": "Los Angeles Rams @ San Francisco 49ers",
 "verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/401122": {
-"base": "NFL: New Orleans Saints",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873115",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "New Orleans Saints @ Carolina Panthers",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "New Orleans Saints @ Carolina Panthers",
-"verified": false
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/629721": {
 "base": "Sports Grid FHD",
@@ -3134,26 +2566,6 @@
 "status": "upcoming",
 "stop": "2026-12-14T05:30:00+00:00",
 "title": "New Orleans Pelicans @ Sacramento Kings",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89079": {
-"base": "NBA Oklahoma City Thunder",
-"broadcast_match": "",
-"broadcast_networks": [
-"KSBI",
-"Thunder App"
-],
-"confidence": 98,
-"event_id": "401910099",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T20:30:00+00:00",
-"programme_title": "Toronto Raptors @ Oklahoma City Thunder",
-"start": "2026-12-13T20:30:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-14T00:00:00+00:00",
-"title": "Toronto Raptors @ Oklahoma City Thunder",
 "verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89084": {
@@ -3196,26 +2608,6 @@
 "title": "LA Clippers @ San Antonio Spurs",
 "verified": true
 },
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89086": {
-"base": "NBA Toronto Raptors",
-"broadcast_match": "",
-"broadcast_networks": [
-"KSBI",
-"Thunder App"
-],
-"confidence": 98,
-"event_id": "401910099",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T20:30:00+00:00",
-"programme_title": "Toronto Raptors @ Oklahoma City Thunder",
-"start": "2026-12-13T20:30:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-14T00:00:00+00:00",
-"title": "Toronto Raptors @ Oklahoma City Thunder",
-"verified": true
-},
 "https://sportsgrid-plex.amagi.tv/playlist.m3u8": {
 "base": "SportsGrid (1080p)",
 "broadcast_match": "",
@@ -3235,28 +2627,7 @@
 "title": "Los Angeles Rams vs. San Francisco 49ers NFL Football In-Game Live Gameday",
 "verified": true
 },
-"https://tedesco.formaturamaxi.com.br/nhl2.m3u8": {
-"base": "Columbus Blue Jackets vs New York Rangers - Dec 13 (5:00 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSG",
-"CBJNHL"
-],
-"confidence": 98,
-"event_id": "401892923",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T23:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Columbus Blue Jackets at New York Rangers",
-"verified": true
-},
-"https://tedesco.formaturamaxi.com.br/seahawks.m3u8": {
+"https://tedesco.formaturamaxi.com.br/nfl.m3u8": {
 "base": "Buffalo Bills vs Green Bay Packers - Dec 13 (7:20 PM CT) (Stream 2)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -3295,48 +2666,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: Anaheim Ducks at Toronto Maple Leafs at 12/13/2026 6:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/4996.ts": {
-"base": "NHL: COLUMBUS BLUE JACKETS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSG",
-"CBJNHL"
-],
-"confidence": 98,
-"event_id": "401892923",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T23:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Columbus Blue Jackets at New York Rangers at 12/13/2026 5:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5007.ts": {
-"base": "NHL: NEW YORK RANGERS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSG",
-"CBJNHL"
-],
-"confidence": 98,
-"event_id": "401892923",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T23:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Columbus Blue Jackets at New York Rangers at 12/13/2026 5:00 PM CT",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/5013.ts": {
@@ -3441,78 +2770,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: Buffalo Bills at Green Bay Packers at 12/13/2026 7:20 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5057.ts": {
-"base": "NBA: CHICAGO BULLS 4K",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T23:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Houston Rockets at Chicago Bulls at 12/13/2026 5:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5061.ts": {
-"base": "NBA: DETROIT PISTONS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN IND"
-],
-"confidence": 98,
-"event_id": "401910100",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T22:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Detroit Pistons at Indiana Pacers at 12/13/2026 4:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5063.ts": {
-"base": "NBA: HOUSTON ROCKETS 4K",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T23:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Houston Rockets at Chicago Bulls at 12/13/2026 5:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5064.ts": {
-"base": "NBA: INDIANA PACERS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN IND"
-],
-"confidence": 98,
-"event_id": "401910100",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T22:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Detroit Pistons at Indiana Pacers at 12/13/2026 4:00 PM CT",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/5071.ts": {

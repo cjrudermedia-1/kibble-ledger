@@ -19,21 +19,19 @@
 "http://193.47.62.44/hls/KBBBAaa.m3u8": {
 "base": "[Mexico Liga MX] Guadalajara Chivas vs Cruz Azul (FAWA)",
 "broadcast_match": "",
-"broadcast_networks": [
-"Tele"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401938872",
 "feed": true,
-"label": "Live: Soccer - Liga MX",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-14T02:07:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Cruz Azul at Guadalajara",
-"verified": true
+"verified": false
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/102248.ts": {
 "base": "SKY Sport 2 NZ\u24e7",
@@ -103,6 +101,25 @@
 "title": "UFC 335 - Prelims",
 "verified": false
 },
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/60914.ts": {
+"base": "FOX Sports 1 Colombia\u24e7 HD",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401875032",
+"feed": false,
+"label": "Live: Soccer - Serie A",
+"method": "schedule + guide",
+"programme_start": "2026-12-14T17:20:00+00:00",
+"programme_title": "Atalanta vs. Genoa",
+"start": "2026-12-14T17:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-14T19:30:00+00:00",
+"title": "Atalanta vs. Genoa",
+"verified": true
+},
 "https://admin2.formaturamaxi.com.br/abbiecadabri.m3u8": {
 "base": "Buffalo Bills vs Green Bay Packers - Dec 13 (7:20 PM CT)",
 "broadcast_match": "",
@@ -118,23 +135,6 @@
 "status": "completed",
 "stop": "",
 "title": "Buffalo Bills at Green Bay Packers",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62617/load-playlist": {
-"base": "[NBA] Sacramento Kings vs New Orleans Pelicans (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910103",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "New Orleans Pelicans at Sacramento Kings",
 "verified": false
 },
 "https://jmp2.uk/rok-51dea927355343df5a6f26545d07adc8.m3u8": {
@@ -154,75 +154,81 @@
 "title": "Softball: Arizona at UCLA [Sharlize Palacios]",
 "verified": true
 },
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/edf5a9f7-0df6-4254-ad7a-6bf1743f8007/master.m3u8": {
-"base": "[NBA Basketball] Sacramento Kings vs New Orleans Pelicans 2 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910103",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "New Orleans Pelicans at Sacramento Kings",
-"verified": false
-},
-"https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615": {
-"base": "09:07 14/12 Guadalajara Chivas vs Cruz Azul | Bong da | Liga MX | BLV BLV Kho Cay | Main",
+"https://khala.futvivosk.com/global/disney2/index.m3u8?token=8493d2448a823fc03bada3fab6f3fff2d52e9385-4e-1797264007-1797210007": {
+"base": "[Serie A] Atalanta vs Genoa | Disney + (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
-"Tele"
+"Paramount+"
 ],
 "confidence": 98,
-"event_id": "401938872",
+"event_id": "401875032",
 "feed": true,
-"label": "Live: Soccer - Liga MX",
+"label": "Live: Soccer - Serie A",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-14T02:07:00+00:00",
-"status": "in_progress",
+"start": "2026-12-14T17:30:00+00:00",
+"status": "upcoming",
 "stop": "",
-"title": "Cruz Azul at Guadalajara",
+"title": "Genoa at Atalanta",
 "verified": true
 },
-"https://node-5d763f4c.mlb9.com/6b1fbe28.a228074fi5c3b601d.1e13a.317dcdd4/free.live.nba/master.m3u8": {
-"base": "[NBA] New Orleans Pelicans vs Sacramento Kings (MP66)",
+"https://khala.futvivosk.com/global/espn5/index.m3u8?token=a0caefdd47b90fe818f1f2e66aab6319c390a195-4a-1797264007-1797210007": {
+"base": "[Serie A] Atalanta vs Genoa | ESPN 5 (STRMXHD)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"Paramount+"
+],
 "confidence": 98,
-"event_id": "401910103",
+"event_id": "401875032",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Soccer - Serie A",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-14T02:00:00+00:00",
-"status": "completed",
+"start": "2026-12-14T17:30:00+00:00",
+"status": "upcoming",
 "stop": "",
-"title": "New Orleans Pelicans at Sacramento Kings",
-"verified": false
+"title": "Genoa at Atalanta",
+"verified": true
 },
-"https://node-9b5feb01.mlb9.com/6b1fb720.0a873832i5c3b601d.1d7a9.93f0d30a/free.live.nfl/master.m3u8": {
-"base": "[NFL] Buffalo Bills vs Green Bay Packers (MP66)",
+"https://khala.futvivosk.com/global/universo/index.m3u8?token=bf55ebc7fd7e13087b9c4c1c4b17d223510ec892-fa-1797264007-1797210007": {
+"base": "[Serie A] Atalanta vs Genoa | Universo (STRMXHD)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"Paramount+"
+],
 "confidence": 98,
-"event_id": "401873122",
+"event_id": "401875032",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Soccer - Serie A",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-14T01:20:00+00:00",
-"status": "completed",
+"start": "2026-12-14T17:30:00+00:00",
+"status": "upcoming",
 "stop": "",
-"title": "Buffalo Bills at Green Bay Packers",
-"verified": false
+"title": "Genoa at Atalanta",
+"verified": true
+},
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/4221": {
+"base": "MX Espn 2 HD",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401875032",
+"feed": false,
+"label": "Live: Soccer - Serie A",
+"method": "schedule + guide",
+"programme_start": "2026-12-14T17:20:00+00:00",
+"programme_title": "Atalanta vs. Genoa",
+"start": "2026-12-14T17:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-14T19:30:00+00:00",
+"title": "Atalanta vs. Genoa",
+"verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/509711": {
 "base": "NHL Boston Bruins",
@@ -274,6 +280,25 @@
 "stop": "2026-12-13T18:00:00+00:00",
 "title": "2026 Next Gen ATP Finals",
 "verified": false
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/4221": {
+"base": "ESPN 2 HD MX",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401875032",
+"feed": false,
+"label": "Live: Soccer - Serie A",
+"method": "schedule + guide",
+"programme_start": "2026-12-14T17:20:00+00:00",
+"programme_title": "Atalanta vs. Genoa",
+"start": "2026-12-14T17:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-14T19:30:00+00:00",
+"title": "Atalanta vs. Genoa",
+"verified": true
 },
 "https://tedesco.formaturamaxi.com.br/nba3.m3u8": {
 "base": "Detroit Pistons vs Indiana Pacers - Dec 13 (4:00 PM CT)",

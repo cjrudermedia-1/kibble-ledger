@@ -1,23 +1,4 @@
 {
-"http://193.47.62.50/hls/KSSSAA.m3u8": {
-"base": "[Italy Serie A] Atalanta vs Genoa (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401875032",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T17:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Genoa at Atalanta",
-"verified": true
-},
 "http://193.47.62.59/hls/ycccaaaaq.m3u8": {
 "base": "[Italy Serie A] Juventus vs Monza (FAWA)",
 "broadcast_match": "",
@@ -32,7 +13,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-14T19:45:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Monza at Juventus",
 "verified": true
@@ -49,7 +30,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-14T19:45:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Montpellier at Sochaux",
 "verified": true
@@ -91,6 +72,26 @@
 "title": "Braga at Benfica",
 "verified": true
 },
+"http://38.250.174.39:8199/play/a03i/index.m3u8": {
+"base": "ESPN 4 Latin America (1080p)",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Universo"
+],
+"confidence": 98,
+"event_id": "401879205",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + guide",
+"programme_start": "2026-12-14T19:50:00+00:00",
+"programme_title": "Hull City vs. Tottenham Hotspur",
+"start": "2026-12-14T20:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-14T22:00:00+00:00",
+"title": "Hull City vs. Tottenham Hotspur",
+"verified": true
+},
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/60492fdd9989d30007ccd30a/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c26f5a5-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=5f89b39e-273a-43e4-8664-6b0d3d3b0fef": {
 "base": "beIN SPORTS XTRA en espa\u00f1ol",
 "broadcast_match": "",
@@ -103,7 +104,7 @@
 "programme_start": "2026-12-14T19:45:00+00:00",
 "programme_title": "Sochaux vs Montpellier",
 "start": "2026-12-14T19:45:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T21:45:00+00:00",
 "title": "Sochaux vs Montpellier",
 "verified": true
@@ -183,6 +184,27 @@
 "status": "upcoming",
 "stop": "2026-12-15T05:30:00+00:00",
 "title": "Atlanta Hawks @ Phoenix Suns",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/37345.ts": {
+"base": "Minnesota Timberwolves (PXM)\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [
+"KJZZ-TV",
+"Jazz+",
+"DAZN MIN"
+],
+"confidence": 98,
+"event_id": "401910113",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-15T02:00:00+00:00",
+"programme_title": "Minnesota Timberwolves @ Utah Jazz",
+"start": "2026-12-15T02:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-15T05:30:00+00:00",
+"title": "Minnesota Timberwolves @ Utah Jazz",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/37346.ts": {
@@ -632,16 +654,16 @@
 "Paramount+"
 ],
 "confidence": 98,
-"event_id": "401875032",
+"event_id": "401874783",
 "feed": false,
 "label": "Live: Soccer - Serie A",
 "method": "schedule + guide",
-"programme_start": "2026-12-14T17:20:00+00:00",
-"programme_title": "Atalanta vs. Genoa",
-"start": "2026-12-14T17:30:00+00:00",
+"programme_start": "2026-12-14T19:30:00+00:00",
+"programme_title": "Juventus vs. Monza",
+"start": "2026-12-14T19:45:00+00:00",
 "status": "in_progress",
-"stop": "2026-12-14T19:30:00+00:00",
-"title": "Atalanta vs. Genoa",
+"stop": "2026-12-14T21:45:00+00:00",
+"title": "Juventus vs. Monza",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/62614.ts": {
@@ -874,25 +896,6 @@
 "title": "Tottenham Hotspur at Hull City",
 "verified": true
 },
-"https://2.ftlly.com:443/espn5/mono.m3u8?token=6c449b85187a3872f251864022f1d8224a9f5fe4-ab-1797290111-1797272111": {
-"base": "[Serie A] Juventus vs Monza | ESPN 5 | OP2 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874783",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Monza at Juventus",
-"verified": true
-},
 "https://3.ftlly.com:443/espn2/mono.m3u8?token=cf03c0f85e3de3566dd89136d1fe2e6cb6c3db3b-fb-1797290111-1797272111": {
 "base": "[Premier League] Hull City vs Tottenham Hotspur | ESPN 2 | OP2 (TVF90)",
 "broadcast_match": "",
@@ -911,63 +914,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Tottenham Hotspur at Hull City",
-"verified": true
-},
-"https://5.ftlly.com:443/espn5/mono.m3u8?token=68d1b417a7f81299578944f5a73138bc40bee127-97-1797290111-1797272111": {
-"base": "[Serie A] Juventus vs Monza | ESPN 5 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874783",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Monza at Juventus",
-"verified": true
-},
-"https://7.ftlly.com:443/espn5/mono.m3u8?token=3ce72501cb1229160dbfb74fa9c91085497be19d-49-1797290112-1797272112": {
-"base": "[Serie A] Juventus vs Monza | ESPN 5 | HD (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874783",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Monza at Juventus",
-"verified": true
-},
-"https://8.ftlly.com:443/espn5/mono.m3u8?token=31eac8d052ce367d270bf044bd053d8c3933af76-b0-1797290112-1797272112": {
-"base": "[Serie A] Juventus vs Monza | ESPN 5 | OP3 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874783",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Monza at Juventus",
 "verified": true
 },
 "https://93.domhsd.com/dsports/mono.m3u8?token=b89279d2423430b6d0c17b9f51999b7b6de67902-ed-1797290114-1797272114": {
@@ -1007,44 +953,6 @@
 "title": "Tottenham Hotspur at Hull City",
 "verified": true
 },
-"https://93.domhsd.com/espn5/mono.m3u8?token=b7ba6349c0f62f6d230c1663b89fe2b8bc19a406-e3-1797290112-1797272112": {
-"base": "[Serie A] Juventus vs Monza 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874783",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Monza at Juventus",
-"verified": true
-},
-"https://93.domhsd.com/hyper1/mono.m3u8?token=2166844f1941ca48b8b628820c8e01c0a1630a28-2b-1797290111-1797272111": {
-"base": "[LaLiga 2] Eldense vs FC Andorra 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882289",
-"feed": true,
-"label": "Live: Soccer - LaLiga 2",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T19:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "FC Andorra at Eldense",
-"verified": true
-},
 "https://93.domhsd.com/tntar/mono.m3u8?token=f27d87b226149e2e352f9aab2df47a663938ed37-cd-1797290116-1797272116": {
 "base": "[NBA] Magic vs 76ers 1 (STP)",
 "broadcast_match": "",
@@ -1082,25 +990,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Tottenham Hotspur at Hull City",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/beinhk.m3u8": {
-"base": "Atalanta vs Genoa - Dec 14 (11:30 AM CT) (Stream 2)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401875032",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T17:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Genoa at Atalanta",
 "verified": true
 },
 "https://admin2.formaturamaxi.com.br/main.m3u8": {
@@ -1381,6 +1270,25 @@
 "title": "Pittsburgh Steelers vs. Jacksonville Jaguars NFL Football In-Game Live Monday Night Gameday",
 "verified": true
 },
+"https://candyshop.st/live3/tv401874783/index.m3u8?st=kbc5mVqcBCWKtbX3I1N5UA&e=1797287407": {
+"base": "[Serie A] Monza vs Juventus | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401874783",
+"feed": true,
+"label": "Live: Soccer - Serie A",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T19:45:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Monza at Juventus",
+"verified": true
+},
 "https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c855/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODU1OjE3OTcyODM4MDU5MTA6Y2RubGl2ZXR2LnR2OjFhYjdjZmJmNjEyZDU5YWIuMGJhYmNlNGEyM2VkYzFjNDI3ZGFjOWRiZjVkZTM5MzE2YzE3ZjExY2M5ZmE2YjBkNmYzYWIzMWI4NGNmNzIxNA": {
 "base": "Sky Sports Main Event",
 "broadcast_match": "",
@@ -1403,43 +1311,39 @@
 "https://chatgpt.hereisman.net/playlist/62623/load-playlist": {
 "base": "[HD] Atalanta vs Genoa \u2014 In Progress (Source 1)",
 "broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401875032",
 "feed": true,
-"label": "Live: Soccer - Serie A",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-14T17:30:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Genoa at Atalanta",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/62623/load-playlist-multi": {
 "base": "[Serie A] Atalanta vs Genoa (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401875032",
 "feed": true,
-"label": "Live: Soccer - Serie A",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-14T17:30:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Genoa at Atalanta",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/62624/load-playlist": {
-"base": "[HD] Ottawa Senators vs Buffalo Sabres \u2014 1:00 PM CT Dec 14 (Source 1)",
+"base": "[NHL] Ottawa Senators vs Buffalo Sabres (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+",
@@ -1454,9 +1358,29 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-14T19:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Buffalo Sabres at Ottawa Senators",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62626/load-playlist": {
+"base": "[HD] Espanyol vs Celta Vigo \u2014 2:00 PM CT Dec 14 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN Deportes",
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882772",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Celta Vigo at Espanyol",
 "verified": true
 },
 "https://d10xbgdha1yz8s.cloudfront.net/10001/99991785/hls/playlist.m3u8?ads.xumo_channelId=99991785&ads._fw_ifa_type=&ads._fw_did=883f8be5-f2a0-4cad-95fa-3a28b9bd5c80&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads.asnw=&ads.caid=BeInSportsESP&ads.csid=xumo_web_BeInSportsESP_ssai&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads.genre=&ads._fw_content_category=&ads._fw_content_language=es&ads._fw_content_genre=&ads._fw_content_rating=&ads.xumo_contentId=2642&ads.xumo_contentName=BeInSportsESP&ads.xumo_providerId=2642&ads.xumo_providerName=BeInSportsESP&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.channelId=99991785&ads.xumo_platform=web&ads.site_id=&ads.appName=xumo&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=": {
@@ -1471,7 +1395,7 @@
 "programme_start": "2026-12-14T19:40:00+00:00",
 "programme_title": "F\u00fatbol Ligue 2: FC Sochaux-Montb\u00e9liard vs. Montpellier HSC",
 "start": "2026-12-14T19:45:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T21:45:00+00:00",
 "title": "F\u00fatbol Ligue 2: FC Sochaux-Montb\u00e9liard vs. Montpellier HSC",
 "verified": true
@@ -1507,7 +1431,7 @@
 "programme_start": "2026-12-14T19:40:00+00:00",
 "programme_title": "French Ligue 2 Soccer: FC Sochaux-Montb\u00e9liard vs. Montpellier HSC",
 "start": "2026-12-14T19:45:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T21:45:00+00:00",
 "title": "French Ligue 2 Soccer: FC Sochaux-Montb\u00e9liard vs. Montpellier HSC",
 "verified": true
@@ -1515,21 +1439,19 @@
 "https://edge.candyshop.st/live3/tv401875032/index.m3u8?st=YJlDnpTNcMV9s3lgCiCZWA&e=1797278408": {
 "base": "[Serie A] Genoa vs Atalanta | English (STRMGATE)",
 "broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401875032",
 "feed": true,
-"label": "Live: Soccer - Serie A",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-14T17:30:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Genoa at Atalanta",
-"verified": true
+"verified": false
 },
 "https://edge1.candyshop.st/live3/tv401892926/index.m3u8?st=PuQPRzBGV0WZ1pCfWFnu-g&e=1797283809": {
 "base": "[NHL] Buffalo Sabres vs Ottawa Senators | English (STRMGATE)",
@@ -1547,9 +1469,66 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-14T19:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Buffalo Sabres at Ottawa Senators",
+"verified": true
+},
+"https://edge2.candyshop.st/live3/tv401879205/index.m3u8?st=V7te9CsufpFpmOVNFEyPlQ&e=1797287407": {
+"base": "[Premier League] Tottenham Hotspur vs Hull City | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Universo"
+],
+"confidence": 98,
+"event_id": "401879205",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Tottenham Hotspur at Hull City",
+"verified": true
+},
+"https://edge2.candyshop.st/live3/tv401882772/index.m3u8?st=G5m8M3eRZg3K8MWKKXxP-A&e=1797287408": {
+"base": "[La Liga] Celta Vigo vs Espanyol | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN Deportes",
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882772",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Celta Vigo at Espanyol",
+"verified": true
+},
+"https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-64a8903d273b89c4e7396553.m3u8?X-Plex-Token=yp6XRBfSmEayPx1CRdQz": {
+"base": "beIN Sports Xtra en Espa\u00f1ol",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401876665",
+"feed": true,
+"label": "Live: Soccer - Ligue 2",
+"method": "schedule + guide",
+"programme_start": "2026-12-14T19:45:00+00:00",
+"programme_title": "Sochaux vs Montpellier",
+"start": "2026-12-14T19:45:00+00:00",
+"status": "in_progress",
+"stop": "2026-12-14T21:45:00+00:00",
+"title": "Sochaux vs Montpellier",
 "verified": true
 },
 "https://jmp2.uk/rok-51dea927355343df5a6f26545d07adc8.m3u8": {
@@ -1569,26 +1548,7 @@
 "title": "Gymnastics: Iowa State At UCLA [Jordan Chiles]",
 "verified": true
 },
-"https://khala.futvivosk.com/global/disney3/index.m3u8?token=69b2e6c8f608a06bfd4a1b98abd6a3d99cf148e3-e3-1797318008-1797264008": {
-"base": "[Serie A] Juventus vs Monza | Disney + (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874783",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Monza at Juventus",
-"verified": true
-},
-"https://khala.futvivosk.com/global/dsports/index.m3u8?token=c6f3936f4aec012f45d32be771a0d7e000c0db2f-fb-1797318009-1797264009": {
+"https://khala.futvivosk.com/global/dsports/index.m3u8?ip=209.6.179.197&token=9914940a8d6627dc6319c05acaf5d1d2a45cae25-e5-1797318514-1797264514": {
 "base": "[LaLiga] Espanyol vs Celta Vigo | DSports (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -1608,7 +1568,7 @@
 "title": "Celta Vigo at Espanyol",
 "verified": true
 },
-"https://khala.futvivosk.com/global/dsports2/index.m3u8?token=7981178e0aa3334bf0ca90330bcda542f2ce1053-94-1797318009-1797264009": {
+"https://khala.futvivosk.com/global/dsports2/index.m3u8?ip=209.6.179.197&token=f624bde4ac3bc828d89e85b98ed5a619d92ea5d0-51-1797318515-1797264515": {
 "base": "[Liga Portugal] Benfica vs Sporting Braga | DSports 2 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [],
@@ -1625,7 +1585,7 @@
 "title": "Braga at Benfica",
 "verified": true
 },
-"https://khala.futvivosk.com/global/dsportspe/index.m3u8?token=c9a7e7c6040a7be23819c4ecab856dc97dc8fc55-03-1797318009-1797264009": {
+"https://khala.futvivosk.com/global/dsportspe/index.m3u8?ip=209.6.179.197&token=a1ffed01a3de7ddc2a46e03e692cda47216649d4-d5-1797318514-1797264514": {
 "base": "[LaLiga] Espanyol vs Celta Vigo | DSports PE (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -1645,7 +1605,7 @@
 "title": "Celta Vigo at Espanyol",
 "verified": true
 },
-"https://khala.futvivosk.com/global/espn2/index.m3u8?token=02910a76dcce531784b51a0ae5f5d06994648230-83-1797318011-1797264011": {
+"https://khala.futvivosk.com/global/espn2/index.m3u8?ip=209.6.179.197&token=1507d0c96c815295a77280d02acff9e9ea3b2419-1e-1797318523-1797264523": {
 "base": "[NFL] Pittsburgh Steelers vs Jacksonville Jaguars | ESPN 2 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -1664,45 +1624,7 @@
 "title": "Pittsburgh Steelers at Jacksonville Jaguars",
 "verified": true
 },
-"https://khala.futvivosk.com/global/espn5/index.m3u8?token=d7d588e858fec8f7cc8c3829259605bb663ae4f4-4d-1797318008-1797264008": {
-"base": "[Serie A] Juventus vs Monza | ESPN 5 (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874783",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Monza at Juventus",
-"verified": true
-},
-"https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=c8c267cb156a5fffa5352e8cde56ed0d5983f5a9-2f-1797318011-1797264011": {
-"base": "[NFL] Pittsburgh Steelers vs Jacksonville Jaguars | ESPN Deportes (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401873123",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-15T01:15:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Pittsburgh Steelers at Jacksonville Jaguars",
-"verified": true
-},
-"https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=f386cac027fe9c9c7afc33c62105f3cfa5d516e5-95-1797318009-1797264009": {
+"https://khala.futvivosk.com/global/espndeportes/index.m3u8?ip=209.6.179.197&token=8feda5c9df58c66b21802a43e0f811d8684ddcdc-da-1797318515-1797264515": {
 "base": "[LaLiga] Espanyol vs Celta Vigo | ESPN Deportes (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -1722,7 +1644,26 @@
 "title": "Celta Vigo at Espanyol",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba1/index.m3u8?token=194fb7380463c96062d6c556f33fad4c20601b0b-53-1797318009-1797264009": {
+"https://khala.futvivosk.com/global/espndeportes/index.m3u8?ip=209.6.179.197&token=d36dfe8725e92a651a8d772180d20faf8fdffa00-de-1797318524-1797264524": {
+"base": "[NFL] Pittsburgh Steelers vs Jacksonville Jaguars | ESPN Deportes (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN"
+],
+"confidence": 98,
+"event_id": "401873123",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-15T01:15:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Pittsburgh Steelers at Jacksonville Jaguars",
+"verified": true
+},
+"https://khala.futvivosk.com/global/nba1/index.m3u8?ip=209.6.179.197&token=b5d358f71e805bbc32008ee65e9f944fa8bcb499-ac-1797318517-1797264517": {
 "base": "[NBA] Toronto Raptors vs Charlotte Hornets | NBA League Pass 1 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [],
@@ -1739,7 +1680,7 @@
 "title": "Toronto Raptors at Charlotte Hornets",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba10/index.m3u8?token=3afe13befdbe9ec34b686dbc323c06f157bac63e-e8-1797318010-1797264010": {
+"https://khala.futvivosk.com/global/nba10/index.m3u8?ip=209.6.179.197&token=536f0a47d5602024534532171e288b9ed2325d67-04-1797318522-1797264522": {
 "base": "[NBA] Minnesota Timberwolves vs Utah Jazz | NBA League Pass 10 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -1760,7 +1701,7 @@
 "title": "Minnesota Timberwolves at Utah Jazz",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba11/index.m3u8?token=2d6ee0356cf3f4b75f0bdfefd2b1153fc03f8b59-36-1797318011-1797264011": {
+"https://khala.futvivosk.com/global/nba11/index.m3u8?ip=209.6.179.197&token=f226f3541a064ff810dd4d35a5b4863354728c87-82-1797318523-1797264523": {
 "base": "[NBA] New Orleans Pelicans vs Los Angeles Lakers | NBA League Pass 11 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -1783,7 +1724,7 @@
 "title": "New Orleans Pelicans at Los Angeles Lakers",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba2/index.m3u8?token=1deb99b18f1783080bac961ae5db44a3d1fd179e-bf-1797318010-1797264010": {
+"https://khala.futvivosk.com/global/nba2/index.m3u8?ip=209.6.179.197&token=3538be161a7dcdb1cc79f597c1f72436cad586e5-af-1797318518-1797264518": {
 "base": "[NBA] Brooklyn Nets vs Detroit Pistons | NBA League Pass 2 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -1802,7 +1743,7 @@
 "title": "Brooklyn Nets at Detroit Pistons",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba3/index.m3u8?token=a0c80f8c437e1ebcb862b9812fd0b903c091dbcc-ea-1797318010-1797264010": {
+"https://khala.futvivosk.com/global/nba3/index.m3u8?ip=209.6.179.197&token=e505fb5118799116a012c991a2645565750897db-ca-1797318519-1797264519": {
 "base": "[NBA] Philadelphia 76ers vs Orlando Magic | NBA League Pass 3 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -1821,7 +1762,7 @@
 "title": "Philadelphia 76ers at Orlando Magic",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba4/index.m3u8?token=354408f39e63d9c1b181a90ccdc40956e4f5500a-87-1797318010-1797264010": {
+"https://khala.futvivosk.com/global/nba4/index.m3u8?ip=209.6.179.197&token=da8af109c35454518c26dfd0991851689175e16c-93-1797318519-1797264519": {
 "base": "[NBA] Washington Wizards vs Boston Celtics | NBA League Pass 4 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -1840,7 +1781,7 @@
 "title": "Washington Wizards at Boston Celtics",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba5/index.m3u8?token=a77d6f9cf53615409df4fd84a80d94b2061b739f-c3-1797318010-1797264010": {
+"https://khala.futvivosk.com/global/nba5/index.m3u8?ip=209.6.179.197&token=bb3d003d7b71f1636b96d854a7af4bd9bd4a7168-05-1797318520-1797264520": {
 "base": "[NBA] Miami Heat vs Chicago Bulls | NBA League Pass 5 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [],
@@ -1857,7 +1798,7 @@
 "title": "Miami Heat at Chicago Bulls",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba6/index.m3u8?token=78d451ad04949c2cbcc49305447a7638f54a8c6c-d9-1797318010-1797264010": {
+"https://khala.futvivosk.com/global/nba6/index.m3u8?ip=209.6.179.197&token=886f1dd8093c7eead314fe949e622d42290db03c-3b-1797318520-1797264520": {
 "base": "[NBA] Golden State Warriors vs Memphis Grizzlies | NBA League Pass 6 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -1876,7 +1817,7 @@
 "title": "Golden State Warriors at Memphis Grizzlies",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba7/index.m3u8?token=dad2a26439afc7d6aa8633e6707adf0aaad6a6fe-2b-1797318010-1797264010": {
+"https://khala.futvivosk.com/global/nba7/index.m3u8?ip=209.6.179.197&token=fb7cb53ffd4ae961c9f1af4055935123c59ec89d-15-1797318521-1797264521": {
 "base": "[NBA] Milwaukee Bucks vs Dallas Mavericks | NBA League Pass 7 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -1898,7 +1839,7 @@
 "title": "Milwaukee Bucks at Dallas Mavericks",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba8/index.m3u8?token=74fb4f50e526885efa3c0c35eea87dc3aee04901-3d-1797318010-1797264010": {
+"https://khala.futvivosk.com/global/nba8/index.m3u8?ip=209.6.179.197&token=09e6155f1e02b709ab42a20fcf26ee9e063ad3e4-b0-1797318521-1797264521": {
 "base": "[NBA] New York Knicks vs Houston Rockets | NBA League Pass 8 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [],
@@ -1915,7 +1856,7 @@
 "title": "New York Knicks at Houston Rockets",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba9/index.m3u8?token=99a9322e49ed1c281e6c69085e36fae3371a5f84-80-1797318010-1797264010": {
+"https://khala.futvivosk.com/global/nba9/index.m3u8?ip=209.6.179.197&token=a516bcac7c567153120eeec7b7793716347aa1ef-c6-1797318522-1797264522": {
 "base": "[NBA] Atlanta Hawks vs Phoenix Suns | NBA League Pass 9 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -1951,7 +1892,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-14T19:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Buffalo Sabres at Ottawa Senators",
 "verified": true
@@ -1976,8 +1917,8 @@
 "title": "Celta Vigo at Espanyol",
 "verified": true
 },
-"https://pl.playlist6.space/playlist/62624/simplefuturetower92/caxi": {
-"base": "[HD] Ottawa Senators vs Buffalo Sabres \u2014 1:00 PM CT Dec 14 (Source 2)",
+"https://node-5d763f4c.mlb9.com/6b20b43f.210c018fi5c3b601d.1ea2e.33aff5c4/free.live.sportsnet/master.m3u8": {
+"base": "[NHL] Buffalo Sabres vs Ottawa Senators (MP66)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+",
@@ -1992,9 +1933,29 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-14T19:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Buffalo Sabres at Ottawa Senators",
+"verified": true
+},
+"https://pl.playlist6.space/playlist/62626/simplefuturetower92/caxi": {
+"base": "[HD] Espanyol vs Celta Vigo \u2014 2:00 PM CT Dec 14 (Source 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN Deportes",
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882772",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Celta Vigo at Espanyol",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/2424": {
@@ -2090,19 +2051,19 @@
 "base": "MX Espn 2 HD",
 "broadcast_match": "",
 "broadcast_networks": [
-"Paramount+"
+"NBCSN"
 ],
 "confidence": 98,
-"event_id": "401875032",
+"event_id": "401910106",
 "feed": false,
-"label": "Live: Soccer - Serie A",
+"label": "Live: Basketball - NBA",
 "method": "schedule + guide",
-"programme_start": "2026-12-14T17:20:00+00:00",
-"programme_title": "Atalanta vs. Genoa",
-"start": "2026-12-14T17:30:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-14T19:30:00+00:00",
-"title": "Atalanta vs. Genoa",
+"programme_start": "2026-12-15T00:00:00+00:00",
+"programme_title": "Philadelphia 76ers vs. Orlando Magic",
+"start": "2026-12-15T00:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-15T02:30:00+00:00",
+"title": "Philadelphia 76ers vs. Orlando Magic",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89060": {
@@ -2658,19 +2619,19 @@
 "base": "ESPN 2 HD MX",
 "broadcast_match": "",
 "broadcast_networks": [
-"Paramount+"
+"NBCSN"
 ],
 "confidence": 98,
-"event_id": "401875032",
+"event_id": "401910106",
 "feed": false,
-"label": "Live: Soccer - Serie A",
+"label": "Live: Basketball - NBA",
 "method": "schedule + guide",
-"programme_start": "2026-12-14T17:20:00+00:00",
-"programme_title": "Atalanta vs. Genoa",
-"start": "2026-12-14T17:30:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-14T19:30:00+00:00",
-"title": "Atalanta vs. Genoa",
+"programme_start": "2026-12-15T00:00:00+00:00",
+"programme_title": "Philadelphia 76ers vs. Orlando Magic",
+"start": "2026-12-15T00:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-15T02:30:00+00:00",
+"title": "Philadelphia 76ers vs. Orlando Magic",
 "verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/629721": {
@@ -3104,21 +3065,19 @@
 "https://tedesco.formaturamaxi.com.br/golazo.m3u8": {
 "base": "Atalanta vs Genoa - Dec 14 (11:30 AM CT)",
 "broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401875032",
 "feed": true,
-"label": "Live: Soccer - Serie A",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-14T17:30:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Genoa at Atalanta",
-"verified": true
+"verified": false
 },
 "https://tedesco.formaturamaxi.com.br/nba3.m3u8": {
 "base": "Philadelphia 76ers vs Orlando Magic - Dec 14 (6:00 PM CT)",
@@ -3191,7 +3150,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-14T19:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Buffalo Sabres at Ottawa Senators",
 "verified": true
@@ -3233,27 +3192,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Pittsburgh Steelers at Jacksonville Jaguars",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/4991.ts": {
-"base": "NHL: BUFFALO SABRES 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"NHL Net",
-"MSGB"
-],
-"confidence": 98,
-"event_id": "401892926",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T19:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Buffalo Sabres at Ottawa Senators at 12/14/2026 1:00 PM CT",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/4995.ts": {
@@ -3335,27 +3273,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: Edmonton Oilers at Montreal Canadiens at 12/14/2026 6:30 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5008.ts": {
-"base": "NHL: OTTAWA SENATORS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"NHL Net",
-"MSGB"
-],
-"confidence": 98,
-"event_id": "401892926",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T19:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Buffalo Sabres at Ottawa Senators at 12/14/2026 1:00 PM CT",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/5009.ts": {
@@ -3963,27 +3880,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Edmonton Oilers at Montreal Canadiens",
-"verified": true
-},
-"https://webcast-origin.b-cdn.net/bcdn_token=smkbGweZgJEpSo76RhWmsiSUxAl9DYlYjXpBvQv6seM&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGkfQ_lFH5sJIifxNoW519s%2F&expires=1797267727/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGkfQ_lFH5sJIifxNoW519s/102.m3u8": {
-"base": "[NHL] Sabres vs Senators (WEBCAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"NHL Net",
-"MSGB"
-],
-"confidence": 98,
-"event_id": "401892926",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T19:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Buffalo Sabres at Ottawa Senators",
 "verified": true
 },
 "https://webcast-origin.b-cdn.net/bcdn_token=u_AL98uTC3-u6z85Z2owggV62hzz12YceYmISEeoGQY&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhH78SxmvhIoNvW3tRxtKbTs%2F&expires=1797267727/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhH78SxmvhIoNvW3tRxtKbTs/66.m3u8": {

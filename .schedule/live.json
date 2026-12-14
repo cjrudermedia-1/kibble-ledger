@@ -1,26 +1,6 @@
 {
-"http://193.47.62.44/hls/KBBB.m3u8": {
-"base": "San Antonio Spurs vs Los Angeles Clippers - CH 1 [7:00 PM CT]",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN SAS",
-"ClipperVision"
-],
-"confidence": 98,
-"event_id": "401910102",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T00:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "LA Clippers at San Antonio Spurs",
-"verified": true
-},
 "http://193.47.62.44/hls/KBBBA.m3u8": {
-"base": "Sacramento Kings vs New Orleans Pelicans - CH 1 [9:00 PM CT]",
+"base": "[NBA Basketball] Sacramento Kings vs New Orleans Pelicans 1 (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [
 "GCSEN",
@@ -34,7 +14,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-14T02:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "New Orleans Pelicans at Sacramento Kings",
 "verified": true
@@ -42,37 +22,18 @@
 "http://193.47.62.44/hls/KBBBAaa.m3u8": {
 "base": "[Mexico Liga MX] Guadalajara Chivas vs Cruz Azul (FAWA)",
 "broadcast_match": "",
-"broadcast_networks": [
-"Tele"
-],
-"confidence": 98,
-"event_id": "401938872",
-"feed": true,
-"label": "Live: Soccer - Liga MX",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:07:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Cruz Azul at Guadalajara",
-"verified": true
-},
-"http://193.47.62.44/hls/QKKK.m3u8": {
-"base": "[NBA Basketball] Chicago Bulls vs Houston Rockets 1 (FAWA)",
-"broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 98,
-"event_id": "401910101",
+"event_id": "401938872",
 "feed": true,
 "label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T23:00:00+00:00",
+"start": "2026-12-14T02:07:00+00:00",
 "status": "completed",
 "stop": "",
-"title": "Houston Rockets at Chicago Bulls",
+"title": "Cruz Azul at Guadalajara",
 "verified": false
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/102248.ts": {
@@ -130,25 +91,6 @@
 "title": "NFL (T26/27): Green Bay Packers - Buffalo Bills",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/1256.ts": {
-"base": "USA | Sports Grid\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873122",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-14T01:00:00+00:00",
-"programme_title": "Buffalo Bills vs. Green Bay Packers NFL Football In-Game Live Gameday",
-"start": "2026-12-14T01:20:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-14T03:00:00+00:00",
-"title": "Buffalo Bills vs. Green Bay Packers NFL Football In-Game Live Gameday",
-"verified": true
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/37346.ts": {
 "base": "New Orleans Pelicans (PXM)\u24e7",
 "broadcast_match": "",
@@ -164,7 +106,7 @@
 "programme_start": "2026-12-14T02:00:00+00:00",
 "programme_title": "New Orleans Pelicans @ Sacramento Kings",
 "start": "2026-12-14T02:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T05:30:00+00:00",
 "title": "New Orleans Pelicans @ Sacramento Kings",
 "verified": true
@@ -172,22 +114,19 @@
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40069.ts": {
 "base": "San Antonio Spurs (PXM)\u24e7",
 "broadcast_match": "",
-"broadcast_networks": [
-"DAZN SAS",
-"ClipperVision"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401910102",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + guide",
 "programme_start": "2026-12-14T00:00:00+00:00",
 "programme_title": "LA Clippers @ San Antonio Spurs",
 "start": "2026-12-14T00:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "2026-12-14T03:30:00+00:00",
 "title": "LA Clippers @ San Antonio Spurs",
-"verified": true
+"verified": false
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40070.ts": {
 "base": "Sacramento Kings (PXM)\u24e7",
@@ -204,29 +143,9 @@
 "programme_start": "2026-12-14T02:00:00+00:00",
 "programme_title": "New Orleans Pelicans @ Sacramento Kings",
 "start": "2026-12-14T02:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T05:30:00+00:00",
 "title": "New Orleans Pelicans @ Sacramento Kings",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40082.ts": {
-"base": "Los Angeles Clippers (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN SAS",
-"ClipperVision"
-],
-"confidence": 98,
-"event_id": "401910102",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-14T00:00:00+00:00",
-"programme_title": "LA Clippers @ San Antonio Spurs",
-"start": "2026-12-14T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-14T03:30:00+00:00",
-"title": "LA Clippers @ San Antonio Spurs",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40085.ts": {
@@ -301,23 +220,6 @@
 "title": "NFL (T26/27): Green Bay Packers - Buffalo Bills",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/60914.ts": {
-"base": "FOX Sports 1 Colombia\u24e7 HD",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873120",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T21:00:00+00:00",
-"programme_title": "Los Angeles Rams vs. San Francisco 49ers",
-"start": "2026-12-13T21:25:00+00:00",
-"status": "completed",
-"stop": "2026-12-14T00:30:00+00:00",
-"title": "Los Angeles Rams vs. San Francisco 49ers",
-"verified": false
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/63367.ts": {
 "base": "Buffalo Bills (PXM)\u24e7",
 "broadcast_match": "",
@@ -356,25 +258,6 @@
 "title": "Buffalo Bills @ Green Bay Packers",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/78546.ts": {
-"base": "USA | SportsGrid\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873122",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-14T01:00:00+00:00",
-"programme_title": "Buffalo Bills vs. Green Bay Packers NFL Football In-Game Live Gameday",
-"start": "2026-12-14T01:20:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-14T03:00:00+00:00",
-"title": "Buffalo Bills vs. Green Bay Packers NFL Football In-Game Live Gameday",
-"verified": true
-},
 "http://stream.bottledesk.net/p/AQNASgYGemc/index.m3u8": {
 "base": "Sky Sports Action",
 "broadcast_match": "",
@@ -392,296 +275,6 @@
 "status": "in_progress",
 "stop": "2026-12-14T04:45:00+00:00",
 "title": "Live NFL Bills @ Packers",
-"verified": true
-},
-"https://1.ftlly.com:443/nba06/mono.m3u8?token=049c330fabc3b4711fc4fda97aeb1e37fa7b1f6e-2f-1797223520-1797205520": {
-"base": "[NBA] Sacramento Kings vs New Orleans Pelicans | NBA (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401910103",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "New Orleans Pelicans at Sacramento Kings",
-"verified": true
-},
-"https://1.ftlly.com:443/telemundo/mono.m3u8?token=3baa61d940ede6c773c4437cb8d644cf798935e1-8-1797223516-1797205516": {
-"base": "[Liga MX] Guadalajara vs Cruz Azul | Telemundo (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Tele"
-],
-"confidence": 98,
-"event_id": "401938872",
-"feed": true,
-"label": "Live: Soccer - Liga MX",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:07:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Cruz Azul at Guadalajara",
-"verified": true
-},
-"https://11.ftlly.com:443/foxdeportes/mono.m3u8?token=ce25633e164c54faa6ea986175dcc284e480521d-21-1797223515-1797205515": {
-"base": "[Liga MX] Guadalajara vs Cruz Azul | FOX Deportes (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Tele"
-],
-"confidence": 98,
-"event_id": "401938872",
-"feed": true,
-"label": "Live: Soccer - Liga MX",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:07:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Cruz Azul at Guadalajara",
-"verified": true
-},
-"https://11.ftlly.com:443/telemundo/mono.m3u8?token=7ed7d34ac7692b712975d897edefb79274ccfd48-49-1797223516-1797205516": {
-"base": "[Liga MX] Guadalajara vs Cruz Azul | Telemundo | HD (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Tele"
-],
-"confidence": 98,
-"event_id": "401938872",
-"feed": true,
-"label": "Live: Soccer - Liga MX",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:07:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Cruz Azul at Guadalajara",
-"verified": true
-},
-"https://12.ftlly.com:443/foxdeportes/mono.m3u8?token=b393720bd26c91f4697524c7f5717dba7796bf72-c3-1797223516-1797205516": {
-"base": "[Liga MX] Guadalajara vs Cruz Azul | FOX Deportes | HD (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Tele"
-],
-"confidence": 98,
-"event_id": "401938872",
-"feed": true,
-"label": "Live: Soccer - Liga MX",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:07:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Cruz Azul at Guadalajara",
-"verified": true
-},
-"https://4.ftlly.com:443/foxdeportes/mono.m3u8?token=ae53fc83e6942c0e4f1184ea70093898b0c42046-6-1797223515-1797205515": {
-"base": "[Liga MX] Guadalajara vs Cruz Azul | FOX Deportes | OP2 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Tele"
-],
-"confidence": 98,
-"event_id": "401938872",
-"feed": true,
-"label": "Live: Soccer - Liga MX",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:07:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Cruz Azul at Guadalajara",
-"verified": true
-},
-"https://65.envivosenhd.beer:443/espn2mx/mono.m3u8?token=bf99e540e4d4c6e2c71fe87f4c45372d56d78120-70-1796084110-1796066110": {
-"base": "[NBA] Pelicans vs Kings 2 (STRMX723)",
-"broadcast_match": "",
-"broadcast_networks": [
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401910103",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "New Orleans Pelicans at Sacramento Kings",
-"verified": true
-},
-"https://65.envivosenhd.beer:443/ivc/mono.m3u8?token=b5fdcab5799bda12eaba808013a24844dbccfa08-54-1796084110-1796066110": {
-"base": "[NBA] Pelicans vs Kings 1 (STRMX723)",
-"broadcast_match": "",
-"broadcast_networks": [
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401910103",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "New Orleans Pelicans at Sacramento Kings",
-"verified": true
-},
-"https://8.ftlly.com:443/foxdeportes/mono.m3u8?token=ccf741b0cb5ba227f1a51c7012a6c8b275eac846-46-1797223515-1797205515": {
-"base": "[Liga MX] Guadalajara vs Cruz Azul | FOX Deportes | OP3 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Tele"
-],
-"confidence": 98,
-"event_id": "401938872",
-"feed": true,
-"label": "Live: Soccer - Liga MX",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:07:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Cruz Azul at Guadalajara",
-"verified": true
-},
-"https://93.domhsd.com/amazon1/mono.m3u8?token=0c49b02d18f89a9444e910260488820ba1e09fd1-30-1797223538-1797205538": {
-"base": "[Liga MX] Guadalajara vs Cruz Azul - Final/Vuelta 2 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Tele"
-],
-"confidence": 98,
-"event_id": "401938872",
-"feed": true,
-"label": "Live: Soccer - Liga MX",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:07:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Cruz Azul at Guadalajara",
-"verified": true
-},
-"https://93.domhsd.com/nba06/mono.m3u8?token=ecb338f9a28bf64902a76b804bcf7e2d3a5f8456-c3-1797223527-1797205527": {
-"base": "[NBA] Sacramento Kings vs New Orleans Pelicans 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401910103",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "New Orleans Pelicans at Sacramento Kings",
-"verified": true
-},
-"https://93.domhsd.com/telemundo/mono.m3u8?token=65fa7d79071a59ff38724aae5fd8b764c60cfde8-fd-1797223539-1797205539": {
-"base": "[Liga MX] Guadalajara vs Cruz Azul - Final/Vuelta 3 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Tele"
-],
-"confidence": 98,
-"event_id": "401938872",
-"feed": true,
-"label": "Live: Soccer - Liga MX",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:07:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Cruz Azul at Guadalajara",
-"verified": true
-},
-"https://93.domhsd.com:443/nba07/mono.m3u8?token=db6a8e491b7a71a6c809e006eb1c3a87fca67d94-e8-1796087708-1796069708": {
-"base": "[NBA] Sacramento Kings vs New Orleans Pelicans 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401910103",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "New Orleans Pelicans at Sacramento Kings",
-"verified": true
-},
-"https://99.envivos85x.beer:443/amazon1/mono.m3u8?token=29a5de8419bb165a1a855051caaeb310fb06b602-7a-1797223511-1797205511": {
-"base": "[Liga MX] Guadalajara vs Cruz Azul - Final/Vuelta 1 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Tele"
-],
-"confidence": 98,
-"event_id": "401938872",
-"feed": true,
-"label": "Live: Soccer - Liga MX",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:07:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Cruz Azul at Guadalajara",
-"verified": true
-},
-"https://99.envivos85x.beer:443/telemundo/mono.m3u8?token=e63859cc209ea018a2820a254a152de086630bae-fa-1797223511-1797205511": {
-"base": "[Liga MX] Guadalajara vs Cruz Azul - Final/Vuelta 2 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Tele"
-],
-"confidence": 98,
-"event_id": "401938872",
-"feed": true,
-"label": "Live: Soccer - Liga MX",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:07:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Cruz Azul at Guadalajara",
 "verified": true
 },
 "https://admin2.formaturamaxi.com.br/abbiecadabri.m3u8": {
@@ -706,22 +299,19 @@
 "https://admin2.formaturamaxi.com.br/nba5.m3u8": {
 "base": "Los Angeles Clippers vs San Antonio Spurs - Dec 13 (6:00 PM CT)",
 "broadcast_match": "",
-"broadcast_networks": [
-"DAZN SAS",
-"ClipperVision"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401910102",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-14T00:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "LA Clippers at San Antonio Spurs",
-"verified": true
+"verified": false
 },
 "https://admin2.formaturamaxi.com.br/nba6.m3u8": {
 "base": "New Orleans Pelicans vs Sacramento Kings - Dec 13 (8:00 PM CT)",
@@ -738,7 +328,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-14T02:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "New Orleans Pelicans at Sacramento Kings",
 "verified": true
@@ -762,187 +352,8 @@
 "title": "Buffalo Bills at Green Bay Packers",
 "verified": true
 },
-"https://admin2.formaturamaxi.com.br/nhl2.m3u8": {
-"base": "Columbus Blue Jackets vs New York Rangers - Dec 13 (5:00 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892923",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T23:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Columbus Blue Jackets at New York Rangers",
-"verified": false
-},
-"https://admin2.formaturamaxi.com.br/nhl4.m3u8": {
-"base": "Tampa Bay Lightning vs St. Louis Blues - Dec 13 (7:00 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"The Spot - MTN",
-"Blues App",
-"BN+"
-],
-"confidence": 98,
-"event_id": "401892925",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Tampa Bay Lightning at St. Louis Blues",
-"verified": true
-},
-"https://amgx0019-amagicontentplu-sportsgridnetwork-tcl-ideo-dpenc.amagi.tv/playlist/amgx0019-amagicontentplu-sportsgridnetwork-tcl-ideo/playlist.m3u8?ap=1&app_bundle=REPLACE_ME&app_name=REPLACE_ME&app_store_url=REPLACE_ME&brand_name=TCL&cb=1797145589&channel_name=SportsGrid&coppa=0&device%5Bdid%5D=REPLACE_ME&device%5Bdnt%5D=REPLACE_ME&device_make=REPLACE_ME&device_model=REPLACE_ME&gdpr=0&gdpr_consent=0&gender=REPLACE_ME&genre=REPLACE_ME&ic=IAB17&ifa_type=REPLACEME&mute=0&network_name=TCL&placement=1&schain=REPLACE_ME&skip=0&url=REPLACE_ME&us_privacy=1YN-": {
-"base": "SportsGrid",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873122",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-14T01:00:00+00:00",
-"programme_title": "Buffalo Bills vs. Green Bay Packers NFL Football In-Game Live Gameday",
-"start": "2026-12-14T01:20:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-14T03:00:00+00:00",
-"title": "Buffalo Bills vs. Green Bay Packers NFL Football In-Game Live Gameday",
-"verified": true
-},
-"https://b2ZmaWNpYWw.fubo18.com:443/nba07/mono.m3u8?token=b0c51efba197542a26a6374e7f2b2e071f0883ef-fb-1796080517-1796062517": {
-"base": "[NBA] Sacramento Kings vs New Orleans Pelicans | Ingl\u00e9s 1 (LA18)",
-"broadcast_match": "",
-"broadcast_networks": [
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401910103",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "New Orleans Pelicans at Sacramento Kings",
-"verified": true
-},
-"https://candyshop.st/live3/tv401910102/index.m3u8?st=5UswyBd2V-JdoHJGjNYR2A&e=1797215407": {
-"base": "[NBA] LA Clippers vs San Antonio Spurs | English (STRMGATE)",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN SAS",
-"ClipperVision"
-],
-"confidence": 98,
-"event_id": "401910102",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T00:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "LA Clippers at San Antonio Spurs",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62605/load-playlist": {
-"base": "[NHL] New York Rangers vs Columbus Blue Jackets (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892923",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T23:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Columbus Blue Jackets at New York Rangers",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62608/load-playlist": {
-"base": "[NHL] Toronto Maple Leafs vs Anaheim Ducks (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"KCOP",
-"Prime Video (Local)",
-"Fox 11 Plus"
-],
-"confidence": 98,
-"event_id": "401892924",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T00:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Anaheim Ducks at Toronto Maple Leafs",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62609/load-playlist": {
-"base": "[NBA] San Antonio Spurs vs Los Angeles Clippers (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN SAS",
-"ClipperVision"
-],
-"confidence": 98,
-"event_id": "401910102",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T00:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "LA Clippers at San Antonio Spurs",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62611/load-playlist": {
-"base": "[HD] St. Louis Blues vs Tampa Bay Lightning \u2014 7:00 PM CT Dec 13 (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"The Spot - MTN",
-"Blues App",
-"BN+"
-],
-"confidence": 98,
-"event_id": "401892925",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Tampa Bay Lightning at St. Louis Blues",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62616/load-playlist": {
-"base": "[HD] Green Bay Packers vs Buffalo Bills \u2014 7:20 PM CT Dec 13 (Source 1)",
+"https://chatgpt.hereisman.net/playlist/62615/load-playlist": {
+"base": "[HD] Green Bay Packers vs Buffalo Bills \u2014 In Progress (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
 "NBC"
@@ -961,7 +372,7 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62617/load-playlist": {
-"base": "[HD] Sacramento Kings vs New Orleans Pelicans \u2014 8:00 PM CT Dec 13 (Source 1)",
+"base": "[NBA] Sacramento Kings vs New Orleans Pelicans (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "GCSEN",
@@ -975,32 +386,13 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-14T02:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "New Orleans Pelicans at Sacramento Kings",
 "verified": true
 },
-"https://dbrb49pjoymg4.cloudfront.net/10001/99951586/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951586&ads.xumo_streamId=99951586&ads.channelId=99951586&ads.channelName=SportsGrid&ads.caid=SportsGrid&ads.csid=xumo_web_SportsGrid_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4520&ads.xumo_contentName=SportsGrid&ads.xumo_providerId=4520&ads.xumo_providerName=SportsGrid&ads.asnw=&ads.xumo_channelName=SportsGrid&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=5b777d92-eb76-4de4-90a8-48886d46d88f&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo": {
-"base": "SportsGrid",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873122",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-14T01:00:00+00:00",
-"programme_title": "Buffalo Bills vs. Green Bay Packers NFL Football In-Game Live Gameday",
-"start": "2026-12-14T01:20:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-14T03:00:00+00:00",
-"title": "Buffalo Bills vs. Green Bay Packers NFL Football In-Game Live Gameday",
-"verified": true
-},
-"https://dglvz29s.fubo18.com:443/espn2mx/mono.m3u8?token=512ac61fbbaf9e8755f4346980df5c7910f1489c-b4-1796080517-1796062517": {
-"base": "[NBA] Sacramento Kings vs New Orleans Pelicans | Espa\u00f1ol 1 (LA18)",
+"https://edge.candyshop.st/live3/tv401910103/index.m3u8?st=IqJhwAeDv2te75Q65ElOxQ&e=1797222609": {
+"base": "[NBA] New Orleans Pelicans vs Sacramento Kings | English (STRMGATE)",
 "broadcast_match": "",
 "broadcast_networks": [
 "GCSEN",
@@ -1014,7 +406,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-14T02:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "New Orleans Pelicans at Sacramento Kings",
 "verified": true
@@ -1038,359 +430,80 @@
 "title": "Buffalo Bills at Green Bay Packers",
 "verified": true
 },
-"https://edge1.candyshop.st/live3/tv401892924/index.m3u8?st=0y5xrHIQc7j2CwPk_b22bA&e=1797215407": {
-"base": "[NHL] Anaheim Ducks vs Toronto Maple Leafs | English (STRMGATE)",
+"https://jmp2.uk/rok-51dea927355343df5a6f26545d07adc8.m3u8": {
+"base": "Swerve Women\u2019s Sports",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Softball",
+"method": "verified live guide",
+"programme_start": "2026-12-14T12:45:16+00:00",
+"programme_title": "Softball: Arizona at UCLA [Sharlize Palacios]",
+"start": "2026-12-14T12:45:16+00:00",
+"status": "upcoming",
+"stop": "2026-12-14T15:00:58+00:00",
+"title": "Softball: Arizona at UCLA [Sharlize Palacios]",
+"verified": true
+},
+"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/edf5a9f7-0df6-4254-ad7a-6bf1743f8007/master.m3u8": {
+"base": "[NBA Basketball] Sacramento Kings vs New Orleans Pelicans 2 (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [
-"ESPN+",
-"KCOP",
-"Prime Video (Local)",
-"Fox 11 Plus"
+"GCSEN",
+"Pelicans.com"
 ],
 "confidence": 98,
-"event_id": "401892924",
+"event_id": "401910103",
 "feed": true,
-"label": "Live: Hockey - NHL",
+"label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-14T00:00:00+00:00",
+"start": "2026-12-14T02:00:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "Anaheim Ducks at Toronto Maple Leafs",
+"title": "New Orleans Pelicans at Sacramento Kings",
 "verified": true
 },
-"https://edge1.candyshop.st/live3/tv401892925/index.m3u8?st=q-arIpDn0Sc3r2N99cnLRQ&e=1797219007": {
-"base": "[NHL] Tampa Bay Lightning vs St. Louis Blues | English (STRMGATE)",
+"https://node-5d763f4c.mlb9.com/6b1fbe28.a228074fi5c3b601d.1e13a.317dcdd4/free.live.nba/master.m3u8": {
+"base": "[NBA] New Orleans Pelicans vs Sacramento Kings (MP66)",
 "broadcast_match": "",
 "broadcast_networks": [
-"ESPN+",
-"The Spot - MTN",
-"Blues App",
-"BN+"
+"GCSEN",
+"Pelicans.com"
 ],
 "confidence": 98,
-"event_id": "401892925",
+"event_id": "401910103",
 "feed": true,
-"label": "Live: Hockey - NHL",
+"label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-14T01:00:00+00:00",
+"start": "2026-12-14T02:00:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "Tampa Bay Lightning at St. Louis Blues",
+"title": "New Orleans Pelicans at Sacramento Kings",
 "verified": true
 },
-"https://jmp2.uk/stvp-USBA300031OT": {
-"base": "SportsGrid",
+"https://node-9b5feb01.mlb9.com/6b1fb720.0a873832i5c3b601d.1d7a9.93f0d30a/free.live.nfl/master.m3u8": {
+"base": "[NFL] Buffalo Bills vs Green Bay Packers (MP66)",
 "broadcast_match": "",
 "broadcast_networks": [
 "NBC"
 ],
 "confidence": 98,
 "event_id": "401873122",
-"feed": false,
+"feed": true,
 "label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-14T01:00:00+00:00",
-"programme_title": "Buffalo Bills vs. Green Bay Packers NFL Football In-Game Live Gameday",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
 "start": "2026-12-14T01:20:00+00:00",
 "status": "in_progress",
-"stop": "2026-12-14T03:00:00+00:00",
-"title": "Buffalo Bills vs. Green Bay Packers NFL Football In-Game Live Gameday",
-"verified": true
-},
-"https://khala.futvivosk.com/global/amazon1/index.m3u8?token=de91e3ae5cd742a4b1acf13ad086aa57513d8973-dd-1797251411-1797197411": {
-"base": "[Liga MX] Guadalajara vs Cruz Azul | Prime Video 1 (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Tele"
-],
-"confidence": 98,
-"event_id": "401938872",
-"feed": true,
-"label": "Live: Soccer - Liga MX",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:07:00+00:00",
-"status": "upcoming",
 "stop": "",
-"title": "Cruz Azul at Guadalajara",
-"verified": true
-},
-"https://khala.futvivosk.com/global/disney9/index.m3u8?token=1b7081174f89d7b1629971c20b9af63785918f2d-5c-1796108417-1796054417": {
-"base": "[NBA] Sacramento Kings vs New Orleans Pelicans | Disney + (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401910103",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "New Orleans Pelicans at Sacramento Kings",
-"verified": true
-},
-"https://khala.futvivosk.com/global/nba6/index.m3u8?token=954e0c2c8d48c21f9527f4d62a36137d77250f37-d2-1797251412-1797197412": {
-"base": "[NBA] New Orleans Pelicans vs Sacramento Kings | NBA League Pass 6 (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401910103",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "New Orleans Pelicans at Sacramento Kings",
-"verified": true
-},
-"https://khala.futvivosk.com/global/nba7/index.m3u8?token=a037a75edcbd0054b6e8ffdcabd675a4765987d2-77-1796108417-1796054417": {
-"base": "[NBA] Sacramento Kings vs New Orleans Pelicans | NBA League Pass 7 (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401910103",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "New Orleans Pelicans at Sacramento Kings",
-"verified": true
-},
-"https://khala.futvivosk.com/global/telemundo/index.m3u8?token=b0888132bc43686d7e1c0b76033e4a9e8d759686-b5-1797251411-1797197411": {
-"base": "[Liga MX] Guadalajara vs Cruz Azul | Telemundo (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Tele"
-],
-"confidence": 98,
-"event_id": "401938872",
-"feed": true,
-"label": "Live: Soccer - Liga MX",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:07:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Cruz Azul at Guadalajara",
-"verified": true
-},
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/12a2ae50-4f75-4f78-a599-70086339007e/master.m3u8": {
-"base": "Toronto Maple Leafs vs Anaheim Ducks [7:00 PM CT]",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"KCOP",
-"Prime Video (Local)",
-"Fox 11 Plus"
-],
-"confidence": 98,
-"event_id": "401892924",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T00:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Anaheim Ducks at Toronto Maple Leafs",
-"verified": true
-},
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/2a034506-3f98-4685-94ce-a0554251a40b/master.m3u8": {
-"base": "San Antonio Spurs vs Los Angeles Clippers - CH 2 [7:00 PM CT]",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN SAS",
-"ClipperVision"
-],
-"confidence": 98,
-"event_id": "401910102",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T00:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "LA Clippers at San Antonio Spurs",
-"verified": true
-},
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/2f75dfab-cc88-408e-9b42-88201d55b200/master.m3u8": {
-"base": "St Louis Blues vs Tampa Bay Lightning [8:00 PM CT]",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"The Spot - MTN",
-"Blues App",
-"BN+"
-],
-"confidence": 98,
-"event_id": "401892925",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Tampa Bay Lightning at St. Louis Blues",
-"verified": true
-},
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3969d1af-f514-4d3b-bbbf-cc327bc30037/master.m3u8": {
-"base": "[NHL Hockey] New York Rangers vs Columbus Blue Jackets (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892923",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T23:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Columbus Blue Jackets at New York Rangers",
-"verified": false
-},
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/edf5a9f7-0df6-4254-ad7a-6bf1743f8007/master.m3u8": {
-"base": "Sacramento Kings vs New Orleans Pelicans - CH 2 [9:00 PM CT]",
-"broadcast_match": "",
-"broadcast_networks": [
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401910103",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "New Orleans Pelicans at Sacramento Kings",
-"verified": true
-},
-"https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615": {
-"base": "09:07 14/12 Guadalajara Chivas vs Cruz Azul | Bong da | Liga MX | BLV BLV Kho Cay | Main",
-"broadcast_match": "",
-"broadcast_networks": [
-"Tele"
-],
-"confidence": 98,
-"event_id": "401938872",
-"feed": true,
-"label": "Live: Soccer - Liga MX",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:07:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Cruz Azul at Guadalajara",
-"verified": true
-},
-"https://node-025d151e.mlb9.com/6b1f93f7.77edf30ci5c3b601d.1e133.b2fbca73/free.live.nba/master.m3u8": {
-"base": "[NBA] Houston Rockets vs Chicago Bulls (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910101",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T23:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Houston Rockets at Chicago Bulls",
-"verified": false
-},
-"https://node-5d763f4c.mlb9.com/6b1f85e8.92f59431i5c3b601d.1e1e5.f499c2a0/free.live.nba/master.m3u8": {
-"base": "[NBA] Detroit Pistons vs Indiana Pacers (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910100",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T22:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Detroit Pistons at Indiana Pacers",
-"verified": false
-},
-"https://node-b351e589.4587.website/6b1fa20b.b8cfe192i5c3b601d.1ea2f.4f95f1bb/free.live.sportsnet/master.m3u8": {
-"base": "[NBA] Los Angeles Clippers vs San Antonio Spurs (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN SAS",
-"ClipperVision"
-],
-"confidence": 98,
-"event_id": "401910102",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T00:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "LA Clippers at San Antonio Spurs",
-"verified": true
-},
-"https://pl.playlist6.space/playlist/62617/simplefuturetower92/caxi": {
-"base": "[HD] Sacramento Kings vs New Orleans Pelicans \u2014 8:00 PM CT Dec 13 (Source 2)",
-"broadcast_match": "",
-"broadcast_networks": [
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401910103",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "New Orleans Pelicans at Sacramento Kings",
+"title": "Buffalo Bills at Green Bay Packers",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390439": {
@@ -1463,7 +576,7 @@
 "programme_start": "2026-12-14T02:00:00+00:00",
 "programme_title": "New Orleans Pelicans @ Sacramento Kings",
 "start": "2026-12-14T02:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T05:30:00+00:00",
 "title": "New Orleans Pelicans @ Sacramento Kings",
 "verified": true
@@ -1483,29 +596,9 @@
 "programme_start": "2026-12-14T02:00:00+00:00",
 "programme_title": "New Orleans Pelicans @ Sacramento Kings",
 "start": "2026-12-14T02:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T05:30:00+00:00",
 "title": "New Orleans Pelicans @ Sacramento Kings",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89085": {
-"base": "[NBA] SAN ANTONIO SPURS",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN SAS",
-"ClipperVision"
-],
-"confidence": 98,
-"event_id": "401910102",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-14T00:00:00+00:00",
-"programme_title": "LA Clippers @ San Antonio Spurs",
-"start": "2026-12-14T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-14T03:30:00+00:00",
-"title": "LA Clippers @ San Antonio Spurs",
 "verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/2386": {
@@ -1580,45 +673,6 @@
 "title": "Buffalo Bills @ Green Bay Packers",
 "verified": true
 },
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/629721": {
-"base": "Sports Grid FHD",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873122",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-14T01:00:00+00:00",
-"programme_title": "Buffalo Bills vs. Green Bay Packers NFL Football In-Game Live Gameday",
-"start": "2026-12-14T01:20:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-14T03:00:00+00:00",
-"title": "Buffalo Bills vs. Green Bay Packers NFL Football In-Game Live Gameday",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89071": {
-"base": "NBA Los Angeles Clippers",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN SAS",
-"ClipperVision"
-],
-"confidence": 98,
-"event_id": "401910102",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-14T00:00:00+00:00",
-"programme_title": "LA Clippers @ San Antonio Spurs",
-"start": "2026-12-14T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-14T03:30:00+00:00",
-"title": "LA Clippers @ San Antonio Spurs",
-"verified": true
-},
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89077": {
 "base": "NBA New Orleans Pelicans",
 "broadcast_match": "",
@@ -1634,7 +688,7 @@
 "programme_start": "2026-12-14T02:00:00+00:00",
 "programme_title": "New Orleans Pelicans @ Sacramento Kings",
 "start": "2026-12-14T02:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T05:30:00+00:00",
 "title": "New Orleans Pelicans @ Sacramento Kings",
 "verified": true
@@ -1654,29 +708,9 @@
 "programme_start": "2026-12-14T02:00:00+00:00",
 "programme_title": "New Orleans Pelicans @ Sacramento Kings",
 "start": "2026-12-14T02:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T05:30:00+00:00",
 "title": "New Orleans Pelicans @ Sacramento Kings",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89085": {
-"base": "NBA San Antonio Spurs",
-"broadcast_match": "",
-"broadcast_networks": [
-"DAZN SAS",
-"ClipperVision"
-],
-"confidence": 98,
-"event_id": "401910102",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-14T00:00:00+00:00",
-"programme_title": "LA Clippers @ San Antonio Spurs",
-"start": "2026-12-14T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-14T03:30:00+00:00",
-"title": "LA Clippers @ San Antonio Spurs",
 "verified": true
 },
 "https://tedesco.formaturamaxi.com.br/nba3.m3u8": {
@@ -1696,23 +730,6 @@
 "title": "Detroit Pistons at Indiana Pacers",
 "verified": false
 },
-"https://tedesco.formaturamaxi.com.br/nba4.m3u8": {
-"base": "Houston Rockets vs Chicago Bulls - Dec 13 (5:00 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910101",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T23:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Houston Rockets at Chicago Bulls",
-"verified": false
-},
 "https://tedesco.formaturamaxi.com.br/nfl.m3u8": {
 "base": "Buffalo Bills vs Green Bay Packers - Dec 13 (7:20 PM CT) (Stream 2)",
 "broadcast_match": "",
@@ -1730,46 +747,6 @@
 "status": "in_progress",
 "stop": "",
 "title": "Buffalo Bills at Green Bay Packers",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5071.ts": {
-"base": "NBA: NEW ORLEANS PELICANS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401910103",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: New Orleans Pelicans at Sacramento Kings at 12/13/2026 8:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5078.ts": {
-"base": "NBA: SACRAMENTO KINGS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401910103",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T02:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: New Orleans Pelicans at Sacramento Kings at 12/13/2026 8:00 PM CT",
 "verified": true
 }
 }

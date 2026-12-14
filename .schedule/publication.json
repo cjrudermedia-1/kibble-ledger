@@ -1,21 +1,21 @@
 {
-  "channels": 7496,
-  "current_generic_guide_channels": 2445,
-  "current_guide_channels": 7496,
-  "current_real_guide_channels": 5051,
-  "event_description_channels": 84,
-  "event_description_known_start_channels": 81,
-  "event_description_programmes": 290,
-  "event_description_unmatched_channels": 1,
+  "channels": 7529,
+  "current_generic_guide_channels": 2415,
+  "current_guide_channels": 7529,
+  "current_real_guide_channels": 5114,
+  "event_description_channels": 141,
+  "event_description_known_start_channels": 141,
+  "event_description_programmes": 389,
+  "event_description_unmatched_channels": 3,
   "guide_built_at": "2026-12-14T11:06:52+00:00",
-  "guide_bytes": 24895030,
-  "guide_channels": 7948,
-  "guide_commit": "ff4c1da17ea94180dc84563b5d9ff539baf7b603",
-  "guide_sha256": "5e6ca03dd83aa1eb4cadc2a8cabda429484d3c3796fb90d1a4d359b0a4c94867",
+  "guide_bytes": 24900492,
+  "guide_channels": 7940,
+  "guide_commit": "3f7033ccf90ce37b12447e99d53bfcb173607b65",
+  "guide_sha256": "728716a838956d7157a8990d84e7a4d54f8915681e36ef223f956497c8e9f469",
   "invalid_intervals": 0,
-  "live_event_channels": 85,
+  "live_event_channels": 144,
   "overlaps": 0,
-  "playlist_sha256": "b3cf515f2ee17576ef30eab425728c1831b4f90ece48b4dd04de5f6eda6ea675",
+  "playlist_sha256": "fc8863a837dfd6bda8f9753d82e76a42e7c256cbf06ef3cdca021ba0a8402efe",
   "priority_networks": [
     {
       "category_evidence": {
@@ -42,36 +42,10 @@
       "name": "CW",
       "real_programmes": 89,
       "source_tvg_id": "WGN-DT.us_locals1"
-    },
-    {
-      "category_evidence": {
-        "canonical_name": "FOX",
-        "category": "General TV Networks",
-        "confidence": 98,
-        "reason": "canonical alias: FOX",
-        "review": false,
-        "source_group": "TV"
-      },
-      "current_real": true,
-      "current_stop": "2026-12-14T14:00:00+00:00",
-      "current_title": "Live: Boston 25 Morning News at 7AM",
-      "generic_programmes": 5,
-      "group": "General TV Networks",
-      "guide_call_signs": [
-        "WFXT"
-      ],
-      "guide_id": "WFXT-DT.us_locals1",
-      "guide_method": "id",
-      "guide_source": "EPG doms9",
-      "guide_verified": true,
-      "id": "ch.a42438178ce4",
-      "name": "Fox (Buddy)",
-      "real_programmes": 78,
-      "source_tvg_id": "WFXT-DT.us_locals1"
     }
   ],
-  "programmes": 595315,
-  "real_guide_channels": 5071,
-  "source_commit": "26cbf7e271ec4d7626d7477665ec361e711719dc",
-  "verified_at": "2026-12-14T13:09:55.799055+00:00"
+  "programmes": 594717,
+  "real_guide_channels": 5122,
+  "source_commit": "50258c4014bd39e28b0e3c45ffbc82a9a48375a0",
+  "verified_at": "2026-12-14T14:00:02.327421+00:00"
 }

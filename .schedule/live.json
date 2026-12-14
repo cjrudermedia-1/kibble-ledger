@@ -1,4 +1,63 @@
 {
+"http://193.47.62.44/hls/KBBB.m3u8": {
+"base": "San Antonio Spurs vs Los Angeles Clippers - CH 1 [7:00 PM CT]",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN SAS",
+"ClipperVision"
+],
+"confidence": 98,
+"event_id": "401910102",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T00:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "LA Clippers at San Antonio Spurs",
+"verified": true
+},
+"http://193.47.62.44/hls/KBBBA.m3u8": {
+"base": "Sacramento Kings vs New Orleans Pelicans - CH 1 [9:00 PM CT]",
+"broadcast_match": "",
+"broadcast_networks": [
+"GCSEN",
+"Pelicans.com"
+],
+"confidence": 98,
+"event_id": "401910103",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T02:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "New Orleans Pelicans at Sacramento Kings",
+"verified": true
+},
+"http://193.47.62.44/hls/KBBBAaa.m3u8": {
+"base": "[Mexico Liga MX] Guadalajara Chivas vs Cruz Azul (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Tele"
+],
+"confidence": 98,
+"event_id": "401938872",
+"feed": true,
+"label": "Live: Soccer - Liga MX",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T02:07:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Cruz Azul at Guadalajara",
+"verified": true
+},
 "http://193.47.62.44/hls/QKKK.m3u8": {
 "base": "[NBA Basketball] Chicago Bulls vs Houston Rockets 1 (FAWA)",
 "broadcast_match": "",
@@ -6,51 +65,15 @@
 "confidence": 98,
 "event_id": "401910101",
 "feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T23:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Houston Rockets at Chicago Bulls",
-"verified": true
-},
-"http://193.47.62.44/hls/VGVGVGAAAA.m3u8": {
-"base": "[NBA Basketball] Indiana Pacers vs Detroit Pistons 1 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910100",
-"feed": true,
 "label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T22:00:00+00:00",
+"start": "2026-12-13T23:00:00+00:00",
 "status": "completed",
 "stop": "",
-"title": "Detroit Pistons at Indiana Pacers",
+"title": "Houston Rockets at Chicago Bulls",
 "verified": false
-},
-"http://38.250.174.39:8199/play/a03i/index.m3u8": {
-"base": "ESPN 4 Latin America (1080p)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873122",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-14T01:00:00+00:00",
-"programme_title": "Buffalo Bills vs. Green Bay Packers",
-"start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-14T04:30:00+00:00",
-"title": "Buffalo Bills vs. Green Bay Packers",
-"verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/102248.ts": {
 "base": "SKY Sport 2 NZ\u24e7",
@@ -83,7 +106,7 @@
 "programme_start": "2026-12-14T01:16:00+00:00",
 "programme_title": "NFL (T26/27): Green Bay Packers - Buffalo Bills",
 "start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T04:50:00+00:00",
 "title": "NFL (T26/27): Green Bay Packers - Buffalo Bills",
 "verified": true
@@ -102,7 +125,7 @@
 "programme_start": "2026-12-14T01:16:00+00:00",
 "programme_title": "NFL (T26/27): Green Bay Packers - Buffalo Bills",
 "start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T04:50:00+00:00",
 "title": "NFL (T26/27): Green Bay Packers - Buffalo Bills",
 "verified": true
@@ -121,7 +144,7 @@
 "programme_start": "2026-12-14T01:00:00+00:00",
 "programme_title": "Buffalo Bills vs. Green Bay Packers NFL Football In-Game Live Gameday",
 "start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T03:00:00+00:00",
 "title": "Buffalo Bills vs. Green Bay Packers NFL Football In-Game Live Gameday",
 "verified": true
@@ -184,23 +207,6 @@
 "status": "upcoming",
 "stop": "2026-12-14T05:30:00+00:00",
 "title": "New Orleans Pelicans @ Sacramento Kings",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40077.ts": {
-"base": "Chicago Bulls (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910101",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T23:00:00+00:00",
-"programme_title": "Houston Rockets @ Chicago Bulls",
-"start": "2026-12-13T23:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-14T02:30:00+00:00",
-"title": "Houston Rockets @ Chicago Bulls",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40082.ts": {
@@ -271,7 +277,7 @@
 "programme_start": "2026-12-14T01:16:00+00:00",
 "programme_title": "NFL (T26/27): Green Bay Packers - Buffalo Bills",
 "start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T04:50:00+00:00",
 "title": "NFL (T26/27): Green Bay Packers - Buffalo Bills",
 "verified": true
@@ -290,7 +296,7 @@
 "programme_start": "2026-12-14T01:16:00+00:00",
 "programme_title": "NFL (T26/27): Green Bay Packers - Buffalo Bills",
 "start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T04:50:00+00:00",
 "title": "NFL (T26/27): Green Bay Packers - Buffalo Bills",
 "verified": true
@@ -326,7 +332,7 @@
 "programme_start": "2026-12-14T01:20:00+00:00",
 "programme_title": "Buffalo Bills @ Green Bay Packers",
 "start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T04:50:00+00:00",
 "title": "Buffalo Bills @ Green Bay Packers",
 "verified": true
@@ -345,7 +351,7 @@
 "programme_start": "2026-12-14T01:20:00+00:00",
 "programme_title": "Buffalo Bills @ Green Bay Packers",
 "start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T04:50:00+00:00",
 "title": "Buffalo Bills @ Green Bay Packers",
 "verified": true
@@ -364,30 +370,9 @@
 "programme_start": "2026-12-14T01:00:00+00:00",
 "programme_title": "Buffalo Bills vs. Green Bay Packers NFL Football In-Game Live Gameday",
 "start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T03:00:00+00:00",
 "title": "Buffalo Bills vs. Green Bay Packers NFL Football In-Game Live Gameday",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/91794.ts": {
-"base": "Super Sports CH 454\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSG",
-"CBJNHL"
-],
-"confidence": 98,
-"event_id": "401892923",
-"feed": false,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T23:00:00+00:00",
-"programme_title": "NHL: Columbus Blue Jackets at New York Rangers",
-"start": "2026-12-13T23:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-14T02:30:00+00:00",
-"title": "NHL: Columbus Blue Jackets at New York Rangers",
 "verified": true
 },
 "http://stream.bottledesk.net/p/AQNASgYGemc/index.m3u8": {
@@ -404,7 +389,7 @@
 "programme_start": "2026-12-14T01:10:00+00:00",
 "programme_title": "Live NFL Bills @ Packers",
 "start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T04:45:00+00:00",
 "title": "Live NFL Bills @ Packers",
 "verified": true
@@ -446,44 +431,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Cruz Azul at Guadalajara",
-"verified": true
-},
-"https://10.ftlly.com:443/espnmx/mono.m3u8?token=2d8b5e17bf11f768d1cd13f5cb6e4bc4c3a0fabe-7d-1797223514-1797205514": {
-"base": "[NFL] Green Bay Packers vs Buffalo Bills | ESPN MX (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873122",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Buffalo Bills at Green Bay Packers",
-"verified": true
-},
-"https://11.ftlly.com:443/disney38/mono.m3u8?token=d42ef0df1e3a81169a95aaf71cc7ac7feab4eef3-2b-1797223513-1797205513": {
-"base": "[NFL] Green Bay Packers vs Buffalo Bills | Disney+ (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873122",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Buffalo Bills at Green Bay Packers",
 "verified": true
 },
 "https://11.ftlly.com:443/foxdeportes/mono.m3u8?token=ce25633e164c54faa6ea986175dcc284e480521d-21-1797223515-1797205515": {
@@ -543,82 +490,6 @@
 "title": "Cruz Azul at Guadalajara",
 "verified": true
 },
-"https://13.ftlly.com:443/espn2/mono.m3u8?token=a3702e1a45ad5b6c5b0711e06dcf1603e98d4333-2b-1797223513-1797205513": {
-"base": "[NFL] Green Bay Packers vs Buffalo Bills | ESPN 2 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873122",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Buffalo Bills at Green Bay Packers",
-"verified": true
-},
-"https://14.ftlly.com:443/espn2/mono.m3u8?token=2a0dbe9aa0386b92a72f4380af6185d05e281257-6f-1797223513-1797205513": {
-"base": "[NFL] Green Bay Packers vs Buffalo Bills | ESPN 2 | OP2 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873122",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Buffalo Bills at Green Bay Packers",
-"verified": true
-},
-"https://4.ftlly.com:443/espn2/mono.m3u8?token=264a231c76ab8288bdb3ade934957886597d4e30-d9-1797223514-1797205514": {
-"base": "[NFL] Green Bay Packers vs Buffalo Bills | ESPN 2 | HD (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873122",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Buffalo Bills at Green Bay Packers",
-"verified": true
-},
-"https://4.ftlly.com:443/espnmx/mono.m3u8?token=8c532d5578b2ef786199c6718305182eb0811e22-c1-1797223515-1797205515": {
-"base": "[NFL] Green Bay Packers vs Buffalo Bills | ESPN MX | HD (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873122",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Buffalo Bills at Green Bay Packers",
-"verified": true
-},
 "https://4.ftlly.com:443/foxdeportes/mono.m3u8?token=ae53fc83e6942c0e4f1184ea70093898b0c42046-6-1797223515-1797205515": {
 "base": "[Liga MX] Guadalajara vs Cruz Azul | FOX Deportes | OP2 (TVF90)",
 "broadcast_match": "",
@@ -636,63 +507,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Cruz Azul at Guadalajara",
-"verified": true
-},
-"https://5.ftlly.com:443/espn2/mono.m3u8?token=a7729060d68ffa397e708bb5b24c4f5c89a19ca4-86-1797223513-1797205513": {
-"base": "[NFL] Green Bay Packers vs Buffalo Bills | ESPN 2 | OP3 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873122",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Buffalo Bills at Green Bay Packers",
-"verified": true
-},
-"https://6.ftlly.com:443/espnmx/mono.m3u8?token=325a8c25442aa34a6ee40f74e878eac77b2bdc4a-58-1797223514-1797205514": {
-"base": "[NFL] Green Bay Packers vs Buffalo Bills | ESPN MX | OP2 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873122",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Buffalo Bills at Green Bay Packers",
-"verified": true
-},
-"https://6.ftlly.com:443/espnmx/mono.m3u8?token=b2d17e7167680eb3e2da5cf6d93e5f9e4d6ead32-67-1797223514-1797205514": {
-"base": "[NFL] Green Bay Packers vs Buffalo Bills | ESPN MX | OP3 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873122",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Buffalo Bills at Green Bay Packers",
 "verified": true
 },
 "https://65.envivosenhd.beer:443/espn2mx/mono.m3u8?token=bf99e540e4d4c6e2c71fe87f4c45372d56d78120-70-1796084110-1796066110": {
@@ -733,28 +547,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "New Orleans Pelicans at Sacramento Kings",
-"verified": true
-},
-"https://8.ftlly.com:443/disney37/mono.m3u8?token=850373bcc3ec22287fdc9a7c7df1aa3cc6f0d511-8b-1797223520-1797205520": {
-"base": "[NHL] St. Louis Blues vs Tampa Bay Lightning | Disney+ (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"The Spot - MTN",
-"Blues App",
-"BN+"
-],
-"confidence": 98,
-"event_id": "401892925",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Tampa Bay Lightning at St. Louis Blues",
 "verified": true
 },
 "https://8.ftlly.com:443/foxdeportes/mono.m3u8?token=ccf741b0cb5ba227f1a51c7012a6c8b275eac846-46-1797223515-1797205515": {
@@ -873,63 +665,6 @@
 "title": "Cruz Azul at Guadalajara",
 "verified": true
 },
-"https://99.envivos85x.beer:443/espn2/mono.m3u8?token=10b51e8f604dca7f19ee11838095ebfa513d149a-bc-1797223511-1797205511": {
-"base": "[NFL] Bills vs Packers 3 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873122",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Buffalo Bills at Green Bay Packers",
-"verified": true
-},
-"https://99.envivos85x.beer:443/espn2ar/mono.m3u8?token=d1a4ad2d2f6f8c2fd7221c9a84d549b71477bd0b-85-1797223511-1797205511": {
-"base": "[NFL] Bills vs Packers 2 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873122",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Buffalo Bills at Green Bay Packers",
-"verified": true
-},
-"https://99.envivos85x.beer:443/espn2cl/mono.m3u8?token=ed85da6c03b5cf0a6cf8a2c5d5daf4e9f6707999-b7-1797223511-1797205511": {
-"base": "[NFL] Bills vs Packers 1 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873122",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Buffalo Bills at Green Bay Packers",
-"verified": true
-},
 "https://99.envivos85x.beer:443/telemundo/mono.m3u8?token=e63859cc209ea018a2820a254a152de086630bae-fa-1797223511-1797205511": {
 "base": "[Liga MX] Guadalajara vs Cruz Azul - Final/Vuelta 2 (STRM85X)",
 "broadcast_match": "",
@@ -963,7 +698,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Buffalo Bills at Green Bay Packers",
 "verified": true
@@ -1022,7 +757,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Buffalo Bills at Green Bay Packers",
 "verified": true
@@ -1030,23 +765,19 @@
 "https://admin2.formaturamaxi.com.br/nhl2.m3u8": {
 "base": "Columbus Blue Jackets vs New York Rangers - Dec 13 (5:00 PM CT)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSG",
-"CBJNHL"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401892923",
 "feed": true,
-"label": "Live: Hockey - NHL",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T23:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Columbus Blue Jackets at New York Rangers",
-"verified": true
+"verified": false
 },
 "https://admin2.formaturamaxi.com.br/nhl4.m3u8": {
 "base": "Tampa Bay Lightning vs St. Louis Blues - Dec 13 (7:00 PM CT)",
@@ -1065,7 +796,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-14T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Tampa Bay Lightning at St. Louis Blues",
 "verified": true
@@ -1084,7 +815,7 @@
 "programme_start": "2026-12-14T01:00:00+00:00",
 "programme_title": "Buffalo Bills vs. Green Bay Packers NFL Football In-Game Live Gameday",
 "start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T03:00:00+00:00",
 "title": "Buffalo Bills vs. Green Bay Packers NFL Football In-Game Live Gameday",
 "verified": true
@@ -1109,23 +840,6 @@
 "title": "New Orleans Pelicans at Sacramento Kings",
 "verified": true
 },
-"https://candyshop.st/live3/tv401910101/index.m3u8?st=7JIcaxbRw8ZAldcq-8NiGw&e=1797211809": {
-"base": "[NBA] Houston Rockets vs Chicago Bulls | English (STRMGATE)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T23:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Houston Rockets at Chicago Bulls",
-"verified": true
-},
 "https://candyshop.st/live3/tv401910102/index.m3u8?st=5UswyBd2V-JdoHJGjNYR2A&e=1797215407": {
 "base": "[NBA] LA Clippers vs San Antonio Spurs | English (STRMGATE)",
 "broadcast_match": "",
@@ -1146,99 +860,25 @@
 "title": "LA Clippers at San Antonio Spurs",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62566/load-playlist": {
-"base": "[NFL] Seattle Seahawks vs New York Giants (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873121",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T21:25:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "New York Giants at Seattle Seahawks",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62598/load-playlist": {
-"base": "[NBA] Indiana Pacers vs Detroit Pistons (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910100",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T22:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Detroit Pistons at Indiana Pacers",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62601/load-playlist": {
-"base": "[NCAA Men] Iowa State vs NC Central (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401909779",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T23:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "North Carolina Central Eagles at Iowa State Cyclones",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62604/load-playlist": {
-"base": "[NBA] Chicago Bulls vs Houston Rockets (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T23:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Houston Rockets at Chicago Bulls",
-"verified": true
-},
 "https://chatgpt.hereisman.net/playlist/62605/load-playlist": {
 "base": "[NHL] New York Rangers vs Columbus Blue Jackets (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSG",
-"CBJNHL"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401892923",
 "feed": true,
-"label": "Live: Hockey - NHL",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T23:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Columbus Blue Jackets at New York Rangers",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/62608/load-playlist": {
-"base": "[HD] Toronto Maple Leafs vs Anaheim Ducks \u2014 In Progress (Source 1)",
+"base": "[NHL] Toronto Maple Leafs vs Anaheim Ducks (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+",
@@ -1260,7 +900,7 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62609/load-playlist": {
-"base": "[HD] San Antonio Spurs vs Los Angeles Clippers \u2014 In Progress (Source 1)",
+"base": "[NBA] San Antonio Spurs vs Los Angeles Clippers (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "DAZN SAS",
@@ -1277,25 +917,6 @@
 "status": "in_progress",
 "stop": "",
 "title": "LA Clippers at San Antonio Spurs",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62610/load-playlist": {
-"base": "[HD] Washington Huskies vs UCLA Bruins \u2014 7:00 PM CT Dec 13 (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"BTN"
-],
-"confidence": 98,
-"event_id": "401921890",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "UCLA Bruins at Washington Huskies",
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62611/load-playlist": {
@@ -1315,9 +936,48 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-14T01:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Tampa Bay Lightning at St. Louis Blues",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62616/load-playlist": {
+"base": "[HD] Green Bay Packers vs Buffalo Bills \u2014 7:20 PM CT Dec 13 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC"
+],
+"confidence": 98,
+"event_id": "401873122",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T01:20:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Buffalo Bills at Green Bay Packers",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62617/load-playlist": {
+"base": "[HD] Sacramento Kings vs New Orleans Pelicans \u2014 8:00 PM CT Dec 13 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"GCSEN",
+"Pelicans.com"
+],
+"confidence": 98,
+"event_id": "401910103",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T02:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "New Orleans Pelicans at Sacramento Kings",
 "verified": true
 },
 "https://dbrb49pjoymg4.cloudfront.net/10001/99951586/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951586&ads.xumo_streamId=99951586&ads.channelId=99951586&ads.channelName=SportsGrid&ads.caid=SportsGrid&ads.csid=xumo_web_SportsGrid_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4520&ads.xumo_contentName=SportsGrid&ads.xumo_providerId=4520&ads.xumo_providerName=SportsGrid&ads.asnw=&ads.xumo_channelName=SportsGrid&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=5b777d92-eb76-4de4-90a8-48886d46d88f&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo": {
@@ -1334,7 +994,7 @@
 "programme_start": "2026-12-14T01:00:00+00:00",
 "programme_title": "Buffalo Bills vs. Green Bay Packers NFL Football In-Game Live Gameday",
 "start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T03:00:00+00:00",
 "title": "Buffalo Bills vs. Green Bay Packers NFL Football In-Game Live Gameday",
 "verified": true
@@ -1359,6 +1019,25 @@
 "title": "New Orleans Pelicans at Sacramento Kings",
 "verified": true
 },
+"https://edge1.candyshop.st/live3/tv401873122/index.m3u8?st=4SNbtkWgIN-nYXsI7CxIUQ&e=1797220807": {
+"base": "[NFL] Buffalo Bills vs Green Bay Packers | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC"
+],
+"confidence": 98,
+"event_id": "401873122",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T01:20:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Buffalo Bills at Green Bay Packers",
+"verified": true
+},
 "https://edge1.candyshop.st/live3/tv401892924/index.m3u8?st=0y5xrHIQc7j2CwPk_b22bA&e=1797215407": {
 "base": "[NHL] Anaheim Ducks vs Toronto Maple Leafs | English (STRMGATE)",
 "broadcast_match": "",
@@ -1381,42 +1060,26 @@
 "title": "Anaheim Ducks at Toronto Maple Leafs",
 "verified": true
 },
-"https://edge2.candyshop.st/live3/tv401892923/index.m3u8?st=H0h1849EQyUd3FNv00TrVA&e=1797211807": {
-"base": "[NHL] Columbus Blue Jackets vs New York Rangers | English (STRMGATE)",
+"https://edge1.candyshop.st/live3/tv401892925/index.m3u8?st=q-arIpDn0Sc3r2N99cnLRQ&e=1797219007": {
+"base": "[NHL] Tampa Bay Lightning vs St. Louis Blues | English (STRMGATE)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+",
-"MSG",
-"CBJNHL"
+"The Spot - MTN",
+"Blues App",
+"BN+"
 ],
 "confidence": 98,
-"event_id": "401892923",
+"event_id": "401892925",
 "feed": true,
 "label": "Live: Hockey - NHL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T23:00:00+00:00",
+"start": "2026-12-14T01:00:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "Columbus Blue Jackets at New York Rangers",
-"verified": true
-},
-"https://jmp2.uk/rok-51dea927355343df5a6f26545d07adc8.m3u8": {
-"base": "Swerve Women\u2019s Sports",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Softball",
-"method": "verified live guide",
-"programme_start": "2026-12-13T22:49:11+00:00",
-"programme_title": "Softball: South Carolina vs UCLA",
-"start": "2026-12-13T22:49:11+00:00",
-"status": "in_progress",
-"stop": "2026-12-14T01:00:24+00:00",
-"title": "Softball: South Carolina vs UCLA",
+"title": "Tampa Bay Lightning at St. Louis Blues",
 "verified": true
 },
 "https://jmp2.uk/stvp-USBA300031OT": {
@@ -1433,7 +1096,7 @@
 "programme_start": "2026-12-14T01:00:00+00:00",
 "programme_title": "Buffalo Bills vs. Green Bay Packers NFL Football In-Game Live Gameday",
 "start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T03:00:00+00:00",
 "title": "Buffalo Bills vs. Green Bay Packers NFL Football In-Game Live Gameday",
 "verified": true
@@ -1475,25 +1138,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "New Orleans Pelicans at Sacramento Kings",
-"verified": true
-},
-"https://khala.futvivosk.com/global/espn2/index.m3u8?token=1c6ad1575b14442cc098b01cd102ce526a723233-a0-1797251412-1797197412": {
-"base": "[NFL] Buffalo Bills vs Green Bay Packers | ESPN 2 (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873122",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Buffalo Bills at Green Bay Packers",
 "verified": true
 },
 "https://khala.futvivosk.com/global/nba6/index.m3u8?token=954e0c2c8d48c21f9527f4d62a36137d77250f37-d2-1797251412-1797197412": {
@@ -1555,60 +1199,106 @@
 "title": "Cruz Azul at Guadalajara",
 "verified": true
 },
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3969d1af-f514-4d3b-bbbf-cc327bc30037/master.m3u8": {
-"base": "[NHL Hockey] New York Rangers vs Columbus Blue Jackets (FAWA)",
+"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/12a2ae50-4f75-4f78-a599-70086339007e/master.m3u8": {
+"base": "Toronto Maple Leafs vs Anaheim Ducks [7:00 PM CT]",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+",
-"MSG",
-"CBJNHL"
+"KCOP",
+"Prime Video (Local)",
+"Fox 11 Plus"
 ],
 "confidence": 98,
-"event_id": "401892923",
+"event_id": "401892924",
 "feed": true,
 "label": "Live: Hockey - NHL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T23:00:00+00:00",
+"start": "2026-12-14T00:00:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "Columbus Blue Jackets at New York Rangers",
+"title": "Anaheim Ducks at Toronto Maple Leafs",
 "verified": true
 },
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/63c4168e-cba9-48dc-a557-ca8d24a6d8c5/master.m3u8": {
-"base": "[NBA Basketball] Chicago Bulls vs Houston Rockets 2 (FAWA)",
+"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/2a034506-3f98-4685-94ce-a0554251a40b/master.m3u8": {
+"base": "San Antonio Spurs vs Los Angeles Clippers - CH 2 [7:00 PM CT]",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"DAZN SAS",
+"ClipperVision"
+],
 "confidence": 98,
-"event_id": "401910101",
+"event_id": "401910102",
 "feed": true,
 "label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T23:00:00+00:00",
+"start": "2026-12-14T00:00:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "Houston Rockets at Chicago Bulls",
+"title": "LA Clippers at San Antonio Spurs",
 "verified": true
 },
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/e19677c3-9974-471e-a01c-71db813c1b58/master.m3u8": {
-"base": "[NBA Basketball] Indiana Pacers vs Detroit Pistons 2 (FAWA)",
+"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/2f75dfab-cc88-408e-9b42-88201d55b200/master.m3u8": {
+"base": "St Louis Blues vs Tampa Bay Lightning [8:00 PM CT]",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"The Spot - MTN",
+"Blues App",
+"BN+"
+],
+"confidence": 98,
+"event_id": "401892925",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T01:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Tampa Bay Lightning at St. Louis Blues",
+"verified": true
+},
+"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3969d1af-f514-4d3b-bbbf-cc327bc30037/master.m3u8": {
+"base": "[NHL Hockey] New York Rangers vs Columbus Blue Jackets (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 98,
-"event_id": "401910100",
+"event_id": "401892923",
 "feed": true,
 "label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-13T22:00:00+00:00",
+"start": "2026-12-13T23:00:00+00:00",
 "status": "completed",
 "stop": "",
-"title": "Detroit Pistons at Indiana Pacers",
+"title": "Columbus Blue Jackets at New York Rangers",
 "verified": false
+},
+"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/edf5a9f7-0df6-4254-ad7a-6bf1743f8007/master.m3u8": {
+"base": "Sacramento Kings vs New Orleans Pelicans - CH 2 [9:00 PM CT]",
+"broadcast_match": "",
+"broadcast_networks": [
+"GCSEN",
+"Pelicans.com"
+],
+"confidence": 98,
+"event_id": "401910103",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-14T02:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "New Orleans Pelicans at Sacramento Kings",
+"verified": true
 },
 "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615": {
 "base": "09:07 14/12 Guadalajara Chivas vs Cruz Azul | Bong da | Liga MX | BLV BLV Kho Cay | Main",
@@ -1636,15 +1326,15 @@
 "confidence": 98,
 "event_id": "401910101",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T23:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Houston Rockets at Chicago Bulls",
-"verified": true
+"verified": false
 },
 "https://node-5d763f4c.mlb9.com/6b1f85e8.92f59431i5c3b601d.1e1e5.f499c2a0/free.live.nba/master.m3u8": {
 "base": "[NBA] Detroit Pistons vs Indiana Pacers (MP66)",
@@ -1663,97 +1353,45 @@
 "title": "Detroit Pistons at Indiana Pacers",
 "verified": false
 },
-"https://node-c899cd92.mlb9.com/6b1f7ee3.678d2acai5c3b601d.1d79e.e91f635d/free.live.nfl/master.m3u8": {
-"base": "[NFL] New York Giants vs Seattle Seahawks (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873121",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-13T21:25:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "New York Giants at Seattle Seahawks",
-"verified": false
-},
-"https://pl.playlist6.space/playlist/62610/simplefuturetower92/caxi": {
-"base": "[HD] Washington Huskies vs UCLA Bruins \u2014 7:00 PM CT Dec 13 (Source 2)",
+"https://node-b351e589.4587.website/6b1fa20b.b8cfe192i5c3b601d.1ea2f.4f95f1bb/free.live.sportsnet/master.m3u8": {
+"base": "[NBA] Los Angeles Clippers vs San Antonio Spurs (MP66)",
 "broadcast_match": "",
 "broadcast_networks": [
-"BTN"
+"DAZN SAS",
+"ClipperVision"
 ],
 "confidence": 98,
-"event_id": "401921890",
+"event_id": "401910102",
 "feed": true,
-"label": "Live: Basketball - College Basketball",
+"label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-14T01:00:00+00:00",
-"status": "upcoming",
+"start": "2026-12-14T00:00:00+00:00",
+"status": "in_progress",
 "stop": "",
-"title": "UCLA Bruins at Washington Huskies",
+"title": "LA Clippers at San Antonio Spurs",
 "verified": true
 },
-"https://pl.playlist6.space/playlist/62611/simplefuturetower92/caxi": {
-"base": "[HD] St. Louis Blues vs Tampa Bay Lightning \u2014 7:00 PM CT Dec 13 (Source 2)",
+"https://pl.playlist6.space/playlist/62617/simplefuturetower92/caxi": {
+"base": "[HD] Sacramento Kings vs New Orleans Pelicans \u2014 8:00 PM CT Dec 13 (Source 2)",
 "broadcast_match": "",
 "broadcast_networks": [
-"ESPN+",
-"The Spot - MTN",
-"Blues App",
-"BN+"
+"GCSEN",
+"Pelicans.com"
 ],
 "confidence": 98,
-"event_id": "401892925",
+"event_id": "401910103",
 "feed": true,
-"label": "Live: Hockey - NHL",
+"label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-14T01:00:00+00:00",
+"start": "2026-12-14T02:00:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Tampa Bay Lightning at St. Louis Blues",
+"title": "New Orleans Pelicans at Sacramento Kings",
 "verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390429": {
-"base": "NFL: Titans",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873117",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "Tennessee Titans @ Detroit Lions",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "Tennessee Titans @ Detroit Lions",
-"verified": false
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390430": {
-"base": "NFL: Texans",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873113",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "Houston Texans @ Washington Commanders",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "Houston Texans @ Washington Commanders",
-"verified": false
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390439": {
 "base": "NFL: Packers",
@@ -1769,146 +1407,10 @@
 "programme_start": "2026-12-14T01:20:00+00:00",
 "programme_title": "Buffalo Bills @ Green Bay Packers",
 "start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T04:50:00+00:00",
 "title": "Buffalo Bills @ Green Bay Packers",
 "verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390440": {
-"base": "NFL: Lions",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873117",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "Tennessee Titans @ Detroit Lions",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "Tennessee Titans @ Detroit Lions",
-"verified": false
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390441": {
-"base": "NFL: Jets",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873112",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "Denver Broncos @ New York Jets",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "Denver Broncos @ New York Jets",
-"verified": false
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390444": {
-"base": "NFL: Falcons",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873110",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "Atlanta Falcons @ Cleveland Browns",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "Atlanta Falcons @ Cleveland Browns",
-"verified": false
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390445": {
-"base": "NFL: Eagles",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873114",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "Indianapolis Colts @ Philadelphia Eagles",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "Indianapolis Colts @ Philadelphia Eagles",
-"verified": false
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390446": {
-"base": "NFL: Dolphins",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873111",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "Chicago Bears @ Miami Dolphins",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "Chicago Bears @ Miami Dolphins",
-"verified": false
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390452": {
-"base": "NFL: Buccaneers",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873116",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "Tampa Bay Buccaneers @ Baltimore Ravens",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "Tampa Bay Buccaneers @ Baltimore Ravens",
-"verified": false
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390453": {
-"base": "NFL: Browns",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873110",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "Atlanta Falcons @ Cleveland Browns",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "Atlanta Falcons @ Cleveland Browns",
-"verified": false
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390454": {
-"base": "NFL: Broncos",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873112",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "Denver Broncos @ New York Jets",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "Denver Broncos @ New York Jets",
-"verified": false
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390455": {
 "base": "NFL: Bills",
@@ -1924,7 +1426,7 @@
 "programme_start": "2026-12-14T01:20:00+00:00",
 "programme_title": "Buffalo Bills @ Green Bay Packers",
 "start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T04:50:00+00:00",
 "title": "Buffalo Bills @ Green Bay Packers",
 "verified": true
@@ -1945,27 +1447,6 @@
 "stop": "2026-12-13T20:30:00+00:00",
 "title": "Boston Bruins at Carolina Hurricanes",
 "verified": false
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/509732": {
-"base": "NHL New York Rangers",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSG",
-"CBJNHL"
-],
-"confidence": 98,
-"event_id": "401892923",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T23:00:00+00:00",
-"programme_title": "Columbus Blue Jackets at New York Rangers",
-"start": "2026-12-13T23:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-14T01:30:00+00:00",
-"title": "Columbus Blue Jackets at New York Rangers",
-"verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89077": {
 "base": "[NBA] NEW ORLEANS PELICANS",
@@ -2061,40 +1542,6 @@
 "title": "2026 Next Gen ATP Finals",
 "verified": false
 },
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390429": {
-"base": "NFL: Tennessee Titans",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873117",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "Tennessee Titans @ Detroit Lions",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "Tennessee Titans @ Detroit Lions",
-"verified": false
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390430": {
-"base": "NFL: Houston Texans",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873113",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "Houston Texans @ Washington Commanders",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "Houston Texans @ Washington Commanders",
-"verified": false
-},
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390439": {
 "base": "NFL: Green Bay Packers",
 "broadcast_match": "",
@@ -2109,146 +1556,10 @@
 "programme_start": "2026-12-14T01:20:00+00:00",
 "programme_title": "Buffalo Bills @ Green Bay Packers",
 "start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T04:50:00+00:00",
 "title": "Buffalo Bills @ Green Bay Packers",
 "verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390440": {
-"base": "NFL: Detroit Lions",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873117",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "Tennessee Titans @ Detroit Lions",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "Tennessee Titans @ Detroit Lions",
-"verified": false
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390441": {
-"base": "NFL: New York Jets",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873112",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "Denver Broncos @ New York Jets",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "Denver Broncos @ New York Jets",
-"verified": false
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390444": {
-"base": "NFL: Atlanta Falcons",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873110",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "Atlanta Falcons @ Cleveland Browns",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "Atlanta Falcons @ Cleveland Browns",
-"verified": false
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390445": {
-"base": "NFL: Philadelphia Eagles",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873114",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "Indianapolis Colts @ Philadelphia Eagles",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "Indianapolis Colts @ Philadelphia Eagles",
-"verified": false
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390446": {
-"base": "NFL: Miami Dolphins",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873111",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "Chicago Bears @ Miami Dolphins",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "Chicago Bears @ Miami Dolphins",
-"verified": false
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390452": {
-"base": "NFL: Tampa Bay Buccaneers",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873116",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "Tampa Bay Buccaneers @ Baltimore Ravens",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "Tampa Bay Buccaneers @ Baltimore Ravens",
-"verified": false
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390453": {
-"base": "NFL: Cleveland Browns",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873110",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "Atlanta Falcons @ Cleveland Browns",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "Atlanta Falcons @ Cleveland Browns",
-"verified": false
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390454": {
-"base": "NFL: Denver Broncos",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873112",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-13T18:00:00+00:00",
-"programme_title": "Denver Broncos @ New York Jets",
-"start": "2026-12-13T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-13T21:30:00+00:00",
-"title": "Denver Broncos @ New York Jets",
-"verified": false
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390455": {
 "base": "NFL: Buffalo Bills",
@@ -2264,7 +1575,7 @@
 "programme_start": "2026-12-14T01:20:00+00:00",
 "programme_title": "Buffalo Bills @ Green Bay Packers",
 "start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T04:50:00+00:00",
 "title": "Buffalo Bills @ Green Bay Packers",
 "verified": true
@@ -2283,9 +1594,29 @@
 "programme_start": "2026-12-14T01:00:00+00:00",
 "programme_title": "Buffalo Bills vs. Green Bay Packers NFL Football In-Game Live Gameday",
 "start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-14T03:00:00+00:00",
 "title": "Buffalo Bills vs. Green Bay Packers NFL Football In-Game Live Gameday",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89071": {
+"base": "NBA Los Angeles Clippers",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN SAS",
+"ClipperVision"
+],
+"confidence": 98,
+"event_id": "401910102",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-14T00:00:00+00:00",
+"programme_title": "LA Clippers @ San Antonio Spurs",
+"start": "2026-12-14T00:00:00+00:00",
+"status": "in_progress",
+"stop": "2026-12-14T03:30:00+00:00",
+"title": "LA Clippers @ San Antonio Spurs",
 "verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89077": {
@@ -2372,15 +1703,15 @@
 "confidence": 98,
 "event_id": "401910101",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-13T23:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Houston Rockets at Chicago Bulls",
-"verified": true
+"verified": false
 },
 "https://tedesco.formaturamaxi.com.br/nfl.m3u8": {
 "base": "Buffalo Bills vs Green Bay Packers - Dec 13 (7:20 PM CT) (Stream 2)",
@@ -2396,91 +1727,9 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Buffalo Bills at Green Bay Packers",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5013.ts": {
-"base": "NHL: ST LOUIS BLUES 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"The Spot - MTN",
-"Blues App",
-"BN+"
-],
-"confidence": 98,
-"event_id": "401892925",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Tampa Bay Lightning at St. Louis Blues at 12/13/2026 7:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5014.ts": {
-"base": "NHL: TAMPA BAY LIGHTNING",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"The Spot - MTN",
-"Blues App",
-"BN+"
-],
-"confidence": 98,
-"event_id": "401892925",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Tampa Bay Lightning at St. Louis Blues at 12/13/2026 7:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5024.ts": {
-"base": "NFL: BUFFALO BILLS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873122",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Buffalo Bills at Green Bay Packers at 12/13/2026 7:20 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5032.ts": {
-"base": "NFL: GREEN BAY PACKERS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873122",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Buffalo Bills at Green Bay Packers at 12/13/2026 7:20 PM CT",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/5071.ts": {
@@ -2521,47 +1770,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: New Orleans Pelicans at Sacramento Kings at 12/13/2026 8:00 PM CT",
-"verified": true
-},
-"https://webcast-origin.b-cdn.net/bcdn_token=WuSkAE_OL8zpjoLUx6dAossBE1KeO30DqJZ5iYtZCOI&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGwy6KsgV7UytYr9vH_mmMU%2F&expires=1797206533/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGwy6KsgV7UytYr9vH_mmMU/69.m3u8": {
-"base": "[NFL] Bills vs Packers (WEBCAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873122",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T01:20:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Buffalo Bills at Green Bay Packers",
-"verified": true
-},
-"https://webcast-origin.b-cdn.net/bcdn_token=ik3NfsYnXXUtPllZUYfQbddXIg8wTvlLuT_ZRCFhD-s&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGCsOP6ujenwnu5jEpfSbN0%2F&expires=1797206535/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGCsOP6ujenwnu5jEpfSbN0/86.m3u8": {
-"base": "[NHL] Lightning vs Blues (WEBCAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"The Spot - MTN",
-"Blues App",
-"BN+"
-],
-"confidence": 98,
-"event_id": "401892925",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-14T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Tampa Bay Lightning at St. Louis Blues",
 "verified": true
 }
 }

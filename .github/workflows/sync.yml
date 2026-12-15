@@ -23,7 +23,7 @@ on:
   workflow_dispatch:
     inputs:
       trigger:
-        description: "manual or timer"
+        description: "manual, timer, or boomerang"
         required: false
         default: "manual"
 
@@ -102,7 +102,7 @@ jobs:
           full=$(python3 -c 'import json; from pathlib import Path; p=Path(".schedule/sync-state.json"); print(json.loads(p.read_text()).get("last_full_started",0) if p.exists() else 0)' 2>/dev/null || echo 0)
           [[ "$full" =~ ^[0-9]{1,12}$ ]] || full=0
           full_age=$(( $(date +%s) - 10#$full ))
-          if { [ "$EVENT" = "schedule" ] || [ "$TRIGGER" = "timer" ]; } && [ "$full_age" -ge 0 ] && [ "$full_age" -lt 3300 ]; then
+          if [ "$TRIGGER" = "boomerang" ] || { { [ "$EVENT" = "schedule" ] || [ "$TRIGGER" = "timer" ]; } && [ "$full_age" -ge 0 ] && [ "$full_age" -lt 3300 ]; }; then
             echo "mode=light" >> "$GITHUB_OUTPUT"
           else
             echo "mode=full" >> "$GITHUB_OUTPUT"
@@ -249,6 +249,7 @@ jobs:
         id: build
         env:
           EPG_SOURCE_CACHE: work/epg-cache
+          GUIDE_TRIGGER: ${{ github.event.inputs.trigger }}
         run: |
           python3 scripts/guide_sync.py --work work
           if [ -f work/guide-built ]; then echo "built=true" >> "$GITHUB_OUTPUT"; fi

@@ -108,6 +108,13 @@ def expired_real_keys(prep, selected, oldmap, now):
             affected.add(key)
     return affected
 
+def event_refresh_keys(prep, selected, trigger):
+    if trigger != "boomerang":
+        return set()
+    return {e.url.split("|",1)[0] for _,e in run.prep_entries(prep)
+            if e.url.split("|",1)[0] in selected
+            and guide.boomerang_classic(e.url.split("|",1)[0], e.attr("tvg-id"))}
+
 def execute(work):
     work=Path(work)
     prep=json.loads((work/"prep.json").read_text())
@@ -132,6 +139,7 @@ def execute(work):
     # generic coverage until the next full refresh.
     if mode!="full":
         affected.update(expired_real_keys(prep, selected, oldmap, events.utcnow()))
+        affected.update(event_refresh_keys(prep, selected, os.getenv("GUIDE_TRIGGER", "")))
         if affected:mode="incremental"
     run.log(f"guide plan: {mode}; {len(selected)} likely publishable; {len(affected)} identities to refresh")
     if mode=="reuse":return False

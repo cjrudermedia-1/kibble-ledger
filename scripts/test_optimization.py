@@ -171,6 +171,9 @@ def test_boomerang_recovery():
     oldmap={key:{"verified":False,"current_real_until":""}}
     assert guide_sync.expired_real_keys(prep,{key},oldmap,now)=={key}
     assert not guide.boomerang_classic(key,"Boomerang.us")
+    assert guide_sync.event_refresh_keys(prep,{key},"boomerang")=={key}
+    assert guide_sync.event_refresh_keys(prep,{key},"timer")==set()
+    assert guide_sync.event_refresh_keys(prep,set(),"boomerang")==set()
     with tempfile.TemporaryDirectory() as temp, patch.dict(os.environ,{"EPG_SOURCE_CACHE":temp}):
         target=Path(temp)/"target"
         url=guide.BOOMERANG_GUIDE

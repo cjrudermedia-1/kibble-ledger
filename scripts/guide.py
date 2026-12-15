@@ -590,6 +590,13 @@ def plan_hash(prep: dict, epg_lines: list[tuple[str, str]]) -> str:
     return h.hexdigest()[:16]
 
 
+BOOMERANG_ID = "boomerang-classic-jpuffle5"
+BOOMERANG_STREAM = "https://raw.githubusercontent.com/cjrudermedia-1/boomerang-classic-epg/main/live.m3u8"
+BOOMERANG_GUIDE = "https://raw.githubusercontent.com/cjrudermedia-1/boomerang-classic-epg/main/epg.xml"
+
+def boomerang_classic(key, tvg_id):
+    return key == BOOMERANG_STREAM and tvg_id == BOOMERANG_ID
+
 def priority_network(name,tvg_id=""):
     """Provider explicitly selected these station IDs; never guess an affiliate."""
     rule=taxonomy.CONFIG.get("priority_network_epg",{}).get(taxonomy.norm(taxonomy.plain_name(name)))
@@ -647,9 +654,15 @@ def build(prep: dict, epg_lines: list[tuple[str, str]], emit_keys=None, allow_em
     for order, e in entries:
         own = [e.attr("tvg-url")] if e.attr("tvg-url") else []
         own += own_epg.get(order, [])
-        chans.append({"order": order, "entry": e, "key": e.url.split("|", 1)[0],
+        key = e.url.split("|", 1)[0]
+        candidates = own + [u for _, u in epg_lines]
+        if boomerang_classic(key, e.attr("tvg-id")):
+            # Do not match the modern Boomerang schedule or reuse a pinned stale hash.
+            # The canonical URL is revalidated by the dedicated cache policy.
+            candidates = [BOOMERANG_GUIDE]
+        chans.append({"order": order, "entry": e, "key": key,
                       "tvg": e.attr("tvg-id"), "name": e.name,
-                      "candidates": own + [u for _, u in epg_lines]})
+                      "candidates": candidates})
     all_urls: list[str] = []
     for c in chans:
         for u in c["candidates"]:
@@ -703,7 +716,7 @@ def build(prep: dict, epg_lines: list[tuple[str, str]], emit_keys=None, allow_em
             for c in todo:
                 # Fuzzy confidence (80) is below the production acceptance floor (85).
                 m = index.match(c["tvg"], c["name"], c["key"], allow_fuzzy=False)
-                if m:
+                if m and (not boomerang_classic(c["key"], c["tvg"]) or m[0] == BOOMERANG_ID):
                     tentative[c["key"]] = m
             wanted = {cid for cid, _ in tentative.values()}
             span: list = []
@@ -723,7 +736,8 @@ def build(prep: dict, epg_lines: list[tuple[str, str]], emit_keys=None, allow_em
             for key, (cid, method) in tentative.items():
                 if cid not in normalized:
                     rows = ordered_programmes([r for r in progs.get(cid, []) if b"No listings available for this channel" not in r])
-                    usable = any(stop>now and start<soon for start,stop in map(programme_interval,rows))
+                    limit = win_end if url == BOOMERANG_GUIDE and cid == BOOMERANG_ID else soon
+                    usable = any(stop>now and start<limit for start,stop in map(programme_interval,rows))
                     normalized[cid] = (rows, current_real_until(rows,now)) if usable else ([],None)
                 rows, coverage = normalized[cid]
                 if not rows:

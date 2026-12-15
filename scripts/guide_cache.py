@@ -10,6 +10,9 @@ FRESH=90*60
 STALE=6*3600
 COOLDOWN=2*3600
 LIMIT=384*1024*1024
+# A small, frequently edited dedicated guide must not wait behind the generic
+# 90-minute cache or two-hour malformed-source cooldown.
+BOOMERANG_GUIDE="https://raw.githubusercontent.com/cjrudermedia-1/boomerang-classic-epg/main/epg.xml"
 
 def paths(url):
     root=os.getenv("EPG_SOURCE_CACHE")
@@ -34,7 +37,8 @@ def valid(blob,data,age):
 def obtain(url,dest,download):
     blob,record=paths(url)
     data=meta(record)
-    if blob and valid(blob,data,FRESH):
+    fresh = 0 if url == BOOMERANG_GUIDE else FRESH
+    if blob and fresh and valid(blob,data,fresh):
         shutil.copyfile(blob,dest);return "cached"
     if record and data.get("retry_after",0)>time.time():
         if valid(blob,data,STALE):
@@ -93,6 +97,6 @@ def reject(url,kind):
         data=meta(record)
         if kind=="cached" or (isinstance(kind,dict) and kind.get("kind")=="revalidated"):
             blob.unlink(missing_ok=True);data={}
-        data["retry_after"]=time.time()+COOLDOWN
+        data["retry_after"]=time.time()+(60 if url == BOOMERANG_GUIDE else COOLDOWN)
         write_meta(record,data)
     except OSError:pass

@@ -104,7 +104,7 @@ def expired_real_keys(prep, selected, oldmap, now):
         prior=oldmap.get(key,{})
         coverage=events.parse_iso(prior.get("current_real_until",""))
         priority=guide.priority_network(e.name,e.attr("tvg-id"))
-        if (priority or prior.get("verified")) and (not coverage or coverage<=now):
+        if (priority or prior.get("verified") or guide.boomerang_classic(key, e.attr("tvg-id"))) and (not coverage or coverage<=now):
             affected.add(key)
     return affected
 
@@ -140,7 +140,8 @@ def execute(work):
     else:
         subset=dict(prep,entries=[r for r in prep["entries"] if r[2].split("|",1)[0] in affected])
         guide.build(subset,epg_lines,emit_keys=selected&affected,
-            allow_empty_matches=not any(oldmap.get(k,{}).get("verified") for k in affected))
+            allow_empty_matches=not any(oldmap.get(k,{}).get("verified") for k in affected
+                if k != guide.BOOMERANG_STREAM))
         freshmap=events.load_json(guide.MAP_FILE)
         freshevents=events.load_json(guide.EVENTS_FILE)
         keepids={run.stable_id(k) for k in selected}

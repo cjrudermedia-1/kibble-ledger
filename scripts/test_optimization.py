@@ -164,6 +164,26 @@ def test_expired_real_keys():
     with patch.object(guide,"priority_network",return_value=False):
         assert guide_sync.expired_real_keys(prep,set(keys[:3]),oldmap,now)=={keys[0]}
 
+def test_boomerang_recovery():
+    now=dt.datetime(2026,12,15,19,tzinfo=dt.timezone.utc)
+    key=guide.BOOMERANG_STREAM
+    prep={"entries":[[0,f'#EXTINF:-1 tvg-id="{guide.BOOMERANG_ID}",Boomerang Classic',key,[]]]}
+    oldmap={key:{"verified":False,"current_real_until":""}}
+    assert guide_sync.expired_real_keys(prep,{key},oldmap,now)=={key}
+    assert not guide.boomerang_classic(key,"Boomerang.us")
+    with tempfile.TemporaryDirectory() as temp, patch.dict(os.environ,{"EPG_SOURCE_CACHE":temp}):
+        target=Path(temp)/"target"
+        url=guide.BOOMERANG_GUIDE
+        def initial(url,p,conditional=None):
+            p.write_bytes(b"old");return {"ETag":'"old"'}
+        result=guide_cache.obtain(url,target,initial)
+        guide_cache.remember(url,target,result)
+        def updated(url,p,conditional=None):
+            assert conditional=={"If-None-Match":'"old"'}
+            p.write_bytes(b"new");return {"ETag":'"new"'}
+        assert guide_cache.obtain(url,target,updated)["kind"]=="fresh"
+        assert target.read_bytes()==b"new"
+
 if __name__=="__main__":
-    test_expired_real_keys();test_prune();test_fuzzy();test_incremental();test_schedule();test_source_cache();test_scoped_build();test_execute_full_reuse_incremental()
+    test_boomerang_recovery();test_expired_real_keys();test_prune();test_fuzzy();test_incremental();test_schedule();test_source_cache();test_scoped_build();test_execute_full_reuse_incremental()
     print("Guide scope, idempotence, matching and time cache tests passed.")

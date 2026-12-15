@@ -279,6 +279,7 @@ jobs:
     permissions:
       contents: read
     outputs:
+      ready: ${{ steps.freshness.outputs.ready }}
       guide_built: ${{ steps.flags.outputs.built }}
     if: always() && !cancelled() && github.ref == 'refs/heads/main' && needs.fetch.result == 'success' && needs.fetch.outputs.proceed == 'true'
     runs-on: ubuntu-latest
@@ -319,12 +320,13 @@ jobs:
           gzip -t ledger.xml.gz
 
       - name: Recheck current editorial inputs
+        id: freshness
         run: |
           git fetch -q origin +refs/heads/main:refs/remotes/origin/main
-          python3 scripts/publication_guard.py '${{ needs.fetch.outputs.revision }}' origin/main
+          python3 scripts/publication_guard.py '${{ needs.fetch.outputs.revision }}' origin/main --candidate
 
       - name: Obtain verified prior guide for schedule deduplication on reuse
-        if: needs.guide.outputs.built != 'true'
+        if: steps.freshness.outputs.ready == 'true' && needs.guide.outputs.built != 'true'
         run: |
           mkdir -p work
           rev=$(python3 -c 'import json; print(json.load(open(".schedule/publication.json"))["guide_commit"])')
@@ -332,6 +334,7 @@ jobs:
           git show "$rev:ledger.xml.gz" > work/previous-guide.xml.gz
           python3 -c 'import hashlib,json; assert hashlib.file_digest(open("work/previous-guide.xml.gz","rb"),"sha256").hexdigest()==json.load(open(".schedule/publication.json"))["guide_sha256"]'
       - name: Build candidate (read-only)
+        if: steps.freshness.outputs.ready == 'true'
         env:
           GUIDE_URL: https://raw.githubusercontent.com/${{ github.repository }}/guide/ledger.xml.gz
         run: |
@@ -339,7 +342,7 @@ jobs:
           python3 scripts/run.py --stage publish --work work
 
       - name: Upload classification audit
-        if: always()
+        if: always() && steps.freshness.outputs.ready == 'true'
         continue-on-error: true
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
@@ -349,12 +352,14 @@ jobs:
           retention-days: 14
 
       - name: Record candidate guide status
+        if: steps.freshness.outputs.ready == 'true'
         id: flags
         env:
           GUIDE_BUILT: ${{ needs.guide.outputs.built || 'false' }}
         run: echo "built=$GUIDE_BUILT" >> "$GITHUB_OUTPUT"
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        if: steps.freshness.outputs.ready == 'true'
         with:
           name: publication-candidate
           include-hidden-files: true
@@ -369,7 +374,7 @@ jobs:
 
   publish:
     needs: [fetch, candidate]
-    if: github.ref == 'refs/heads/main' && needs.candidate.result == 'success'
+    if: github.ref == 'refs/heads/main' && needs.candidate.result == 'success' && needs.candidate.outputs.ready == 'true'
     permissions:
       contents: write
     runs-on: ubuntu-latest

@@ -16,7 +16,7 @@ def main():
     with tempfile.TemporaryDirectory() as temp:
         temp=Path(temp);remote=temp/"remote.git";repo=temp/"working";repo.mkdir()
         def cmd(*a,check=True):
-            return subprocess.run(a,cwd=repo,check=check,capture_output=True,text=True,timeout=60,env=dict(os.environ,PUBLISH_RETRIES="1"))
+            return subprocess.run(a,cwd=repo,check=check,capture_output=True,text=True,timeout=60,env=dict(os.environ,PUBLISH_RETRIES="1",GITHUB_OUTPUT=str(temp/"outputs")))
         def git(*a):return cmd("git",*a).stdout.strip()
         git("init","--bare",str(remote))
         git("init","-b","main");git("config","user.name","test");git("config","user.email","test@example.invalid")
@@ -70,5 +70,35 @@ def main():
         base=git("rev-parse","HEAD")
         result=cmd("bash","scripts/publish_pair.sh",base,"false",expected,check=False)
         if result.returncode:raise RuntimeError(result.stdout+result.stderr)
+        # An edit during a run must skip the candidate and any late publisher.
+        def candidate(revision, expected_ready):
+            outputs=temp/"outputs"
+            outputs.write_text("")
+            response=cmd("python3","scripts/publication_guard.py",revision,"HEAD","--candidate",check=False)
+            if expected_ready is None:
+                assert response.returncode!=0 and not outputs.read_text()
+            else:
+                assert response.returncode==0 and outputs.read_text().strip()=="ready="+expected_ready
+        base=git("rev-parse","HEAD")
+        candidate(base,"true")
+        candidate("missing-ref",None)
+        for path in ("scripts/guide_sync.py","lineup.txt"):
+            target=repo/path
+            target.write_text(target.read_text()+"\n# changed\n" if path.endswith(".py") else "[EXCLUDED]\nNew exclusion\n[INCLUDED]\n")
+            git("add",path)
+            git("commit","-m","concurrent edit")
+            git("push","origin","main")
+            snapshot=refs()
+            candidate(base,"false")
+            result=cmd("bash","scripts/publish_pair.sh",base,"true",expected,check=False)
+            assert result.returncode==0 and "::notice::" in result.stdout and refs()==snapshot
+            base=git("rev-parse","HEAD")
+        git("rm","lineup.txt")
+        git("commit","-m","cannot verify exclusions")
+        git("push","origin","main")
+        snapshot=refs()
+        candidate(base,None)
+        result=cmd("bash","scripts/publish_pair.sh",base,"true",expected,check=False)
+        assert result.returncode!=0 and refs()==snapshot
         print("Atomic publish, server rejection rollback, replacement and guide reuse passed.")
 if __name__=="__main__":main()

@@ -7,8 +7,17 @@ guide_url="$3"
 git config user.name "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 export GIT_TERMINAL_PROMPT=0
+check_freshness() {
+  local status=0
+  python3 scripts/publication_guard.py "$base" origin/main --publish || status=$?
+  case "$status" in
+    0) return 0 ;;
+    42) exit 0 ;;  # Confirmed supersession. Stop the entire script before any push.
+    *) exit "$status" ;;
+  esac
+}
 git fetch -q origin +refs/heads/main:refs/remotes/origin/main
-python3 scripts/publication_guard.py "$base" origin/main
+check_freshness
 old_guide=$(git ls-remote --heads origin refs/heads/guide | awk '{print $1}')
 old_backup=$(git ls-remote --heads origin refs/heads/guide-backup | awk '{print $1}')
 backup_lease=()
@@ -53,7 +62,7 @@ cp ledger.m3u "$saved/"
 [ ! -d cache ] || cp -a cache "$saved/"
 for ((i=1;i<=${PUBLISH_RETRIES:-4};i++)); do
   git fetch -q origin +refs/heads/main:refs/remotes/origin/main
-  python3 scripts/publication_guard.py "$base" origin/main
+  check_freshness
   # Never overwrite a concurrent guide publication or claim an unverified guide.
   actual_guide=$(git ls-remote --heads origin refs/heads/guide | awk '{print $1}')
   test "$actual_guide" = "$old_guide" || { echo "::error::Guide changed; retry next sync"; exit 1; }

@@ -2,21 +2,19 @@
 "http://193.47.62.55/hls/F666.m3u8": {
 "base": "[NBA Basketball] Cleveland Cavaliers vs San Antonio Spurs 1 (FAWA)",
 "broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401910115",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "San Antonio Spurs at Cleveland Cavaliers",
-"verified": true
+"verified": false
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5de94dacb394a300099fa22a/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2ac630-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=6c2b7359-0375-4f34-996b-4fb9429ead78": {
 "base": "PGA Tour",
@@ -35,25 +33,6 @@
 "title": "Rafael Campos Secures an Emotional Win at the Butterfield Bermuda Championship",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40069.ts": {
-"base": "San Antonio Spurs (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401910115",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-16T01:00:00+00:00",
-"programme_title": "San Antonio Spurs @ Cleveland Cavaliers",
-"start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-16T04:30:00+00:00",
-"title": "San Antonio Spurs @ Cleveland Cavaliers",
-"verified": true
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40071.ts": {
 "base": "Portland Trail Blazers (PXM)\u24e7",
 "broadcast_match": "",
@@ -68,7 +47,7 @@
 "programme_start": "2026-12-16T04:00:00+00:00",
 "programme_title": "Denver Nuggets @ Portland Trail Blazers",
 "start": "2026-12-16T04:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-16T07:30:00+00:00",
 "title": "Denver Nuggets @ Portland Trail Blazers",
 "verified": true
@@ -87,49 +66,9 @@
 "programme_start": "2026-12-16T04:00:00+00:00",
 "programme_title": "Denver Nuggets @ Portland Trail Blazers",
 "start": "2026-12-16T04:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-16T07:30:00+00:00",
 "title": "Denver Nuggets @ Portland Trail Blazers",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40076.ts": {
-"base": "Cleveland Cavaliers (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401910115",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-16T01:00:00+00:00",
-"programme_title": "San Antonio Spurs @ Cleveland Cavaliers",
-"start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-16T04:30:00+00:00",
-"title": "San Antonio Spurs @ Cleveland Cavaliers",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/91798.ts": {
-"base": "Super Sports CH 458\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Blues App",
-"BN+"
-],
-"confidence": 98,
-"event_id": "401892937",
-"feed": false,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-16T01:00:00+00:00",
-"programme_title": "NHL: Winnipeg Jets at St. Louis Blues",
-"start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-16T04:30:00+00:00",
-"title": "NHL: Winnipeg Jets at St. Louis Blues",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/91800.ts": {
@@ -154,128 +93,22 @@
 "title": "NHL: New York Islanders at Utah Mammoth",
 "verified": true
 },
-"https://2.ftlly.com:443/nba02/mono.m3u8?token=8280380d0a151dcfaad1b0888cda00dc81191b96-de-1797396310-1797378310": {
-"base": "[NBA] Portland Trail Blazers vs Denver Nuggets | NBA (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401910116",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T04:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Denver Nuggets at Portland Trail Blazers",
-"verified": true
-},
 "https://admin2.formaturamaxi.com.br/nba.m3u8": {
 "base": "San Antonio Spurs vs Cleveland Cavaliers - Dec 15 (7:00 PM CT)",
 "broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401910115",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "San Antonio Spurs at Cleveland Cavaliers",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/nhl6.m3u8": {
-"base": "Los Angeles Kings vs Detroit Red Wings - Dec 15 (6:30 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Disney+",
-"ESPN+",
-"Hulu"
-],
-"confidence": 98,
-"event_id": "401892933",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T00:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Los Angeles Kings at Detroit Red Wings",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/nhl7.m3u8": {
-"base": "Winnipeg Jets vs St. Louis Blues - Dec 15 (7:00 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Blues App",
-"BN+"
-],
-"confidence": 98,
-"event_id": "401892937",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Winnipeg Jets at St. Louis Blues",
-"verified": true
-},
-"https://candyshop.st/live3/tv401892937/index.m3u8?st=AfNCY2it09gQq00oBfivhQ&e=1797391808": {
-"base": "[NHL] Winnipeg Jets vs St. Louis Blues | English (STRMGATE)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Blues App",
-"BN+"
-],
-"confidence": 98,
-"event_id": "401892937",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Winnipeg Jets at St. Louis Blues",
-"verified": true
-},
-"https://candyshop.st/live3/tv401892938/index.m3u8?st=OxqMzvJ1s7urIzoPiJa3cw&e=1797391808": {
-"base": "[NHL] Seattle Kraken vs Nashville Predators | English (STRMGATE)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Scripps Sports",
-"KONG",
-"Prime Video (Local)"
-],
-"confidence": 98,
-"event_id": "401892938",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Seattle Kraken at Nashville Predators",
-"verified": true
+"verified": false
 },
 "https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c855/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODU1OjE3OTc0MDA4MDU2ODQ6Y2RubGl2ZXR2LnR2OjQzZmFhMDkwZTNiYzZkZjYuYzI3Y2RlOWE0ODA2NTk4NWFiMmQ2Y2JhNWFiNThhYWZmOWJjYWQ5NTE2NzMzNDQxNzg3YWNlNmYwNjY2OGFlMw": {
 "base": "Sky Sports Main Event",
@@ -284,241 +117,102 @@
 "NBC"
 ],
 "confidence": 98,
-"event_id": "401910115",
+"event_id": "401910116",
 "feed": false,
 "label": "Live: Basketball - NBA",
 "method": "schedule + guide",
-"programme_start": "2026-12-16T00:00:00+00:00",
-"programme_title": "Live NBA: Spurs @ Cavaliers",
-"start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-16T04:00:00+00:00",
-"title": "Live NBA: Spurs @ Cavaliers",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62681/load-playlist": {
-"base": "[NHL] New Jersey Devils vs New York Rangers (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892934",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "New York Rangers at New Jersey Devils",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62682/load-playlist": {
-"base": "[NHL] Boston Bruins vs Florida Panthers (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892931",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Florida Panthers at Boston Bruins",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62686/load-playlist": {
-"base": "[NHL] Buffalo Sabres vs Calgary Flames (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892932",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Calgary Flames at Buffalo Sabres",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62687/load-playlist": {
-"base": "[NCAA Men] NC State vs North Carolina (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401912713",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "North Carolina Tar Heels at NC State Wolfpack",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62695/load-playlist": {
-"base": "[NHL] Columbus Blue Jackets vs Carolina Hurricanes (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892936",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Carolina Hurricanes at Columbus Blue Jackets",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62696/load-playlist": {
-"base": "[NHL] Pittsburgh Penguins vs Tampa Bay Lightning (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892935",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Tampa Bay Lightning at Pittsburgh Penguins",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62698/load-playlist": {
-"base": "[NHL] Detroit Red Wings vs Los Angeles Kings (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Disney+",
-"ESPN+",
-"Hulu"
-],
-"confidence": 98,
-"event_id": "401892933",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T00:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Los Angeles Kings at Detroit Red Wings",
+"programme_start": "2026-12-16T04:00:00+00:00",
+"programme_title": "Live NBA: Nuggets @ Trail Blazers",
+"start": "2026-12-16T04:00:00+00:00",
+"status": "delayed",
+"stop": "2026-12-16T06:00:00+00:00",
+"title": "Live NBA: Nuggets @ Trail Blazers",
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62699/load-playlist": {
 "base": "[HD] Cleveland Cavaliers vs San Antonio Spurs \u2014 In Progress (Source 1)",
 "broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401910115",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "San Antonio Spurs at Cleveland Cavaliers",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/62700/load-playlist": {
 "base": "[NBA] Cleveland Cavaliers vs San Antonio Spurs (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401910115",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "San Antonio Spurs at Cleveland Cavaliers",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/62701/load-playlist": {
 "base": "[NHL] St. Louis Blues vs Winnipeg Jets (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Blues App",
-"BN+"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401892937",
 "feed": true,
-"label": "Live: Hockey - NHL",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Winnipeg Jets at St. Louis Blues",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/62702/load-playlist": {
 "base": "[NHL] Minnesota Wild vs Toronto Maple Leafs (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MINNHL"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401892939",
 "feed": true,
-"label": "Live: Hockey - NHL",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Toronto Maple Leafs at Minnesota Wild",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/62703/load-playlist": {
 "base": "[NHL] Nashville Predators vs Seattle Kraken (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Scripps Sports",
-"KONG",
-"Prime Video (Local)"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401892938",
 "feed": true,
-"label": "Live: Hockey - NHL",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Seattle Kraken at Nashville Predators",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/62706/load-playlist": {
 "base": "[NCAA Men] South Carolina vs Clemson (iSTRMEAST)",
@@ -564,24 +258,22 @@
 "https://chatgpt.hereisman.net/playlist/62709/load-playlist": {
 "base": "[NCAA Men] Wake Forest vs Gardner-Webb (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ACC Network"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401909734",
 "feed": true,
-"label": "Live: Basketball - College Basketball",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-16T02:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Gardner-Webb Runnin' Bulldogs at Wake Forest Demon Deacons",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/62711/load-playlist": {
-"base": "[HD] Dallas Stars vs Washington Capitals \u2014 8:30 PM CT Dec 15 (Source 1)",
+"base": "[NHL] Dallas Stars vs Washington Capitals (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "TNT",
@@ -604,21 +296,19 @@
 "https://chatgpt.hereisman.net/playlist/62713/load-playlist": {
 "base": "[NCAA Men] Colorado vs Cal Poly (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401909767",
 "feed": true,
-"label": "Live: Basketball - College Basketball",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-16T02:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Cal Poly Mustangs at Colorado Buffaloes",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/62714/load-playlist": {
 "base": "[NCAA Men] New Mexico St vs Pacific (iSTRMEAST)",
@@ -637,101 +327,6 @@
 "status": "in_progress",
 "stop": "",
 "title": "Pacific Tigers at New Mexico State Aggies",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62716/load-playlist": {
-"base": "[NCAA Men] Evansville vs Drake (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401922511",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Drake Bulldogs at Evansville Purple Aces",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62720/load-playlist": {
-"base": "[NCAA Men] Saint Louis vs Florida A&M (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401911258",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Florida A&M Rattlers at Saint Louis Billikens",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62721/load-playlist": {
-"base": "[NCAA Men] Arkansas Little Rock vs Wisconsin-Milwaukee (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401926872",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Milwaukee Panthers at Little Rock Trojans",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62722/load-playlist": {
-"base": "[HD] Portland State Vikings vs Willamette Bearcats \u2014 9:00 PM CT Dec 15 (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401927004",
-"feed": true,
-"label": "Live: Basketball - Women's College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T03:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Willamette Bearcats at Portland State Vikings",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62723/load-playlist": {
-"base": "[HD] Seattle Redhawks vs Austin Peay State \u2014 9:00 PM CT Dec 15 (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401917574",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T03:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Austin Peay Governors at Seattle U Redhawks",
 "verified": true
 },
 "https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8": {
@@ -773,66 +368,6 @@
 "title": "New York Islanders at Utah Mammoth",
 "verified": true
 },
-"https://edge1.candyshop.st/live3/tv401892933/index.m3u8?st=8R67XqyM-w2t9cGNhEdUuw&e=1797390007": {
-"base": "[NHL] Los Angeles Kings vs Detroit Red Wings | English (STRMGATE)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Disney+",
-"ESPN+",
-"Hulu"
-],
-"confidence": 98,
-"event_id": "401892933",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T00:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Los Angeles Kings at Detroit Red Wings",
-"verified": true
-},
-"https://edge2.candyshop.st/live3/tv401892939/index.m3u8?st=fSJM6bFraoVP5SX01W0ffg&e=1797391809": {
-"base": "[NHL] Toronto Maple Leafs vs Minnesota Wild | English (STRMGATE)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MINNHL"
-],
-"confidence": 98,
-"event_id": "401892939",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Toronto Maple Leafs at Minnesota Wild",
-"verified": true
-},
-"https://edge2.candyshop.st/live3/tv401910115/index.m3u8?st=WDIjPipshVsyIiVM-tj70A&e=1797391807": {
-"base": "[NBA] San Antonio Spurs vs Cleveland Cavaliers | English (STRMGATE)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401910115",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "San Antonio Spurs at Cleveland Cavaliers",
-"verified": true
-},
 "https://edge3.candyshop.st/live3/tv401892941/index.m3u8?st=IIi1RJ_SUvB7-rFYQtN19A&e=1797397212": {
 "base": "[NHL] Washington Capitals vs Dallas Stars | English (STRMGATE)",
 "broadcast_match": "",
@@ -854,24 +389,7 @@
 "title": "Washington Capitals at Dallas Stars",
 "verified": true
 },
-"https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=qZyWCB6bvX2LHns9Rsyr": {
-"base": "PGA TOUR",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": true,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-16T08:00:00+00:00",
-"programme_title": "Rafael Campos Secures an Emotional Win at the Butterfield Bermuda Championship",
-"start": "2026-12-16T08:00:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-16T09:00:00+00:00",
-"title": "Rafael Campos Secures an Emotional Win at the Butterfield Bermuda Championship",
-"verified": true
-},
-"https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=EJFnce_LZDsmaezKBMi6": {
+"https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=XNS23BsZh5cCN15-S1mH": {
 "base": "PGA TOUR",
 "broadcast_match": "",
 "broadcast_networks": [],
@@ -888,13 +406,13 @@
 "title": "Rafael Campos Secures an Emotional Win at the Butterfield Bermuda Championship",
 "verified": true
 },
-"https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=xdDSVos8uKU7j5nKf6Aq": {
+"https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=Ez1KhFfoVLEApQsy5ZFR": {
 "base": "PGA TOUR",
 "broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 95,
 "event_id": "",
-"feed": true,
+"feed": false,
 "label": "Live: Golf - PGA Tour",
 "method": "verified live guide",
 "programme_start": "2026-12-16T08:00:00+00:00",
@@ -905,46 +423,12 @@
 "title": "Rafael Campos Secures an Emotional Win at the Butterfield Bermuda Championship",
 "verified": true
 },
-"https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=Rs7-zbyGKQyxDSeqK_GS": {
+"https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=J3wxaFt7SZqVw_wxxNuu": {
 "base": "PGA TOUR",
 "broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 95,
 "event_id": "",
-"feed": true,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-16T08:00:00+00:00",
-"programme_title": "Rafael Campos Secures an Emotional Win at the Butterfield Bermuda Championship",
-"start": "2026-12-16T08:00:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-16T09:00:00+00:00",
-"title": "Rafael Campos Secures an Emotional Win at the Butterfield Bermuda Championship",
-"verified": true
-},
-"https://jmp2.uk/rok-51dea927355343df5a6f26545d07adc8.m3u8": {
-"base": "Swerve Women\u2019s Sports",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Softball",
-"method": "verified live guide",
-"programme_start": "2026-12-16T13:03:47+00:00",
-"programme_title": "Softball: Japan vs Texas Tech",
-"start": "2026-12-16T13:03:47+00:00",
-"status": "upcoming",
-"stop": "2026-12-16T15:00:00+00:00",
-"title": "Softball: Japan vs Texas Tech",
-"verified": true
-},
-"https://jmp2.uk/stvp-GB300036IM": {
-"base": "PGA Tour",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
 "feed": false,
 "label": "Live: Golf - PGA Tour",
 "method": "verified live guide",
@@ -956,81 +440,7 @@
 "title": "Rafael Campos Secures an Emotional Win at the Butterfield Bermuda Championship",
 "verified": true
 },
-"https://jmp2.uk/stvp-KRBD3100007WB": {
-"base": "PGA Tour",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-16T08:00:00+00:00",
-"programme_title": "Rafael Campos Secures an Emotional Win at the Butterfield Bermuda Championship",
-"start": "2026-12-16T08:00:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-16T09:00:00+00:00",
-"title": "Rafael Campos Secures an Emotional Win at the Butterfield Bermuda Championship",
-"verified": true
-},
-"https://khala.futvivosk.com/global/amazon1/index.m3u8?ip=209.6.179.197&token=e09f7c3439079ad3060f8927202ca5cbdcc964ec-b1-1797424241-1797370241": {
-"base": "[NBA] Denver Nuggets vs Portland Trail Blazers | Prime Video 1 (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401910116",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T04:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Denver Nuggets at Portland Trail Blazers",
-"verified": true
-},
-"https://khala.futvivosk.com/global/nba2/index.m3u8?ip=209.6.179.197&token=6124841879218ad74499c1040977a7c08fa984ce-c2-1797424240-1797370240": {
-"base": "[NBA] Denver Nuggets vs Portland Trail Blazers | NBA League Pass 2 (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401910116",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T04:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Denver Nuggets at Portland Trail Blazers",
-"verified": true
-},
-"https://khala.futvivosk.com/nba2/mono.m3u8?token=a4056f76498cecc998027a116115c83f984e85ee-f9-1797396313-1797378313": {
-"base": "[NBA] Denver Nuggets vs Portland Trail Blazers 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401910116",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T04:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Denver Nuggets at Portland Trail Blazers",
-"verified": true
-},
-"https://live-manifest.production-public.tubi.io/live/5efa4318-2569-4979-97b9-ad984427ba37/playlist.m3u8": {
+"https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=AFnTyZLbUjfJE8CRb_xy": {
 "base": "PGA TOUR",
 "broadcast_match": "",
 "broadcast_networks": [],
@@ -1050,23 +460,19 @@
 "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/03244776-c9f4-42e0-bb76-0bddd9ad0b2b/master.m3u8": {
 "base": "[NHL Hockey] St Louis Blues vs Winnipeg Jets (FAWA)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Blues App",
-"BN+"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401892937",
 "feed": true,
-"label": "Live: Hockey - NHL",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Winnipeg Jets at St. Louis Blues",
-"verified": true
+"verified": false
 },
 "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/6a5957a2-8443-4bf3-9477-cef9e041c9bf/master.m3u8": {
 "base": "[NHL Hockey] Dallas Stars vs Washington Capitals (FAWA)",
@@ -1092,100 +498,19 @@
 "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/90f97884-8667-44ef-93aa-5a53614f6a3a/master.m3u8": {
 "base": "[NHL Hockey] Nashville Predators vs Seattle Kraken (FAWA)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Scripps Sports",
-"KONG",
-"Prime Video (Local)"
-],
-"confidence": 98,
-"event_id": "401892938",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Seattle Kraken at Nashville Predators",
-"verified": true
-},
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/936f58d5-aec9-4578-8668-2c4b1e201ed6/master.m3u8": {
-"base": "[NHL Hockey] New Jersey Devils vs New York Rangers (FAWA)",
-"broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 98,
-"event_id": "401892934",
+"event_id": "401892938",
 "feed": true,
 "label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-16T00:00:00+00:00",
+"start": "2026-12-16T01:00:00+00:00",
 "status": "completed",
 "stop": "",
-"title": "New York Rangers at New Jersey Devils",
+"title": "Seattle Kraken at Nashville Predators",
 "verified": false
-},
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9dac047d-f920-41a3-8c05-00ac9f555560/master.m3u8": {
-"base": "[NBA Basketball] Portland Trail Blazers vs Denver Nuggets 2 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401910116",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T04:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Denver Nuggets at Portland Trail Blazers",
-"verified": true
-},
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/aee6ae17-5d90-4c12-9fa1-2f2f4a5516ce/master.m3u8": {
-"base": "[NBA Basketball] Cleveland Cavaliers vs San Antonio Spurs 2 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401910115",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "San Antonio Spurs at Cleveland Cavaliers",
-"verified": true
-},
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/ca37b123-8af3-49b4-8812-c14ba692f515/master.m3u8": {
-"base": "[NHL Hockey] Detroit Red Wings vs Los Angeles Kings (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Disney+",
-"ESPN+",
-"Hulu"
-],
-"confidence": 98,
-"event_id": "401892933",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T00:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Los Angeles Kings at Detroit Red Wings",
-"verified": true
 },
 "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/e9137e19-4ef6-44f5-b6f0-23533f0b3bb0/master.m3u8": {
 "base": "[NHL Hockey] Utah Mammoth vs New York Islanders (FAWA)",
@@ -1209,41 +534,22 @@
 "title": "New York Islanders at Utah Mammoth",
 "verified": true
 },
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/fdcf9872-2885-455a-ada1-aeacbf189c3a/master.m3u8": {
-"base": "[NHL Hockey] Boston Bruins vs Florida Panthers (FAWA)",
+"https://node-025d151e.mlb9.com/6b225317.76ac6438i5c3b601d.1e3e4.ae688283/free.live.nba/master.m3u8": {
+"base": "[NBA] San Antonio Spurs vs Cleveland Cavaliers (MP66)",
 "broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 98,
-"event_id": "401892931",
+"event_id": "401910115",
 "feed": true,
 "label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-16T00:00:00+00:00",
+"start": "2026-12-16T01:00:00+00:00",
 "status": "completed",
 "stop": "",
-"title": "Florida Panthers at Boston Bruins",
-"verified": false
-},
-"https://node-025d151e.mlb9.com/6b225317.76ac6438i5c3b601d.1e3e4.ae688283/free.live.nba/master.m3u8": {
-"base": "[NBA] San Antonio Spurs vs Cleveland Cavaliers (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401910115",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
 "title": "San Antonio Spurs at Cleveland Cavaliers",
-"verified": true
+"verified": false
 },
 "https://node-59639d19.mlb9.com/6b226830.7e600143i5c3b601d.1efa7.8b64f94c/free.live.sportsnet/master.m3u8": {
 "base": "[NHL] Washington Capitals vs Dallas Stars (MP66)",
@@ -1266,151 +572,6 @@
 "title": "Washington Capitals at Dallas Stars",
 "verified": true
 },
-"https://node-5d763f4c.mlb9.com/6b224c0f.a0eb05b3i5c3b601d.1ef9e.a7a852ef/free.live.sportsnet/master.m3u8": {
-"base": "[NHL] Carolina Hurricanes vs Columbus Blue Jackets (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892936",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Carolina Hurricanes at Columbus Blue Jackets",
-"verified": false
-},
-"https://node-88894cb5.mlb9.com/6b225a21.eba21653i5c3b601d.1efa3.ef9827e2/free.live.sportsnet/master.m3u8": {
-"base": "[NHL] Seattle Kraken vs Nashville Predators (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Scripps Sports",
-"KONG",
-"Prime Video (Local)"
-],
-"confidence": 98,
-"event_id": "401892938",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Seattle Kraken at Nashville Predators",
-"verified": true
-},
-"https://node-c899cd92.mlb9.com/6b224c0f.9d22c59fi5c3b601d.1ef9d.6c854592/free.live.sportsnet/master.m3u8": {
-"base": "[NHL] Tampa Bay Lightning vs Pittsburgh Penguins (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892935",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Tampa Bay Lightning at Pittsburgh Penguins",
-"verified": false
-},
-"https://node-d1d6a0d2.mlb9.com/6b224507.7f9907ebi5c3b601d.1ef9f.eac96ce8/free.live.sportsnet/master.m3u8": {
-"base": "[NHL] New York Rangers vs New Jersey Devils (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892934",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "New York Rangers at New Jersey Devils",
-"verified": false
-},
-"https://node-d1d6a0d2.mlb9.com/6b224507.e6c9d533i5c3b601d.1efa0.802f4d78/free.live.sportsnet/master.m3u8": {
-"base": "[NHL] Florida Panthers vs Boston Bruins (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892931",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Florida Panthers at Boston Bruins",
-"verified": false
-},
-"https://pb-783hpus5r91wv.akamaized.net/playlist.m3u8": {
-"base": "PGA Tour (1080p) [Geo-blocked]",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-16T08:00:00+00:00",
-"programme_title": "Rafael Campos Secures an Emotional Win at the Butterfield Bermuda Championship",
-"start": "2026-12-16T08:00:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-16T09:00:00+00:00",
-"title": "Rafael Campos Secures an Emotional Win at the Butterfield Bermuda Championship",
-"verified": true
-},
-"https://pl.playlist6.space/playlist/62722/simplefuturetower92/caxi": {
-"base": "[HD] Portland State Vikings vs Willamette Bearcats \u2014 9:00 PM CT Dec 15 (Source 2)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401927004",
-"feed": true,
-"label": "Live: Basketball - Women's College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T03:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Willamette Bearcats at Portland State Vikings",
-"verified": true
-},
-"https://pl.playlist6.space/playlist/62723/simplefuturetower92/caxi": {
-"base": "[HD] Seattle Redhawks vs Austin Peay State \u2014 9:00 PM CT Dec 15 (Source 2)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401917574",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T03:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Austin Peay Governors at Seattle U Redhawks",
-"verified": true
-},
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390442": {
 "base": "NFL: Jaguars",
 "broadcast_match": "",
@@ -1428,24 +589,43 @@
 "title": "Pittsburgh Steelers @ Jacksonville Jaguars",
 "verified": false
 },
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/509709": {
+"base": "NHL Dallas Stars",
+"broadcast_match": "",
+"broadcast_networks": [
+"TNT",
+"truTV",
+"MNMT"
+],
+"confidence": 98,
+"event_id": "401892941",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "2026-12-16T02:30:00+00:00",
+"programme_title": "Washington Capitals at Dallas Stars",
+"start": "2026-12-16T02:30:00+00:00",
+"status": "in_progress",
+"stop": "2026-12-16T05:00:00+00:00",
+"title": "Washington Capitals at Dallas Stars",
+"verified": true
+},
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89065": {
 "base": "[NBA] CLEVELAND CAVALIERS",
 "broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401910115",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + guide",
 "programme_start": "2026-12-16T01:00:00+00:00",
 "programme_title": "San Antonio Spurs @ Cleveland Cavaliers",
 "start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "2026-12-16T04:30:00+00:00",
 "title": "San Antonio Spurs @ Cleveland Cavaliers",
-"verified": true
+"verified": false
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89067": {
 "base": "[NBA] DENVER NUGGETS",
@@ -1461,7 +641,7 @@
 "programme_start": "2026-12-16T04:00:00+00:00",
 "programme_title": "Denver Nuggets @ Portland Trail Blazers",
 "start": "2026-12-16T04:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-16T07:30:00+00:00",
 "title": "Denver Nuggets @ Portland Trail Blazers",
 "verified": true
@@ -1480,28 +660,9 @@
 "programme_start": "2026-12-16T04:00:00+00:00",
 "programme_title": "Denver Nuggets @ Portland Trail Blazers",
 "start": "2026-12-16T04:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-16T07:30:00+00:00",
 "title": "Denver Nuggets @ Portland Trail Blazers",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89085": {
-"base": "[NBA] SAN ANTONIO SPURS",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401910115",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-16T01:00:00+00:00",
-"programme_title": "San Antonio Spurs @ Cleveland Cavaliers",
-"start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-16T04:30:00+00:00",
-"title": "San Antonio Spurs @ Cleveland Cavaliers",
 "verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390442": {
@@ -1521,25 +682,6 @@
 "title": "Pittsburgh Steelers @ Jacksonville Jaguars",
 "verified": false
 },
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89065": {
-"base": "NBA Cleveland Cavaliers",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401910115",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-16T01:00:00+00:00",
-"programme_title": "San Antonio Spurs @ Cleveland Cavaliers",
-"start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-16T04:30:00+00:00",
-"title": "San Antonio Spurs @ Cleveland Cavaliers",
-"verified": true
-},
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89067": {
 "base": "NBA Denver Nuggets",
 "broadcast_match": "",
@@ -1554,7 +696,7 @@
 "programme_start": "2026-12-16T04:00:00+00:00",
 "programme_title": "Denver Nuggets @ Portland Trail Blazers",
 "start": "2026-12-16T04:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-16T07:30:00+00:00",
 "title": "Denver Nuggets @ Portland Trail Blazers",
 "verified": true
@@ -1573,66 +715,9 @@
 "programme_start": "2026-12-16T04:00:00+00:00",
 "programme_title": "Denver Nuggets @ Portland Trail Blazers",
 "start": "2026-12-16T04:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-16T07:30:00+00:00",
 "title": "Denver Nuggets @ Portland Trail Blazers",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89085": {
-"base": "NBA San Antonio Spurs",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401910115",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-16T01:00:00+00:00",
-"programme_title": "San Antonio Spurs @ Cleveland Cavaliers",
-"start": "2026-12-16T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-16T04:30:00+00:00",
-"title": "San Antonio Spurs @ Cleveland Cavaliers",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5060.ts": {
-"base": "NBA: DENVER NUGGETS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401910116",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T04:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Denver Nuggets at Portland Trail Blazers at 12/15/2026 10:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5077.ts": {
-"base": "NBA: PORTLAND TRAIL BLAZERS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401910116",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-16T04:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Denver Nuggets at Portland Trail Blazers at 12/15/2026 10:00 PM CT",
 "verified": true
 }
 }

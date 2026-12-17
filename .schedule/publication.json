@@ -1,21 +1,21 @@
 {
-  "channels": 7735,
-  "current_generic_guide_channels": 2304,
-  "current_guide_channels": 7735,
-  "current_real_guide_channels": 5431,
-  "event_description_channels": 95,
+  "channels": 7759,
+  "current_generic_guide_channels": 2268,
+  "current_guide_channels": 7759,
+  "current_real_guide_channels": 5491,
+  "event_description_channels": 96,
   "event_description_known_start_channels": 95,
-  "event_description_programmes": 286,
-  "event_description_unmatched_channels": 4,
+  "event_description_programmes": 274,
+  "event_description_unmatched_channels": 13,
   "guide_built_at": "2026-12-17T16:16:05+00:00",
-  "guide_bytes": 29537907,
-  "guide_channels": 8204,
-  "guide_commit": "fcdc61389366a37abf940b7e6bc9d3d2d2d3a19c",
-  "guide_sha256": "82d60b44bc8cbaaee78531bdb6b60e32288fbfb8547e1b010a904904c60d92ea",
+  "guide_bytes": 29645294,
+  "guide_channels": 8238,
+  "guide_commit": "ce120daec250a9679831d4ef27aabf15ad5da89e",
+  "guide_sha256": "12b3ac22513777b24bc400a5ec34c98a7034449b377ebe597af6c6d8e5c10652",
   "invalid_intervals": 0,
-  "live_event_channels": 99,
+  "live_event_channels": 109,
   "overlaps": 0,
-  "playlist_sha256": "0b56fbd52916c4acf170fb197506a9fe6a62f4c1c061775d542d9bf0c1dfde78",
+  "playlist_sha256": "bd9291a0b1c0007d2ce1ae91864c18b8e98f3b7891fcc2189184c772eebad4ab",
   "priority_networks": [
     {
       "category_evidence": {
@@ -27,7 +27,7 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-17T18:00:00+00:00",
+      "current_stop": "2026-12-17T19:00:00+00:00",
       "current_title": "Live: WGN Midday News",
       "generic_programmes": 10,
       "group": "General TV Networks",
@@ -42,10 +42,36 @@
       "name": "CW",
       "real_programmes": 85,
       "source_tvg_id": "WGN-DT.us_locals1"
+    },
+    {
+      "category_evidence": {
+        "canonical_name": "FOX",
+        "category": "General TV Networks",
+        "confidence": 98,
+        "reason": "canonical alias: FOX",
+        "review": false,
+        "source_group": "TV"
+      },
+      "current_real": true,
+      "current_stop": "2026-12-17T19:00:00+00:00",
+      "current_title": "Live: Boston 25 News",
+      "generic_programmes": 13,
+      "group": "General TV Networks",
+      "guide_call_signs": [
+        "WFXT"
+      ],
+      "guide_id": "WFXT-DT.us_locals1",
+      "guide_method": "id",
+      "guide_source": "EPG doms9",
+      "guide_verified": true,
+      "id": "ch.b6cfb904ed2c",
+      "name": "Fox (Doms9)",
+      "real_programmes": 69,
+      "source_tvg_id": "WFXT-DT.us_locals1"
     }
   ],
-  "programmes": 611822,
-  "real_guide_channels": 5493,
-  "source_commit": "45f456528d51678c4b6eaefc789dbe059d13e53d",
-  "verified_at": "2026-12-17T17:24:55.997433+00:00"
+  "programmes": 614217,
+  "real_guide_channels": 5509,
+  "source_commit": "2513782e2c745f0aaacceb3c89a47a87fb9c57f4",
+  "verified_at": "2026-12-17T18:30:53.727065+00:00"
 }

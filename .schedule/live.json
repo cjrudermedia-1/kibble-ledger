@@ -2,21 +2,19 @@
 "http://193.47.62.41/hls/ynnn.m3u8": {
 "base": "[Italy Serie A] Frosinone vs Lazio (FAWA)",
 "broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401875016",
 "feed": true,
-"label": "Live: Soccer - Serie A",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-18T17:30:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Lazio at Frosinone",
-"verified": true
+"verified": false
 },
 "http://193.47.62.41/hls/ynnnq.m3u8": {
 "base": "[German 2 Bundesliga] Cottbus vs Holstein Kiel (FAWA)",
@@ -25,14 +23,67 @@
 "confidence": 98,
 "event_id": "401885012",
 "feed": true,
-"label": "Live: Soccer - 2. Bundesliga",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-18T17:30:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Holstein Kiel at Energie Cottbus",
+"verified": false
+},
+"http://193.47.62.50/hls/K8888QQQQ.m3u8": {
+"base": "[Dutch Eredivisie] Telstar vs Willem II (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401875503",
+"feed": true,
+"label": "Live: Soccer - Eredivisie",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-18T19:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Willem II at Telstar",
+"verified": true
+},
+"http://193.47.62.55/hls/T666A.m3u8": {
+"base": "[German Bundesliga] Bayern Munchen vs Werder Bremen (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Fandango"
+],
+"confidence": 98,
+"event_id": "401884700",
+"feed": true,
+"label": "Live: Soccer - Bundesliga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-18T19:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Werder Bremen at Bayern Munich",
+"verified": true
+},
+"http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5de94dacb394a300099fa22a/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2ac630-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=6c2b7359-0375-4f34-996b-4fb9429ead78": {
+"base": "PGA Tour",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Golf - PGA Tour",
+"method": "verified live guide",
+"programme_start": "2026-12-19T07:00:00+00:00",
+"programme_title": "Scottie Scheffler Successfully Defends Title at Hero World Challenge",
+"start": "2026-12-19T07:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T08:00:00+00:00",
+"title": "Scottie Scheffler Successfully Defends Title at Hero World Challenge",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/1136.ts": {
@@ -69,27 +120,11 @@
 "title": "ONE Championship Mixed Martial Arts",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/174.ts": {
-"base": "Premier Sports 1 UK\u24e7 FHD",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": true,
-"label": "Live: Rugby - United Rugby Championship",
-"method": "verified live guide",
-"programme_start": "2026-12-18T19:15:00+00:00",
-"programme_title": "United Rugby Championship",
-"start": "2026-12-18T19:15:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-18T22:15:00+00:00",
-"title": "United Rugby Championship",
-"verified": true
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/37329.ts": {
 "base": "Boston Celtics (PXM)\u24e7",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "KJZZ-TV",
 "Jazz+"
 ],
@@ -110,6 +145,7 @@
 "base": "Minnesota Timberwolves (PXM)\u24e7",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "Spectrum Sports Net",
 "Spectrum Sports Net +"
 ],
@@ -130,6 +166,7 @@
 "base": "New Orleans Pelicans (PXM)\u24e7",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "GCSEN",
 "Pelicans.com"
 ],
@@ -169,6 +206,7 @@
 "base": "Oklahoma City Thunder (PXM)\u24e7",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "KSBI",
 "Thunder App"
 ],
@@ -208,6 +246,7 @@
 "base": "San Antonio Spurs (PXM)\u24e7",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN SAS"
 ],
 "confidence": 98,
@@ -227,6 +266,7 @@
 "base": "Sacramento Kings (PXM)\u24e7",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "GCSEN",
 "Pelicans.com"
 ],
@@ -290,7 +330,9 @@
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40076.ts": {
 "base": "Cleveland Cavaliers (PXM)\u24e7",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"NBA League Pass"
+],
 "confidence": 98,
 "event_id": "401910138",
 "feed": false,
@@ -308,6 +350,7 @@
 "base": "Chicago Bulls (PXM)\u24e7",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN SAS"
 ],
 "confidence": 98,
@@ -327,6 +370,7 @@
 "base": "Charlotte Hornets (PXM)\u24e7",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "KSBI",
 "Thunder App"
 ],
@@ -347,6 +391,7 @@
 "base": "Brooklyn Nets (PXM)\u24e7",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN (YES)"
 ],
 "confidence": 98,
@@ -366,6 +411,7 @@
 "base": "Memphis Grizzlies (PXM)\u24e7",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN MEM"
 ],
 "confidence": 98,
@@ -385,6 +431,7 @@
 "base": "Los Angeles Clippers (PXM)\u24e7",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "ClipperVision"
 ],
 "confidence": 98,
@@ -420,7 +467,9 @@
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40085.ts": {
 "base": "Detroit Pistons (PXM)\u24e7",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"NBA League Pass"
+],
 "confidence": 98,
 "event_id": "401910138",
 "feed": false,
@@ -438,6 +487,7 @@
 "base": "Orlando Magic (PXM)\u24e7",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN (YES)"
 ],
 "confidence": 98,
@@ -457,6 +507,7 @@
 "base": "Miami Heat (PXM)\u24e7",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "ClipperVision"
 ],
 "confidence": 98,
@@ -495,6 +546,7 @@
 "base": "Utah Jazz\u24e7",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "KJZZ-TV",
 "Jazz+"
 ],
@@ -542,7 +594,7 @@
 "programme_start": "2026-12-18T19:50:00+00:00",
 "programme_title": "West Bromwich Albion vs. Sheffield Utd.",
 "start": "2026-12-18T20:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-18T22:00:00+00:00",
 "title": "West Bromwich Albion vs. Sheffield Utd.",
 "verified": true
@@ -561,7 +613,7 @@
 "programme_start": "2026-12-18T19:50:00+00:00",
 "programme_title": "West Bromwich Albion vs. Sheffield Utd.",
 "start": "2026-12-18T20:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-18T22:00:00+00:00",
 "title": "West Bromwich Albion vs. Sheffield Utd.",
 "verified": true
@@ -677,48 +729,11 @@
 "title": "One Championship",
 "verified": true
 },
-"https://1.ftlly.com:443/espn/mono.m3u8?token=b18019bc94c5d00187bcd1501319782f990f3140-f4-1797628485-1797610485": {
-"base": "[Bundesliga] Bayern M\u00fcnchen vs Werder Bremen | ESPN AR\u2503OP2 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884700",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T19:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Werder Bremen at Bayern Munich",
-"verified": true
-},
-"https://6.ftlly.com:443/espn/mono.m3u8?token=6f0e7d80bd360859c0b6297f81adf157ad600e67-78-1797628484-1797610484": {
-"base": "[Bundesliga] Bayern M\u00fcnchen vs Werder Bremen | ESPN (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884700",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T19:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Werder Bremen at Bayern Munich",
-"verified": true
-},
 "https://65.envivosenhd.beer:443/espn2mx/mono.m3u8?token=bf99e540e4d4c6e2c71fe87f4c45372d56d78120-70-1796084110-1796066110": {
 "base": "[NBA] Pelicans vs Kings 2 (STRMX723)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "GCSEN",
 "Pelicans.com"
 ],
@@ -739,6 +754,7 @@
 "base": "[NBA] Pelicans vs Kings 1 (STRMX723)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "GCSEN",
 "Pelicans.com"
 ],
@@ -753,48 +769,13 @@
 "status": "upcoming",
 "stop": "",
 "title": "Sacramento Kings at New Orleans Pelicans",
-"verified": true
-},
-"https://7.ftlly.com:443/espn2_nl/mono.m3u8?token=04672aa7c985a5502e5e8f3d9c02c7e5308f8748-56-1797628485-1797610485": {
-"base": "[Eredivisie] Telstar vs Willem II | ESPN 2 NL (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401875503",
-"feed": true,
-"label": "Live: Soccer - Eredivisie",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T19:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Willem II at Telstar",
-"verified": true
-},
-"https://9.ftlly.com:443/espn/mono.m3u8?token=b5d10b9cebcf8a6f6c817ddc06273c9527fe109f-1a-1797628485-1797610485": {
-"base": "[Bundesliga] Bayern M\u00fcnchen vs Werder Bremen | ESPN AR\u2503OP3 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884700",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T19:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Werder Bremen at Bayern Munich",
 "verified": true
 },
 "https://93.domhsd.com:443/nba07/mono.m3u8?token=db6a8e491b7a71a6c809e006eb1c3a87fca67d94-e8-1796087708-1796069708": {
 "base": "[NBA] Sacramento Kings vs New Orleans Pelicans 1 (STP)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "GCSEN",
 "Pelicans.com"
 ],
@@ -811,124 +792,11 @@
 "title": "Sacramento Kings at New Orleans Pelicans",
 "verified": true
 },
-"https://93.domhsd.com:443/universo/mono.m3u8?token=9d997a325da2cda3e9cb86af811f2346b13b3ca3-a3-1797628446-1797610446": {
-"base": "[Bundesliga] Bayern M\u00fcnchen vs Werder Bremen 3 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884700",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T19:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Werder Bremen at Bayern Munich",
-"verified": true
-},
-"https://99.envivos85x.beer:443/disney3/mono.m3u8?token=8c4f9c634bcd134499043ede8cd64861db28c9c3-7d-1797628526-1797610526": {
-"base": "[Bundesliga] Bayern M\u00fcnchen vs Werder Bremen 1 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884700",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T19:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Werder Bremen at Bayern Munich",
-"verified": true
-},
-"https://99.envivos85x.beer:443/disney4/mono.m3u8?token=9ec886f67a37f1b859821c503b702ccab4ee7a5f-ca-1797628526-1797610526": {
-"base": "[Serie A] Lecce vs Inter 1 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874996",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Internazionale at Lecce",
-"verified": true
-},
-"https://99.envivos85x.beer:443/espn/mono.m3u8?token=09225533e6d112a0e90724f30112c2edc1987a13-31-1797628526-1797610526": {
-"base": "[Bundesliga] Bayern M\u00fcnchen vs Werder Bremen 4 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884700",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T19:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Werder Bremen at Bayern Munich",
-"verified": true
-},
-"https://99.envivos85x.beer:443/espn2pe/mono.m3u8?token=a931cca2c29ebefb4e6a3e01b5e057cfcdfa754a-b8-1797628526-1797610526": {
-"base": "[Bundesliga] Bayern M\u00fcnchen vs Werder Bremen 3 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884700",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T19:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Werder Bremen at Bayern Munich",
-"verified": true
-},
-"https://99.envivos85x.beer:443/foxone1/mono.m3u8?token=7066ac72fc8d8a26119c47d5c16d0a9e9d7b3ff8-1d-1797628526-1797610526": {
-"base": "[Bundesliga] Bayern M\u00fcnchen vs Werder Bremen 2 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884700",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T19:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Werder Bremen at Bayern Munich",
-"verified": true
-},
 "https://99.envivos85x.beer:443/nba1/mono.m3u8?token=4f6f1c6b831d41552ada832780089bb4844f84da-9b-1797628527-1797610527": {
 "base": "[NBA] Thunder vs Hornets 1 (STRM85X)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "KSBI",
 "Thunder App"
 ],
@@ -949,6 +817,7 @@
 "base": "[NBA] Lakers vs Timberwolves 1 (STRM85X)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "Spectrum Sports Net",
 "Spectrum Sports Net +"
 ],
@@ -969,6 +838,7 @@
 "base": "[NBA] Kings vs Pelicans 1 (STRM85X)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "GCSEN",
 "Pelicans.com"
 ],
@@ -989,6 +859,7 @@
 "base": "[NBA] Bulls vs Spurs 1 (STRM85X)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN SAS"
 ],
 "confidence": 98,
@@ -1046,6 +917,7 @@
 "base": "[NBA] Jazz vs Celtics 1 (STRM85X)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "KJZZ-TV",
 "Jazz+"
 ],
@@ -1066,6 +938,7 @@
 "base": "[NBA] Magic vs Nets 1 (STRM85X)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN (YES)"
 ],
 "confidence": 98,
@@ -1084,7 +957,9 @@
 "https://99.envivos85x.beer:443/nba6/mono.m3u8?token=0e5f2177846c5eb3e9235a75e7d7b9ac95774c11-8c-1797628527-1797610527": {
 "base": "[NBA] Cavaliers vs Pistons 1 (STRM85X)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"NBA League Pass"
+],
 "confidence": 98,
 "event_id": "401910138",
 "feed": true,
@@ -1102,6 +977,7 @@
 "base": "[NBA] Rockets vs Grizzlies 1 (STRM85X)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN MEM"
 ],
 "confidence": 98,
@@ -1121,6 +997,7 @@
 "base": "[NBA] Clippers vs Heat 1 (STRM85X)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "ClipperVision"
 ],
 "confidence": 98,
@@ -1158,48 +1035,11 @@
 "title": "Phoenix Suns at Milwaukee Bucks",
 "verified": true
 },
-"https://99.envivos85x.beer:443/telemundo_deportes/mono.m3u8?token=f0c1fc4e550fd6a01659490418bff685129188da-eb-1797628527-1797610527": {
-"base": "[Serie A] Lecce vs Inter 2 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874996",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Internazionale at Lecce",
-"verified": true
-},
-"https://99.envivos85x.beer:443/universo/mono.m3u8?token=4b06fc711275ed5d787eeea8f50c3b4dce7dde50-d7-1797628526-1797610526": {
-"base": "[Bundesliga] Bayern M\u00fcnchen vs Werder Bremen 5 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884700",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T19:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Werder Bremen at Bayern Munich",
-"verified": true
-},
 "https://admin.formaturamaxi.com.br/nba12.m3u8": {
 "base": "Chicago Bulls vs San Antonio Spurs - Dec 18 (7:00 PM CT)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN SAS"
 ],
 "confidence": 98,
@@ -1240,6 +1080,7 @@
 "base": "Oklahoma City Thunder vs Charlotte Hornets - Dec 18 (6:00 PM CT)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "KSBI",
 "Thunder App"
 ],
@@ -1260,6 +1101,7 @@
 "base": "Los Angeles Lakers vs Minnesota Timberwolves - Dec 18 (7:00 PM CT)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "Spectrum Sports Net",
 "Spectrum Sports Net +"
 ],
@@ -1280,6 +1122,7 @@
 "base": "Sacramento Kings vs New Orleans Pelicans - Dec 18 (7:00 PM CT)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "GCSEN",
 "Pelicans.com"
 ],
@@ -1338,6 +1181,7 @@
 "base": "Utah Jazz vs Boston Celtics - Dec 18 (6:30 PM CT)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "KJZZ-TV",
 "Jazz+"
 ],
@@ -1358,6 +1202,7 @@
 "base": "Orlando Magic vs Brooklyn Nets - Dec 18 (6:30 PM CT)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN (YES)"
 ],
 "confidence": 98,
@@ -1376,7 +1221,9 @@
 "https://admin2.formaturamaxi.com.br/nba6.m3u8": {
 "base": "Cleveland Cavaliers vs Detroit Pistons - Dec 18 (6:30 PM CT)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"NBA League Pass"
+],
 "confidence": 98,
 "event_id": "401910138",
 "feed": true,
@@ -1394,6 +1241,7 @@
 "base": "Los Angeles Clippers vs Miami Heat - Dec 18 (7:00 PM CT)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "ClipperVision"
 ],
 "confidence": 98,
@@ -1413,6 +1261,7 @@
 "base": "Houston Rockets vs Memphis Grizzlies - Dec 18 (7:00 PM CT)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN MEM"
 ],
 "confidence": 98,
@@ -1563,6 +1412,7 @@
 "base": "[NBA] Sacramento Kings vs New Orleans Pelicans | Ingl\u00e9s 1 (LA18)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "GCSEN",
 "Pelicans.com"
 ],
@@ -1579,63 +1429,8 @@
 "title": "Sacramento Kings at New Orleans Pelicans",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62855/load-playlist": {
-"base": "[HD] Northwestern Wildcats vs George Washington Revolutionaries \u2014 In Progress (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401913673",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T17:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "George Washington Revolutionaries at Northwestern Wildcats",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62856/load-playlist": {
-"base": "[HD] UIC Flames vs Charlotte 49ers \u2014 In Progress (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401925825",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T17:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Charlotte 49ers at UIC Flames",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62857/load-playlist": {
-"base": "[HD] Frosinone vs Lazio \u2014 In Progress (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401875016",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T17:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Lazio at Frosinone",
-"verified": true
-},
 "https://chatgpt.hereisman.net/playlist/62858/load-playlist": {
-"base": "[HD] Ottawa Senators vs Chicago Blackhawks \u2014 12:00 PM CT Dec 18 (Source 1)",
+"base": "[NHL] Ottawa Senators vs Chicago Blackhawks (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+",
@@ -1655,10 +1450,66 @@
 "title": "Chicago Blackhawks at Ottawa Senators",
 "verified": true
 },
+"https://chatgpt.hereisman.net/playlist/62859/load-playlist": {
+"base": "[HD] Florida Atlantic Owls vs Loyola Chicago Ramblers \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"CBSSN"
+],
+"confidence": 98,
+"event_id": "401911235",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-18T19:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Florida Atlantic Owls at Loyola Chicago Ramblers",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62860/load-playlist": {
+"base": "[HD] FC Bayern M\u00fcnchen vs SV Werder Bremen \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Fandango"
+],
+"confidence": 98,
+"event_id": "401884700",
+"feed": true,
+"label": "Live: Soccer - Bundesliga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-18T19:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Werder Bremen at Bayern Munich",
+"verified": true
+},
+"https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8": {
+"base": "PGA Tour",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Golf - PGA Tour",
+"method": "verified live guide",
+"programme_start": "2026-12-19T07:00:00+00:00",
+"programme_title": "Scottie Scheffler Successfully Defends Title at Hero World Challenge",
+"start": "2026-12-19T07:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T08:00:00+00:00",
+"title": "Scottie Scheffler Successfully Defends Title at Hero World Challenge",
+"verified": true
+},
 "https://dglvz29s.fubo18.com:443/espn2mx/mono.m3u8?token=512ac61fbbaf9e8755f4346980df5c7910f1489c-b4-1796080517-1796062517": {
 "base": "[NBA] Sacramento Kings vs New Orleans Pelicans | Espa\u00f1ol 1 (LA18)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "GCSEN",
 "Pelicans.com"
 ],
@@ -1673,6 +1524,44 @@
 "status": "upcoming",
 "stop": "",
 "title": "Sacramento Kings at New Orleans Pelicans",
+"verified": true
+},
+"https://edge1.candyshop.st/live3/tv401891810/index.m3u8?st=28SCLgjFQPugvmvK2UOmgg&e=1797627608": {
+"base": "[NHL] Chicago Blackhawks vs Ottawa Senators | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"NHL Net",
+"CHSN"
+],
+"confidence": 98,
+"event_id": "401891810",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-18T18:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Chicago Blackhawks at Ottawa Senators",
+"verified": true
+},
+"https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=qUkKsNTaGK8Tky14FtqE": {
+"base": "PGA TOUR",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Golf - PGA Tour",
+"method": "verified live guide",
+"programme_start": "2026-12-19T07:00:00+00:00",
+"programme_title": "Scottie Scheffler Successfully Defends Title at Hero World Challenge",
+"start": "2026-12-19T07:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T08:00:00+00:00",
+"title": "Scottie Scheffler Successfully Defends Title at Hero World Challenge",
 "verified": true
 },
 "https://khala.futvivosk.com/global/amazon1/index.m3u8?token=cd42a03c3630d99c80b68061ad7ed7eafa2a0660-90-1797647434-1797593434": {
@@ -1714,48 +1603,11 @@
 "title": "New England Revolution at Vancouver Whitecaps",
 "verified": true
 },
-"https://khala.futvivosk.com/global/disney3/index.m3u8?token=34e21fdfc98616e1d33aa7b014da03371e3553ce-ce-1797647418-1797593418": {
-"base": "[Bundesliga] Bayern M\u00fanich vs Werder Bremen | Disney + (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884700",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T19:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Werder Bremen at Bayern Munich",
-"verified": true
-},
-"https://khala.futvivosk.com/global/disney4/index.m3u8?token=08c790c5c49bebcdf24e75664634344c5d029384-14-1797647417-1797593417": {
-"base": "[Serie A] Lecce vs Inter de Mil\u00e1n | Disney + (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874996",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Internazionale at Lecce",
-"verified": true
-},
 "https://khala.futvivosk.com/global/disney9/index.m3u8?token=1b7081174f89d7b1629971c20b9af63785918f2d-5c-1796108417-1796054417": {
 "base": "[NBA] Sacramento Kings vs New Orleans Pelicans | Disney + (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "GCSEN",
 "Pelicans.com"
 ],
@@ -1770,44 +1622,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Sacramento Kings at New Orleans Pelicans",
-"verified": true
-},
-"https://khala.futvivosk.com/global/espn2/index.m3u8?token=472927aabf83bd60e62cfa77eccecc13f9cbff81-c8-1797647419-1797593419": {
-"base": "[Bundesliga] Bayern M\u00fanich vs Werder Bremen | ESPN 2 (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884700",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T19:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Werder Bremen at Bayern Munich",
-"verified": true
-},
-"https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=8e8d31a6eac0334d33c6d19e244f771b619efc8d-33-1797647420-1797593420": {
-"base": "[Bundesliga] Bayern M\u00fanich vs Werder Bremen | ESPN 2 AR (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884700",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T19:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Werder Bremen at Bayern Munich",
 "verified": true
 },
 "https://khala.futvivosk.com/global/fox_deportes_usa/index.m3u8?token=3163f509cbdd9945ac96159ca9dfd333f33dbdc8-c0-1797647427-1797593427": {
@@ -1834,6 +1648,7 @@
 "base": "[NBA] Oklahoma City Thunder vs Charlotte Hornets | NBA League Pass 1 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "KSBI",
 "Thunder App"
 ],
@@ -1854,6 +1669,7 @@
 "base": "[NBA] Houston Rockets vs Memphis Grizzlies | NBA League Pass 10 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN MEM"
 ],
 "confidence": 98,
@@ -1873,6 +1689,7 @@
 "base": "[NBA] Los Angeles Lakers vs Minnesota Timberwolves | NBA League Pass 11 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "Spectrum Sports Net",
 "Spectrum Sports Net +"
 ],
@@ -1893,6 +1710,7 @@
 "base": "[NBA] Sacramento Kings vs New Orleans Pelicans | NBA League Pass 12 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "GCSEN",
 "Pelicans.com"
 ],
@@ -1950,7 +1768,9 @@
 "https://khala.futvivosk.com/global/nba4/index.m3u8?token=970dee2fef0d27cf599a8b1ec732b9c6ef4f0324-cc-1797647434-1797593434": {
 "base": "[NBA] Cleveland Cavaliers vs Detroit Pistons | NBA League Pass 4 (STRMXHD)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"NBA League Pass"
+],
 "confidence": 98,
 "event_id": "401910138",
 "feed": true,
@@ -1968,6 +1788,7 @@
 "base": "[NBA] Utah Jazz vs Boston Celtics | NBA League Pass 5 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "KJZZ-TV",
 "Jazz+"
 ],
@@ -1988,6 +1809,7 @@
 "base": "[NBA] Orlando Magic vs Brooklyn Nets | NBA League Pass 6 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN (YES)"
 ],
 "confidence": 98,
@@ -2007,6 +1829,7 @@
 "base": "[NBA] Chicago Bulls vs San Antonio Spurs | NBA League Pass 7 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN SAS"
 ],
 "confidence": 98,
@@ -2026,6 +1849,7 @@
 "base": "[NBA] Sacramento Kings vs New Orleans Pelicans | NBA League Pass 7 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "GCSEN",
 "Pelicans.com"
 ],
@@ -2068,6 +1892,7 @@
 "base": "[NBA] Los Angeles Clippers vs Miami Heat | NBA League Pass 9 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "ClipperVision"
 ],
 "confidence": 98,
@@ -2083,48 +1908,11 @@
 "title": "LA Clippers at Miami Heat",
 "verified": true
 },
-"https://khala.futvivosk.com/global/sporttvbr1/index.m3u8?token=2c96ea2562f61a4e586ea0ef72f58c563f0d953e-25-1797647420-1797593420": {
-"base": "[Bundesliga] Bayern M\u00fanich vs Werder Bremen | Sportv BR (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884700",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T19:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Werder Bremen at Bayern Munich",
-"verified": true
-},
-"https://khala.futvivosk.com/global/universo/index.m3u8?token=cba900361e5a346fbfae5d43dc00a22b45b55ced-83-1797647421-1797593421": {
-"base": "[Bundesliga] Bayern M\u00fanich vs Werder Bremen | Universo (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884700",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T19:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Werder Bremen at Bayern Munich",
-"verified": true
-},
 "https://khala.futvivosk.com:443/nba11/mono.m3u8?token=67f3db338d6c4b1d85c0467a65f9aa500fda1243-9d-1797628447-1797610447": {
 "base": "[NBA] Kings vs Pelicans 1 (STP)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "GCSEN",
 "Pelicans.com"
 ],
@@ -2145,6 +1933,7 @@
 "base": "[NBA] Bulls vs Spurs 1 (STP)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN SAS"
 ],
 "confidence": 98,
@@ -2183,6 +1972,7 @@
 "base": "[NBA] Magic vs Nets 1 (STP)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN (YES)"
 ],
 "confidence": 98,
@@ -2202,6 +1992,7 @@
 "base": "[NBA] Clippers vs Heat 1 (STP)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "ClipperVision"
 ],
 "confidence": 98,
@@ -2239,86 +2030,32 @@
 "title": "Phoenix Suns at Milwaukee Bucks",
 "verified": true
 },
-"https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615": {
-"base": "02:45 19/12 Lecce vs Inter | Bong da | Serie A | BLV BLV Kho Cay | Main",
+"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b9798543-0d54-46f9-babd-6959448218b1/master.m3u8": {
+"base": "[NHL Hockey] Ottawa Senators vs Chicago Blackhawks (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [
-"Paramount+"
+"ESPN+",
+"NHL Net",
+"CHSN"
 ],
 "confidence": 98,
-"event_id": "401874996",
+"event_id": "401891810",
 "feed": true,
-"label": "Live: Soccer - Serie A",
+"label": "Live: Hockey - NHL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-18T19:45:00+00:00",
-"status": "upcoming",
+"start": "2026-12-18T18:00:00+00:00",
+"status": "in_progress",
 "stop": "",
-"title": "Internazionale at Lecce",
-"verified": true
-},
-"https://razen.futvivosk.com:443/disney3/mono.m3u8?token=3f9507f1d0ff8d500c34ab526411e8a7050ca270-8a-1797628446-1797610446": {
-"base": "[Bundesliga] Bayern M\u00fcnchen vs Werder Bremen 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884700",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T19:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Werder Bremen at Bayern Munich",
-"verified": true
-},
-"https://razen.futvivosk.com:443/disney4/mono.m3u8?token=ac788f2b310904795a16c27c2e9b4b6ba76745f0-48-1797628446-1797610446": {
-"base": "[Serie A] Lecce vs Inter 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874996",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Internazionale at Lecce",
-"verified": true
-},
-"https://razen.futvivosk.com:443/espn/mono.m3u8?token=2d5f66d62f913b7fc1e99e605bc6490aba1860ee-44-1797628446-1797610446": {
-"base": "[Bundesliga] Bayern M\u00fcnchen vs Werder Bremen 2 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884700",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T19:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Werder Bremen at Bayern Munich",
+"title": "Chicago Blackhawks at Ottawa Senators",
 "verified": true
 },
 "https://razen.futvivosk.com:443/nba1/mono.m3u8?token=2a0cdfbaa2e4c2555f98b40cc170ae4d15e15000-1c-1797628446-1797610446": {
 "base": "[NBA] Thunder vs Hornets 1 (STP)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "KSBI",
 "Thunder App"
 ],
@@ -2339,6 +2076,7 @@
 "base": "[NBA] Lakers vs Timberwolves 1 (STP)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "Spectrum Sports Net",
 "Spectrum Sports Net +"
 ],
@@ -2378,6 +2116,7 @@
 "base": "[NBA] Jazz vs Celtics 1 (STP)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "KJZZ-TV",
 "Jazz+"
 ],
@@ -2397,7 +2136,9 @@
 "https://razen.futvivosk.com:443/nba6/mono.m3u8?token=720dd4f802bfacff19d20d7db2728337f1d406ba-5f-1797628447-1797610447": {
 "base": "[NBA] Cavaliers vs Pistons 1 (STP)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"NBA League Pass"
+],
 "confidence": 98,
 "event_id": "401910138",
 "feed": true,
@@ -2415,6 +2156,7 @@
 "base": "[NBA] Rockets vs Grizzlies 1 (STP)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN MEM"
 ],
 "confidence": 98,
@@ -2437,22 +2179,23 @@
 "Paramount+"
 ],
 "confidence": 98,
-"event_id": "401875016",
+"event_id": "401874996",
 "feed": false,
 "label": "Live: Soccer - Serie A",
 "method": "schedule + guide",
-"programme_start": "2026-12-18T17:20:00+00:00",
-"programme_title": "Frosinone vs. Lazio",
-"start": "2026-12-18T17:30:00+00:00",
+"programme_start": "2026-12-18T19:30:00+00:00",
+"programme_title": "Lecce vs. Inter",
+"start": "2026-12-18T19:45:00+00:00",
 "status": "in_progress",
-"stop": "2026-12-18T19:30:00+00:00",
-"title": "Frosinone vs. Lazio",
+"stop": "2026-12-18T21:45:00+00:00",
+"title": "Lecce vs. Inter",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89061": {
 "base": "[NBA] BOSTON CELTICS",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "KJZZ-TV",
 "Jazz+"
 ],
@@ -2473,6 +2216,7 @@
 "base": "[NBA] BROOKLYN NETS",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN (YES)"
 ],
 "confidence": 98,
@@ -2492,6 +2236,7 @@
 "base": "[NBA] CHARLOTTE HORNETS",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "KSBI",
 "Thunder App"
 ],
@@ -2512,6 +2257,7 @@
 "base": "[NBA] CHICAGO BULLS",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN SAS"
 ],
 "confidence": 98,
@@ -2530,7 +2276,9 @@
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89065": {
 "base": "[NBA] CLEVELAND CAVALIERS",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"NBA League Pass"
+],
 "confidence": 98,
 "event_id": "401910138",
 "feed": true,
@@ -2564,7 +2312,9 @@
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89068": {
 "base": "[NBA] DETROIT PISTONS",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"NBA League Pass"
+],
 "confidence": 98,
 "event_id": "401910138",
 "feed": false,
@@ -2582,6 +2332,7 @@
 "base": "[NBA] LOS ANGELES CLIPPERS",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "ClipperVision"
 ],
 "confidence": 98,
@@ -2601,6 +2352,7 @@
 "base": "[NBA] LOS ANGELES LAKERS",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "Spectrum Sports Net",
 "Spectrum Sports Net +"
 ],
@@ -2621,6 +2373,7 @@
 "base": "[NBA] MEMPHIS GRIZZLIES",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN MEM"
 ],
 "confidence": 98,
@@ -2640,6 +2393,7 @@
 "base": "[NBA] MIAMI HEAT",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "ClipperVision"
 ],
 "confidence": 98,
@@ -2681,6 +2435,7 @@
 "base": "[NBA] MINNESOTA TIMBERWOLVES",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "Spectrum Sports Net",
 "Spectrum Sports Net +"
 ],
@@ -2701,6 +2456,7 @@
 "base": "[NBA] NEW ORLEANS PELICANS",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "GCSEN",
 "Pelicans.com"
 ],
@@ -2740,6 +2496,7 @@
 "base": "[NBA] OKLAHOMA CITY THUNDER",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "KSBI",
 "Thunder App"
 ],
@@ -2760,6 +2517,7 @@
 "base": "[NBA] ORLANDO MAGIC",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN (YES)"
 ],
 "confidence": 98,
@@ -2801,6 +2559,7 @@
 "base": "[NBA] SACRAMENTO KINGS",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "GCSEN",
 "Pelicans.com"
 ],
@@ -2821,6 +2580,7 @@
 "base": "[NBA] SAN ANTONIO SPURS",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN SAS"
 ],
 "confidence": 98,
@@ -2859,6 +2619,7 @@
 "base": "[NBA] UTAH JAZZ",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "KJZZ-TV",
 "Jazz+"
 ],
@@ -2942,7 +2703,7 @@
 "programme_start": "2026-12-18T19:30:00+00:00",
 "programme_title": "EFL Championship",
 "start": "2026-12-18T19:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-18T22:00:00+00:00",
 "title": "EFL Championship",
 "verified": true
@@ -2959,7 +2720,7 @@
 "programme_start": "2026-12-18T19:30:00+00:00",
 "programme_title": "EFL Championship",
 "start": "2026-12-18T19:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-18T22:00:00+00:00",
 "title": "EFL Championship",
 "verified": true
@@ -2988,16 +2749,16 @@
 "Paramount+"
 ],
 "confidence": 98,
-"event_id": "401875016",
+"event_id": "401874996",
 "feed": false,
 "label": "Live: Soccer - Serie A",
 "method": "schedule + guide",
-"programme_start": "2026-12-18T17:20:00+00:00",
-"programme_title": "Frosinone vs. Lazio",
-"start": "2026-12-18T17:30:00+00:00",
+"programme_start": "2026-12-18T19:30:00+00:00",
+"programme_title": "Lecce vs. Inter",
+"start": "2026-12-18T19:45:00+00:00",
 "status": "in_progress",
-"stop": "2026-12-18T19:30:00+00:00",
-"title": "Frosinone vs. Lazio",
+"stop": "2026-12-18T21:45:00+00:00",
+"title": "Lecce vs. Inter",
 "verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/587718": {
@@ -3012,7 +2773,7 @@
 "programme_start": "2026-12-18T19:15:00+00:00",
 "programme_title": "United Rugby Championship",
 "start": "2026-12-18T19:15:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-18T22:15:00+00:00",
 "title": "United Rugby Championship",
 "verified": true
@@ -3038,6 +2799,7 @@
 "base": "NBA Boston Celtics",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "KJZZ-TV",
 "Jazz+"
 ],
@@ -3058,6 +2820,7 @@
 "base": "NBA Brooklyn Nets",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN (YES)"
 ],
 "confidence": 98,
@@ -3077,6 +2840,7 @@
 "base": "NBA Charlotte Hornets",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "KSBI",
 "Thunder App"
 ],
@@ -3097,6 +2861,7 @@
 "base": "NBA Chicago Bulls",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN SAS"
 ],
 "confidence": 98,
@@ -3115,7 +2880,9 @@
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89065": {
 "base": "NBA Cleveland Cavaliers",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"NBA League Pass"
+],
 "confidence": 98,
 "event_id": "401910138",
 "feed": false,
@@ -3132,7 +2899,9 @@
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89068": {
 "base": "NBA Detroit Pistons",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"NBA League Pass"
+],
 "confidence": 98,
 "event_id": "401910138",
 "feed": false,
@@ -3150,6 +2919,7 @@
 "base": "NBA Los Angeles Clippers",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "ClipperVision"
 ],
 "confidence": 98,
@@ -3169,6 +2939,7 @@
 "base": "NBA Los Angeles Lakers",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "Spectrum Sports Net",
 "Spectrum Sports Net +"
 ],
@@ -3189,6 +2960,7 @@
 "base": "NBA Memphis Grizzlies",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN MEM"
 ],
 "confidence": 98,
@@ -3208,6 +2980,7 @@
 "base": "NBA Miami Heat",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "ClipperVision"
 ],
 "confidence": 98,
@@ -3249,6 +3022,7 @@
 "base": "NBA Minnesota Timberwolves",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "Spectrum Sports Net",
 "Spectrum Sports Net +"
 ],
@@ -3269,6 +3043,7 @@
 "base": "NBA New Orleans Pelicans",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "GCSEN",
 "Pelicans.com"
 ],
@@ -3308,6 +3083,7 @@
 "base": "NBA Oklahoma City Thunder",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "KSBI",
 "Thunder App"
 ],
@@ -3328,6 +3104,7 @@
 "base": "NBA Orlando Magic",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN (YES)"
 ],
 "confidence": 98,
@@ -3369,6 +3146,7 @@
 "base": "NBA Sacramento Kings",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "GCSEN",
 "Pelicans.com"
 ],
@@ -3389,6 +3167,7 @@
 "base": "NBA San Antonio Spurs",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN SAS"
 ],
 "confidence": 98,
@@ -3427,6 +3206,7 @@
 "base": "NBA Utah Jazz",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "KJZZ-TV",
 "Jazz+"
 ],
@@ -3474,7 +3254,7 @@
 "programme_start": "2026-12-18T19:15:00+00:00",
 "programme_title": "United Rugby Championship",
 "start": "2026-12-18T19:15:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-18T22:15:00+00:00",
 "title": "United Rugby Championship",
 "verified": true
@@ -3491,7 +3271,7 @@
 "programme_start": "2026-12-18T19:00:00+00:00",
 "programme_title": "United Rugby Championship",
 "start": "2026-12-18T19:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-18T22:15:00+00:00",
 "title": "United Rugby Championship",
 "verified": true
@@ -3800,6 +3580,7 @@
 "base": "NBA: BOSTON CELTICS 4K",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "KJZZ-TV",
 "Jazz+"
 ],
@@ -3820,6 +3601,7 @@
 "base": "NBA: BROOKLYN NETS 4K",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN (YES)"
 ],
 "confidence": 98,
@@ -3839,6 +3621,7 @@
 "base": "NBA: CHARLOTTE HORNETS 4K",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "KSBI",
 "Thunder App"
 ],
@@ -3859,6 +3642,7 @@
 "base": "NBA: CHICAGO BULLS 4K",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN SAS"
 ],
 "confidence": 98,
@@ -3877,7 +3661,9 @@
 "https://vt-ip.vodep39240327.workers.dev/5058.ts": {
 "base": "NBA: CLEVELAND CAVALIERS 4K",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"NBA League Pass"
+],
 "confidence": 98,
 "event_id": "401910138",
 "feed": true,
@@ -3894,7 +3680,9 @@
 "https://vt-ip.vodep39240327.workers.dev/5061.ts": {
 "base": "NBA: DETROIT PISTONS 4K",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"NBA League Pass"
+],
 "confidence": 98,
 "event_id": "401910138",
 "feed": true,
@@ -3931,6 +3719,7 @@
 "base": "NBA: HOUSTON ROCKETS 4K",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN MEM"
 ],
 "confidence": 98,
@@ -3950,6 +3739,7 @@
 "base": "NBA: LOS ANGELES LAKERS 4K",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "Spectrum Sports Net",
 "Spectrum Sports Net +"
 ],
@@ -3970,6 +3760,7 @@
 "base": "NBA: MEMPHIS GRIZZLIES 4K",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN MEM"
 ],
 "confidence": 98,
@@ -3989,6 +3780,7 @@
 "base": "NBA: MIAMI HEAT 4K",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "ClipperVision"
 ],
 "confidence": 98,
@@ -4030,6 +3822,7 @@
 "base": "NBA: MINNESOTA TIMBERWOLVES 4K",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "Spectrum Sports Net",
 "Spectrum Sports Net +"
 ],
@@ -4050,6 +3843,7 @@
 "base": "NBA: NEW ORLEANS PELICANS 4K",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "GCSEN",
 "Pelicans.com"
 ],
@@ -4089,6 +3883,7 @@
 "base": "NBA: OKLAHOMA CITY THUNDER 4K",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "KSBI",
 "Thunder App"
 ],
@@ -4109,6 +3904,7 @@
 "base": "NBA: ORLANDO MAGIC 4K",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN (YES)"
 ],
 "confidence": 98,
@@ -4150,6 +3946,7 @@
 "base": "NBA: SACRAMENTO KINGS 4K",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "GCSEN",
 "Pelicans.com"
 ],
@@ -4170,6 +3967,7 @@
 "base": "NBA: SAN ANTONIO SPURS 4K",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "DAZN SAS"
 ],
 "confidence": 98,
@@ -4208,6 +4006,7 @@
 "base": "NBA: UTAH JAZZ 4K",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA League Pass",
 "KJZZ-TV",
 "Jazz+"
 ],

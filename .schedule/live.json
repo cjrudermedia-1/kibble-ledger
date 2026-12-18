@@ -1,21 +1,4 @@
 {
-"http://193.47.62.44/hls/LFFF.m3u8": {
-"base": "[NBA Basketball] Indiana Pacers vs Portland Trail Blazers 1 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910130",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Portland Trail Blazers at Indiana Pacers",
-"verified": false
-},
 "http://193.47.62.59/hls/LFFFAA.m3u8": {
 "base": "[NBA Basketball] Denver Nuggets vs Atlanta Hawks 1 (FAWA)",
 "broadcast_match": "",
@@ -32,25 +15,6 @@
 "stop": "",
 "title": "Atlanta Hawks at Denver Nuggets",
 "verified": false
-},
-"http://38.250.174.39:8199/play/a03i/index.m3u8": {
-"base": "ESPN 4 Latin America (1080p)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401875016",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + guide",
-"programme_start": "2026-12-18T17:20:00+00:00",
-"programme_title": "Frosinone vs. Lazio",
-"start": "2026-12-18T17:30:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-18T19:25:00+00:00",
-"title": "Frosinone vs. Lazio",
-"verified": true
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5de94dacb394a300099fa22a/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2ac630-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=6c2b7359-0375-4f34-996b-4fb9429ead78": {
 "base": "PGA Tour",
@@ -204,40 +168,6 @@
 "stop": "2026-12-18T16:30:00+00:00",
 "title": "One Championship",
 "verified": true
-},
-"https://admin2.formaturamaxi.com.br/nfl.m3u8": {
-"base": "San Francisco 49ers vs Los Angeles Chargers - Dec 17 (7:15 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873124",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T01:15:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "San Francisco 49ers at Los Angeles Chargers",
-"verified": false
-},
-"https://admin2.formaturamaxi.com.br/nhl2.m3u8": {
-"base": "Calgary Flames vs Tampa Bay Lightning - Dec 17 (6:00 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892947",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Calgary Flames at Tampa Bay Lightning",
-"verified": false
 },
 "https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8": {
 "base": "PGA Tour",
@@ -400,23 +330,6 @@
 "title": "Race for the Emirates NBA Cup",
 "verified": true
 },
-"https://pb-783hpus5r91wv.akamaized.net/playlist.m3u8": {
-"base": "PGA Tour (1080p) [Geo-blocked]",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-18T16:00:00+00:00",
-"programme_title": "The Showdown at the Grant Thornton Invitational",
-"start": "2026-12-18T16:00:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-18T17:00:00+00:00",
-"title": "The Showdown at the Grant Thornton Invitational",
-"verified": true
-},
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/4221": {
 "base": "MX Espn 2 HD",
 "broadcast_match": "",
@@ -521,6 +434,48 @@
 "status": "upcoming",
 "stop": "2026-12-18T19:30:00+00:00",
 "title": "Frosinone vs. Lazio",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/4994.ts": {
+"base": "NHL: CHICAGO BLACKHAWKS 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"NHL Net",
+"CHSN"
+],
+"confidence": 98,
+"event_id": "401891810",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-18T18:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 12:00 PM CT",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/5008.ts": {
+"base": "NHL: OTTAWA SENATORS 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"NHL Net",
+"CHSN"
+],
+"confidence": 98,
+"event_id": "401891810",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-18T18:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Chicago Blackhawks at Ottawa Senators at 12/18/2026 12:00 PM CT",
 "verified": true
 }
 }

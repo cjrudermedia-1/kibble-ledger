@@ -1,22 +1,48 @@
 {
-  "channels": 7704,
-  "current_generic_guide_channels": 1705,
-  "current_guide_channels": 7704,
-  "current_real_guide_channels": 5999,
-  "event_description_channels": 13,
-  "event_description_known_start_channels": 13,
-  "event_description_programmes": 25,
-  "event_description_unmatched_channels": 14,
+  "channels": 7707,
+  "current_generic_guide_channels": 1687,
+  "current_guide_channels": 7707,
+  "current_real_guide_channels": 6020,
+  "event_description_channels": 12,
+  "event_description_known_start_channels": 12,
+  "event_description_programmes": 13,
+  "event_description_unmatched_channels": 2,
   "guide_built_at": "2026-12-18T04:38:07+00:00",
-  "guide_bytes": 31611876,
-  "guide_channels": 8212,
-  "guide_commit": "4adc26d69e2d30317a9fd8dc24ba101df3c912d6",
-  "guide_sha256": "7214add2667bf0dc3ef8713a55ac64864032ed202e86fc43b8e3189c1f2c114d",
+  "guide_bytes": 31651734,
+  "guide_channels": 8209,
+  "guide_commit": "7c31a7f925e12142f855007d86377b645f5e4cf9",
+  "guide_sha256": "c1c439645eed0862e92ff096d1cb6c6203155551b7e1f8b118eb26af8c751f9c",
   "invalid_intervals": 0,
-  "live_event_channels": 27,
+  "live_event_channels": 14,
   "overlaps": 0,
-  "playlist_sha256": "6c9fb55cdc583a2679236a18d863ba1d45b57c16b418a0a2717db47b0a482235",
+  "playlist_sha256": "34e8e26ce32cafa08efedc498f02f407d5729fa578c7eccc0411532a9e41c938",
   "priority_networks": [
+    {
+      "category_evidence": {
+        "canonical_name": "CW",
+        "category": "General TV Networks",
+        "confidence": 98,
+        "reason": "canonical alias: CW",
+        "review": false,
+        "source_group": "TV"
+      },
+      "current_real": true,
+      "current_stop": "2026-12-18T07:00:00+00:00",
+      "current_title": "Last Man Standing",
+      "generic_programmes": 23,
+      "group": "General TV Networks",
+      "guide_call_signs": [
+        "WGN"
+      ],
+      "guide_id": "WGN-DT.us_locals1",
+      "guide_method": "id",
+      "guide_source": "EPG doms9",
+      "guide_verified": true,
+      "id": "ch.d480ecde1499",
+      "name": "CW",
+      "real_programmes": 70,
+      "source_tvg_id": "WGN-DT.us_locals1"
+    },
     {
       "category_evidence": {
         "canonical_name": "FOX",
@@ -27,8 +53,8 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-18T05:35:00+00:00",
-      "current_title": "InvestigateTV+",
+      "current_stop": "2026-12-18T07:00:00+00:00",
+      "current_title": "Live: Boston 25 News at 11PM",
       "generic_programmes": 23,
       "group": "General TV Networks",
       "guide_call_signs": [
@@ -44,8 +70,8 @@
       "source_tvg_id": "WFXT-DT.us_locals1"
     }
   ],
-  "programmes": 611863,
-  "real_guide_channels": 6006,
-  "source_commit": "10b804950d227be23f8d1d8c3c6916f33666002a",
-  "verified_at": "2026-12-18T05:34:50.707552+00:00"
+  "programmes": 611867,
+  "real_guide_channels": 6027,
+  "source_commit": "3b69bb7a031c229aaa31a5aa48fe6afc766eac6a",
+  "verified_at": "2026-12-18T06:36:27.617192+00:00"
 }

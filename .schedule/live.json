@@ -16,23 +16,6 @@
 "title": "Portland Trail Blazers at Indiana Pacers",
 "verified": false
 },
-"http://193.47.62.59/hls/LFFFA.m3u8": {
-"base": "[NBA Basketball] Philadelphia 76ers vs Dallas Mavericks 1 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910131",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T00:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Dallas Mavericks at Philadelphia 76ers",
-"verified": false
-},
 "http://193.47.62.59/hls/LFFFAA.m3u8": {
 "base": "[NBA Basketball] Denver Nuggets vs Atlanta Hawks 1 (FAWA)",
 "broadcast_match": "",
@@ -50,6 +33,25 @@
 "title": "Atlanta Hawks at Denver Nuggets",
 "verified": false
 },
+"http://38.250.174.39:8199/play/a03i/index.m3u8": {
+"base": "ESPN 4 Latin America (1080p)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401875016",
+"feed": true,
+"label": "Live: Soccer - Serie A",
+"method": "schedule + guide",
+"programme_start": "2026-12-18T17:20:00+00:00",
+"programme_title": "Frosinone vs. Lazio",
+"start": "2026-12-18T17:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-18T19:25:00+00:00",
+"title": "Frosinone vs. Lazio",
+"verified": true
+},
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5de94dacb394a300099fa22a/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2ac630-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=6c2b7359-0375-4f34-996b-4fb9429ead78": {
 "base": "PGA Tour",
 "broadcast_match": "",
@@ -65,23 +67,6 @@
 "status": "upcoming",
 "stop": "2026-12-18T17:00:00+00:00",
 "title": "The Showdown at the Grant Thornton Invitational",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/102248.ts": {
-"base": "SKY Sport 2 NZ\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Cricket",
-"method": "verified live guide",
-"programme_start": "2026-12-17T21:30:00+00:00",
-"programme_title": "Intl Women's Cricket: NZ V Bangladesh",
-"start": "2026-12-17T21:30:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-18T05:30:00+00:00",
-"title": "Intl Women's Cricket: NZ V Bangladesh",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/37329.ts": {
@@ -254,120 +239,6 @@
 "title": "Calgary Flames at Tampa Bay Lightning",
 "verified": false
 },
-"https://candyshop.st/live3/tv401892953/index.m3u8?st=zEH7fHqSHWhrM7rpWJoO1g&e=1797568209": {
-"base": "[NHL] Carolina Hurricanes vs Utah Mammoth | English (STRMGATE)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"CARNHL",
-"Utah 16",
-"Mammoth+"
-],
-"confidence": 98,
-"event_id": "401892953",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T02:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Carolina Hurricanes at Utah Mammoth",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62818/load-playlist": {
-"base": "[NFL] Los Angeles Chargers vs San Francisco 49ers (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873124",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T01:15:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "San Francisco 49ers at Los Angeles Chargers",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62847/load-playlist": {
-"base": "[NCAA Men] Iowa Hawkeyes vs Bethune-Cookman (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401920730",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T02:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Bethune-Cookman Wildcats at Iowa Hawkeyes",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62848/load-playlist": {
-"base": "[NHL] Utah Mammoth vs Carolina Hurricanes (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"CARNHL",
-"Utah 16",
-"Mammoth+"
-],
-"confidence": 98,
-"event_id": "401892953",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T02:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Carolina Hurricanes at Utah Mammoth",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/62849/load-playlist": {
-"base": "[NBA] Denver Nuggets vs Atlanta Hawks (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910132",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T02:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Atlanta Hawks at Denver Nuggets",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/62851/load-playlist": {
-"base": "[NCAA Women] Stanford Cardinal vs Arizona State Sun Devils (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ACCNX"
-],
-"confidence": 98,
-"event_id": "401915988",
-"feed": false,
-"label": "Live: Basketball - Women's College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T03:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Arizona State Sun Devils at Stanford Cardinal",
-"verified": true
-},
 "https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8": {
 "base": "PGA Tour",
 "broadcast_match": "",
@@ -385,41 +256,7 @@
 "title": "The Showdown at the Grant Thornton Invitational",
 "verified": true
 },
-"https://edge1.candyshop.st/live3/tv401910132/index.m3u8?st=gb0aLXFD3E1SQq5F7Mewuw&e=1797568210": {
-"base": "[NBA] Atlanta Hawks vs Denver Nuggets | English (STRMGATE)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910132",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T02:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Atlanta Hawks at Denver Nuggets",
-"verified": false
-},
 "https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=rpxC1zvREWvZgFeub9rZ": {
-"base": "PGA TOUR",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-18T16:00:00+00:00",
-"programme_title": "The Showdown at the Grant Thornton Invitational",
-"start": "2026-12-18T16:00:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-18T17:00:00+00:00",
-"title": "The Showdown at the Grant Thornton Invitational",
-"verified": true
-},
-"https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=MMnq2reW517zZUsdbxzK": {
 "base": "PGA TOUR",
 "broadcast_match": "",
 "broadcast_networks": [],
@@ -453,23 +290,6 @@
 "title": "The Showdown at the Grant Thornton Invitational",
 "verified": true
 },
-"https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=w1jyx1muWxGsvPz5oyzr": {
-"base": "PGA TOUR",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-18T16:00:00+00:00",
-"programme_title": "The Showdown at the Grant Thornton Invitational",
-"start": "2026-12-18T16:00:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-18T17:00:00+00:00",
-"title": "The Showdown at the Grant Thornton Invitational",
-"verified": true
-},
 "https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=q9AeK1WQWqPZ_JQhUgMX": {
 "base": "PGA TOUR",
 "broadcast_match": "",
@@ -487,78 +307,81 @@
 "title": "The Showdown at the Grant Thornton Invitational",
 "verified": true
 },
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3ca92314-44ea-4cc1-b827-0ebd7a93a7fc/master.m3u8": {
-"base": "[NHL Hockey] Utah Mammoth vs Carolina Hurricanes (FAWA)",
+"https://khala.futvivosk.com/global/disney2/index.m3u8?token=68f05aadc052dc7c5996775719703c5cf54c643c-36-1797597014-1797543014": {
+"base": "[Serie A] Frosinone vs Lazio | Disney + (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
-"ESPN+",
-"CARNHL",
-"Utah 16",
-"Mammoth+"
+"Paramount+"
 ],
 "confidence": 98,
-"event_id": "401892953",
+"event_id": "401875016",
 "feed": true,
-"label": "Live: Hockey - NHL",
+"label": "Live: Soccer - Serie A",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-18T02:00:00+00:00",
-"status": "in_progress",
+"start": "2026-12-18T17:30:00+00:00",
+"status": "upcoming",
 "stop": "",
-"title": "Carolina Hurricanes at Utah Mammoth",
+"title": "Lazio at Frosinone",
 "verified": true
 },
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b5dd66d5-187f-4540-8257-04d880785d80/master.m3u8": {
-"base": "[NHL Hockey] Edmonton Oilers vs Dallas Stars (FAWA)",
+"https://khala.futvivosk.com/global/espn2/index.m3u8?token=d98e606a809d8ca7e9da8da62ddb5e7a5016c05d-52-1797597016-1797543016": {
+"base": "[Serie A] Frosinone vs Lazio | ESPN 2 (STRMXHD)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"Paramount+"
+],
 "confidence": 98,
-"event_id": "401892952",
+"event_id": "401875016",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Soccer - Serie A",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-18T01:00:00+00:00",
-"status": "completed",
+"start": "2026-12-18T17:30:00+00:00",
+"status": "upcoming",
 "stop": "",
-"title": "Dallas Stars at Edmonton Oilers",
-"verified": false
+"title": "Lazio at Frosinone",
+"verified": true
 },
-"https://node-025d151e.mlb9.com/6b250429.6d22585fi5c3b601d.1e8e1.b5d70988/free.live.nba/master.m3u8": {
-"base": "[NBA] Atlanta Hawks vs Denver Nuggets (MP66)",
+"https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=fe0a0a1fb5d7da5d8039625e3c2aab23da755e18-22-1797597017-1797543017": {
+"base": "[Serie A] Frosinone vs Lazio | ESPN 2 AR (STRMXHD)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"Paramount+"
+],
 "confidence": 98,
-"event_id": "401910132",
+"event_id": "401875016",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Soccer - Serie A",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-18T02:00:00+00:00",
-"status": "completed",
+"start": "2026-12-18T17:30:00+00:00",
+"status": "upcoming",
 "stop": "",
-"title": "Atlanta Hawks at Denver Nuggets",
-"verified": false
+"title": "Lazio at Frosinone",
+"verified": true
 },
-"https://node-d1d6a0d2.mlb9.com/6b24fd22.5db9f37bi5c3b601d.1fa1e.7123a41e/free.live.nfl/master.m3u8": {
-"base": "[NFL] San Francisco 49ers vs Los Angeles Chargers (MP66)",
+"https://khala.futvivosk.com/global/universo/index.m3u8?token=16d4bf457636fb5424774c5b770db43e10a998fd-95-1797597018-1797543018": {
+"base": "[Serie A] Frosinone vs Lazio | Universo (STRMXHD)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"Paramount+"
+],
 "confidence": 98,
-"event_id": "401873124",
+"event_id": "401875016",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Soccer - Serie A",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-18T01:15:00+00:00",
-"status": "completed",
+"start": "2026-12-18T17:30:00+00:00",
+"status": "upcoming",
 "stop": "",
-"title": "San Francisco 49ers at Los Angeles Chargers",
-"verified": false
+"title": "Lazio at Frosinone",
+"verified": true
 },
 "https://pb-5pdyic0cu7tri.akamaized.net/NBA.m3u8": {
 "base": "The NBA Channel (1080p) [Geo-blocked]",
@@ -594,22 +417,24 @@
 "title": "The Showdown at the Grant Thornton Invitational",
 "verified": true
 },
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390442": {
-"base": "NFL: Jaguars",
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/4221": {
+"base": "MX Espn 2 HD",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"Paramount+"
+],
 "confidence": 98,
-"event_id": "401873123",
-"feed": true,
-"label": "Sports - Completed Events",
+"event_id": "401875016",
+"feed": false,
+"label": "Live: Soccer - Serie A",
 "method": "schedule + guide",
-"programme_start": "2026-12-15T01:15:00+00:00",
-"programme_title": "Pittsburgh Steelers @ Jacksonville Jaguars",
-"start": "2026-12-15T01:15:00+00:00",
-"status": "completed",
-"stop": "2026-12-15T04:45:00+00:00",
-"title": "Pittsburgh Steelers @ Jacksonville Jaguars",
-"verified": false
+"programme_start": "2026-12-18T17:20:00+00:00",
+"programme_title": "Frosinone vs. Lazio",
+"start": "2026-12-18T17:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-18T19:30:00+00:00",
+"title": "Frosinone vs. Lazio",
+"verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/509709": {
 "base": "NHL Dallas Stars",
@@ -678,5 +503,24 @@
 "stop": "2026-12-18T04:45:00+00:00",
 "title": "San Francisco 49ers @ Los Angeles Chargers",
 "verified": false
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/4221": {
+"base": "ESPN 2 HD MX",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401875016",
+"feed": false,
+"label": "Live: Soccer - Serie A",
+"method": "schedule + guide",
+"programme_start": "2026-12-18T17:20:00+00:00",
+"programme_title": "Frosinone vs. Lazio",
+"start": "2026-12-18T17:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-18T19:30:00+00:00",
+"title": "Frosinone vs. Lazio",
+"verified": true
 }
 }

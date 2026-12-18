@@ -1,23 +1,4 @@
 {
-"http://38.250.174.39:8199/play/a03i/index.m3u8": {
-"base": "ESPN 4 Latin America (1080p)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401875016",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + guide",
-"programme_start": "2026-12-18T17:20:00+00:00",
-"programme_title": "Frosinone vs. Lazio",
-"start": "2026-12-18T17:30:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-18T19:25:00+00:00",
-"title": "Frosinone vs. Lazio",
-"verified": true
-},
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5de94dacb394a300099fa22a/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2ac630-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=6c2b7359-0375-4f34-996b-4fb9429ead78": {
 "base": "PGA Tour",
 "broadcast_match": "",
@@ -33,6 +14,23 @@
 "status": "upcoming",
 "stop": "2026-12-18T17:00:00+00:00",
 "title": "The Showdown at the Grant Thornton Invitational",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/1136.ts": {
+"base": "TSN 4\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Hockey - IIHF",
+"method": "verified live guide",
+"programme_start": "2026-12-19T01:30:00+00:00",
+"programme_title": "2027 IIHF World Junior Championship",
+"start": "2026-12-19T01:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:00:00+00:00",
+"title": "2027 IIHF World Junior Championship",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/174.ts": {
@@ -70,6 +68,46 @@
 "status": "upcoming",
 "stop": "2026-12-19T04:00:00+00:00",
 "title": "Utah Jazz @ Boston Celtics",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/37345.ts": {
+"base": "Minnesota Timberwolves (PXM)\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [
+"Spectrum Sports Net",
+"Spectrum Sports Net +"
+],
+"confidence": 98,
+"event_id": "401910142",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "Los Angeles Lakers @ Minnesota Timberwolves",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "Los Angeles Lakers @ Minnesota Timberwolves",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/37346.ts": {
+"base": "New Orleans Pelicans (PXM)\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [
+"GCSEN",
+"Pelicans.com"
+],
+"confidence": 98,
+"event_id": "401910143",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "Sacramento Kings @ New Orleans Pelicans",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "Sacramento Kings @ New Orleans Pelicans",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/37347.ts": {
@@ -130,22 +168,88 @@
 "title": "Golden State Warriors @ Toronto Raptors",
 "verified": true
 },
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40069.ts": {
+"base": "San Antonio Spurs (PXM)\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN SAS"
+],
+"confidence": 98,
+"event_id": "401910144",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "Chicago Bulls @ San Antonio Spurs",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "Chicago Bulls @ San Antonio Spurs",
+"verified": true
+},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40070.ts": {
 "base": "Sacramento Kings (PXM)\u24e7",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"GCSEN",
+"Pelicans.com"
+],
 "confidence": 98,
-"event_id": "401910127",
+"event_id": "401910143",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Basketball - NBA",
 "method": "schedule + guide",
-"programme_start": "2026-12-17T01:00:00+00:00",
-"programme_title": "Sacramento Kings @ Oklahoma City Thunder",
-"start": "2026-12-17T01:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-17T04:30:00+00:00",
-"title": "Sacramento Kings @ Oklahoma City Thunder",
-"verified": false
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "Sacramento Kings @ New Orleans Pelicans",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "Sacramento Kings @ New Orleans Pelicans",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40072.ts": {
+"base": "Phoenix Suns (PXM)\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [
+"Suns Live",
+"Arizona's Family 3TV",
+"MyMi",
+"Bucks App"
+],
+"confidence": 98,
+"event_id": "401910141",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "Phoenix Suns @ Milwaukee Bucks",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "Phoenix Suns @ Milwaukee Bucks",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40073.ts": {
+"base": "Milwaukee Bucks (PXM)\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [
+"Suns Live",
+"Arizona's Family 3TV",
+"MyMi",
+"Bucks App"
+],
+"confidence": 98,
+"event_id": "401910141",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "Phoenix Suns @ Milwaukee Bucks",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "Phoenix Suns @ Milwaukee Bucks",
+"verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40076.ts": {
 "base": "Cleveland Cavaliers (PXM)\u24e7",
@@ -162,6 +266,25 @@
 "status": "upcoming",
 "stop": "2026-12-19T04:00:00+00:00",
 "title": "Cleveland Cavaliers @ Detroit Pistons",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40077.ts": {
+"base": "Chicago Bulls (PXM)\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN SAS"
+],
+"confidence": 98,
+"event_id": "401910144",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "Chicago Bulls @ San Antonio Spurs",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "Chicago Bulls @ San Antonio Spurs",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40078.ts": {
@@ -201,6 +324,44 @@
 "status": "upcoming",
 "stop": "2026-12-19T04:00:00+00:00",
 "title": "Orlando Magic @ Brooklyn Nets",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40080.ts": {
+"base": "Memphis Grizzlies (PXM)\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN MEM"
+],
+"confidence": 98,
+"event_id": "401910140",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "Houston Rockets @ Memphis Grizzlies",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "Houston Rockets @ Memphis Grizzlies",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40082.ts": {
+"base": "Los Angeles Clippers (PXM)\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [
+"ClipperVision"
+],
+"confidence": 98,
+"event_id": "401910134",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "LA Clippers @ Miami Heat",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "LA Clippers @ Miami Heat",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40083.ts": {
@@ -256,6 +417,25 @@
 "title": "Orlando Magic @ Brooklyn Nets",
 "verified": true
 },
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40087.ts": {
+"base": "Miami Heat (PXM)\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [
+"ClipperVision"
+],
+"confidence": 98,
+"event_id": "401910134",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "LA Clippers @ Miami Heat",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "LA Clippers @ Miami Heat",
+"verified": true
+},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40088.ts": {
 "base": "Golden State Warriors (PXM)\u24e7",
 "broadcast_match": "",
@@ -307,7 +487,7 @@
 "programme_start": "2026-12-18T13:30:00+00:00",
 "programme_title": "One Championship",
 "start": "2026-12-18T13:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-18T16:30:00+00:00",
 "title": "One Championship",
 "verified": true
@@ -406,23 +586,6 @@
 "title": "NHL: Nashville Predators at New York Rangers",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/91795.ts": {
-"base": "Super Sports CH 455\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892949",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-18T00:00:00+00:00",
-"programme_title": "NHL: Los Angeles Kings at Pittsburgh Penguins",
-"start": "2026-12-18T00:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-18T03:30:00+00:00",
-"title": "NHL: Los Angeles Kings at Pittsburgh Penguins",
-"verified": false
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/92379.ts": {
 "base": "ESPN 2 Australia \u24e7 FHD",
 "broadcast_match": "",
@@ -435,7 +598,7 @@
 "programme_start": "2026-12-18T13:30:00+00:00",
 "programme_title": "One Championship",
 "start": "2026-12-18T13:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-18T16:30:00+00:00",
 "title": "One Championship",
 "verified": true
@@ -452,9 +615,88 @@
 "programme_start": "2026-12-18T13:30:00+00:00",
 "programme_title": "One Championship",
 "start": "2026-12-18T13:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-18T16:30:00+00:00",
 "title": "One Championship",
+"verified": true
+},
+"https://65.envivosenhd.beer:443/espn2mx/mono.m3u8?token=bf99e540e4d4c6e2c71fe87f4c45372d56d78120-70-1796084110-1796066110": {
+"base": "[NBA] Pelicans vs Kings 2 (STRMX723)",
+"broadcast_match": "",
+"broadcast_networks": [
+"GCSEN",
+"Pelicans.com"
+],
+"confidence": 98,
+"event_id": "401910143",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Sacramento Kings at New Orleans Pelicans",
+"verified": true
+},
+"https://65.envivosenhd.beer:443/ivc/mono.m3u8?token=b5fdcab5799bda12eaba808013a24844dbccfa08-54-1796084110-1796066110": {
+"base": "[NBA] Pelicans vs Kings 1 (STRMX723)",
+"broadcast_match": "",
+"broadcast_networks": [
+"GCSEN",
+"Pelicans.com"
+],
+"confidence": 98,
+"event_id": "401910143",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Sacramento Kings at New Orleans Pelicans",
+"verified": true
+},
+"https://93.domhsd.com:443/nba07/mono.m3u8?token=db6a8e491b7a71a6c809e006eb1c3a87fca67d94-e8-1796087708-1796069708": {
+"base": "[NBA] Sacramento Kings vs New Orleans Pelicans 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"GCSEN",
+"Pelicans.com"
+],
+"confidence": 98,
+"event_id": "401910143",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Sacramento Kings at New Orleans Pelicans",
+"verified": true
+},
+"https://admin.formaturamaxi.com.br/nba12.m3u8": {
+"base": "Chicago Bulls vs San Antonio Spurs - Dec 18 (7:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN SAS"
+],
+"confidence": 98,
+"event_id": "401910144",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Chicago Bulls at San Antonio Spurs",
 "verified": true
 },
 "https://admin.formaturamaxi.com.br/nhl3.m3u8": {
@@ -534,6 +776,46 @@
 "status": "upcoming",
 "stop": "",
 "title": "Oklahoma City Thunder at Charlotte Hornets",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/nba10.m3u8": {
+"base": "Los Angeles Lakers vs Minnesota Timberwolves - Dec 18 (7:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Spectrum Sports Net",
+"Spectrum Sports Net +"
+],
+"confidence": 98,
+"event_id": "401910142",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Los Angeles Lakers at Minnesota Timberwolves",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/nba11.m3u8": {
+"base": "Sacramento Kings vs New Orleans Pelicans - Dec 18 (7:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"GCSEN",
+"Pelicans.com"
+],
+"confidence": 98,
+"event_id": "401910143",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Sacramento Kings at New Orleans Pelicans",
 "verified": true
 },
 "https://admin2.formaturamaxi.com.br/nba2.m3u8": {
@@ -630,6 +912,66 @@
 "title": "Cleveland Cavaliers at Detroit Pistons",
 "verified": true
 },
+"https://admin2.formaturamaxi.com.br/nba7.m3u8": {
+"base": "Los Angeles Clippers vs Miami Heat - Dec 18 (7:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ClipperVision"
+],
+"confidence": 98,
+"event_id": "401910134",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "LA Clippers at Miami Heat",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/nba8.m3u8": {
+"base": "Houston Rockets vs Memphis Grizzlies - Dec 18 (7:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN MEM"
+],
+"confidence": 98,
+"event_id": "401910140",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Houston Rockets at Memphis Grizzlies",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/nba9.m3u8": {
+"base": "Phoenix Suns vs Milwaukee Bucks - Dec 18 (7:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Suns Live",
+"Arizona's Family 3TV",
+"MyMi",
+"Bucks App"
+],
+"confidence": 98,
+"event_id": "401910141",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Phoenix Suns at Milwaukee Bucks",
+"verified": true
+},
 "https://admin2.formaturamaxi.com.br/nhl.m3u8": {
 "base": "Chicago Blackhawks vs Ottawa Senators - Dec 18 (12:00 PM CT)",
 "broadcast_match": "",
@@ -715,6 +1057,50 @@
 "title": "Montreal Canadiens at Buffalo Sabres",
 "verified": true
 },
+"https://admin2.formaturamaxi.com.br/nhl6.m3u8": {
+"base": "Anaheim Ducks vs Minnesota Wild - Dec 18 (7:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"KCOP",
+"Prime Video (Local)",
+"Fox 11 Plus",
+"MINNHL",
+"KSTP"
+],
+"confidence": 98,
+"event_id": "401892958",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Anaheim Ducks at Minnesota Wild",
+"verified": true
+},
+"https://b2ZmaWNpYWw.fubo18.com:443/nba07/mono.m3u8?token=b0c51efba197542a26a6374e7f2b2e071f0883ef-fb-1796080517-1796062517": {
+"base": "[NBA] Sacramento Kings vs New Orleans Pelicans | Ingl\u00e9s 1 (LA18)",
+"broadcast_match": "",
+"broadcast_networks": [
+"GCSEN",
+"Pelicans.com"
+],
+"confidence": 98,
+"event_id": "401910143",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Sacramento Kings at New Orleans Pelicans",
+"verified": true
+},
 "https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8": {
 "base": "PGA Tour",
 "broadcast_match": "",
@@ -730,6 +1116,26 @@
 "status": "upcoming",
 "stop": "2026-12-18T17:00:00+00:00",
 "title": "The Showdown at the Grant Thornton Invitational",
+"verified": true
+},
+"https://dglvz29s.fubo18.com:443/espn2mx/mono.m3u8?token=512ac61fbbaf9e8755f4346980df5c7910f1489c-b4-1796080517-1796062517": {
+"base": "[NBA] Sacramento Kings vs New Orleans Pelicans | Espa\u00f1ol 1 (LA18)",
+"broadcast_match": "",
+"broadcast_networks": [
+"GCSEN",
+"Pelicans.com"
+],
+"confidence": 98,
+"event_id": "401910143",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Sacramento Kings at New Orleans Pelicans",
 "verified": true
 },
 "https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=bSus6za2NX82jqPSy7jM": {
@@ -876,6 +1282,26 @@
 "title": "Internazionale at Lecce",
 "verified": true
 },
+"https://khala.futvivosk.com/global/disney9/index.m3u8?token=1b7081174f89d7b1629971c20b9af63785918f2d-5c-1796108417-1796054417": {
+"base": "[NBA] Sacramento Kings vs New Orleans Pelicans | Disney + (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"GCSEN",
+"Pelicans.com"
+],
+"confidence": 98,
+"event_id": "401910143",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Sacramento Kings at New Orleans Pelicans",
+"verified": true
+},
 "https://khala.futvivosk.com/global/espn2/index.m3u8?token=8e303e2c54b2f144d99fe1abb75db857b581660a-c7-1797597022-1797543022": {
 "base": "[Bundesliga] Bayern M\u00fanich vs Werder Bremen | ESPN 2 (STRMXHD)",
 "broadcast_match": "",
@@ -972,6 +1398,65 @@
 "title": "Oklahoma City Thunder at Charlotte Hornets",
 "verified": true
 },
+"https://khala.futvivosk.com/global/nba10/index.m3u8?token=937e62f0c3a79ffa3edd8f46da0bc0898e170df3-e1-1797597048-1797543048": {
+"base": "[NBA] Houston Rockets vs Memphis Grizzlies | NBA League Pass 10 (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN MEM"
+],
+"confidence": 98,
+"event_id": "401910140",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Houston Rockets at Memphis Grizzlies",
+"verified": true
+},
+"https://khala.futvivosk.com/global/nba11/index.m3u8?token=ce7c60d2be4569db0b16f535cb3cfaf7ffececc1-db-1797597049-1797543049": {
+"base": "[NBA] Los Angeles Lakers vs Minnesota Timberwolves | NBA League Pass 11 (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Spectrum Sports Net",
+"Spectrum Sports Net +"
+],
+"confidence": 98,
+"event_id": "401910142",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Los Angeles Lakers at Minnesota Timberwolves",
+"verified": true
+},
+"https://khala.futvivosk.com/global/nba12/index.m3u8?token=f260236e79f049c5834a02484807c4e81cbf7ff4-e7-1797597050-1797543050": {
+"base": "[NBA] Sacramento Kings vs New Orleans Pelicans | NBA League Pass 12 (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"GCSEN",
+"Pelicans.com"
+],
+"confidence": 98,
+"event_id": "401910143",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Sacramento Kings at New Orleans Pelicans",
+"verified": true
+},
 "https://khala.futvivosk.com/global/nba2/index.m3u8?token=4477eadd056f20d4e3d6615dc00debf7217eb0c3-b9-1797597041-1797543041": {
 "base": "[NBA] New York Knicks vs Washington Wizards | NBA League Pass 2 (STRMXHD)",
 "broadcast_match": "",
@@ -1044,6 +1529,67 @@
 "status": "upcoming",
 "stop": "",
 "title": "Orlando Magic at Brooklyn Nets",
+"verified": true
+},
+"https://khala.futvivosk.com/global/nba7/index.m3u8?token=a037a75edcbd0054b6e8ffdcabd675a4765987d2-77-1796108417-1796054417": {
+"base": "[NBA] Sacramento Kings vs New Orleans Pelicans | NBA League Pass 7 (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"GCSEN",
+"Pelicans.com"
+],
+"confidence": 98,
+"event_id": "401910143",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Sacramento Kings at New Orleans Pelicans",
+"verified": true
+},
+"https://khala.futvivosk.com/global/nba7/index.m3u8?token=caa56928a572d9cc0b0265b062724c3fc01ddd57-01-1797597046-1797543046": {
+"base": "[NBA] Chicago Bulls vs San Antonio Spurs | NBA League Pass 7 (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN SAS"
+],
+"confidence": 98,
+"event_id": "401910144",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Chicago Bulls at San Antonio Spurs",
+"verified": true
+},
+"https://khala.futvivosk.com/global/nba8/index.m3u8?token=a239e29efc3a6fe33b587e72a727590aaef5f38e-84-1797597047-1797543047": {
+"base": "[NBA] Phoenix Suns vs Milwaukee Bucks | NBA League Pass 8 (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Suns Live",
+"Arizona's Family 3TV",
+"MyMi",
+"Bucks App"
+],
+"confidence": 98,
+"event_id": "401910141",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Phoenix Suns at Milwaukee Bucks",
 "verified": true
 },
 "https://khala.futvivosk.com/global/sporttvbr1/index.m3u8?token=51d6bf5306b7cf1b60789bdb392e938fdb578372-58-1797597025-1797543025": {
@@ -1232,6 +1778,25 @@
 "title": "Oklahoma City Thunder @ Charlotte Hornets",
 "verified": true
 },
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89064": {
+"base": "[NBA] CHICAGO BULLS",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN SAS"
+],
+"confidence": 98,
+"event_id": "401910144",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "Chicago Bulls @ San Antonio Spurs",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "Chicago Bulls @ San Antonio Spurs",
+"verified": true
+},
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89065": {
 "base": "[NBA] CLEVELAND CAVALIERS",
 "broadcast_match": "",
@@ -1281,6 +1846,145 @@
 "status": "upcoming",
 "stop": "2026-12-19T04:00:00+00:00",
 "title": "Cleveland Cavaliers @ Detroit Pistons",
+"verified": true
+},
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89071": {
+"base": "[NBA] LOS ANGELES CLIPPERS",
+"broadcast_match": "",
+"broadcast_networks": [
+"ClipperVision"
+],
+"confidence": 98,
+"event_id": "401910134",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "LA Clippers @ Miami Heat",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "LA Clippers @ Miami Heat",
+"verified": true
+},
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89072": {
+"base": "[NBA] LOS ANGELES LAKERS",
+"broadcast_match": "",
+"broadcast_networks": [
+"Spectrum Sports Net",
+"Spectrum Sports Net +"
+],
+"confidence": 98,
+"event_id": "401910142",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "Los Angeles Lakers @ Minnesota Timberwolves",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "Los Angeles Lakers @ Minnesota Timberwolves",
+"verified": true
+},
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89073": {
+"base": "[NBA] MEMPHIS GRIZZLIES",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN MEM"
+],
+"confidence": 98,
+"event_id": "401910140",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "Houston Rockets @ Memphis Grizzlies",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "Houston Rockets @ Memphis Grizzlies",
+"verified": true
+},
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89074": {
+"base": "[NBA] MIAMI HEAT",
+"broadcast_match": "",
+"broadcast_networks": [
+"ClipperVision"
+],
+"confidence": 98,
+"event_id": "401910134",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "LA Clippers @ Miami Heat",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "LA Clippers @ Miami Heat",
+"verified": true
+},
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89075": {
+"base": "[NBA] MILWAUKEE BUCKS",
+"broadcast_match": "",
+"broadcast_networks": [
+"Suns Live",
+"Arizona's Family 3TV",
+"MyMi",
+"Bucks App"
+],
+"confidence": 98,
+"event_id": "401910141",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "Phoenix Suns @ Milwaukee Bucks",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "Phoenix Suns @ Milwaukee Bucks",
+"verified": true
+},
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89076": {
+"base": "[NBA] MINNESOTA TIMBERWOLVES",
+"broadcast_match": "",
+"broadcast_networks": [
+"Spectrum Sports Net",
+"Spectrum Sports Net +"
+],
+"confidence": 98,
+"event_id": "401910142",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "Los Angeles Lakers @ Minnesota Timberwolves",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "Los Angeles Lakers @ Minnesota Timberwolves",
+"verified": true
+},
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89077": {
+"base": "[NBA] NEW ORLEANS PELICANS",
+"broadcast_match": "",
+"broadcast_networks": [
+"GCSEN",
+"Pelicans.com"
+],
+"confidence": 98,
+"event_id": "401910143",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "Sacramento Kings @ New Orleans Pelicans",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "Sacramento Kings @ New Orleans Pelicans",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89078": {
@@ -1339,6 +2043,67 @@
 "status": "upcoming",
 "stop": "2026-12-19T04:00:00+00:00",
 "title": "Orlando Magic @ Brooklyn Nets",
+"verified": true
+},
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89082": {
+"base": "[NBA] PHOENIX SUNS",
+"broadcast_match": "",
+"broadcast_networks": [
+"Suns Live",
+"Arizona's Family 3TV",
+"MyMi",
+"Bucks App"
+],
+"confidence": 98,
+"event_id": "401910141",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "Phoenix Suns @ Milwaukee Bucks",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "Phoenix Suns @ Milwaukee Bucks",
+"verified": true
+},
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89084": {
+"base": "[NBA] SACRAMENTO KINGS",
+"broadcast_match": "",
+"broadcast_networks": [
+"GCSEN",
+"Pelicans.com"
+],
+"confidence": 98,
+"event_id": "401910143",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "Sacramento Kings @ New Orleans Pelicans",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "Sacramento Kings @ New Orleans Pelicans",
+"verified": true
+},
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89085": {
+"base": "[NBA] SAN ANTONIO SPURS",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN SAS"
+],
+"confidence": 98,
+"event_id": "401910144",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "Chicago Bulls @ San Antonio Spurs",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "Chicago Bulls @ San Antonio Spurs",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89086": {
@@ -1452,6 +2217,23 @@
 "title": "EFL Championship",
 "verified": true
 },
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/3143": {
+"base": "TSN 4 HD CA",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Hockey - IIHF",
+"method": "verified live guide",
+"programme_start": "2026-12-19T01:30:00+00:00",
+"programme_title": "2027 IIHF World Junior Championship",
+"start": "2026-12-19T01:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:00:00+00:00",
+"title": "2027 IIHF World Junior Championship",
+"verified": true
+},
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/4221": {
 "base": "ESPN 2 HD MX",
 "broadcast_match": "",
@@ -1486,6 +2268,23 @@
 "status": "upcoming",
 "stop": "2026-12-18T22:15:00+00:00",
 "title": "United Rugby Championship",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/629721": {
+"base": "Sports Grid FHD",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Football",
+"method": "verified live guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "Indiana vs. BYU NCAA Football Playoffs In-Game Live Gameday",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T02:00:00+00:00",
+"title": "Indiana vs. BYU NCAA Football Playoffs In-Game Live Gameday",
 "verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89061": {
@@ -1547,6 +2346,25 @@
 "title": "Oklahoma City Thunder @ Charlotte Hornets",
 "verified": true
 },
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89064": {
+"base": "NBA Chicago Bulls",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN SAS"
+],
+"confidence": 98,
+"event_id": "401910144",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "Chicago Bulls @ San Antonio Spurs",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "Chicago Bulls @ San Antonio Spurs",
+"verified": true
+},
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89065": {
 "base": "NBA Cleveland Cavaliers",
 "broadcast_match": "",
@@ -1579,6 +2397,145 @@
 "status": "upcoming",
 "stop": "2026-12-19T04:00:00+00:00",
 "title": "Cleveland Cavaliers @ Detroit Pistons",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89071": {
+"base": "NBA Los Angeles Clippers",
+"broadcast_match": "",
+"broadcast_networks": [
+"ClipperVision"
+],
+"confidence": 98,
+"event_id": "401910134",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "LA Clippers @ Miami Heat",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "LA Clippers @ Miami Heat",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89072": {
+"base": "NBA Los Angeles Lakers",
+"broadcast_match": "",
+"broadcast_networks": [
+"Spectrum Sports Net",
+"Spectrum Sports Net +"
+],
+"confidence": 98,
+"event_id": "401910142",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "Los Angeles Lakers @ Minnesota Timberwolves",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "Los Angeles Lakers @ Minnesota Timberwolves",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89073": {
+"base": "NBA Memphis Grizzlies",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN MEM"
+],
+"confidence": 98,
+"event_id": "401910140",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "Houston Rockets @ Memphis Grizzlies",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "Houston Rockets @ Memphis Grizzlies",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89074": {
+"base": "NBA Miami Heat",
+"broadcast_match": "",
+"broadcast_networks": [
+"ClipperVision"
+],
+"confidence": 98,
+"event_id": "401910134",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "LA Clippers @ Miami Heat",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "LA Clippers @ Miami Heat",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89075": {
+"base": "NBA Milwaukee Bucks",
+"broadcast_match": "",
+"broadcast_networks": [
+"Suns Live",
+"Arizona's Family 3TV",
+"MyMi",
+"Bucks App"
+],
+"confidence": 98,
+"event_id": "401910141",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "Phoenix Suns @ Milwaukee Bucks",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "Phoenix Suns @ Milwaukee Bucks",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89076": {
+"base": "NBA Minnesota Timberwolves",
+"broadcast_match": "",
+"broadcast_networks": [
+"Spectrum Sports Net",
+"Spectrum Sports Net +"
+],
+"confidence": 98,
+"event_id": "401910142",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "Los Angeles Lakers @ Minnesota Timberwolves",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "Los Angeles Lakers @ Minnesota Timberwolves",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89077": {
+"base": "NBA New Orleans Pelicans",
+"broadcast_match": "",
+"broadcast_networks": [
+"GCSEN",
+"Pelicans.com"
+],
+"confidence": 98,
+"event_id": "401910143",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "Sacramento Kings @ New Orleans Pelicans",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "Sacramento Kings @ New Orleans Pelicans",
 "verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89078": {
@@ -1637,6 +2594,67 @@
 "status": "upcoming",
 "stop": "2026-12-19T04:00:00+00:00",
 "title": "Orlando Magic @ Brooklyn Nets",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89082": {
+"base": "NBA Phoenix Suns",
+"broadcast_match": "",
+"broadcast_networks": [
+"Suns Live",
+"Arizona's Family 3TV",
+"MyMi",
+"Bucks App"
+],
+"confidence": 98,
+"event_id": "401910141",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "Phoenix Suns @ Milwaukee Bucks",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "Phoenix Suns @ Milwaukee Bucks",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89084": {
+"base": "NBA Sacramento Kings",
+"broadcast_match": "",
+"broadcast_networks": [
+"GCSEN",
+"Pelicans.com"
+],
+"confidence": 98,
+"event_id": "401910143",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "Sacramento Kings @ New Orleans Pelicans",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "Sacramento Kings @ New Orleans Pelicans",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89085": {
+"base": "NBA San Antonio Spurs",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN SAS"
+],
+"confidence": 98,
+"event_id": "401910144",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-19T01:00:00+00:00",
+"programme_title": "Chicago Bulls @ San Antonio Spurs",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T04:30:00+00:00",
+"title": "Chicago Bulls @ San Antonio Spurs",
 "verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89086": {
@@ -1750,6 +2768,30 @@
 "title": "Golden State Warriors @ Toronto Raptors",
 "verified": true
 },
+"https://vt-ip.vodep39240327.workers.dev/4989.ts": {
+"base": "NHL: ANAHEIM DUCKS 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"KCOP",
+"Prime Video (Local)",
+"Fox 11 Plus",
+"MINNHL",
+"KSTP"
+],
+"confidence": 98,
+"event_id": "401892958",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Anaheim Ducks at Minnesota Wild at 12/18/2026 7:00 PM CT",
+"verified": true
+},
 "https://vt-ip.vodep39240327.workers.dev/4991.ts": {
 "base": "NHL: BUFFALO SABRES 4K",
 "broadcast_match": "",
@@ -1811,6 +2853,30 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: Detroit Red Wings at Philadelphia Flyers at 12/18/2026 6:00 PM CT",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/5002.ts": {
+"base": "NHL: MINNESOTA WILD 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"KCOP",
+"Prime Video (Local)",
+"Fox 11 Plus",
+"MINNHL",
+"KSTP"
+],
+"confidence": 98,
+"event_id": "401892958",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Anaheim Ducks at Minnesota Wild at 12/18/2026 7:00 PM CT",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/5003.ts": {
@@ -2021,6 +3087,25 @@
 "title": "Next game: Oklahoma City Thunder at Charlotte Hornets at 12/18/2026 6:00 PM CT",
 "verified": true
 },
+"https://vt-ip.vodep39240327.workers.dev/5057.ts": {
+"base": "NBA: CHICAGO BULLS 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN SAS"
+],
+"confidence": 98,
+"event_id": "401910144",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Chicago Bulls at San Antonio Spurs at 12/18/2026 7:00 PM CT",
+"verified": true
+},
 "https://vt-ip.vodep39240327.workers.dev/5058.ts": {
 "base": "NBA: CLEVELAND CAVALIERS 4K",
 "broadcast_match": "",
@@ -2072,6 +3157,145 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: Golden State Warriors at Toronto Raptors at 12/18/2026 6:30 PM CT",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/5063.ts": {
+"base": "NBA: HOUSTON ROCKETS 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN MEM"
+],
+"confidence": 98,
+"event_id": "401910140",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Houston Rockets at Memphis Grizzlies at 12/18/2026 7:00 PM CT",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/5065.ts": {
+"base": "NBA: LOS ANGELES LAKERS 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"Spectrum Sports Net",
+"Spectrum Sports Net +"
+],
+"confidence": 98,
+"event_id": "401910142",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Los Angeles Lakers at Minnesota Timberwolves at 12/18/2026 7:00 PM CT",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/5067.ts": {
+"base": "NBA: MEMPHIS GRIZZLIES 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN MEM"
+],
+"confidence": 98,
+"event_id": "401910140",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Houston Rockets at Memphis Grizzlies at 12/18/2026 7:00 PM CT",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/5068.ts": {
+"base": "NBA: MIAMI HEAT 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"ClipperVision"
+],
+"confidence": 98,
+"event_id": "401910134",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: LA Clippers at Miami Heat at 12/18/2026 6:00 PM CT",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/5069.ts": {
+"base": "NBA: MILWAUKEE BUCKS 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"Suns Live",
+"Arizona's Family 3TV",
+"MyMi",
+"Bucks App"
+],
+"confidence": 98,
+"event_id": "401910141",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Phoenix Suns at Milwaukee Bucks at 12/18/2026 7:00 PM CT",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/5070.ts": {
+"base": "NBA: MINNESOTA TIMBERWOLVES 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"Spectrum Sports Net",
+"Spectrum Sports Net +"
+],
+"confidence": 98,
+"event_id": "401910142",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Los Angeles Lakers at Minnesota Timberwolves at 12/18/2026 7:00 PM CT",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/5071.ts": {
+"base": "NBA: NEW ORLEANS PELICANS 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"GCSEN",
+"Pelicans.com"
+],
+"confidence": 98,
+"event_id": "401910143",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Sacramento Kings at New Orleans Pelicans at 12/18/2026 7:00 PM CT",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/5072.ts": {
@@ -2130,6 +3354,67 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: Orlando Magic at Brooklyn Nets at 12/18/2026 6:30 PM CT",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/5076.ts": {
+"base": "NBA: PHOENIX SUNS 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"Suns Live",
+"Arizona's Family 3TV",
+"MyMi",
+"Bucks App"
+],
+"confidence": 98,
+"event_id": "401910141",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Phoenix Suns at Milwaukee Bucks at 12/18/2026 7:00 PM CT",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/5078.ts": {
+"base": "NBA: SACRAMENTO KINGS 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"GCSEN",
+"Pelicans.com"
+],
+"confidence": 98,
+"event_id": "401910143",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Sacramento Kings at New Orleans Pelicans at 12/18/2026 7:00 PM CT",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/5079.ts": {
+"base": "NBA: SAN ANTONIO SPURS 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"DAZN SAS"
+],
+"confidence": 98,
+"event_id": "401910144",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Chicago Bulls at San Antonio Spurs at 12/18/2026 7:00 PM CT",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/5080.ts": {

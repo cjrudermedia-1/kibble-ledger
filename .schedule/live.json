@@ -1,19 +1,57 @@
 {
-"http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5de94dacb394a300099fa22a/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2ac630-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=6c2b7359-0375-4f34-996b-4fb9429ead78": {
-"base": "PGA Tour",
+"http://193.47.62.41/hls/ynnn.m3u8": {
+"base": "Frosinone vs Lazio [12:30 PM CT]",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401875016",
+"feed": true,
+"label": "Live: Soccer - Serie A",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-18T17:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Lazio at Frosinone",
+"verified": true
+},
+"http://193.47.62.41/hls/ynnnq.m3u8": {
+"base": "Cottbus vs Holstein Kiel [12:30 PM CT]",
 "broadcast_match": "",
 "broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-18T16:00:00+00:00",
-"programme_title": "The Showdown at the Grant Thornton Invitational",
-"start": "2026-12-18T16:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-18T17:00:00+00:00",
-"title": "The Showdown at the Grant Thornton Invitational",
+"confidence": 98,
+"event_id": "401885012",
+"feed": true,
+"label": "Live: Soccer - 2. Bundesliga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-18T17:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Holstein Kiel at Energie Cottbus",
+"verified": true
+},
+"http://38.250.174.39:8199/play/a03i/index.m3u8": {
+"base": "ESPN 4 Latin America (1080p)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401875016",
+"feed": true,
+"label": "Live: Soccer - Serie A",
+"method": "schedule + guide",
+"programme_start": "2026-12-18T17:20:00+00:00",
+"programme_title": "Frosinone vs. Lazio",
+"start": "2026-12-18T17:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-18T19:25:00+00:00",
+"title": "Frosinone vs. Lazio",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/1136.ts": {
@@ -164,25 +202,6 @@
 "status": "upcoming",
 "stop": "2026-12-19T03:30:00+00:00",
 "title": "Oklahoma City Thunder @ Charlotte Hornets",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/37357.ts": {
-"base": "Washington Wizards (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"MNMT"
-],
-"confidence": 98,
-"event_id": "401910135",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-19T00:00:00+00:00",
-"programme_title": "New York Knicks @ Washington Wizards",
-"start": "2026-12-19T00:00:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-19T03:30:00+00:00",
-"title": "New York Knicks @ Washington Wizards",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40068.ts": {
@@ -381,26 +400,6 @@
 "title": "Houston Rockets @ Memphis Grizzlies",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40081.ts": {
-"base": "Los Angeles Lakers (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"Spectrum Sports Net",
-"Spectrum Sports Net +"
-],
-"confidence": 98,
-"event_id": "401910142",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-19T01:00:00+00:00",
-"programme_title": "Los Angeles Lakers @ Minnesota Timberwolves",
-"start": "2026-12-19T01:00:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-19T04:30:00+00:00",
-"title": "Los Angeles Lakers @ Minnesota Timberwolves",
-"verified": true
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40082.ts": {
 "base": "Los Angeles Clippers (PXM)\u24e7",
 "broadcast_match": "",
@@ -540,11 +539,11 @@
 "feed": false,
 "label": "Live: MMA - ONE Championship",
 "method": "verified live guide",
-"programme_start": "2026-12-18T13:30:00+00:00",
+"programme_start": "2026-12-19T02:00:00+00:00",
 "programme_title": "One Championship",
-"start": "2026-12-18T13:30:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-18T16:30:00+00:00",
+"start": "2026-12-19T02:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T06:00:00+00:00",
 "title": "One Championship",
 "verified": true
 },
@@ -672,11 +671,11 @@
 "feed": false,
 "label": "Live: MMA - ONE Championship",
 "method": "verified live guide",
-"programme_start": "2026-12-18T13:30:00+00:00",
+"programme_start": "2026-12-19T02:00:00+00:00",
 "programme_title": "One Championship",
-"start": "2026-12-18T13:30:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-18T16:30:00+00:00",
+"start": "2026-12-19T02:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T06:00:00+00:00",
 "title": "One Championship",
 "verified": true
 },
@@ -689,11 +688,11 @@
 "feed": false,
 "label": "Live: MMA - ONE Championship",
 "method": "verified live guide",
-"programme_start": "2026-12-18T13:30:00+00:00",
+"programme_start": "2026-12-19T02:00:00+00:00",
 "programme_title": "One Championship",
-"start": "2026-12-18T13:30:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-18T16:30:00+00:00",
+"start": "2026-12-19T02:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T06:00:00+00:00",
 "title": "One Championship",
 "verified": true
 },
@@ -1389,25 +1388,6 @@
 "title": "Sacramento Kings at New Orleans Pelicans",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62852/load-playlist": {
-"base": "[NCAA Women] Syracuse Orange vs Bucknell Bison (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ACCNX"
-],
-"confidence": 98,
-"event_id": "401919538",
-"feed": false,
-"label": "Live: Basketball - Women's College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T15:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Bucknell Bison at Syracuse Orange",
-"verified": true
-},
 "https://chatgpt.hereisman.net/playlist/62854/load-playlist": {
 "base": "[HD] Maryland Terrapins vs UMBC Retrievers \u2014 In Progress (Source 1)",
 "broadcast_match": "",
@@ -1428,7 +1408,7 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62855/load-playlist": {
-"base": "[HD] Northwestern Wildcats vs George Washington Revolutionaries \u2014 11:00 AM CT Dec 18 (Source 1)",
+"base": "[HD] Northwestern Wildcats vs George Washington Revolutionaries \u2014 In Progress (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
 "B1G+"
@@ -1441,13 +1421,13 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-18T17:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "George Washington Revolutionaries at Northwestern Wildcats",
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62856/load-playlist": {
-"base": "[HD] UIC Flames vs Charlotte 49ers \u2014 11:00 AM CT Dec 18 (Source 1)",
+"base": "[HD] UIC Flames vs Charlotte 49ers \u2014 In Progress (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+"
@@ -1460,26 +1440,28 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-18T17:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Charlotte 49ers at UIC Flames",
 "verified": true
 },
-"https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8": {
-"base": "PGA Tour",
+"https://chatgpt.hereisman.net/playlist/62857/load-playlist": {
+"base": "[HD] Frosinone vs Lazio \u2014 11:30 AM CT Dec 18 (Source 1)",
 "broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-18T16:00:00+00:00",
-"programme_title": "The Showdown at the Grant Thornton Invitational",
-"start": "2026-12-18T16:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-18T17:00:00+00:00",
-"title": "The Showdown at the Grant Thornton Invitational",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401875016",
+"feed": true,
+"label": "Live: Soccer - Serie A",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-18T17:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Lazio at Frosinone",
 "verified": true
 },
 "https://dglvz29s.fubo18.com:443/espn2mx/mono.m3u8?token=512ac61fbbaf9e8755f4346980df5c7910f1489c-b4-1796080517-1796062517": {
@@ -1500,91 +1482,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Sacramento Kings at New Orleans Pelicans",
-"verified": true
-},
-"https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=XPM9yhNhE5EBkGpjo3md": {
-"base": "PGA TOUR",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-18T16:00:00+00:00",
-"programme_title": "The Showdown at the Grant Thornton Invitational",
-"start": "2026-12-18T16:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-18T17:00:00+00:00",
-"title": "The Showdown at the Grant Thornton Invitational",
-"verified": true
-},
-"https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=4Ax-VSwf54muY9WaSozz": {
-"base": "PGA TOUR",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-18T16:00:00+00:00",
-"programme_title": "The Showdown at the Grant Thornton Invitational",
-"start": "2026-12-18T16:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-18T17:00:00+00:00",
-"title": "The Showdown at the Grant Thornton Invitational",
-"verified": true
-},
-"https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=ktwoSyFniQcPL1W_3Db7": {
-"base": "PGA TOUR",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-18T16:00:00+00:00",
-"programme_title": "The Showdown at the Grant Thornton Invitational",
-"start": "2026-12-18T16:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-18T17:00:00+00:00",
-"title": "The Showdown at the Grant Thornton Invitational",
-"verified": true
-},
-"https://jmp2.uk/stvp-GB300036IM": {
-"base": "PGA Tour",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-18T16:00:00+00:00",
-"programme_title": "The Showdown at the Grant Thornton Invitational",
-"start": "2026-12-18T16:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-18T17:00:00+00:00",
-"title": "The Showdown at the Grant Thornton Invitational",
-"verified": true
-},
-"https://jmp2.uk/stvp-KRBD3100007WB": {
-"base": "PGA Tour",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-18T16:00:00+00:00",
-"programme_title": "The Showdown at the Grant Thornton Invitational",
-"start": "2026-12-18T16:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-18T17:00:00+00:00",
-"title": "The Showdown at the Grant Thornton Invitational",
 "verified": true
 },
 "https://khala.futvivosk.com/global/amazon1/index.m3u8?token=cd42a03c3630d99c80b68061ad7ed7eafa2a0660-90-1797647434-1797593434": {
@@ -2147,59 +2044,23 @@
 "title": "Lazio at Frosinone",
 "verified": true
 },
-"https://pb-5pdyic0cu7tri.akamaized.net/NBA.m3u8": {
-"base": "The NBA Channel (1080p) [Geo-blocked]",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Basketball - NBA Cup",
-"method": "verified live guide",
-"programme_start": "2026-12-18T16:16:00+00:00",
-"programme_title": "Race for the Emirates NBA Cup",
-"start": "2026-12-18T16:16:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-18T17:05:00+00:00",
-"title": "Race for the Emirates NBA Cup",
-"verified": true
-},
-"https://pl.playlist6.space/playlist/62855/simplefuturetower92/caxi": {
-"base": "[HD] Northwestern Wildcats vs George Washington Revolutionaries \u2014 11:00 AM CT Dec 18 (Source 2)",
+"https://pl.playlist6.space/playlist/62857/simplefuturetower92/caxi": {
+"base": "[HD] Frosinone vs Lazio \u2014 11:30 AM CT Dec 18 (Source 2)",
 "broadcast_match": "",
 "broadcast_networks": [
-"B1G+"
+"Paramount+"
 ],
 "confidence": 98,
-"event_id": "401913673",
+"event_id": "401875016",
 "feed": true,
-"label": "Live: Basketball - Women's College Basketball",
+"label": "Live: Soccer - Serie A",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-18T17:00:00+00:00",
+"start": "2026-12-18T17:30:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "George Washington Revolutionaries at Northwestern Wildcats",
-"verified": true
-},
-"https://pl.playlist6.space/playlist/62856/simplefuturetower92/caxi": {
-"base": "[HD] UIC Flames vs Charlotte 49ers \u2014 11:00 AM CT Dec 18 (Source 2)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401925825",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-18T17:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Charlotte 49ers at UIC Flames",
+"title": "Lazio at Frosinone",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/4221": {

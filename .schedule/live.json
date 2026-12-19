@@ -1,72 +1,4 @@
 {
-"http://193.47.62.44/hls/SZSZSZAA.m3u8": {
-"base": "[NBA Basketball] Milwaukee Bucks vs Phoenix Suns 1 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910141",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T01:00:00+00:00",
-"status": "unverified",
-"stop": "",
-"title": "Phoenix Suns at Milwaukee Bucks",
-"verified": false
-},
-"http://193.47.62.55/hls/VFVFVFA.m3u8": {
-"base": "[NBA Basketball] Miami Heat vs Los Angeles Clippers 1 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910134",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T01:00:00+00:00",
-"status": "unverified",
-"stop": "",
-"title": "LA Clippers at Miami Heat",
-"verified": false
-},
-"http://193.47.62.55/hls/VFVFVFAA.m3u8": {
-"base": "[NBA Basketball] San Antonio Spurs vs Chicago Bulls 1 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910144",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T01:00:00+00:00",
-"status": "unverified",
-"stop": "",
-"title": "Chicago Bulls at San Antonio Spurs",
-"verified": false
-},
-"http://193.47.62.59/hls/JUJUJUAA.m3u8": {
-"base": "[NBA Basketball] Minnesota Timberwolves vs Los Angeles Lakers 1 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910142",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T01:00:00+00:00",
-"status": "unverified",
-"stop": "",
-"title": "Los Angeles Lakers at Minnesota Timberwolves",
-"verified": false
-},
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5de94dacb394a300099fa22a/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2ac630-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=6c2b7359-0375-4f34-996b-4fb9429ead78": {
 "base": "PGA Tour",
 "broadcast_match": "",
@@ -170,7 +102,7 @@
 "programme_start": "2026-12-19T09:00:00+00:00",
 "programme_title": "United Rugby Championship",
 "start": "2026-12-19T09:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-19T11:00:00+00:00",
 "title": "United Rugby Championship",
 "verified": true
@@ -373,45 +305,7 @@
 "title": "Calgary Flames at Florida Panthers",
 "verified": true
 },
-"https://admin2.formaturamaxi.com.br/brentford.m3u8": {
-"base": "Middlesbrough vs Portsmouth - Dec 19 (9:00 AM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401880084",
-"feed": true,
-"label": "Live: Soccer - EFL Championship",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T15:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Portsmouth at Middlesbrough",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/dep.m3u8": {
-"base": "Bayer Leverkusen vs Frankfurt - Dec 19 (8:30 AM CT) (Stream 2)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884698",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T14:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Eintracht Frankfurt at Bayer Leverkusen",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/main.m3u8": {
+"https://admin2.formaturamaxi.com.br/beinhk.m3u8": {
 "base": "Sassuolo vs Parma - Dec 19 (8:00 AM CT)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -428,6 +322,23 @@
 "status": "upcoming",
 "stop": "",
 "title": "Parma at Sassuolo",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/millwall.m3u8": {
+"base": "Millwall vs Charlton Athletic - Dec 19 (6:30 AM CT)",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401880083",
+"feed": true,
+"label": "Live: Soccer - EFL Championship",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T12:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Charlton Athletic at Millwall",
 "verified": true
 },
 "https://admin2.formaturamaxi.com.br/nhl.m3u8": {
@@ -473,6 +384,25 @@
 "verified": true
 },
 "https://admin2.formaturamaxi.com.br/one.m3u8": {
+"base": "Bayer Leverkusen vs Frankfurt - Dec 19 (8:30 AM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Fandango"
+],
+"confidence": 98,
+"event_id": "401884698",
+"feed": true,
+"label": "Live: Soccer - Bundesliga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T14:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Eintracht Frankfurt at Bayer Leverkusen",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/plus.m3u8": {
 "base": "Watford vs Bolton Wanderers - Dec 19 (6:30 AM CT)",
 "broadcast_match": "",
 "broadcast_networks": [],
@@ -489,8 +419,27 @@
 "title": "Bolton Wanderers at Watford",
 "verified": true
 },
-"https://admin2.formaturamaxi.com.br/sky8.m3u8": {
-"base": "Bournemouth vs Coventry - Dec 19 (9:00 AM CT) (Stream 3)",
+"https://admin2.formaturamaxi.com.br/port.m3u8": {
+"base": "Middlesbrough vs Portsmouth - Dec 19 (9:00 AM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401880084",
+"feed": true,
+"label": "Live: Soccer - EFL Championship",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T15:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Portsmouth at Middlesbrough",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/sky7.m3u8": {
+"base": "Bournemouth vs Coventry - Dec 19 (9:00 AM CT)",
 "broadcast_match": "",
 "broadcast_networks": [
 "Peacock"
@@ -506,6 +455,25 @@
 "status": "upcoming",
 "stop": "",
 "title": "Coventry City at AFC Bournemouth",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/stoke.m3u8": {
+"base": "Burnley vs Stoke City - Dec 19 (9:00 AM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401880086",
+"feed": true,
+"label": "Live: Soccer - EFL Championship",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T15:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Stoke City at Burnley",
 "verified": true
 },
 "https://admin2.formaturamaxi.com.br/test.m3u8": {
@@ -525,44 +493,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Como at AC Milan",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/tsn.m3u8": {
-"base": "Bayer Leverkusen vs Frankfurt - Dec 19 (8:30 AM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fandango"
-],
-"confidence": 98,
-"event_id": "401884698",
-"feed": true,
-"label": "Live: Soccer - Bundesliga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T14:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Eintracht Frankfurt at Bayer Leverkusen",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/usa.m3u8": {
-"base": "Bournemouth vs Coventry - Dec 19 (9:00 AM CT) (Stream 2)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Peacock"
-],
-"confidence": 98,
-"event_id": "401878740",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T15:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Coventry City at AFC Bournemouth",
 "verified": true
 },
 "https://amg00451-amg00451c23-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00451-amg00451c23-amgplt0018/playlist.m3u8?ads_amagi_channel_id=1103&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB17&ads_content_genre=sports&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=51.89.194.151&ads_market=uk&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=18&ads_rtv_channel_name=dazn-ringside_uk&ads_rtv_content_id=7903&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=f934b16a-a0d2-40a5-b93d-014367d9b53f&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor": {
@@ -691,6 +621,57 @@
 },
 "https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=th8JanbPg4jxaW1i6Fkd": {
 "base": "PGA TOUR",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Golf - PGA Tour",
+"method": "verified live guide",
+"programme_start": "2026-12-19T16:00:00+00:00",
+"programme_title": "The Showdown at the Grant Thornton Invitational",
+"start": "2026-12-19T16:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T17:00:00+00:00",
+"title": "The Showdown at the Grant Thornton Invitational",
+"verified": true
+},
+"https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=MEaBssy1EtWnGKCSWbM1": {
+"base": "PGA TOUR",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": true,
+"label": "Live: Golf - PGA Tour",
+"method": "verified live guide",
+"programme_start": "2026-12-19T16:00:00+00:00",
+"programme_title": "The Showdown at the Grant Thornton Invitational",
+"start": "2026-12-19T16:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T17:00:00+00:00",
+"title": "The Showdown at the Grant Thornton Invitational",
+"verified": true
+},
+"https://jmp2.uk/stvp-GB300036IM": {
+"base": "PGA Tour",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Golf - PGA Tour",
+"method": "verified live guide",
+"programme_start": "2026-12-19T16:00:00+00:00",
+"programme_title": "The Showdown at the Grant Thornton Invitational",
+"start": "2026-12-19T16:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-19T17:00:00+00:00",
+"title": "The Showdown at the Grant Thornton Invitational",
+"verified": true
+},
+"https://jmp2.uk/stvp-KRBD3100007WB": {
+"base": "PGA Tour",
 "broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 95,
@@ -929,7 +910,7 @@
 "programme_start": "2026-12-19T09:00:00+00:00",
 "programme_title": "United Rugby Championship",
 "start": "2026-12-19T09:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-19T11:00:00+00:00",
 "title": "United Rugby Championship",
 "verified": true
@@ -963,7 +944,7 @@
 "programme_start": "2026-12-19T09:00:00+00:00",
 "programme_title": "United Rugby Championship",
 "start": "2026-12-19T09:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-19T11:00:00+00:00",
 "title": "United Rugby Championship",
 "verified": true

@@ -1,37 +1,39 @@
 {
-"http://193.47.62.59/hls/I333.m3u8": {
-"base": "[Spanish La Liga] Osasuna vs Villarreal (FAWA)",
+"http://193.47.62.59/hls/H444AA.m3u8": {
+"base": "[Dutch Eredivisie] FC Utrecht vs Heerenveen (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 98,
-"event_id": "401882760",
+"event_id": "401875510",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Soccer - Eredivisie",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-19T17:30:00+00:00",
-"status": "completed",
+"start": "2026-12-19T20:00:00+00:00",
+"status": "in_progress",
 "stop": "",
-"title": "Villarreal at Osasuna",
-"verified": false
+"title": "Heerenveen at FC Utrecht",
+"verified": true
 },
-"http://193.47.62.59/hls/I333A.m3u8": {
-"base": "[Spanish Segunda Liga] Burgos CF vs Girona (FAWA)",
+"http://193.47.62.59/hls/H444AAA.m3u8": {
+"base": "[Spanish Segunda Liga] Almeria vs Valladolid (FAWA)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"ESPN+"
+],
 "confidence": 98,
-"event_id": "401883084",
+"event_id": "401883086",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Soccer - LaLiga 2",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-19T17:30:00+00:00",
-"status": "completed",
+"start": "2026-12-19T20:00:00+00:00",
+"status": "in_progress",
 "stop": "",
-"title": "Girona at Burgos",
-"verified": false
+"title": "Real Valladolid at Almer\u00eda",
+"verified": true
 },
 "http://193.47.62.59/hls/I333AAA.m3u8": {
 "base": "[Dutch Eredivisie] Fortuna Sittard vs Sparta Rotterdam (FAWA)",
@@ -40,15 +42,15 @@
 "confidence": 98,
 "event_id": "401875508",
 "feed": true,
-"label": "Live: Soccer - Eredivisie",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-19T17:45:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Sparta Rotterdam at Fortuna Sittard",
-"verified": true
+"verified": false
 },
 "http://193.47.62.59/hls/I333AAAQ.m3u8": {
 "base": "[Portugal Primeira Liga] Alverca vs Gil Vicente (FAWA)",
@@ -57,32 +59,51 @@
 "confidence": 98,
 "event_id": "401885366",
 "feed": true,
-"label": "Live: Soccer - Primeira Liga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T18:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Gil Vicente at Alverca",
-"verified": true
-},
-"http://193.47.62.59/hls/Q999AAAAAQ.m3u8": {
-"base": "[German Bundesliga] RB Leipzig vs Borussia Dortmund (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401884699",
-"feed": true,
 "label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-19T17:30:00+00:00",
+"start": "2026-12-19T18:00:00+00:00",
 "status": "completed",
 "stop": "",
-"title": "Borussia Dortmund at RB Leipzig",
+"title": "Gil Vicente at Alverca",
 "verified": false
+},
+"http://193.47.62.59/hls/J000.m3u8": {
+"base": "[German 2 Bundesliga] Bochum vs Magdeburg (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401885014",
+"feed": true,
+"label": "Live: Soccer - 2. Bundesliga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T19:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "1. FC Magdeburg at VfL Bochum",
+"verified": true
+},
+"http://193.47.62.59/hls/J000AAAAAQ.m3u8": {
+"base": "[Italy Serie A] AS Roma vs Juventus (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401874813",
+"feed": true,
+"label": "Live: Soccer - Serie A",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T19:45:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Juventus at AS Roma",
+"verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/104700.ts": {
 "base": "DAZN 2 Spain\u24e7 HD",
@@ -519,494 +540,6 @@
 "title": "Live NFL Seahawks @ Eagles",
 "verified": true
 },
-"https://1.ftlly.com:443/espn/mono.m3u8?token=33d26c60b64e6b386476c00371a496d25fecdf38-2c-1797722134-1797704134": {
-"base": "[LaLiga] Barcelona vs Real Sociedad | ESPN AR\u2503OP3 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://1.ftlly.com:443/espn3/mono.m3u8?token=1881a599e7768102a5f9ef003e900407a47dabbf-31-1797722120-1797704120": {
-"base": "[Serie A] Roma vs Juventus | ESPN 3 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874813",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Juventus at AS Roma",
-"verified": true
-},
-"https://1.ftlly.com:443/espn3/mono.m3u8?token=f9debb3b80c72c98969707029a5c0f2dad0311e2-13-1797722120-1797704120": {
-"base": "[Serie A] Roma vs Juventus | ESPN 3 | OP3 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874813",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Juventus at AS Roma",
-"verified": true
-},
-"https://1.ftlly.com:443/espndeportes/mono.m3u8?token=152f7e7d55feec30f1448d6b8e32387372b9477f-2f-1797702333-1797684333": {
-"base": "[LaLiga] Barcelona vs Real Sociedad | ESPN Deportes  | OP3 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://10.ftlly.com:443/espn3/mono.m3u8?token=4b218bef9ee1a30ac9ee933c69d16f16e48005b9-93-1797702320-1797684320": {
-"base": "[Serie A] Roma vs Juventus | ESPN 3 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874813",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Juventus at AS Roma",
-"verified": true
-},
-"https://10.ftlly.com:443/espndeportes/mono.m3u8?token=201430d1540ddbf7dec24958e6b3251e041cef5d-aa-1797722135-1797704135": {
-"base": "[LaLiga] Barcelona vs Real Sociedad | ESPN Deportes  | OP2 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://11.ftlly.com:443/espn3/mono.m3u8?token=2165695f1d826ce935ea1155df388109540a6f99-d9-1797702320-1797684320": {
-"base": "[Serie A] Roma vs Juventus | ESPN 3 | OP2 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874813",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Juventus at AS Roma",
-"verified": true
-},
-"https://12.ftlly.com:443/espn3/mono.m3u8?token=549850b2e41e95c92897ac7a1adde8b9d9e89cd1-5a-1797722120-1797704120": {
-"base": "[Serie A] Roma vs Juventus | ESPN 3 | OP2 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874813",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Juventus at AS Roma",
-"verified": true
-},
-"https://12.ftlly.com:443/espn3/mono.m3u8?token=83ebce34d5b08ff5b03a89bb78958d1de52c7298-d5-1797702320-1797684320": {
-"base": "[Serie A] Roma vs Juventus | ESPN 3 | OP3 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874813",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Juventus at AS Roma",
-"verified": true
-},
-"https://12.ftlly.com:443/espndeportes/mono.m3u8?token=f3d71ca11e34c5202fc44d4b56d40577c95516f3-3a-1797722135-1797704135": {
-"base": "[LaLiga] Barcelona vs Real Sociedad | ESPN Deportes  | OP3 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://14.ftlly.com:443/espn/mono.m3u8?token=7e850ba03e6b3c9847f1ac30c8042a708e6b2778-47-1797702333-1797684333": {
-"base": "[LaLiga] Barcelona vs Real Sociedad | ESPN AR\u2503OP2 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://2.ftlly.com:443/espndeportes/mono.m3u8?token=24bc1d41e8f67a87de08dbde0bf3cfa3ca19e296-3f-1797722134-1797704134": {
-"base": "[LaLiga] Barcelona vs Real Sociedad | ESPN Deportes (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://4.ftlly.com:443/espn/mono.m3u8?token=4c4cb9fe53f4d4cc66ad2d285e131c261ff3b5b5-b7-1797702332-1797684332": {
-"base": "[LaLiga] Barcelona vs Real Sociedad | ESPN (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://4.ftlly.com:443/espn/mono.m3u8?token=804b0885210613feeadd1048190e4dd5cfa03f27-62-1797722134-1797704134": {
-"base": "[LaLiga] Barcelona vs Real Sociedad | ESPN (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://4.ftlly.com:443/espn3/mono.m3u8?token=b33911883055ecc83a4054842dc6e174f8e900ae-44-1797722120-1797704120": {
-"base": "[Serie A] Roma vs Juventus | ESPN 3 | HD (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874813",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Juventus at AS Roma",
-"verified": true
-},
-"https://4.ftlly.com:443/espndeportes/mono.m3u8?token=bc11a0c6ad9395d48d121a4b79606a7184e690cc-22-1797702333-1797684333": {
-"base": "[LaLiga] Barcelona vs Real Sociedad | ESPN Deportes  | OP2 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://6.ftlly.com:443/espn/mono.m3u8?token=a2c38ba86527af9dab079925aa48f679fd6dd069-27-1797722134-1797704134": {
-"base": "[LaLiga] Barcelona vs Real Sociedad | ESPN AR\u2503OP2 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://6.ftlly.com:443/espn/mono.m3u8?token=d1a71d763b87b9a90571200339be00c0381e3008-2a-1797702333-1797684333": {
-"base": "[LaLiga] Barcelona vs Real Sociedad | ESPN AR\u2503OP3 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://6.ftlly.com:443/espn3/mono.m3u8?token=58618258c854f59c55b29eb3884eb00c39422e95-ea-1797702320-1797684320": {
-"base": "[Serie A] Roma vs Juventus | ESPN 3 | HD (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874813",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Juventus at AS Roma",
-"verified": true
-},
-"https://9.ftlly.com:443/espndeportes/mono.m3u8?token=7ab5f79b9538dd5715bef68c16bd6882af5ef1ba-65-1797702333-1797684333": {
-"base": "[LaLiga] Barcelona vs Real Sociedad | ESPN Deportes (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://93.domhsd.com:443/disney19/mono.m3u8?token=24c706644ea7ef7bcb8ea179a2d9c1423754a3c6-53-1797702312-1797684312": {
-"base": "[Serie A] Roma vs Juventus 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874813",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Juventus at AS Roma",
-"verified": true
-},
-"https://93.domhsd.com:443/disney20/mono.m3u8?token=06e3530756da8087c51ac0cc223acbc075c76a72-fb-1797702312-1797684312": {
-"base": "[LaLiga] Barcelona vs Real Sociedad 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://93.domhsd.com:443/hyper1/mono.m3u8?token=4bf7b7c1d105d7a6ed95ddef1b654e725a700f89-b3-1797702313-1797684313": {
-"base": "[LaLiga 2] Almer\u00eda vs Real Valladolid 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401883086",
-"feed": true,
-"label": "Live: Soccer - LaLiga 2",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Valladolid at Almer\u00eda",
-"verified": true
-},
-"https://93.domhsd.com:443/telemundo/mono.m3u8?token=729ed02d5993f8fa4bd79f01b05f174030722554-ab-1797722109-1797704109": {
-"base": "[Serie A] Roma vs Juventus 3 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874813",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Juventus at AS Roma",
-"verified": true
-},
-"https://93.domhsd.com:443/telemundo/mono.m3u8?token=76fa3e7a122797ebd8afe827c3dc900836ed66c2-ee-1797702312-1797684312": {
-"base": "[Serie A] Roma vs Juventus 3 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874813",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Juventus at AS Roma",
-"verified": true
-},
 "https://99.envivos85x.beer:443/disney1/mono.m3u8?token=3a27fc8d779c511490b8e0fda6a1c79959d6df70-4f-1797722111-1797704111": {
 "base": "[NBA] Lakers vs Nuggets 1 (STRM85X)",
 "broadcast_match": "",
@@ -1047,204 +580,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Los Angeles Lakers at Denver Nuggets",
-"verified": true
-},
-"https://99.envivos85x.beer:443/disney18/mono.m3u8?token=142a74dd58fdd73eebe9e62d0ac9a093161d5727-1b-1797722110-1797704110": {
-"base": "[Serie A] Roma vs Juventus 1 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874813",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Juventus at AS Roma",
-"verified": true
-},
-"https://99.envivos85x.beer:443/disney18/mono.m3u8?token=345098d41832302e57baf54423488defb551760b-ff-1797702310-1797684310": {
-"base": "[Serie A] Roma vs Juventus 1 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874813",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Juventus at AS Roma",
-"verified": true
-},
-"https://99.envivos85x.beer:443/disney19/mono.m3u8?token=4fe229966546611d15ec2a22cacb4906c513ebcf-83-1797702310-1797684310": {
-"base": "[LaLiga] Barcelona vs Real Sociedad 1 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://99.envivos85x.beer:443/disney19/mono.m3u8?token=5c6f1998b7d73c3d8c24d6cbee7e17565e54b7b2-b8-1797722110-1797704110": {
-"base": "[LaLiga] Barcelona vs Real Sociedad 1 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://99.envivos85x.beer:443/espn/mono.m3u8?token=afb5b5946cbd4deb89d12989c6a8b26b66050c1f-d7-1797702310-1797684310": {
-"base": "[LaLiga] Barcelona vs Real Sociedad 4 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://99.envivos85x.beer:443/espn/mono.m3u8?token=f4bddcd00d85b09512fb9d42e03ecd4641d54abf-fb-1797722110-1797704110": {
-"base": "[LaLiga] Barcelona vs Real Sociedad 4 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://99.envivos85x.beer:443/espn1cl/mono.m3u8?token=7d6c03357bd1fbdb7b236eefba2b93435beca7de-c-1797722110-1797704110": {
-"base": "[LaLiga] Barcelona vs Real Sociedad 3 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://99.envivos85x.beer:443/espn1cl/mono.m3u8?token=b49dbf2dcee8afb80d6302d7ef6142c3ed28ad1b-5d-1797702310-1797684310": {
-"base": "[LaLiga] Barcelona vs Real Sociedad 3 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://99.envivos85x.beer:443/espn2ar/mono.m3u8?token=0e39fff619aed8d1d3718cf12951b48b8d6d8aed-19-1797702310-1797684310": {
-"base": "[LaLiga] Barcelona vs Real Sociedad 2 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://99.envivos85x.beer:443/espn2ar/mono.m3u8?token=2d428ae6f2ccde5d4dc0a8e52a26922109ec5596-fe-1797722110-1797704110": {
-"base": "[LaLiga] Barcelona vs Real Sociedad 2 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
 "verified": true
 },
 "https://99.envivos85x.beer:443/espn3/mono.m3u8?token=15dd29fcae71860e63c2ad27891b7421ddb7f143-c5-1797702311-1797684311": {
@@ -1304,25 +639,6 @@
 "title": "Seattle Seahawks at Philadelphia Eagles",
 "verified": true
 },
-"https://99.envivos85x.beer:443/espn3/mono.m3u8?token=8c66c12cce09a480d1e4ea532da8430d6dea945a-fa-1797702310-1797684310": {
-"base": "[Serie A] Roma vs Juventus 3 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874813",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Juventus at AS Roma",
-"verified": true
-},
 "https://99.envivos85x.beer:443/espn3/mono.m3u8?token=99f28425b0bba2e29da6124b5f4f3435743c2f30-a1-1797702311-1797684311": {
 "base": "[NFL] Bears vs Bills 2 (STRM85X)",
 "broadcast_match": "",
@@ -1340,25 +656,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Chicago Bears at Buffalo Bills",
-"verified": true
-},
-"https://99.envivos85x.beer:443/espn3/mono.m3u8?token=d9eaa0038609e6034645ab723e39eda4458d0d75-2a-1797722110-1797704110": {
-"base": "[Serie A] Roma vs Juventus 3 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874813",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Juventus at AS Roma",
 "verified": true
 },
 "https://99.envivos85x.beer:443/espn3cl/mono.m3u8?token=14a3357117bf4d37787c539cfdf4a0c9d7f7cf06-5a-1797702311-1797684311": {
@@ -1435,162 +732,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Seattle Seahawks at Philadelphia Eagles",
-"verified": true
-},
-"https://99.envivos85x.beer:443/espn3cl/mono.m3u8?token=cf490a713228405338303a60707aef81c8bf759d-75-1797702310-1797684310": {
-"base": "[Serie A] Roma vs Juventus 2 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874813",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Juventus at AS Roma",
-"verified": true
-},
-"https://99.envivos85x.beer:443/espn3cl/mono.m3u8?token=eea1b7c7899ff2354d75b1cb59c4c1eb44b1ef56-14-1797722110-1797704110": {
-"base": "[Serie A] Roma vs Juventus 2 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874813",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Juventus at AS Roma",
-"verified": true
-},
-"https://99.envivos85x.beer:443/espndeportes/mono.m3u8?token=3ba089d7edd779df164f023b77ddee396c0982e9-91-1797722110-1797704110": {
-"base": "[LaLiga] Barcelona vs Real Sociedad 5 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://99.envivos85x.beer:443/espndeportes/mono.m3u8?token=95137b3c6532d1fa74781e92771e564dd78203ff-eb-1797702310-1797684310": {
-"base": "[LaLiga] Barcelona vs Real Sociedad 5 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://99.envivos85x.beer:443/espnplus4/mono.m3u8?token=625f67544cc9f1855e419b9e3f5b1831c89ee538-77-1797702310-1797684310": {
-"base": "[LaLiga] Barcelona vs Real Sociedad | Es 1 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://99.envivos85x.beer:443/espnplus4/mono.m3u8?token=92c331d4855fed427f95000a91431b1d6306d201-99-1797722110-1797704110": {
-"base": "[LaLiga] Barcelona vs Real Sociedad | Es 1 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://99.envivos85x.beer:443/hyper1/mono.m3u8?token=b3040384e9273b4d7179301e04ac09a1330c1453-8-1797702311-1797684311": {
-"base": "[LaLiga 2] Almer\u00eda vs Real Valladolid 1 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401883086",
-"feed": true,
-"label": "Live: Soccer - LaLiga 2",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Valladolid at Almer\u00eda",
-"verified": true
-},
-"https://99.envivos85x.beer:443/hyper1/mono.m3u8?token=cf8989c623d323f213eb94b1dbaeb7676676c125-3b-1797722110-1797704110": {
-"base": "[LaLiga 2] Almer\u00eda vs Real Valladolid 1 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401883086",
-"feed": true,
-"label": "Live: Soccer - LaLiga 2",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Valladolid at Almer\u00eda",
 "verified": true
 },
 "https://99.envivos85x.beer:443/nba2/mono.m3u8?token=4916d8800e071b4fe29cf5b16fe7a8aea4912016-b1-1797702311-1797684311": {
@@ -1713,44 +854,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Los Angeles Lakers at Denver Nuggets",
-"verified": true
-},
-"https://99.envivos85x.beer:443/telemundo/mono.m3u8?token=14cf9cfd1b19e4667779a571be4b95e164f21f31-e3-1797722110-1797704110": {
-"base": "[Serie A] Roma vs Juventus 4 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874813",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Juventus at AS Roma",
-"verified": true
-},
-"https://99.envivos85x.beer:443/telemundo/mono.m3u8?token=722c7fa2236e8a9270cad29e0b2dbf37139ce2e8-21-1797702310-1797684310": {
-"base": "[Serie A] Roma vs Juventus 4 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874813",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Juventus at AS Roma",
 "verified": true
 },
 "https://admin.formaturamaxi.com.br/nba.m3u8": {
@@ -2013,25 +1116,24 @@
 "title": "Boxing: Haney vs Garcia",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62922/load-playlist": {
-"base": "[NHL] New Jersey Devils vs Boston Bruins (iSTRMEAST)",
+"https://candyshop.st/live3/tv401882762/index.m3u8?st=ghgID7Na0vihtbmg3B3Rjg&e=1797719406": {
+"base": "[La Liga] Real Sociedad vs Barcelona | English (STRMGATE)",
 "broadcast_match": "",
 "broadcast_networks": [
-"ESPN+",
-"MSGSN",
-"NESN"
+"ESPN Deportes",
+"ESPN+"
 ],
 "confidence": 98,
-"event_id": "401892961",
+"event_id": "401882762",
 "feed": true,
-"label": "Live: Hockey - NHL",
+"label": "Live: Soccer - LaLiga",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-19T17:00:00+00:00",
+"start": "2026-12-19T20:00:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "Boston Bruins at New Jersey Devils",
+"title": "Real Sociedad at Barcelona",
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/62933/load-playlist": {
@@ -2054,62 +1156,233 @@
 "title": "Calgary Flames at Florida Panthers",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62937/load-playlist": {
-"base": "[NCAA Men] UMass vs Stonehill (iSTRMEAST)",
+"https://chatgpt.hereisman.net/playlist/62938/load-playlist": {
+"base": "[NCAA Men] Maryland vs South Carolina (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401916301",
+"feed": true,
+"label": "Sports - Completed Events",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T18:00:00+00:00",
+"status": "completed",
+"stop": "",
+"title": "South Carolina Gamecocks at Maryland Terrapins",
+"verified": false
+},
+"https://chatgpt.hereisman.net/playlist/62942/load-playlist": {
+"base": "[HD] Penn St Nittany Lions vs Lafayette College Leopards \u2014 In Progress (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
-"ESPN+"
+"Peacock"
 ],
 "confidence": 98,
-"event_id": "401911059",
+"event_id": "401917174",
 "feed": true,
 "label": "Live: Basketball - College Basketball",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-19T18:00:00+00:00",
+"start": "2026-12-19T19:30:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "Stonehill Skyhawks at Massachusetts Minutemen",
+"title": "Lafayette Leopards at Penn State Nittany Lions",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/62938/load-playlist": {
-"base": "[NCAA Men] Maryland vs South Carolina (iSTRMEAST)",
+"https://chatgpt.hereisman.net/playlist/62943/load-playlist": {
+"base": "[HD] Texas State Bobcats vs Texas Southern Tigers \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net"
+],
+"confidence": 98,
+"event_id": "401929203",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T19:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Texas Southern Tigers at Texas State Bobcats",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62944/load-playlist": {
+"base": "[HD] AS Roma vs Juventus \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401874813",
+"feed": true,
+"label": "Live: Soccer - Serie A",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T19:45:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Juventus at AS Roma",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62946/load-playlist": {
+"base": "[HD] Butler Bulldogs vs Georgia Tech Yellow Jackets \u2014 2:00 PM CT Dec 19 (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
 "FS1"
 ],
 "confidence": 98,
-"event_id": "401916301",
+"event_id": "401902286",
 "feed": true,
 "label": "Live: Basketball - College Basketball",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-19T18:00:00+00:00",
+"start": "2026-12-19T20:00:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "South Carolina Gamecocks at Maryland Terrapins",
+"title": "Georgia Tech Yellow Jackets at Butler Bulldogs",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62947/load-playlist": {
+"base": "[HD] Mississippi State Bulldogs vs VCU Rams \u2014 2:00 PM CT Dec 19 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"SECN+"
+],
+"confidence": 98,
+"event_id": "401920207",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T20:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "VCU Rams at Mississippi State Bulldogs",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62948/load-playlist": {
+"base": "[HD] FC Barcelona vs Real Sociedad \u2014 2:00 PM CT Dec 19 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN Deportes",
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882762",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T20:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Real Sociedad at Barcelona",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62950/load-playlist": {
+"base": "[HD] Edmonton Oilers vs Utah Mammoth \u2014 2:30 PM CT Dec 19 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"Utah 16",
+"Mammoth+"
+],
+"confidence": 98,
+"event_id": "401892963",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T20:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Utah Mammoth at Edmonton Oilers",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62953/load-playlist": {
+"base": "[HD] Western Carolina Catamounts vs Kennesaw State Owls \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401928001",
+"feed": true,
+"label": "Live: Basketball - Women's College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T19:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Kennesaw State Owls at Western Carolina Catamounts",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62954/load-playlist": {
+"base": "[HD] Kentucky Wildcats vs North Carolina Tar Heels \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"CBS"
+],
+"confidence": 98,
+"event_id": "401912714",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T19:45:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Kentucky Wildcats at North Carolina Tar Heels",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/62955/load-playlist": {
+"base": "[HD] Wake Forest Demon Deacons vs West Virginia Mountaineers \u2014 2:45 PM CT Dec 19 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN2"
+],
+"confidence": 98,
+"event_id": "401909735",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-19T20:45:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "West Virginia Mountaineers at Wake Forest Demon Deacons",
 "verified": true
 },
 "https://dbrb49pjoymg4.cloudfront.net/10001/99951383/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951383&ads.xumo_streamId=99951383&ads.channelId=99951383&ads.channelName=NBAFASTChannel&ads.caid=NBAFASTChannel&ads.csid=xumo_web_NBAFASTChannel_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4185&ads.xumo_contentName=NBAFASTChannel&ads.xumo_providerId=4185&ads.xumo_providerName=NBAFASTChannel&ads.asnw=&ads.xumo_channelName=NBAFASTChannel&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=4d28a532-ec1e-4f10-ba91-d926c78e14b0&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo": {
 "base": "The NBA Channel",
 "broadcast_match": "",
 "broadcast_networks": [
-"NBA TV",
-"CHSN"
+"NBA TV"
 ],
 "confidence": 98,
-"event_id": "401932977",
+"event_id": "401932979",
 "feed": false,
 "label": "Live: Basketball - G League",
 "method": "schedule + guide",
-"programme_start": "2026-12-19T17:30:00+00:00",
-"programme_title": "NBA G League Basketball: Winter Showcase: Sioux Falls Skyforce vs. Windy City Bulls",
-"start": "2026-12-19T17:30:00+00:00",
+"programme_start": "2026-12-19T20:00:00+00:00",
+"programme_title": "NBA G League Basketball: Winter Showcase: Osceola Magic vs. Maine Celtics",
+"start": "2026-12-19T20:00:00+00:00",
 "status": "in_progress",
-"stop": "2026-12-19T20:00:00+00:00",
-"title": "NBA G League Basketball: Winter Showcase: Sioux Falls Skyforce vs. Windy City Bulls",
+"stop": "2026-12-19T22:30:00+00:00",
+"title": "NBA G League Basketball: Winter Showcase: Osceola Magic vs. Maine Celtics",
 "verified": true
 },
 "https://dbrb49pjoymg4.cloudfront.net/10001/99951594/hls/swacbbb.m3u8?&ads.xumo_channelId=99951594&ads.xumo_streamId=99951594&ads.channelId=99951594&ads.channelName=TripleBSWACTV&ads.caid=TripleBSWACTV&ads.csid=xumo_web_TripleBSWACTV_ssai&ads.genre=Sports,Sport,SE,SN&ads._fw_content_genre=Sports,Sport,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4535&ads.xumo_contentName=TripleBSWACTV&ads.xumo_providerId=4535&ads.xumo_providerName=TripleBSWACTV&ads.asnw=&ads.xumo_channelName=TripleBSWACTV&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=ce45edf7-92f7-4b6b-acf7-ebdb7e6d64c2&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo": {
@@ -2129,177 +1402,6 @@
 "status": "in_progress",
 "stop": "2026-12-19T21:00:00+00:00",
 "title": "LIVE SWAC Women's Basketball: Oral Roberts vs Texas Southern",
-"verified": true
-},
-"https://edge2.candyshop.st/live3/tv401882760/index.m3u8?st=3vxJuoP5uYkbWrTSEI4WBQ&e=1797710412": {
-"base": "[La Liga] Villarreal vs Osasuna | English (STRMGATE)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401882760",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T17:30:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Villarreal at Osasuna",
-"verified": false
-},
-"https://edge2.candyshop.st/live3/tv401884699/index.m3u8?st=ZvesNsc87EGLqjFuaPC-9g&e=1797710413": {
-"base": "[Bundesliga] Borussia Dortmund vs RB Leipzig | English (STRMGATE)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401884699",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T17:30:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Borussia Dortmund at RB Leipzig",
-"verified": false
-},
-"https://khala.futvivosk.com/global/disney19/index.m3u8?token=71864c675cd8ce15a9d8128a1e2820d2ac0cf944-c6-1797750011-1797696011": {
-"base": "[Serie A] Roma vs Juventus | Disney+ (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874813",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Juventus at AS Roma",
-"verified": true
-},
-"https://khala.futvivosk.com/global/disney19/index.m3u8?token=cd7d09845ede6ea1e076839ac4807e24e210b31e-f6-1797730215-1797676215": {
-"base": "[Serie A] Roma vs Juventus | Disney+ (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874813",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Juventus at AS Roma",
-"verified": true
-},
-"https://khala.futvivosk.com/global/disney20/index.m3u8?token=59415dc2c604e5786c078419637cc6ca81384d0c-29-1797750051-1797696051": {
-"base": "[LaLiga] Barcelona vs Real Sociedad | Disney+ (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://khala.futvivosk.com/global/disney20/index.m3u8?token=b17aa738b539f5391c3b880976026eec95377bdb-4a-1797730247-1797676247": {
-"base": "[LaLiga] Barcelona vs Real Sociedad | Disney+ (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://khala.futvivosk.com/global/espn/index.m3u8?token=3e1193725cf9ae89a35b8cef1836c9fc617f6313-d8-1797730248-1797676248": {
-"base": "[LaLiga] Barcelona vs Real Sociedad | ESPN (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://khala.futvivosk.com/global/espn/index.m3u8?token=9f504b76cf3995726bb32fcdf8152d285b18f1b8-ba-1797750052-1797696052": {
-"base": "[LaLiga] Barcelona vs Real Sociedad | ESPN (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://khala.futvivosk.com/global/espn3/index.m3u8?token=0ab7ceb3c9cdd64c3ed4f060528ee10f37530a13-5b-1797730216-1797676216": {
-"base": "[Serie A] Roma vs Juventus | ESPN 3 (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874813",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Juventus at AS Roma",
 "verified": true
 },
 "https://khala.futvivosk.com/global/espn3/index.m3u8?token=22d330858e6fb59f6b66d84cf2b2b8cad0266d5b-8d-1797730269-1797676269": {
@@ -2376,105 +1478,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Seattle Seahawks at Philadelphia Eagles",
-"verified": true
-},
-"https://khala.futvivosk.com/global/espn3/index.m3u8?token=dd0213ee12ef15d8863204065c9e31e2cd039880-10-1797750012-1797696012": {
-"base": "[Serie A] Roma vs Juventus | ESPN 3 (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874813",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Juventus at AS Roma",
-"verified": true
-},
-"https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=4b4be859366ee55901274f141bb6db53979b35e8-3c-1797750053-1797696053": {
-"base": "[LaLiga] Barcelona vs Real Sociedad | ESPN Deportes (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=dfe416af35d430ffa9c4421821a3e940cf7b1f0d-e6-1797730249-1797676249": {
-"base": "[LaLiga] Barcelona vs Real Sociedad | ESPN Deportes (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://khala.futvivosk.com/global/espnplus1/index.m3u8?token=0369eec9b8c923383a851b5af21ac6239b25fcf1-2d-1797730250-1797676250": {
-"base": "[LaLiga] Barcelona vs Real Sociedad | ESPN+ (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://khala.futvivosk.com/global/espnplus1/index.m3u8?token=bba1b49dabb04d4721984c56787779796dcce4c6-93-1797750053-1797696053": {
-"base": "[LaLiga] Barcelona vs Real Sociedad | ESPN+ (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
 "verified": true
 },
 "https://khala.futvivosk.com/global/nba1/index.m3u8?token=88049fc270a0ad20d1f443101f2a24cb3163ea1b-35-1797750095-1797696095": {
@@ -2641,65 +1644,6 @@
 "title": "Los Angeles Lakers at Denver Nuggets",
 "verified": true
 },
-"https://khala.futvivosk.com:443/disney20/mono.m3u8?token=13eb82a0b12b858d448894ee4ebd4c7ba402ff30-3b-1797722109-1797704109": {
-"base": "[LaLiga] Barcelona vs Real Sociedad 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://khala.futvivosk.com:443/espn/mono.m3u8?token=2cf7ae6d0d7a030e5c216f7e75735769de1f051a-e6-1797702312-1797684312": {
-"base": "[LaLiga] Barcelona vs Real Sociedad 3 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://khala.futvivosk.com:443/espn3/mono.m3u8?token=670ff0cf0ff8a1949ae811448f8b9eb0209d8c26-ee-1797702312-1797684312": {
-"base": "[Serie A] Roma vs Juventus 2 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874813",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Juventus at AS Roma",
-"verified": true
-},
 "https://khala.futvivosk.com:443/espn3/mono.m3u8?token=9b104499e8c53ea31617be7ed0277c690221b24d-3d-1797702314-1797684314": {
 "base": "[NFL] Bears vs Bills 1 (STP)",
 "broadcast_match": "",
@@ -2717,66 +1661,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Chicago Bears at Buffalo Bills",
-"verified": true
-},
-"https://khala.futvivosk.com:443/espndeportes/mono.m3u8?token=acf6fab73ef7f75d0398b0c2535352fbbd9dc46b-f4-1797722109-1797704109": {
-"base": "[LaLiga] Barcelona vs Real Sociedad 4 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://khala.futvivosk.com:443/espnplus1/mono.m3u8?token=0900ac7c388c6692e78803ff911d0cb4c70d79d0-44-1797702312-1797684312": {
-"base": "[LaLiga] Barcelona vs Real Sociedad 2 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://khala.futvivosk.com:443/espnplus1/mono.m3u8?token=0ef65eac5cba34b264ed165a1e3bc3e169526458-6d-1797722109-1797704109": {
-"base": "[LaLiga] Barcelona vs Real Sociedad 2 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
 "verified": true
 },
 "https://khala.futvivosk.com:443/nba2/mono.m3u8?token=6faca3682e1a74701efdaeb3aa5e2b3f4f22fa85-7f-1797722110-1797704110": {
@@ -2858,103 +1742,44 @@
 "title": "Calgary Flames at Florida Panthers",
 "verified": true
 },
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/1bef3329-2934-49d3-b1ea-212a7a5ba709/master.m3u8": {
-"base": "[NHL Hockey] New Jersey Devils vs Boston Bruins (FAWA)",
+"https://pl.playlist6.space/playlist/62950/simplefuturetower92/caxi": {
+"base": "[HD] Edmonton Oilers vs Utah Mammoth \u2014 2:30 PM CT Dec 19 (Source 2)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+",
-"MSGSN",
-"NESN"
+"Utah 16",
+"Mammoth+"
 ],
 "confidence": 98,
-"event_id": "401892961",
+"event_id": "401892963",
 "feed": true,
 "label": "Live: Hockey - NHL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-19T17:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Boston Bruins at New Jersey Devils",
-"verified": true
-},
-"https://node-c899cd92.mlb9.com/6b2736a8.ce02d9a5i5c3b601d.1f7eb.fef5f078/free.live.sportsnet/master.m3u8": {
-"base": "[NHL] Calgary Flames vs Florida Panthers (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Scripps Sports",
-"NHL Net"
-],
-"confidence": 98,
-"event_id": "401892962",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T18:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Calgary Flames at Florida Panthers",
-"verified": true
-},
-"https://razen.futvivosk.com:443/disney19/mono.m3u8?token=73a3cd5888186520dbd45b07747e9cdca4862b5a-f6-1797722108-1797704108": {
-"base": "[Serie A] Roma vs Juventus 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874813",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T19:45:00+00:00",
+"start": "2026-12-19T20:30:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Juventus at AS Roma",
+"title": "Utah Mammoth at Edmonton Oilers",
 "verified": true
 },
-"https://razen.futvivosk.com:443/espn/mono.m3u8?token=779261385344a6f94d7925d735377ad3c2cbef61-b0-1797722109-1797704109": {
-"base": "[LaLiga] Barcelona vs Real Sociedad 3 (STP)",
+"https://pl.playlist6.space/playlist/62955/simplefuturetower92/caxi": {
+"base": "[HD] Wake Forest Demon Deacons vs West Virginia Mountaineers \u2014 2:45 PM CT Dec 19 (Source 2)",
 "broadcast_match": "",
 "broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
+"ESPN2"
 ],
 "confidence": 98,
-"event_id": "401882762",
+"event_id": "401909735",
 "feed": true,
-"label": "Live: Soccer - LaLiga",
+"label": "Live: Basketball - College Basketball",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
+"start": "2026-12-19T20:45:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Real Sociedad at Barcelona",
-"verified": true
-},
-"https://razen.futvivosk.com:443/espn3/mono.m3u8?token=0000aceb35168c8589a1b941a7c6b44466c09017-a8-1797722109-1797704109": {
-"base": "[Serie A] Roma vs Juventus 2 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874813",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Juventus at AS Roma",
+"title": "West Virginia Mountaineers at Wake Forest Demon Deacons",
 "verified": true
 },
 "https://razen.futvivosk.com:443/espn3/mono.m3u8?token=74b0fbd31b4a4f376327efd8a8268eb71ae0e2ce-b4-1797722110-1797704110": {
@@ -3012,26 +1837,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Seattle Seahawks at Philadelphia Eagles",
-"verified": true
-},
-"https://razen.futvivosk.com:443/espndeportes/mono.m3u8?token=641248d752177d7b8c243bedc2ae835aed66798a-ba-1797702312-1797684312": {
-"base": "[LaLiga] Barcelona vs Real Sociedad 4 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882762",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-19T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Sociedad at Barcelona",
 "verified": true
 },
 "https://razen.futvivosk.com:443/nba3/mono.m3u8?token=cc7833f68d7fe4aa2f3eef55fb6a597a4f0fdad8-c7-1797702314-1797684314": {
@@ -3238,7 +2043,7 @@
 "programme_start": "2026-12-19T19:30:00+00:00",
 "programme_title": "Roma vs. Juventus",
 "start": "2026-12-19T19:45:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-19T21:45:00+00:00",
 "title": "Roma vs. Juventus",
 "verified": true
@@ -3599,7 +2404,7 @@
 "programme_start": "2026-12-19T19:30:00+00:00",
 "programme_title": "Roma vs. Juventus",
 "start": "2026-12-19T19:45:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-19T21:45:00+00:00",
 "title": "Roma vs. Juventus",
 "verified": true

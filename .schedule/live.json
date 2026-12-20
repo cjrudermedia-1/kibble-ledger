@@ -1,4 +1,45 @@
 {
+"http://193.47.62.48/hls/UYYYAAAQQ.m3u8": {
+"base": "Toronto Raptors vs Houston Rockets - CH 1 [3:30 PM CT]",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910150",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T20:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Houston Rockets at Toronto Raptors",
+"verified": true
+},
+"http://193.47.62.48/hls/UYYYAAAQQA.m3u8": {
+"base": "Memphis Grizzlies vs Phoenix Suns - CH 1 [4:00 PM CT]",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"Suns Live",
+"Arizona's Family 3TV",
+"DAZN MEM"
+],
+"confidence": 98,
+"event_id": "401910151",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T21:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Phoenix Suns at Memphis Grizzlies",
+"verified": true
+},
 "http://193.47.62.50/hls/I666Q.m3u8": {
 "base": "[Portugal Primeira Liga] Estrela vs Maritimo (FAWA)",
 "broadcast_match": "",
@@ -6,15 +47,15 @@
 "confidence": 98,
 "event_id": "401885365",
 "feed": true,
-"label": "Live: Soccer - Primeira Liga",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-20T18:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Maritimo at Estrela",
-"verified": true
+"verified": false
 },
 "http://193.47.62.50/hls/L777AAAAQQ.m3u8": {
 "base": "[Spanish Segunda Liga] Gijon vs Leganes (FAWA)",
@@ -23,54 +64,32 @@
 "confidence": 98,
 "event_id": "401883081",
 "feed": true,
-"label": "Live: Soccer - LaLiga 2",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-20T17:30:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Legan\u00e9s at Sporting Gij\u00f3n",
-"verified": true
-},
-"http://193.47.62.50/hls/L777AAAAQQQQAQ.m3u8": {
-"base": "[Spanish La Liga] Alaves vs Elche 1 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882766",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T17:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Elche at Alav\u00e9s",
-"verified": true
+"verified": false
 },
 "http://193.47.62.50/hls/L777AAAAQQQQAQQ.m3u8": {
 "base": "[Spanish La Liga] Getafe vs Levante 1 (FAWA)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401882761",
 "feed": true,
-"label": "Live: Soccer - LaLiga",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-20T17:30:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Levante at Getafe",
-"verified": true
+"verified": false
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/102248.ts": {
 "base": "SKY Sport 2 NZ\u24e7",
@@ -180,7 +199,7 @@
 "programme_start": "2026-12-20T20:00:00+00:00",
 "programme_title": "LALIGA EA SPORTS (T26/27): RC Deportivo - Real Madrid",
 "start": "2026-12-20T20:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-20T22:00:00+00:00",
 "title": "LALIGA EA SPORTS (T26/27): RC Deportivo - Real Madrid",
 "verified": true
@@ -200,28 +219,9 @@
 "programme_start": "2026-12-20T20:00:00+00:00",
 "programme_title": "LALIGA EA SPORTS (T26/27): RC Deportivo - Real Madrid",
 "start": "2026-12-20T20:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-20T22:00:00+00:00",
 "title": "LALIGA EA SPORTS (T26/27): RC Deportivo - Real Madrid",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/104712.ts": {
-"base": "DAZN LaLiga 2 Spain\u24e7 FHD",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882761",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T17:30:00+00:00",
-"programme_title": "LALIGA EA SPORTS (T26/27): Getafe CF - Levante UD",
-"start": "2026-12-20T17:30:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-20T19:30:00+00:00",
-"title": "LALIGA EA SPORTS (T26/27): Getafe CF - Levante UD",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/104713.ts": {
@@ -239,7 +239,7 @@
 "programme_start": "2026-12-20T20:00:00+00:00",
 "programme_title": "LALIGA EA SPORTS (T26/27): RC Deportivo - Real Madrid",
 "start": "2026-12-20T20:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-20T22:00:00+00:00",
 "title": "LALIGA EA SPORTS (T26/27): RC Deportivo - Real Madrid",
 "verified": true
@@ -557,7 +557,7 @@
 "programme_start": "2026-12-20T20:00:00+00:00",
 "programme_title": "Washington Wizards @ Brooklyn Nets",
 "start": "2026-12-20T20:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-20T23:30:00+00:00",
 "title": "Washington Wizards @ Brooklyn Nets",
 "verified": true
@@ -790,23 +790,6 @@
 "confidence": 95,
 "event_id": "",
 "feed": false,
-"label": "Live: Football - NFL",
-"method": "verified live guide",
-"programme_start": "2026-12-21T04:30:00+00:00",
-"programme_title": "NFL GameDay Final",
-"start": "2026-12-21T04:30:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-21T05:30:00+00:00",
-"title": "NFL GameDay Final",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/63360.ts": {
-"base": "NFL Network (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": true,
 "label": "Live: Football - NFL",
 "method": "verified live guide",
 "programme_start": "2026-12-21T04:30:00+00:00",
@@ -1371,140 +1354,23 @@
 "title": "Live NFL Browns @ Giants",
 "verified": true
 },
-"https://1.ftlly.com:443/dsports/mono.m3u8?token=931f8f77a13ec46c2985e77919165a8a4269f7e0-25-1797788727-1797770727": {
-"base": "[LaLiga] Deportivo La Coru\u00f1a vs Real Madrid | DSports | OP2 (TVF90)",
+"https://93.domhsd.com:443/espn7/mono.m3u8?token=5a660a3bccdca7536673d9955075c850ca9f7de9-43-1797808508-1797790508": {
+"base": "[NFL] Jets vs Cardinals 1 (STP)",
 "broadcast_match": "",
 "broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
+"Fox"
 ],
 "confidence": 98,
-"event_id": "401882763",
+"event_id": "401873135",
 "feed": true,
-"label": "Live: Soccer - LaLiga",
+"label": "Live: Football - NFL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-20T20:00:00+00:00",
+"start": "2026-12-20T21:05:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Real Madrid at Deportivo",
-"verified": true
-},
-"https://12.ftlly.com:443/dsports/mono.m3u8?token=8febd27c7d3dc65d7c5b18aae51c11f8ffb48400-fc-1797788727-1797770727": {
-"base": "[LaLiga] Deportivo La Coru\u00f1a vs Real Madrid | DSports | OP3 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882763",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Madrid at Deportivo",
-"verified": true
-},
-"https://2.ftlly.com:443/espn3/mono.m3u8?token=7a8fd2d0b673ecad017b1626dcfff91d4329923b-46-1797788716-1797770716": {
-"base": "[Serie A] Atalanta vs Napoli | ESPN 3 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874777",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Napoli at Atalanta",
-"verified": true
-},
-"https://3.ftlly.com:443/espn3/mono.m3u8?token=fff86da33ae0a7c7edb57640bd3ada90b82db3a9-11-1797788717-1797770717": {
-"base": "[Serie A] Atalanta vs Napoli | ESPN 3 | HD (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874777",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Napoli at Atalanta",
-"verified": true
-},
-"https://4.ftlly.com:443/dsports/mono.m3u8?token=1cc9d7d3ba386d937a86f3283775b520bd89c567-3a-1797788726-1797770726": {
-"base": "[LaLiga] Deportivo La Coru\u00f1a vs Real Madrid | DSports (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882763",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Madrid at Deportivo",
-"verified": true
-},
-"https://4.ftlly.com:443/espn3/mono.m3u8?token=631deb7b82ec46a039901d0f99ef5a1c70a460ca-db-1797788717-1797770717": {
-"base": "[Serie A] Atalanta vs Napoli | ESPN 3 | OP2 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874777",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Napoli at Atalanta",
-"verified": true
-},
-"https://5.ftlly.com:443/espn3/mono.m3u8?token=053a85ba09852ba7d81055ef2c7b124e8c991e69-24-1797788717-1797770717": {
-"base": "[Serie A] Atalanta vs Napoli | ESPN 3 | OP3 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874777",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Napoli at Atalanta",
+"title": "New York Jets at Arizona Cardinals",
 "verified": true
 },
 "https://93.domhsd.com:443/espn7/mono.m3u8?token=e15591a9245909ae3b9c94413db665ba0cb36c7a-e0-1797788714-1797770714": {
@@ -1526,105 +1392,26 @@
 "title": "New York Jets at Arizona Cardinals",
 "verified": true
 },
-"https://93.domhsd.com:443/espnplus2/mono.m3u8?token=da8c89f0cf94b55ca403a6ef4adb9b26433b6ef4-b2-1797788713-1797770713": {
-"base": "[LaLiga] Deportivo La Coru\u00f1a vs Real Madrid 3 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882763",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Madrid at Deportivo",
-"verified": true
-},
-"https://93.domhsd.com:443/laligahypermotion/mono.m3u8?token=55f86ac446d5a0ce0149b56bd4df2128b0566fca-4a-1797788713-1797770713": {
-"base": "[LaLiga 2] CD Castellon vs Granada 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882286",
-"feed": true,
-"label": "Live: Soccer - LaLiga 2",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Granada at Castell\u00f3n",
-"verified": true
-},
-"https://99.envivos85x.beer:443/disney18/mono.m3u8?token=5f00be062023736a48efec733d6eba5e9c0b9c43-29-1797788710-1797770710": {
-"base": "[Serie A] Atalanta vs Napoli 1 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874777",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Napoli at Atalanta",
-"verified": true
-},
-"https://99.envivos85x.beer:443/dsportsar/mono.m3u8?token=6a71e0fc120eaaf99988e41ec818c4b370bbd1e7-35-1797788711-1797770711": {
-"base": "[LaLiga] Deportivo La Coru\u00f1a vs Real Madrid 4 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882763",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Madrid at Deportivo",
-"verified": true
-},
-"https://99.envivos85x.beer:443/dsportscl/mono.m3u8?token=9c60d0de29a3522c5e0b753c0ac6afc622fe0c43-cf-1797788711-1797770711": {
-"base": "[LaLiga] Deportivo La Coru\u00f1a vs Real Madrid 3 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882763",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Madrid at Deportivo",
-"verified": true
-},
 "https://99.envivos85x.beer:443/espn2/mono.m3u8?token=31b6b2f319fd6b27b23ea955a01bad88e86aba1e-8e-1797788712-1797770712": {
+"base": "[NFL] Lions vs Vikings 3 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC"
+],
+"confidence": 98,
+"event_id": "401873138",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Detroit Lions at Minnesota Vikings",
+"verified": true
+},
+"https://99.envivos85x.beer:443/espn2/mono.m3u8?token=70aaeb7e1cbe3bcdf67ef9e018b595d514f1fddb-d3-1797808509-1797790509": {
 "base": "[NFL] Lions vs Vikings 3 (STRM85X)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -1662,6 +1449,44 @@
 "title": "Detroit Lions at Minnesota Vikings",
 "verified": true
 },
+"https://99.envivos85x.beer:443/espn2ar/mono.m3u8?token=fca6c2a066d0363b719eb1d589c89580967272a8-e2-1797808509-1797790509": {
+"base": "[NFL] Lions vs Vikings 2 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC"
+],
+"confidence": 98,
+"event_id": "401873138",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Detroit Lions at Minnesota Vikings",
+"verified": true
+},
+"https://99.envivos85x.beer:443/espn2cl/mono.m3u8?token=c99699250b4c344030a992aea3adf5ac853ee323-37-1797808509-1797790509": {
+"base": "[NFL] Lions vs Vikings 1 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC"
+],
+"confidence": 98,
+"event_id": "401873138",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Detroit Lions at Minnesota Vikings",
+"verified": true
+},
 "https://99.envivos85x.beer:443/espn2cl/mono.m3u8?token=f5aade2285d1abb57585a726b888e7d54f9cfa08-9d-1797788712-1797770712": {
 "base": "[NFL] Lions vs Vikings 1 (STRM85X)",
 "broadcast_match": "",
@@ -1681,45 +1506,26 @@
 "title": "Detroit Lions at Minnesota Vikings",
 "verified": true
 },
-"https://99.envivos85x.beer:443/espn3/mono.m3u8?token=01a00e39ab5333753c16d2d9cd09b055576a78b9-8c-1797788710-1797770710": {
-"base": "[Serie A] Atalanta vs Napoli 3 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874777",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Napoli at Atalanta",
-"verified": true
-},
-"https://99.envivos85x.beer:443/espn3cl/mono.m3u8?token=85b3f59dfabc2150f14761e5a2be4e599c596fed-7-1797788710-1797770710": {
-"base": "[Serie A] Atalanta vs Napoli 2 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401874777",
-"feed": true,
-"label": "Live: Soccer - Serie A",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Napoli at Atalanta",
-"verified": true
-},
 "https://99.envivos85x.beer:443/espn5/mono.m3u8?token=355476c302117325729efecf1f885e468452fc0e-30-1797788711-1797770711": {
+"base": "[NFL] Cowboys vs Rams 2 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"CBS"
+],
+"confidence": 98,
+"event_id": "401873136",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T21:25:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Dallas Cowboys at Los Angeles Rams",
+"verified": true
+},
+"https://99.envivos85x.beer:443/espn5/mono.m3u8?token=add2d1cc2b8ff124caed4635fe09a3470bc702e0-24-1797808509-1797790509": {
 "base": "[NFL] Cowboys vs Rams 2 (STRM85X)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -1757,7 +1563,26 @@
 "title": "Dallas Cowboys at Los Angeles Rams",
 "verified": true
 },
-"https://99.envivos85x.beer:443/espn7/mono.m3u8?token=eb8d9f186fa9d95d673e33238c335ba63fcd21f7-94-1797788711-1797770711": {
+"https://99.envivos85x.beer:443/espn5cl/mono.m3u8?token=fe35cca118f565c7e58bd29b63a4b56f9ed7bd25-3d-1797808509-1797790509": {
+"base": "[NFL] Cowboys vs Rams 1 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"CBS"
+],
+"confidence": 98,
+"event_id": "401873136",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T21:25:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Dallas Cowboys at Los Angeles Rams",
+"verified": true
+},
+"https://99.envivos85x.beer:443/espn7/mono.m3u8?token=73ad10704c48d2beb232a58fe121c1ace543708e-ef-1797808509-1797790509": {
 "base": "[NFL] Jets vs Cardinals 1 (STRM85X)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -1776,44 +1601,23 @@
 "title": "New York Jets at Arizona Cardinals",
 "verified": true
 },
-"https://99.envivos85x.beer:443/espndeportes/mono.m3u8?token=c117c693f54acb5ab152bd3eb432fe68c781d7ac-5f-1797788711-1797770711": {
-"base": "[LaLiga] Deportivo La Coru\u00f1a vs Real Madrid 5 (STRM85X)",
+"https://99.envivos85x.beer:443/espn7/mono.m3u8?token=eb8d9f186fa9d95d673e33238c335ba63fcd21f7-94-1797788711-1797770711": {
+"base": "[NFL] Jets vs Cardinals 1 (STRM85X)",
 "broadcast_match": "",
 "broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
+"Fox"
 ],
 "confidence": 98,
-"event_id": "401882763",
+"event_id": "401873135",
 "feed": true,
-"label": "Live: Soccer - LaLiga",
+"label": "Live: Football - NFL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-20T20:00:00+00:00",
+"start": "2026-12-20T21:05:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Real Madrid at Deportivo",
-"verified": true
-},
-"https://99.envivos85x.beer:443/espnplus5/mono.m3u8?token=778d2c5c53a849412f7a7ef302cb51216c41b241-6e-1797788711-1797770711": {
-"base": "[LaLiga] Deportivo La Coru\u00f1a vs Real Madrid 2 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882763",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Madrid at Deportivo",
+"title": "New York Jets at Arizona Cardinals",
 "verified": true
 },
 "https://99.envivos85x.beer:443/foxone6/mono.m3u8?token=3ef10b1c955cf28a661770d2191d9fbb30befd04-a0-1797788711-1797770711": {
@@ -1835,44 +1639,44 @@
 "title": "Denver Broncos at Las Vegas Raiders",
 "verified": true
 },
-"https://99.envivos85x.beer:443/hyper1/mono.m3u8?token=d558f07a7bbc9ca435e7e02d1d43fabdaa0d7145-23-1797788711-1797770711": {
-"base": "[LaLiga 2] CD Castellon vs Granada 1 (STRM85X)",
+"https://99.envivos85x.beer:443/foxone6/mono.m3u8?token=7f3e00d8de50a9ed8fc658fc305345103b8b8547-bb-1797808509-1797790509": {
+"base": "[NFL] Broncos vs Raiders 1 (STRM85X)",
 "broadcast_match": "",
 "broadcast_networks": [
-"ESPN+"
+"CBS"
 ],
 "confidence": 98,
-"event_id": "401882286",
+"event_id": "401873137",
 "feed": true,
-"label": "Live: Soccer - LaLiga 2",
+"label": "Live: Football - NFL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-20T20:00:00+00:00",
+"start": "2026-12-20T21:25:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Granada at Castell\u00f3n",
+"title": "Denver Broncos at Las Vegas Raiders",
 "verified": true
 },
-"https://99.envivos85x.beer:443/nba1/mono.m3u8?token=f0deebbe52bf58553ac296874f02a2ba3d292f2d-27-1797788711-1797770711": {
-"base": "[NBA] Wizards vs Nets 1 (STRM85X)",
+"https://99.envivos85x.beer:443/nba10/mono.m3u8?token=abfc365d017a4cbf7498d46c7b58b68cab489433-3d-1797808510-1797790510": {
+"base": "[NBA] Pacers vs Clippers 1 (STRM85X)",
 "broadcast_match": "",
 "broadcast_networks": [
 "NBA League Pass",
-"MNMT",
-"DAZN (YES)"
+"DAZN IND",
+"ClipperVision"
 ],
 "confidence": 98,
-"event_id": "401910149",
+"event_id": "401910158",
 "feed": true,
 "label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-20T20:00:00+00:00",
+"start": "2026-12-21T03:00:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Washington Wizards at Brooklyn Nets",
+"title": "Indiana Pacers at LA Clippers",
 "verified": true
 },
 "https://99.envivos85x.beer:443/nba10/mono.m3u8?token=da46e42828e80f8ae90e53a1f07dd68d3cb163e8-9c-1797788712-1797770712": {
@@ -1915,6 +1719,47 @@
 "title": "Houston Rockets at Toronto Raptors",
 "verified": true
 },
+"https://99.envivos85x.beer:443/nba2/mono.m3u8?token=dd94a584a4c3c3b463e6a6d8e77956009b2319d5-61-1797808509-1797790509": {
+"base": "[NBA] Rockets vs Raptors 1 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910150",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T20:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Houston Rockets at Toronto Raptors",
+"verified": true
+},
+"https://99.envivos85x.beer:443/nba3/mono.m3u8?token=612cf56ed394450d8b0fe105dfae3080245b9e36-1f-1797808509-1797790509": {
+"base": "[NBA] Suns vs Grizzlies 1 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"Suns Live",
+"Arizona's Family 3TV",
+"DAZN MEM"
+],
+"confidence": 98,
+"event_id": "401910151",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T21:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Phoenix Suns at Memphis Grizzlies",
+"verified": true
+},
 "https://99.envivos85x.beer:443/nba3/mono.m3u8?token=f87ed3bb4529a373756ee3c438fea33d4d109fbc-a6-1797788711-1797770711": {
 "base": "[NBA] Suns vs Grizzlies 1 (STRM85X)",
 "broadcast_match": "",
@@ -1935,6 +1780,28 @@
 "status": "upcoming",
 "stop": "",
 "title": "Phoenix Suns at Memphis Grizzlies",
+"verified": true
+},
+"https://99.envivos85x.beer:443/nba4/mono.m3u8?token=45d3c5a5441ff581225880ba47e5ced4d7bce3c3-17-1797808509-1797790509": {
+"base": "[NBA] Jazz vs Cavaliers 1 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"KJZZ-TV",
+"Jazz+",
+"DAZN CLE"
+],
+"confidence": 98,
+"event_id": "401910152",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T23:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Utah Jazz at Cleveland Cavaliers",
 "verified": true
 },
 "https://99.envivos85x.beer:443/nba4/mono.m3u8?token=cf259a7c2857fbbca50036c01d6a3af7e280dd7c-dc-1797788711-1797770711": {
@@ -1978,6 +1845,25 @@
 "title": "Sacramento Kings at Miami Heat",
 "verified": true
 },
+"https://99.envivos85x.beer:443/nba5/mono.m3u8?token=d94da871f3fa4400a61d3b2ef22a49f817025cf7-90-1797808509-1797790509": {
+"base": "[NBA] Kings vs Heat 1 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910153",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T23:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Sacramento Kings at Miami Heat",
+"verified": true
+},
 "https://99.envivos85x.beer:443/nba6/mono.m3u8?token=97a84952aa08a10d3e2341174956d8be1ff5b68b-da-1797788711-1797770711": {
 "base": "[NBA] Thunder vs Hawks 1 (STRM85X)",
 "broadcast_match": "",
@@ -1997,6 +1883,49 @@
 "status": "upcoming",
 "stop": "",
 "title": "Oklahoma City Thunder at Atlanta Hawks",
+"verified": true
+},
+"https://99.envivos85x.beer:443/nba6/mono.m3u8?token=fe2e986e966914bb3514d302c0d810752acbebd6-2-1797808509-1797790509": {
+"base": "[NBA] Thunder vs Hawks 1 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"KSBI",
+"Thunder App"
+],
+"confidence": 98,
+"event_id": "401910154",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Oklahoma City Thunder at Atlanta Hawks",
+"verified": true
+},
+"https://99.envivos85x.beer:443/nba7/mono.m3u8?token=15a391d0ab1e830d30630ca6ae52233489001fa8-fe-1797808509-1797790509": {
+"base": "[NBA] Spurs vs Pelicans 1 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"DAZN SAS",
+"GCSEN",
+"Pelicans.com"
+],
+"confidence": 98,
+"event_id": "401910155",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "San Antonio Spurs at New Orleans Pelicans",
 "verified": true
 },
 "https://99.envivos85x.beer:443/nba7/mono.m3u8?token=db982c973f085e9b268ef014a1014644319c7987-23-1797788711-1797770711": {
@@ -2040,6 +1969,25 @@
 "title": "Detroit Pistons at Boston Celtics",
 "verified": true
 },
+"https://99.envivos85x.beer:443/nba8/mono.m3u8?token=6dea88cf9a95eb7f020472e97d5cf7be3728273a-d-1797808509-1797790509": {
+"base": "[NBA] Pistons vs Celtics 1 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910156",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Detroit Pistons at Boston Celtics",
+"verified": true
+},
 "https://99.envivos85x.beer:443/nba9/mono.m3u8?token=298d106f98cea30db0ff8acf9deb425762f4858c-c4-1797788712-1797770712": {
 "base": "[NBA] Warriors vs Bucks 1 (STRM85X)",
 "broadcast_match": "",
@@ -2059,6 +2007,46 @@
 "status": "upcoming",
 "stop": "",
 "title": "Golden State Warriors at Milwaukee Bucks",
+"verified": true
+},
+"https://99.envivos85x.beer:443/nba9/mono.m3u8?token=71e4a390a353641c27ab249eb7048cf9fe953272-35-1797808509-1797790509": {
+"base": "[NBA] Warriors vs Bucks 1 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"MyMi",
+"Bucks App"
+],
+"confidence": 98,
+"event_id": "401910157",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Golden State Warriors at Milwaukee Bucks",
+"verified": true
+},
+"https://99.envivos85x.beer:443/universo/mono.m3u8?token=2886c0e4d953222d7f885652c9bed25197717b24-f3-1797808509-1797790509": {
+"base": "[NFL] Lions vs Vikings 4 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC"
+],
+"confidence": 98,
+"event_id": "401873138",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Detroit Lions at Minnesota Vikings",
 "verified": true
 },
 "https://99.envivos85x.beer:443/universo/mono.m3u8?token=be8a86932de18b9897fd54e8321a2fa38e8e90fb-7f-1797788712-1797770712": {
@@ -2119,27 +2107,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Denver Broncos at Las Vegas Raiders",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/nba.m3u8": {
-"base": "Washington Wizards vs Brooklyn Nets - Dec 20 (2:00 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"MNMT",
-"DAZN (YES)"
-],
-"confidence": 98,
-"event_id": "401910149",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Washington Wizards at Brooklyn Nets",
 "verified": true
 },
 "https://admin2.formaturamaxi.com.br/nba10.m3u8": {
@@ -2366,25 +2333,6 @@
 "title": "Detroit Lions at Minnesota Vikings",
 "verified": true
 },
-"https://admin2.formaturamaxi.com.br/nfl3.m3u8": {
-"base": "Detroit Lions vs Minnesota Vikings - Dec 20 (7:20 PM CT) (Stream 3)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873138",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T01:20:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Detroit Lions at Minnesota Vikings",
-"verified": true
-},
 "https://admin2.formaturamaxi.com.br/nfl9.m3u8": {
 "base": "New York Jets vs Arizona Cardinals - Dec 20 (3:05 PM CT)",
 "broadcast_match": "",
@@ -2530,22 +2478,19 @@
 "https://candyshop.st/live3/tv401882766/index.m3u8?st=PtASzDwNUgTm7hdHndcuqQ&e=1797796809": {
 "base": "[La Liga] Elche vs Alav\u00e9s | English (STRMGATE)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401882766",
 "feed": true,
-"label": "Live: Soccer - LaLiga",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-20T17:30:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Elche at Alav\u00e9s",
-"verified": true
+"verified": false
 },
 "https://cdnhls.xbdbotv.live/live/MTk3MzUwNzM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmNmdGhwNnR2dGo1YWNwNm9hbDNqNnhlYQ/index.m3u8": {
 "base": "01:30 21/12 [ - ] Schalke 04 vs Borussia Monchengladbach [VDQG Duc] [HLS]",
@@ -2566,8 +2511,8 @@
 "title": "Borussia M\u00f6nchengladbach at Schalke 04",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/63034/load-playlist": {
-"base": "[HD] Green Bay Packers vs Miami Dolphins \u2014 In Progress (Source 1)",
+"https://chatgpt.hereisman.net/playlist/63035/load-playlist": {
+"base": "[NFL] Green Bay Packers vs Miami Dolphins (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "Fox"
@@ -2585,8 +2530,8 @@
 "title": "Miami Dolphins at Green Bay Packers",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/63038/load-playlist": {
-"base": "[HD] Carolina Panthers vs Cincinnati Bengals \u2014 In Progress (Source 1)",
+"https://chatgpt.hereisman.net/playlist/63039/load-playlist": {
+"base": "[NFL] Carolina Panthers vs Cincinnati Bengals (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "Fox"
@@ -2604,42 +2549,27 @@
 "title": "Cincinnati Bengals at Carolina Panthers",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/63041/load-playlist": {
-"base": "[HD] 1. FC Union Berlin vs TSG Hoffenheim \u2014 In Progress (Source 1)",
+"https://chatgpt.hereisman.net/playlist/63043/load-playlist": {
+"base": "[HD] Houston Texans vs Jacksonville Jaguars \u2014 In Progress (Source 1)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"CBS"
+],
 "confidence": 98,
-"event_id": "401884694",
+"event_id": "401873132",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Football - NFL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-20T16:30:00+00:00",
-"status": "completed",
+"start": "2026-12-20T18:00:00+00:00",
+"status": "in_progress",
 "stop": "",
-"title": "TSG Hoffenheim at 1. FC Union Berlin",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/63041/load-playlist-multi": {
-"base": "[Bundesliga] 1. FC Union Berlin vs TSG Hoffenheim (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401884694",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T16:30:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "TSG Hoffenheim at 1. FC Union Berlin",
-"verified": false
+"title": "Jacksonville Jaguars at Houston Texans",
+"verified": true
 },
 "https://chatgpt.hereisman.net/playlist/63047/load-playlist": {
-"base": "[HD] Washington Commanders vs Atlanta Falcons \u2014 In Progress (Source 1)",
+"base": "[NFL] Washington Commanders vs Atlanta Falcons (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "Fox"
@@ -2657,8 +2587,8 @@
 "title": "Atlanta Falcons at Washington Commanders",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/63049/load-playlist": {
-"base": "[HD] Pittsburgh Steelers vs Baltimore Ravens \u2014 In Progress (Source 1)",
+"https://chatgpt.hereisman.net/playlist/63050/load-playlist": {
+"base": "[NFL] Pittsburgh Steelers vs Baltimore Ravens (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "CBS"
@@ -2676,41 +2606,26 @@
 "title": "Baltimore Ravens at Pittsburgh Steelers",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/63054/load-playlist": {
-"base": "[HD] Genoa vs Udinese \u2014 In Progress (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401875045",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T17:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Udinese at Genoa",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/63056/load-playlist-multi": {
-"base": "[Premier League] Arsenal vs Manchester United (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401879204",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T16:30:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Manchester United at Arsenal",
-"verified": false
-},
 "https://chatgpt.hereisman.net/playlist/63057/load-playlist": {
+"base": "[NFL] Tennessee Titans vs Indianapolis Colts (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"CBS"
+],
+"confidence": 98,
+"event_id": "401873131",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T18:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Indianapolis Colts at Tennessee Titans",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63058/load-playlist": {
 "base": "[HD] Tennessee Titans vs Indianapolis Colts \u2014 In Progress (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -2729,85 +2644,41 @@
 "title": "Indianapolis Colts at Tennessee Titans",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/63060/load-playlist": {
-"base": "[HD] Deportivo Alav\u00e9s vs Elche \u2014 In Progress (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882766",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T17:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Elche at Alav\u00e9s",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/63060/load-playlist-multi": {
-"base": "[LaLiga] Deportivo Alav\u00e9s vs Elche (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882766",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T17:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Elche at Alav\u00e9s",
-"verified": true
-},
 "https://chatgpt.hereisman.net/playlist/63061/load-playlist": {
 "base": "[HD] Getafe vs Levante UD \u2014 In Progress (Source 1)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401882761",
 "feed": true,
-"label": "Live: Soccer - LaLiga",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-20T17:30:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Levante at Getafe",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/63061/load-playlist-multi": {
 "base": "[LaLiga] Getafe vs Levante UD (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401882761",
 "feed": true,
-"label": "Live: Soccer - LaLiga",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-20T17:30:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Levante at Getafe",
-"verified": true
+"verified": false
 },
-"https://chatgpt.hereisman.net/playlist/63063/load-playlist": {
+"https://chatgpt.hereisman.net/playlist/63062/load-playlist": {
 "base": "[HD] Boston Bruins vs Philadelphia Flyers \u2014 In Progress (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -2828,27 +2699,48 @@
 "title": "Philadelphia Flyers at Boston Bruins",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/63064/load-playlist": {
-"base": "[HD] Oklahoma State Cowboys vs Northwestern Wildcats \u2014 In Progress (Source 1)",
+"https://chatgpt.hereisman.net/playlist/63063/load-playlist": {
+"base": "[NHL] Boston Bruins vs Philadelphia Flyers (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
-"ESPNU"
+"ESPN+",
+"NBC Sports Phil",
+"NESN"
 ],
 "confidence": 98,
-"event_id": "401919045",
+"event_id": "401892970",
 "feed": true,
-"label": "Live: Basketball - College Basketball",
+"label": "Live: Hockey - NHL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-20T18:00:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "Northwestern Wildcats at Oklahoma State Cowboys",
+"title": "Philadelphia Flyers at Boston Bruins",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63065/load-playlist": {
+"base": "[NCAA Women] LSU Tigers vs Connecticut Huskies (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ABC"
+],
+"confidence": 98,
+"event_id": "401911786",
+"feed": false,
+"label": "Live: Basketball - Women's College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T18:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "UConn Huskies at LSU Tigers",
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/63066/load-playlist": {
-"base": "[HD] Florida State Seminoles vs Houston Cougars \u2014 In Progress (Source 1)",
+"base": "[NCAA Men] Florida St vs Houston (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN2"
@@ -2867,7 +2759,7 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/63078/load-playlist": {
-"base": "[HD] Georgia Bulldogs vs Gardner-Webb Runnin' Bulldogs \u2014 1:00 PM CT Dec 20 (Source 1)",
+"base": "[HD] Georgia Bulldogs vs Gardner-Webb Runnin' Bulldogs \u2014 In Progress (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
 "SEC Network"
@@ -2880,13 +2772,13 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-20T19:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Gardner-Webb Runnin' Bulldogs at Georgia Bulldogs",
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/63080/load-playlist": {
-"base": "[HD] Minnesota Golden Gophers vs Alcorn State Braves \u2014 1:00 PM CT Dec 20 (Source 1)",
+"base": "[HD] Minnesota Golden Gophers vs Alcorn State Braves \u2014 In Progress (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
 "BTN"
@@ -2899,9 +2791,88 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-20T19:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Alcorn State Braves at Minnesota Golden Gophers",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63082/load-playlist": {
+"base": "[HD] Indiana Hoosiers vs Florida State Seminoles \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"B1G+"
+],
+"confidence": 98,
+"event_id": "401913713",
+"feed": true,
+"label": "Live: Basketball - Women's College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T18:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Florida State Seminoles at Indiana Hoosiers",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63084/load-playlist": {
+"base": "[HD] Deportivo de A Coru\u00f1a vs Real Madrid \u2014 2:00 PM CT Dec 20 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN Deportes",
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882763",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T20:00:00+00:00",
+"status": "delayed",
+"stop": "",
+"title": "Real Madrid at Deportivo",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63085/load-playlist": {
+"base": "[HD] Brooklyn Nets vs Washington Wizards \u2014 2:00 PM CT Dec 20 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"MNMT",
+"DAZN (YES)"
+],
+"confidence": 98,
+"event_id": "401910149",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T20:00:00+00:00",
+"status": "delayed",
+"stop": "",
+"title": "Washington Wizards at Brooklyn Nets",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63086/load-playlist": {
+"base": "[HD] Connecticut Huskies vs Virginia Cavaliers \u2014 2:00 PM CT Dec 20 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN"
+],
+"confidence": 98,
+"event_id": "401920433",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T20:00:00+00:00",
+"status": "delayed",
+"stop": "",
+"title": "UConn Huskies at Virginia Cavaliers",
 "verified": true
 },
 "https://dbrb49pjoymg4.cloudfront.net/10001/99951383/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951383&ads.xumo_streamId=99951383&ads.channelId=99951383&ads.channelName=NBAFASTChannel&ads.caid=NBAFASTChannel&ads.csid=xumo_web_NBAFASTChannel_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4185&ads.xumo_contentName=NBAFASTChannel&ads.xumo_providerId=4185&ads.xumo_providerName=NBAFASTChannel&ads.asnw=&ads.xumo_channelName=NBAFASTChannel&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=5576ce3d-48fe-409f-a75f-9bb2f3e4c2a6&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo": {
@@ -2918,7 +2889,7 @@
 "programme_start": "2026-12-20T19:30:00+00:00",
 "programme_title": "NBA G League Basketball: Winter Showcase: Stockton Kings vs. Noblesville Boom",
 "start": "2026-12-20T19:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-20T22:00:00+00:00",
 "title": "NBA G League Basketball: Winter Showcase: Stockton Kings vs. Noblesville Boom",
 "verified": true
@@ -2956,7 +2927,7 @@
 "programme_start": "2026-12-20T20:00:00+00:00",
 "programme_title": "LIVE SWAC Women's Basketball: Mobile vs Southern",
 "start": "2026-12-20T20:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-20T22:00:00+00:00",
 "title": "LIVE SWAC Women's Basketball: Mobile vs Southern",
 "verified": true
@@ -2980,63 +2951,23 @@
 "title": "Dallas Cowboys vs. Los Angeles Rams NFL Football In-Game Live Gameday",
 "verified": true
 },
-"https://khala.futvivosk.com/global/disney22/index.m3u8?token=f4ec117ba3e1ae08a532961f78b8804305a2fc54-e2-1797816608-1797762608": {
-"base": "[Serie A] Atalanta vs Napoli | Disney + (STRMXHD)",
+"https://khala.futvivosk.com/global/espn2/index.m3u8?token=313577c847c591468a55b01ea61e1cac2a5ca798-69-1797836445-1797782445": {
+"base": "[NFL] Detroit Lions vs Minnesota Vikings | ESPN 2 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
-"Paramount+"
+"NBC"
 ],
 "confidence": 98,
-"event_id": "401874777",
+"event_id": "401873138",
 "feed": true,
-"label": "Live: Soccer - Serie A",
+"label": "Live: Football - NFL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-20T19:45:00+00:00",
+"start": "2026-12-21T01:20:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Napoli at Atalanta",
-"verified": true
-},
-"https://khala.futvivosk.com/global/dsports/index.m3u8?token=2f2f4c50dc2f9b0705885e45cc0292e9e4ec2914-e6-1797816647-1797762647": {
-"base": "[LaLiga] Deportivo La Coru\u00f1a vs Real Madrid | DSports (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882763",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Madrid at Deportivo",
-"verified": true
-},
-"https://khala.futvivosk.com/global/dsportspe/index.m3u8?token=3952bad03120409b0730bb1c1455642e321b4a92-8c-1797816647-1797762647": {
-"base": "[LaLiga] Deportivo La Coru\u00f1a vs Real Madrid | DSports PE (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882763",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Madrid at Deportivo",
+"title": "Detroit Lions at Minnesota Vikings",
 "verified": true
 },
 "https://khala.futvivosk.com/global/espn2/index.m3u8?token=8b62a2cc52e9ae6063c90c107fdc35ac5da444ae-27-1797816699-1797762699": {
@@ -3058,26 +2989,26 @@
 "title": "Detroit Lions at Minnesota Vikings",
 "verified": true
 },
-"https://khala.futvivosk.com/global/espn3/index.m3u8?token=84625eca6003685cb24e7b0d4339b0a4c64d31ba-84-1797816610-1797762610": {
-"base": "[Serie A] Atalanta vs Napoli | ESPN 3 (STRMXHD)",
+"https://khala.futvivosk.com/global/espn5/index.m3u8?token=596a3188f5980ddc2e8f9d56e3a3bbec6d0c836d-2b-1797816698-1797762698": {
+"base": "[NFL] Dallas Cowboys vs Los Angeles Rams | ESPN 5 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
-"Paramount+"
+"CBS"
 ],
 "confidence": 98,
-"event_id": "401874777",
+"event_id": "401873136",
 "feed": true,
-"label": "Live: Soccer - Serie A",
+"label": "Live: Football - NFL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-20T19:45:00+00:00",
+"start": "2026-12-20T21:25:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Napoli at Atalanta",
+"title": "Dallas Cowboys at Los Angeles Rams",
 "verified": true
 },
-"https://khala.futvivosk.com/global/espn5/index.m3u8?token=596a3188f5980ddc2e8f9d56e3a3bbec6d0c836d-2b-1797816698-1797762698": {
+"https://khala.futvivosk.com/global/espn5/index.m3u8?token=f7286b3df3044b4bbca203764baf8ec387370997-85-1797836444-1797782444": {
 "base": "[NFL] Dallas Cowboys vs Los Angeles Rams | ESPN 5 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -3115,68 +3046,47 @@
 "title": "New York Jets at Arizona Cardinals",
 "verified": true
 },
-"https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=70f29f04a4f0af8277500732f98a32c28d9a9314-c4-1797816648-1797762648": {
-"base": "[LaLiga] Deportivo La Coru\u00f1a vs Real Madrid | ESPN Deportes (STRMXHD)",
+"https://khala.futvivosk.com/global/espn7/index.m3u8?token=f1c21dedc7d0b9664afe7ffe4bc6664563d3f1df-9f-1797836444-1797782444": {
+"base": "[NFL] New York Jets vs Arizona Cardinals | ESPN 7 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
+"Fox"
 ],
 "confidence": 98,
-"event_id": "401882763",
+"event_id": "401873135",
 "feed": true,
-"label": "Live: Soccer - LaLiga",
+"label": "Live: Football - NFL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-20T20:00:00+00:00",
+"start": "2026-12-20T21:05:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Real Madrid at Deportivo",
+"title": "New York Jets at Arizona Cardinals",
 "verified": true
 },
-"https://khala.futvivosk.com/global/espnplus2/index.m3u8?token=e18b5687922cdf477d7f0a3e60a4fb90ffa641cf-99-1797816649-1797762649": {
-"base": "[LaLiga] Deportivo La Coru\u00f1a vs Real Madrid | ESPN + (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882763",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Madrid at Deportivo",
-"verified": true
-},
-"https://khala.futvivosk.com/global/nba1/index.m3u8?token=2f5b910999dafd3a01d52bab97edb8c762816291-8e-1797816684-1797762684": {
-"base": "[NBA] Washington Wizards vs Brooklyn Nets | NBA League Pass 1 (STRMXHD)",
+"https://khala.futvivosk.com/global/nba10/index.m3u8?token=5e07af6f3e81a259009c3775f373afc4e298dc53-f7-1797816691-1797762691": {
+"base": "[NBA] Indiana Pacers vs Los Angeles Clippers | NBA League Pass 10 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
 "NBA League Pass",
-"MNMT",
-"DAZN (YES)"
+"DAZN IND",
+"ClipperVision"
 ],
 "confidence": 98,
-"event_id": "401910149",
+"event_id": "401910158",
 "feed": true,
 "label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-20T20:00:00+00:00",
+"start": "2026-12-21T03:00:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Washington Wizards at Brooklyn Nets",
+"title": "Indiana Pacers at LA Clippers",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba10/index.m3u8?token=5e07af6f3e81a259009c3775f373afc4e298dc53-f7-1797816691-1797762691": {
+"https://khala.futvivosk.com/global/nba10/index.m3u8?token=b120a6935230b6cc5c022610f569478ae6bdfefc-a4-1797836440-1797782440": {
 "base": "[NBA] Indiana Pacers vs Los Angeles Clippers | NBA League Pass 10 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -3214,6 +3124,47 @@
 "status": "upcoming",
 "stop": "",
 "title": "Houston Rockets at Toronto Raptors",
+"verified": true
+},
+"https://khala.futvivosk.com/global/nba2/index.m3u8?token=8bd4c40658d4725418b10321bf455669ad330e75-40-1797836433-1797782433": {
+"base": "[NBA] Houston Rockets vs Toronto Raptors | NBA League Pass 2 (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910150",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T20:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Houston Rockets at Toronto Raptors",
+"verified": true
+},
+"https://khala.futvivosk.com/global/nba3/index.m3u8?token=27769e2ddd668565f86cccfe34edc88612442206-77-1797836434-1797782434": {
+"base": "[NBA] Phoenix Suns vs Memphis Grizzlies | NBA League Pass 3 (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"Suns Live",
+"Arizona's Family 3TV",
+"DAZN MEM"
+],
+"confidence": 98,
+"event_id": "401910151",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T21:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Phoenix Suns at Memphis Grizzlies",
 "verified": true
 },
 "https://khala.futvivosk.com/global/nba3/index.m3u8?token=90fcbb7ed0478c4a2d159628fefd056abf1bd2c2-c1-1797816685-1797762685": {
@@ -3260,7 +3211,48 @@
 "title": "Utah Jazz at Cleveland Cavaliers",
 "verified": true
 },
+"https://khala.futvivosk.com/global/nba4/index.m3u8?token=f196baa9729252641e980a15fdcdb49eb4930681-22-1797836435-1797782435": {
+"base": "[NBA] Utah Jazz vs Cleveland Cavaliers | NBA League Pass 4 (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"KJZZ-TV",
+"Jazz+",
+"DAZN CLE"
+],
+"confidence": 98,
+"event_id": "401910152",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T23:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Utah Jazz at Cleveland Cavaliers",
+"verified": true
+},
 "https://khala.futvivosk.com/global/nba5/index.m3u8?token=65312be63c324459795e9ca513f3ef07f293d642-aa-1797816687-1797762687": {
+"base": "[NBA] Sacramento Kings vs Miami Heat | NBA League Pass 5 (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910153",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T23:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Sacramento Kings at Miami Heat",
+"verified": true
+},
+"https://khala.futvivosk.com/global/nba5/index.m3u8?token=bb578ccd19408f3ff20390fcc61f3e1a23d95a75-a7-1797836435-1797782435": {
 "base": "[NBA] Sacramento Kings vs Miami Heat | NBA League Pass 5 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -3298,6 +3290,49 @@
 "status": "upcoming",
 "stop": "",
 "title": "Oklahoma City Thunder at Atlanta Hawks",
+"verified": true
+},
+"https://khala.futvivosk.com/global/nba6/index.m3u8?token=7e8887e13ac713ab05372318d9b0a4f440a3050a-8b-1797836436-1797782436": {
+"base": "[NBA] Oklahoma City Thunder vs Atlanta Hawks | NBA League Pass 6 (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"KSBI",
+"Thunder App"
+],
+"confidence": 98,
+"event_id": "401910154",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Oklahoma City Thunder at Atlanta Hawks",
+"verified": true
+},
+"https://khala.futvivosk.com/global/nba7/index.m3u8?token=551f2f2053647f443d1a8ce7add468099d975f33-bf-1797836437-1797782437": {
+"base": "[NBA] San Antonio Spurs vs New Orleans Pelicans | NBA League Pass 7 (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"DAZN SAS",
+"GCSEN",
+"Pelicans.com"
+],
+"confidence": 98,
+"event_id": "401910155",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "San Antonio Spurs at New Orleans Pelicans",
 "verified": true
 },
 "https://khala.futvivosk.com/global/nba7/index.m3u8?token=fdbb489588ddcdcaab1e3ecd8059cdc212fd3937-d3-1797816688-1797762688": {
@@ -3341,6 +3376,25 @@
 "title": "Detroit Pistons at Boston Celtics",
 "verified": true
 },
+"https://khala.futvivosk.com/global/nba8/index.m3u8?token=b90a493966eeadc59f4d8b72337cfb676d71c91b-c5-1797836438-1797782438": {
+"base": "[NBA] Detroit Pistons vs Boston Celtics | NBA League Pass 8 (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910156",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Detroit Pistons at Boston Celtics",
+"verified": true
+},
 "https://khala.futvivosk.com/global/nba9/index.m3u8?token=bcccadb545e4bfd1ba5d9e952ce4a24ab4585291-c4-1797816690-1797762690": {
 "base": "[NBA] Golden State Warriors vs Milwaukee Bucks | NBA League Pass 9 (STRMXHD)",
 "broadcast_match": "",
@@ -3362,43 +3416,25 @@
 "title": "Golden State Warriors at Milwaukee Bucks",
 "verified": true
 },
-"https://khala.futvivosk.com:443/disney22/mono.m3u8?token=9bedcab91ef1296ac8e5741020b2e44c01e683df-97-1797788712-1797770712": {
-"base": "[Serie A] Atalanta vs Napoli 1 (STP)",
+"https://khala.futvivosk.com/global/nba9/index.m3u8?token=cdfd4a8886b685e2b215b103795555b4fa325def-73-1797836439-1797782439": {
+"base": "[NBA] Golden State Warriors vs Milwaukee Bucks | NBA League Pass 9 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
-"Paramount+"
+"NBA League Pass",
+"MyMi",
+"Bucks App"
 ],
 "confidence": 98,
-"event_id": "401874777",
+"event_id": "401910157",
 "feed": true,
-"label": "Live: Soccer - Serie A",
+"label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-20T19:45:00+00:00",
+"start": "2026-12-21T01:00:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Napoli at Atalanta",
-"verified": true
-},
-"https://khala.futvivosk.com:443/dsports/mono.m3u8?token=691de893c7082003f91d92e82c9625f544cde1d2-41-1797788713-1797770713": {
-"base": "[LaLiga] Deportivo La Coru\u00f1a vs Real Madrid 2 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882763",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Real Madrid at Deportivo",
+"title": "Golden State Warriors at Milwaukee Bucks",
 "verified": true
 },
 "https://khala.futvivosk.com:443/espn2/mono.m3u8?token=96c61f908d640b1a9f3c7ff728c5336005df550e-f6-1797788715-1797770715": {
@@ -3420,23 +3456,23 @@
 "title": "Detroit Lions at Minnesota Vikings",
 "verified": true
 },
-"https://khala.futvivosk.com:443/espn3/mono.m3u8?token=74eaf3fc0db05a90f1d3f75d1a7a932555bb2d2f-a8-1797788712-1797770712": {
-"base": "[Serie A] Atalanta vs Napoli 2 (STP)",
+"https://khala.futvivosk.com:443/espn2/mono.m3u8?token=ea46fd7c39a98c74c8d04990a317c0735c0885a3-9c-1797808509-1797790509": {
+"base": "[NFL] Lions vs Vikings 1 (STP)",
 "broadcast_match": "",
 "broadcast_networks": [
-"Paramount+"
+"NBC"
 ],
 "confidence": 98,
-"event_id": "401874777",
+"event_id": "401873138",
 "feed": true,
-"label": "Live: Soccer - Serie A",
+"label": "Live: Football - NFL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-20T19:45:00+00:00",
+"start": "2026-12-21T01:20:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Napoli at Atalanta",
+"title": "Detroit Lions at Minnesota Vikings",
 "verified": true
 },
 "https://khala.futvivosk.com:443/espn5/mono.m3u8?token=40c4eb9ce61184ffa79f12a0b6421c7835b543e7-d0-1797788714-1797770714": {
@@ -3458,45 +3494,23 @@
 "title": "Dallas Cowboys at Los Angeles Rams",
 "verified": true
 },
-"https://khala.futvivosk.com:443/espndeportes/mono.m3u8?token=a603a3e309a8a4e2da26e0a1ed99f40b712115dd-6e-1797788713-1797770713": {
-"base": "[LaLiga] Deportivo La Coru\u00f1a vs Real Madrid 4 (STP)",
+"https://khala.futvivosk.com:443/espn5/mono.m3u8?token=4de42210f5e83e8f0fe51fbb4a7f61bed80efee4-ba-1797808508-1797790508": {
+"base": "[NFL] Cowboys vs Rams 1 (STP)",
 "broadcast_match": "",
 "broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
+"CBS"
 ],
 "confidence": 98,
-"event_id": "401882763",
+"event_id": "401873136",
 "feed": true,
-"label": "Live: Soccer - LaLiga",
+"label": "Live: Football - NFL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-20T20:00:00+00:00",
+"start": "2026-12-20T21:25:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Real Madrid at Deportivo",
-"verified": true
-},
-"https://khala.futvivosk.com:443/nba1/mono.m3u8?token=babe7d6f6455ff74dfa9cb1d728bd73099580700-fb-1797788713-1797770713": {
-"base": "[NBA] Wizards vs Nets 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"MNMT",
-"DAZN (YES)"
-],
-"confidence": 98,
-"event_id": "401910149",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Washington Wizards at Brooklyn Nets",
+"title": "Dallas Cowboys at Los Angeles Rams",
 "verified": true
 },
 "https://khala.futvivosk.com:443/nba10/mono.m3u8?token=3b0bc2be07e2fa9e747cc2f3c197917398164759-f6-1797788715-1797770715": {
@@ -3520,6 +3534,46 @@
 "title": "Indiana Pacers at LA Clippers",
 "verified": true
 },
+"https://khala.futvivosk.com:443/nba10/mono.m3u8?token=8eb603206aaabbf0dc08fcb4ca45b64f8de1d424-43-1797808510-1797790510": {
+"base": "[NBA] Pacers vs Clippers 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"DAZN IND",
+"ClipperVision"
+],
+"confidence": 98,
+"event_id": "401910158",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T03:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Indiana Pacers at LA Clippers",
+"verified": true
+},
+"https://khala.futvivosk.com:443/nba2/mono.m3u8?token=57c21d6b40645d0a460ff4ae0ee172f534d3f6d0-cd-1797808508-1797790508": {
+"base": "[NBA] Rockets vs Raptors 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910150",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T20:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Houston Rockets at Toronto Raptors",
+"verified": true
+},
 "https://khala.futvivosk.com:443/nba2/mono.m3u8?token=8e687aa42056b3b986a38cca609223378b314765-9d-1797788713-1797770713": {
 "base": "[NBA] Rockets vs Raptors 1 (STP)",
 "broadcast_match": "",
@@ -3537,6 +3591,28 @@
 "status": "upcoming",
 "stop": "",
 "title": "Houston Rockets at Toronto Raptors",
+"verified": true
+},
+"https://khala.futvivosk.com:443/nba3/mono.m3u8?token=67e084a83fbaaf5262ad458fb3245540e0dcf636-12-1797808508-1797790508": {
+"base": "[NBA] Suns vs Grizzlies 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"Suns Live",
+"Arizona's Family 3TV",
+"DAZN MEM"
+],
+"confidence": 98,
+"event_id": "401910151",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T21:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Phoenix Suns at Memphis Grizzlies",
 "verified": true
 },
 "https://khala.futvivosk.com:443/nba3/mono.m3u8?token=d503044bd6c0f42977734642563ef81af81dc6ff-ef-1797788714-1797770714": {
@@ -3583,6 +3659,28 @@
 "title": "Utah Jazz at Cleveland Cavaliers",
 "verified": true
 },
+"https://khala.futvivosk.com:443/nba4/mono.m3u8?token=ce62d5d47dd2bde677c684e8e8c56326af37cd44-2f-1797808509-1797790509": {
+"base": "[NBA] Jazz vs Cavaliers 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"KJZZ-TV",
+"Jazz+",
+"DAZN CLE"
+],
+"confidence": 98,
+"event_id": "401910152",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T23:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Utah Jazz at Cleveland Cavaliers",
+"verified": true
+},
 "https://khala.futvivosk.com:443/nba5/mono.m3u8?token=6b3634ba39bf6e099bccc5e981e03ea51f8ba3b9-4b-1797788714-1797770714": {
 "base": "[NBA] Kings vs Heat 1 (STP)",
 "broadcast_match": "",
@@ -3600,6 +3698,46 @@
 "status": "upcoming",
 "stop": "",
 "title": "Sacramento Kings at Miami Heat",
+"verified": true
+},
+"https://khala.futvivosk.com:443/nba5/mono.m3u8?token=b114082731136f7e89facbe6aa13182a11c76c46-34-1797808509-1797790509": {
+"base": "[NBA] Kings vs Heat 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910153",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T23:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Sacramento Kings at Miami Heat",
+"verified": true
+},
+"https://khala.futvivosk.com:443/nba6/mono.m3u8?token=6dba073b158ccf48c1b60b626cb6e83ec47ba480-c5-1797808509-1797790509": {
+"base": "[NBA] Thunder vs Hawks 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"KSBI",
+"Thunder App"
+],
+"confidence": 98,
+"event_id": "401910154",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Oklahoma City Thunder at Atlanta Hawks",
 "verified": true
 },
 "https://khala.futvivosk.com:443/nba6/mono.m3u8?token=a02c3ef00ecba1c71bb01b99feaad09df541c278-1e-1797788714-1797770714": {
@@ -3645,6 +3783,28 @@
 "title": "San Antonio Spurs at New Orleans Pelicans",
 "verified": true
 },
+"https://khala.futvivosk.com:443/nba7/mono.m3u8?token=7b4904d6f11d408055e5907ece3437ffe08a8423-76-1797808509-1797790509": {
+"base": "[NBA] Spurs vs Pelicans 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"DAZN SAS",
+"GCSEN",
+"Pelicans.com"
+],
+"confidence": 98,
+"event_id": "401910155",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "San Antonio Spurs at New Orleans Pelicans",
+"verified": true
+},
 "https://khala.futvivosk.com:443/nba8/mono.m3u8?token=0dea409862ca06de17dc852def9ae0a5449de43b-df-1797788714-1797770714": {
 "base": "[NBA] Pistons vs Celtics 1 (STP)",
 "broadcast_match": "",
@@ -3662,6 +3822,46 @@
 "status": "upcoming",
 "stop": "",
 "title": "Detroit Pistons at Boston Celtics",
+"verified": true
+},
+"https://khala.futvivosk.com:443/nba8/mono.m3u8?token=c355e0c79799b9058f3b426d9c8f37af24fea912-55-1797808509-1797790509": {
+"base": "[NBA] Pistons vs Celtics 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910156",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Detroit Pistons at Boston Celtics",
+"verified": true
+},
+"https://khala.futvivosk.com:443/nba9/mono.m3u8?token=8255a1ef7efab9ff83b27480abf1059b9a9daabf-94-1797808509-1797790509": {
+"base": "[NBA] Warriors vs Bucks 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"MyMi",
+"Bucks App"
+],
+"confidence": 98,
+"event_id": "401910157",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Golden State Warriors at Milwaukee Bucks",
 "verified": true
 },
 "https://khala.futvivosk.com:443/nba9/mono.m3u8?token=c7b0bf9bcd25bfc4cbcb1e3c1758247c72b80538-2e-1797788714-1797770714": {
@@ -3702,6 +3902,66 @@
 "status": "upcoming",
 "stop": "",
 "title": "Detroit Lions at Minnesota Vikings",
+"verified": true
+},
+"https://khala.futvivosk.com:443/universo/mono.m3u8?token=ad06d4f4d975390ef83765f894550bbfd294ee18-70-1797808509-1797790509": {
+"base": "[NFL] Lions vs Vikings 2 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC"
+],
+"confidence": 98,
+"event_id": "401873138",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Detroit Lions at Minnesota Vikings",
+"verified": true
+},
+"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/5a97f897-0789-4375-a8f8-349359630111/master.m3u8": {
+"base": "Toronto Raptors vs Houston Rockets - CH 2 [3:30 PM CT]",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910150",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T20:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Houston Rockets at Toronto Raptors",
+"verified": true
+},
+"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/e1569009-e205-450e-8348-cd0b39d0b45e/master.m3u8": {
+"base": "Memphis Grizzlies vs Phoenix Suns - CH 2 [4:00 PM CT]",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"Suns Live",
+"Arizona's Family 3TV",
+"DAZN MEM"
+],
+"confidence": 98,
+"event_id": "401910151",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T21:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Phoenix Suns at Memphis Grizzlies",
 "verified": true
 },
 "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/fcf978b3-b1b0-4d18-b993-22120702a119/master.m3u8": {
@@ -3858,116 +4118,58 @@
 "title": "Jacksonville Jaguars at Houston Texans",
 "verified": true
 },
-"https://pl.playlist6.space/playlist/63078/simplefuturetower92/caxi": {
-"base": "[HD] Georgia Bulldogs vs Gardner-Webb Runnin' Bulldogs \u2014 1:00 PM CT Dec 20 (Source 2)",
+"https://node-8bba18be.mlb9.com/6b288826.c05320a8i5c3b601d.1db54.1d1da78b/free.live.nfl/master.m3u8": {
+"base": "[NFL] Indianapolis Colts vs Tennessee Titans (MP66)",
 "broadcast_match": "",
 "broadcast_networks": [
-"SEC Network"
+"CBS"
 ],
 "confidence": 98,
-"event_id": "401906789",
+"event_id": "401873131",
 "feed": true,
-"label": "Live: Basketball - College Basketball",
+"label": "Live: Football - NFL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-20T19:00:00+00:00",
-"status": "upcoming",
+"start": "2026-12-20T18:00:00+00:00",
+"status": "in_progress",
 "stop": "",
-"title": "Gardner-Webb Runnin' Bulldogs at Georgia Bulldogs",
+"title": "Indianapolis Colts at Tennessee Titans",
 "verified": true
-},
-"https://pl.playlist6.space/playlist/63080/simplefuturetower92/caxi": {
-"base": "[HD] Minnesota Golden Gophers vs Alcorn State Braves \u2014 1:00 PM CT Dec 20 (Source 2)",
-"broadcast_match": "",
-"broadcast_networks": [
-"BTN"
-],
-"confidence": 98,
-"event_id": "401916311",
-"feed": true,
-"label": "Live: Basketball - College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T19:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Alcorn State Braves at Minnesota Golden Gophers",
-"verified": true
-},
-"https://pullal-ibo.njyg56.com/live/sd-6MwdqQiHJebZNoDixn.m3u8?auth_key=1798129516-0-0-963c9e0ea963f833fb6800ca01864fa9": {
-"base": "[English Premier League] Arsenal vs Manchester United 4 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401879204",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T16:30:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Manchester United at Arsenal",
-"verified": false
-},
-"https://pullal-ibo.njyg56.com/live/sd-6MweaDgkUE2Hq6MeU6.m3u8?auth_key=1798129516-0-0-caa923eae62ee080ac719dbd29daa3e0": {
-"base": "[German Bundesliga] Union Berlin vs Hoffenheim 2 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401884694",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T16:30:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "TSG Hoffenheim at 1. FC Union Berlin",
-"verified": false
 },
 "https://pullal-ibo.njyg56.com/live/sd-6MweaGyxAg4CTmDNKY.m3u8?auth_key=1798132934-0-0-df6d1190fb18d5fff262c1d1afa6b9ec": {
 "base": "[Spanish La Liga] Getafe vs Levante 2 (FAWA)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401882761",
 "feed": true,
-"label": "Live: Soccer - LaLiga",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-20T17:30:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Levante at Getafe",
-"verified": true
+"verified": false
 },
 "https://pullal-ibo.njyg56.com/live/sd-6MweaGyxB1qXJ5echc.m3u8?auth_key=1798132934-0-0-ddbfacba98cff3056e763cacc94d686b": {
 "base": "[Spanish La Liga] Alaves vs Elche 2 (FAWA)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401882766",
 "feed": true,
-"label": "Live: Soccer - LaLiga",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-20T17:30:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Elche at Alav\u00e9s",
-"verified": true
+"verified": false
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/2424": {
 "base": "NFL Network HD",
@@ -4513,7 +4715,7 @@
 "programme_start": "2026-12-20T20:00:00+00:00",
 "programme_title": "Washington Wizards @ Brooklyn Nets",
 "start": "2026-12-20T20:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-20T23:30:00+00:00",
 "title": "Washington Wizards @ Brooklyn Nets",
 "verified": true
@@ -4826,7 +5028,7 @@
 "programme_start": "2026-12-20T20:00:00+00:00",
 "programme_title": "Washington Wizards @ Brooklyn Nets",
 "start": "2026-12-20T20:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-20T23:30:00+00:00",
 "title": "Washington Wizards @ Brooklyn Nets",
 "verified": true
@@ -5517,7 +5719,7 @@
 "programme_start": "2026-12-20T20:00:00+00:00",
 "programme_title": "Washington Wizards @ Brooklyn Nets",
 "start": "2026-12-20T20:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-20T23:30:00+00:00",
 "title": "Washington Wizards @ Brooklyn Nets",
 "verified": true
@@ -5830,7 +6032,7 @@
 "programme_start": "2026-12-20T20:00:00+00:00",
 "programme_title": "Washington Wizards @ Brooklyn Nets",
 "start": "2026-12-20T20:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-20T23:30:00+00:00",
 "title": "Washington Wizards @ Brooklyn Nets",
 "verified": true
@@ -6439,27 +6641,6 @@
 "title": "Next game: Detroit Pistons at Boston Celtics at 12/20/2026 7:00 PM CT",
 "verified": true
 },
-"https://vt-ip.vodep39240327.workers.dev/5055.ts": {
-"base": "NBA: BROOKLYN NETS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"MNMT",
-"DAZN (YES)"
-],
-"confidence": 98,
-"event_id": "401910149",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Washington Wizards at Brooklyn Nets at 12/20/2026 2:00 PM CT",
-"verified": true
-},
 "https://vt-ip.vodep39240327.workers.dev/5058.ts": {
 "base": "NBA: CLEVELAND CAVALIERS 4K",
 "broadcast_match": "",
@@ -6769,27 +6950,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: Utah Jazz at Cleveland Cavaliers at 12/20/2026 5:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5082.ts": {
-"base": "NBA: WASHINGTON WIZARDS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"MNMT",
-"DAZN (YES)"
-],
-"confidence": 98,
-"event_id": "401910149",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T20:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Washington Wizards at Brooklyn Nets at 12/20/2026 2:00 PM CT",
 "verified": true
 },
 "https://webcast-origin.b-cdn.net/bcdn_token=5XVf4ZURZmj5QgyBBtkkTaG0qwoxcPru2Fhvja1JXwc&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG1otfhCu0gmJFhRJqIdhEH%2F&expires=1797786134/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG1otfhCu0gmJFhRJqIdhEH/84.m3u8": {

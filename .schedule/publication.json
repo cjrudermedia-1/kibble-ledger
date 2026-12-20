@@ -1,22 +1,48 @@
 {
-  "channels": 7908,
-  "current_generic_guide_channels": 1893,
-  "current_guide_channels": 7908,
-  "current_real_guide_channels": 6015,
-  "event_description_channels": 261,
-  "event_description_known_start_channels": 259,
-  "event_description_programmes": 566,
-  "event_description_unmatched_channels": 17,
+  "channels": 7921,
+  "current_generic_guide_channels": 1884,
+  "current_guide_channels": 7921,
+  "current_real_guide_channels": 6037,
+  "event_description_channels": 258,
+  "event_description_known_start_channels": 258,
+  "event_description_programmes": 597,
+  "event_description_unmatched_channels": 16,
   "guide_built_at": "2026-12-20T18:07:06+00:00",
-  "guide_bytes": 28791248,
-  "guide_channels": 8837,
-  "guide_commit": "6dc22b9c132937b76807086a9675906920e4e569",
-  "guide_sha256": "cf0329aafbd6a63de15a8ca4167ca35db6a26c127a76b5e20d4498a36b5363cb",
+  "guide_bytes": 28812584,
+  "guide_channels": 8867,
+  "guide_commit": "3fa18c01907ddc68f65e60910afd7362ea1f63de",
+  "guide_sha256": "5edc639136afd95d83e5ddd594674d3cb1a80f70d835ae410e8c62b4de31f620",
   "invalid_intervals": 0,
-  "live_event_channels": 278,
+  "live_event_channels": 274,
   "overlaps": 0,
-  "playlist_sha256": "e90369487595fbc6e3e2b3236f4ebd201a08b838681fd562429fdac804d50101",
+  "playlist_sha256": "feb0f2efec5864982687bcc7fef8e2d411842c14e66938d574a0acf3a7a247c8",
   "priority_networks": [
+    {
+      "category_evidence": {
+        "canonical_name": "CW",
+        "category": "General TV Networks",
+        "confidence": 98,
+        "reason": "canonical alias: CW",
+        "review": false,
+        "source_group": "TV"
+      },
+      "current_real": true,
+      "current_stop": "2026-12-20T21:30:00+00:00",
+      "current_title": "Test Miles",
+      "generic_programmes": 12,
+      "group": "General TV Networks",
+      "guide_call_signs": [
+        "WGN"
+      ],
+      "guide_id": "WGN-DT.us_locals1",
+      "guide_method": "id",
+      "guide_source": "EPG doms9",
+      "guide_verified": true,
+      "id": "ch.d480ecde1499",
+      "name": "CW",
+      "real_programmes": 81,
+      "source_tvg_id": "WGN-DT.us_locals1"
+    },
     {
       "category_evidence": {
         "canonical_name": "FOX",
@@ -27,8 +53,8 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-20T21:00:00+00:00",
-      "current_title": "Live: NFL Football",
+      "current_stop": "2026-12-20T21:30:00+00:00",
+      "current_title": "Live: NFL on FOX Postgame",
       "generic_programmes": 13,
       "group": "General TV Networks",
       "guide_call_signs": [
@@ -44,8 +70,8 @@
       "source_tvg_id": "WFXT-DT.us_locals1"
     }
   ],
-  "programmes": 659480,
-  "real_guide_channels": 6049,
-  "source_commit": "1b3d5b136169406b9dfc1976752e61892cabec17",
-  "verified_at": "2026-12-20T20:03:13.400114+00:00"
+  "programmes": 661904,
+  "real_guide_channels": 6053,
+  "source_commit": "3368a60734d7f29db023801a1f3ac9886b6732d7",
+  "verified_at": "2026-12-20T21:01:52.639987+00:00"
 }

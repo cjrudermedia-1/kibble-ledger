@@ -6,12 +6,12 @@
 "confidence": 98,
 "event_id": "401910148",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-20T02:00:00+00:00",
-"status": "completed",
+"status": "unverified",
 "stop": "",
 "title": "Los Angeles Lakers at Denver Nuggets",
 "verified": false
@@ -23,35 +23,15 @@
 "confidence": 98,
 "event_id": "401910147",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-20T01:00:00+00:00",
-"status": "completed",
+"status": "unverified",
 "stop": "",
 "title": "Chicago Bulls at Dallas Mavericks",
 "verified": false
-},
-"http://38.250.174.39:8199/play/a03i/index.m3u8": {
-"base": "ESPN 4 Latin America (1080p)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN Deportes",
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882759",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T12:50:00+00:00",
-"programme_title": "Rayo Vallecano vs. M\u00e1laga",
-"start": "2026-12-20T13:00:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-20T15:00:00+00:00",
-"title": "Rayo Vallecano vs. M\u00e1laga",
-"verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/104698.ts": {
 "base": "DAZN 1 Spain\u24e7 SD",
@@ -280,6 +260,27 @@
 "stop": "2026-12-19T04:30:00+00:00",
 "title": "Sacramento Kings @ New Orleans Pelicans",
 "verified": false
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40079.ts": {
+"base": "Brooklyn Nets (PXM)\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"MNMT",
+"DAZN (YES)"
+],
+"confidence": 98,
+"event_id": "401910149",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-20T20:00:00+00:00",
+"programme_title": "Washington Wizards @ Brooklyn Nets",
+"start": "2026-12-20T20:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-20T23:30:00+00:00",
+"title": "Washington Wizards @ Brooklyn Nets",
+"verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/48858.ts": {
 "base": "DAZN 2 Spain\u24e7 FHD",
@@ -694,7 +695,7 @@
 "programme_start": "2026-12-20T07:30:00+00:00",
 "programme_title": "United Rugby Championship",
 "start": "2026-12-20T07:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-20T09:15:00+00:00",
 "title": "United Rugby Championship",
 "verified": true
@@ -811,6 +812,27 @@
 "status": "upcoming",
 "stop": "",
 "title": "Bologna at Fiorentina",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/nba.m3u8": {
+"base": "Washington Wizards vs Brooklyn Nets - Dec 20 (2:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"MNMT",
+"DAZN (YES)"
+],
+"confidence": 98,
+"event_id": "401910149",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Washington Wizards at Brooklyn Nets",
 "verified": true
 },
 "https://admin2.formaturamaxi.com.br/nfl.m3u8": {
@@ -1063,6 +1085,44 @@
 "status": "upcoming",
 "stop": "",
 "title": "VfB Stuttgart at SC Freiburg",
+"verified": true
+},
+"https://dbrb49pjoymg4.cloudfront.net/10001/99951383/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951383&ads.xumo_streamId=99951383&ads.channelId=99951383&ads.channelName=NBAFASTChannel&ads.caid=NBAFASTChannel&ads.csid=xumo_web_NBAFASTChannel_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4185&ads.xumo_contentName=NBAFASTChannel&ads.xumo_providerId=4185&ads.xumo_providerName=NBAFASTChannel&ads.asnw=&ads.xumo_channelName=NBAFASTChannel&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=4d28a532-ec1e-4f10-ba91-d926c78e14b0&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo": {
+"base": "The NBA Channel",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA TV"
+],
+"confidence": 98,
+"event_id": "401932987",
+"feed": false,
+"label": "Live: Basketball - G League",
+"method": "schedule + guide",
+"programme_start": "2026-12-20T19:30:00+00:00",
+"programme_title": "NBA G League Basketball: Winter Showcase: Stockton Kings vs. Noblesville Boom",
+"start": "2026-12-20T19:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-20T22:00:00+00:00",
+"title": "NBA G League Basketball: Winter Showcase: Stockton Kings vs. Noblesville Boom",
+"verified": true
+},
+"https://dbrb49pjoymg4.cloudfront.net/10001/99951594/hls/swacbbb.m3u8?&ads.xumo_channelId=99951594&ads.xumo_streamId=99951594&ads.channelId=99951594&ads.channelName=TripleBSWACTV&ads.caid=TripleBSWACTV&ads.csid=xumo_web_TripleBSWACTV_ssai&ads.genre=Sports,Sport,SE,SN&ads._fw_content_genre=Sports,Sport,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4535&ads.xumo_contentName=TripleBSWACTV&ads.xumo_providerId=4535&ads.xumo_providerName=TripleBSWACTV&ads.asnw=&ads.xumo_channelName=TripleBSWACTV&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=ce45edf7-92f7-4b6b-acf7-ebdb7e6d64c2&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo": {
+"base": "SWAC TV",
+"broadcast_match": "SWAC TV",
+"broadcast_networks": [
+"SWAC TV"
+],
+"confidence": 98,
+"event_id": "401929216",
+"feed": false,
+"label": "Live: Basketball - Women's College Basketball",
+"method": "schedule + guide",
+"programme_start": "2026-12-20T20:00:00+00:00",
+"programme_title": "LIVE SWAC Women's Basketball: Mobile vs Southern",
+"start": "2026-12-20T20:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-20T22:00:00+00:00",
+"title": "LIVE SWAC Women's Basketball: Mobile vs Southern",
 "verified": true
 },
 "https://khala.futvivosk.com/global/canal9mx/index.m3u8?token=7d9684597699776dec86e31781d1fcb09e01cfac-e1-1797769915-1797715915": {
@@ -1351,6 +1411,26 @@
 "title": "Cagliari at Torino",
 "verified": true
 },
+"https://khala.futvivosk.com/global/dsports/index.m3u8?token=31a3a89bb2a4a714f4d9b732c2d679884ce8be19-2f-1797769851-1797715851": {
+"base": "[LaLiga] Deportivo La Coru\u00f1a vs Real Madrid | DSports (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN Deportes",
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882763",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Real Madrid at Deportivo",
+"verified": true
+},
 "https://khala.futvivosk.com/global/dsports/index.m3u8?token=4f1f3590ee8c59a693ec2d69adb79d7fa052b792-71-1797769849-1797715849": {
 "base": "[LaLiga] Getafe vs Levante | DSports (STRMXHD)",
 "broadcast_match": "",
@@ -1368,6 +1448,26 @@
 "status": "upcoming",
 "stop": "",
 "title": "Levante at Getafe",
+"verified": true
+},
+"https://khala.futvivosk.com/global/dsportspe/index.m3u8?token=42e58091cd22034a720cbc69ffa50620466547fa-c5-1797769852-1797715852": {
+"base": "[LaLiga] Deportivo La Coru\u00f1a vs Real Madrid | DSports PE (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN Deportes",
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882763",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Real Madrid at Deportivo",
 "verified": true
 },
 "https://khala.futvivosk.com/global/dsportspe/index.m3u8?token=d5cf800aaf47904d430581a56b3d6fa89df857dc-fe-1797769850-1797715850": {
@@ -1662,6 +1762,26 @@
 "title": "Elche at Alav\u00e9s",
 "verified": true
 },
+"https://khala.futvivosk.com/global/espnplus2/index.m3u8?token=168eb6a2ce10d37cf5b88b945928b0f526ae4dba-dc-1797769863-1797715863": {
+"base": "[LaLiga] Deportivo La Coru\u00f1a vs Real Madrid | ESPN + (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN Deportes",
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882763",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Real Madrid at Deportivo",
+"verified": true
+},
 "https://khala.futvivosk.com/global/fox1ar/index.m3u8?token=bdf0b97f7dcbecdd8f18a5436a3ac41e5ed6bc17-92-1797769822-1797715822": {
 "base": "[2. Bundesliga] Hannover 96 vs Kaiserslautern | FOX Sports AR (STRMXHD)",
 "broadcast_match": "",
@@ -1677,6 +1797,27 @@
 "status": "upcoming",
 "stop": "",
 "title": "Kaiserslautern at Hannover 96",
+"verified": true
+},
+"https://khala.futvivosk.com/global/nba1/index.m3u8?token=6eca70bff3e8faf636588333c02aff3f6258df51-cc-1797769902-1797715902": {
+"base": "[NBA] Washington Wizards vs Brooklyn Nets | NBA League Pass 1 (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"MNMT",
+"DAZN (YES)"
+],
+"confidence": 98,
+"event_id": "401910149",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Washington Wizards at Brooklyn Nets",
 "verified": true
 },
 "https://khala.futvivosk.com/global/telemundo/index.m3u8?token=370b3a114fc0c5b30fcc5af76f7a9082b094496c-c6-1797769834-1797715834": {
@@ -1716,6 +1857,25 @@
 "status": "upcoming",
 "stop": "",
 "title": "Crystal Palace at Sunderland",
+"verified": true
+},
+"https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615": {
+"base": "18:30 20/12 Fiorentina vs Bologna | Bong da | Serie A | BLV BLV Tam Mao | Main",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401874836",
+"feed": true,
+"label": "Live: Soccer - Serie A",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T11:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Bologna at Fiorentina",
 "verified": true
 },
 "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615": {
@@ -2095,6 +2255,27 @@
 "title": "Genoa vs. Udinese",
 "verified": true
 },
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89062": {
+"base": "[NBA] BROOKLYN NETS",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"MNMT",
+"DAZN (YES)"
+],
+"confidence": 98,
+"event_id": "401910149",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-20T20:00:00+00:00",
+"programme_title": "Washington Wizards @ Brooklyn Nets",
+"start": "2026-12-20T20:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-20T23:30:00+00:00",
+"title": "Washington Wizards @ Brooklyn Nets",
+"verified": true
+},
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89065": {
 "base": "[NBA] CLEVELAND CAVALIERS",
 "broadcast_match": "",
@@ -2128,6 +2309,27 @@
 "stop": "2026-12-20T05:30:00+00:00",
 "title": "Los Angeles Lakers @ Denver Nuggets",
 "verified": false
+},
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89088": {
+"base": "[NBA] WASHINGTON WIZARDS",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"MNMT",
+"DAZN (YES)"
+],
+"confidence": 98,
+"event_id": "401910149",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-20T20:00:00+00:00",
+"programme_title": "Washington Wizards @ Brooklyn Nets",
+"start": "2026-12-20T20:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-20T23:30:00+00:00",
+"title": "Washington Wizards @ Brooklyn Nets",
+"verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390429": {
 "base": "NFL: Tennessee Titans",
@@ -2467,6 +2669,48 @@
 "status": "upcoming",
 "stop": "2026-12-20T18:50:00+00:00",
 "title": "Genoa vs. Udinese",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89062": {
+"base": "NBA Brooklyn Nets",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"MNMT",
+"DAZN (YES)"
+],
+"confidence": 98,
+"event_id": "401910149",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-20T20:00:00+00:00",
+"programme_title": "Washington Wizards @ Brooklyn Nets",
+"start": "2026-12-20T20:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-20T23:30:00+00:00",
+"title": "Washington Wizards @ Brooklyn Nets",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89088": {
+"base": "NBA Washington Wizards",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"MNMT",
+"DAZN (YES)"
+],
+"confidence": 98,
+"event_id": "401910149",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-20T20:00:00+00:00",
+"programme_title": "Washington Wizards @ Brooklyn Nets",
+"start": "2026-12-20T20:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-20T23:30:00+00:00",
+"title": "Washington Wizards @ Brooklyn Nets",
 "verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89090": {
@@ -2948,6 +3192,48 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: Atlanta Falcons at Washington Commanders at 12/20/2026 12:00 PM CT",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/5055.ts": {
+"base": "NBA: BROOKLYN NETS 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"MNMT",
+"DAZN (YES)"
+],
+"confidence": 98,
+"event_id": "401910149",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Washington Wizards at Brooklyn Nets at 12/20/2026 2:00 PM CT",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/5082.ts": {
+"base": "NBA: WASHINGTON WIZARDS 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"MNMT",
+"DAZN (YES)"
+],
+"confidence": 98,
+"event_id": "401910149",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Washington Wizards at Brooklyn Nets at 12/20/2026 2:00 PM CT",
 "verified": true
 }
 }

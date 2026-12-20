@@ -1,38 +1,4 @@
 {
-"http://193.47.62.50/hls/ssssAA.m3u8": {
-"base": "[NBA Basketball] Denver Nuggets vs Los Angeles Lakers 1 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910148",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T02:00:00+00:00",
-"status": "unverified",
-"stop": "",
-"title": "Los Angeles Lakers at Denver Nuggets",
-"verified": false
-},
-"http://193.47.62.55/hls/ssssA.m3u8": {
-"base": "[NBA Basketball] Dallas Mavericks vs Chicago Bulls 1 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910147",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T01:00:00+00:00",
-"status": "unverified",
-"stop": "",
-"title": "Chicago Bulls at Dallas Mavericks",
-"verified": false
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/104698.ts": {
 "base": "DAZN 1 Spain\u24e7 SD",
 "broadcast_match": "",
@@ -243,6 +209,25 @@
 "stop": "2026-12-19T04:00:00+00:00",
 "title": "Utah Jazz @ Boston Celtics",
 "verified": false
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40068.ts": {
+"base": "Toronto Raptors (PXM)\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910150",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-20T20:30:00+00:00",
+"programme_title": "Houston Rockets @ Toronto Raptors",
+"start": "2026-12-20T20:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-21T00:00:00+00:00",
+"title": "Houston Rockets @ Toronto Raptors",
+"verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40070.ts": {
 "base": "Sacramento Kings (PXM)\u24e7",
@@ -833,6 +818,25 @@
 "status": "upcoming",
 "stop": "",
 "title": "Washington Wizards at Brooklyn Nets",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/nba2.m3u8": {
+"base": "Houston Rockets vs Toronto Raptors - Dec 20 (2:30 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910150",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T20:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Houston Rockets at Toronto Raptors",
 "verified": true
 },
 "https://admin2.formaturamaxi.com.br/nfl.m3u8": {
@@ -1820,6 +1824,25 @@
 "title": "Washington Wizards at Brooklyn Nets",
 "verified": true
 },
+"https://khala.futvivosk.com/global/nba2/index.m3u8?token=f04b4f649e4776e3002e4dacb4c8b393c29040fc-3e-1797769903-1797715903": {
+"base": "[NBA] Houston Rockets vs Toronto Raptors | NBA League Pass 2 (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910150",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T20:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Houston Rockets at Toronto Raptors",
+"verified": true
+},
 "https://khala.futvivosk.com/global/telemundo/index.m3u8?token=370b3a114fc0c5b30fcc5af76f7a9082b094496c-c6-1797769834-1797715834": {
 "base": "[Premier League] Arsenal vs Manchester United | Telemundo (STRMXHD)",
 "broadcast_match": "",
@@ -2200,23 +2223,6 @@
 "title": "Cincinnati Bengals @ Carolina Panthers",
 "verified": true
 },
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390457": {
-"base": "NFL: Bears",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873126",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T01:20:00+00:00",
-"programme_title": "Chicago Bears @ Buffalo Bills",
-"start": "2026-12-20T01:20:00+00:00",
-"status": "completed",
-"stop": "2026-12-20T04:50:00+00:00",
-"title": "Chicago Bears @ Buffalo Bills",
-"verified": false
-},
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/401122": {
 "base": "NFL: Saints",
 "broadcast_match": "",
@@ -2309,6 +2315,25 @@
 "stop": "2026-12-20T05:30:00+00:00",
 "title": "Los Angeles Lakers @ Denver Nuggets",
 "verified": false
+},
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89086": {
+"base": "[NBA] TORONTO RAPTORS",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910150",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-20T20:30:00+00:00",
+"programme_title": "Houston Rockets @ Toronto Raptors",
+"start": "2026-12-20T20:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-21T00:00:00+00:00",
+"title": "Houston Rockets @ Toronto Raptors",
+"verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89088": {
 "base": "[NBA] WASHINGTON WIZARDS",
@@ -2616,23 +2641,6 @@
 "title": "Cincinnati Bengals @ Carolina Panthers",
 "verified": true
 },
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390457": {
-"base": "NFL: Chicago Bears",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873126",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T01:20:00+00:00",
-"programme_title": "Chicago Bears @ Buffalo Bills",
-"start": "2026-12-20T01:20:00+00:00",
-"status": "completed",
-"stop": "2026-12-20T04:50:00+00:00",
-"title": "Chicago Bears @ Buffalo Bills",
-"verified": false
-},
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/401122": {
 "base": "NFL: New Orleans Saints",
 "broadcast_match": "",
@@ -2690,6 +2698,25 @@
 "status": "upcoming",
 "stop": "2026-12-20T23:30:00+00:00",
 "title": "Washington Wizards @ Brooklyn Nets",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89086": {
+"base": "NBA Toronto Raptors",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910150",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-20T20:30:00+00:00",
+"programme_title": "Houston Rockets @ Toronto Raptors",
+"start": "2026-12-20T20:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-21T00:00:00+00:00",
+"title": "Houston Rockets @ Toronto Raptors",
 "verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89088": {
@@ -3213,6 +3240,44 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: Washington Wizards at Brooklyn Nets at 12/20/2026 2:00 PM CT",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/5063.ts": {
+"base": "NBA: HOUSTON ROCKETS 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910150",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T20:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Houston Rockets at Toronto Raptors at 12/20/2026 2:30 PM CT",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/5080.ts": {
+"base": "NBA: TORONTO RAPTORS 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910150",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T20:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Houston Rockets at Toronto Raptors at 12/20/2026 2:30 PM CT",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/5082.ts": {

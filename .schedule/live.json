@@ -21,6 +21,70 @@
 "title": "Utah Jazz at Cleveland Cavaliers",
 "verified": true
 },
+"http://193.47.62.41/hls/ILLLAA.m3u8": {
+"base": "[NBA Basketball] Los Angeles Clippers vs Indiana Pacers (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"DAZN IND",
+"ClipperVision"
+],
+"confidence": 98,
+"event_id": "401910158",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T03:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Indiana Pacers at LA Clippers",
+"verified": true
+},
+"http://193.47.62.41/hls/STTT.m3u8": {
+"base": "[NBA Basketball] Atlanta Hawks vs Oklahoma City Thunder 1 (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"KSBI",
+"Thunder App"
+],
+"confidence": 98,
+"event_id": "401910154",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T00:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Oklahoma City Thunder at Atlanta Hawks",
+"verified": true
+},
+"http://193.47.62.41/hls/STTTA.m3u8": {
+"base": "[NBA Basketball] New Orleans Pelicans vs San Antonio Spurs 1 (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"DAZN SAS",
+"GCSEN",
+"Pelicans.com"
+],
+"confidence": 98,
+"event_id": "401910155",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T00:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "San Antonio Spurs at New Orleans Pelicans",
+"verified": true
+},
 "http://193.47.62.44/hls/FAFAFAQ.m3u8": {
 "base": "[NBA Basketball] Miami Heat vs Sacramento Kings 1 (FAWA)",
 "broadcast_match": "",
@@ -55,44 +119,6 @@
 "status": "in_progress",
 "stop": "2026-12-21T05:30:00+00:00",
 "title": "Intl Women's Cricket: NZ v Bangladesh",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/104698.ts": {
-"base": "DAZN 1 Spain\u24e7 SD",
-"broadcast_match": "",
-"broadcast_networks": [
-"CBS"
-],
-"confidence": 98,
-"event_id": "401873137",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T21:25:00+00:00",
-"programme_title": "NFL (T26/27): Las Vegas Raiders - Denver Broncos",
-"start": "2026-12-20T21:25:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T00:54:00+00:00",
-"title": "NFL (T26/27): Las Vegas Raiders - Denver Broncos",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/104699.ts": {
-"base": "DAZN 1 Spain\u24e7 FHD HEVC",
-"broadcast_match": "",
-"broadcast_networks": [
-"CBS"
-],
-"confidence": 98,
-"event_id": "401873137",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T21:25:00+00:00",
-"programme_title": "NFL (T26/27): Las Vegas Raiders - Denver Broncos",
-"start": "2026-12-20T21:25:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T00:54:00+00:00",
-"title": "NFL (T26/27): Las Vegas Raiders - Denver Broncos",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/104700.ts": {
@@ -133,25 +159,6 @@
 "title": "NFL (T26/27): Minnesota Vikings - Detroit Lions",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/104721.ts": {
-"base": "DAZN 1 Spain\u24e7 HD",
-"broadcast_match": "",
-"broadcast_networks": [
-"CBS"
-],
-"confidence": 98,
-"event_id": "401873137",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T21:25:00+00:00",
-"programme_title": "NFL (T26/27): Las Vegas Raiders - Denver Broncos",
-"start": "2026-12-20T21:25:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T00:54:00+00:00",
-"title": "NFL (T26/27): Las Vegas Raiders - Denver Broncos",
-"verified": true
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/1136.ts": {
 "base": "TSN 4\u24e7",
 "broadcast_match": "",
@@ -173,19 +180,19 @@
 "base": "USA | Sports Grid\u24e7",
 "broadcast_match": "",
 "broadcast_networks": [
-"CBS"
+"NBC"
 ],
 "confidence": 98,
-"event_id": "401873136",
+"event_id": "401873138",
 "feed": false,
 "label": "Live: Football - NFL",
 "method": "schedule + guide",
-"programme_start": "2026-12-20T21:30:00+00:00",
-"programme_title": "Dallas Cowboys vs. Los Angeles Rams NFL Football In-Game Live Gameday",
-"start": "2026-12-20T21:25:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T01:00:00+00:00",
-"title": "Dallas Cowboys vs. Los Angeles Rams NFL Football In-Game Live Gameday",
+"programme_start": "2026-12-21T01:00:00+00:00",
+"programme_title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-21T03:00:00+00:00",
+"title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/1413.ts": {
@@ -238,7 +245,7 @@
 "programme_start": "2026-12-21T00:00:00+00:00",
 "programme_title": "Oklahoma City Thunder @ Atlanta Hawks",
 "start": "2026-12-21T00:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "2026-12-21T03:30:00+00:00",
 "title": "Oklahoma City Thunder @ Atlanta Hawks",
 "verified": true
@@ -257,7 +264,7 @@
 "programme_start": "2026-12-21T01:00:00+00:00",
 "programme_title": "Detroit Pistons @ Boston Celtics",
 "start": "2026-12-21T01:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-21T04:30:00+00:00",
 "title": "Detroit Pistons @ Boston Celtics",
 "verified": true
@@ -279,7 +286,7 @@
 "programme_start": "2026-12-21T00:00:00+00:00",
 "programme_title": "San Antonio Spurs @ New Orleans Pelicans",
 "start": "2026-12-21T00:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "2026-12-21T03:30:00+00:00",
 "title": "San Antonio Spurs @ New Orleans Pelicans",
 "verified": true
@@ -300,7 +307,7 @@
 "programme_start": "2026-12-21T00:00:00+00:00",
 "programme_title": "Oklahoma City Thunder @ Atlanta Hawks",
 "start": "2026-12-21T00:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "2026-12-21T03:30:00+00:00",
 "title": "Oklahoma City Thunder @ Atlanta Hawks",
 "verified": true
@@ -322,7 +329,7 @@
 "programme_start": "2026-12-21T00:00:00+00:00",
 "programme_title": "San Antonio Spurs @ New Orleans Pelicans",
 "start": "2026-12-21T00:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "2026-12-21T03:30:00+00:00",
 "title": "San Antonio Spurs @ New Orleans Pelicans",
 "verified": true
@@ -362,7 +369,7 @@
 "programme_start": "2026-12-21T01:00:00+00:00",
 "programme_title": "Golden State Warriors @ Milwaukee Bucks",
 "start": "2026-12-21T01:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-21T04:30:00+00:00",
 "title": "Golden State Warriors @ Milwaukee Bucks",
 "verified": true
@@ -445,7 +452,7 @@
 "programme_start": "2026-12-21T01:00:00+00:00",
 "programme_title": "Detroit Pistons @ Boston Celtics",
 "start": "2026-12-21T01:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-21T04:30:00+00:00",
 "title": "Detroit Pistons @ Boston Celtics",
 "verified": true
@@ -485,7 +492,7 @@
 "programme_start": "2026-12-21T01:00:00+00:00",
 "programme_title": "Golden State Warriors @ Milwaukee Bucks",
 "start": "2026-12-21T01:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-21T04:30:00+00:00",
 "title": "Golden State Warriors @ Milwaukee Bucks",
 "verified": true
@@ -531,44 +538,6 @@
 "title": "NFL (T26/27): Minnesota Vikings - Detroit Lions",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/48879.ts": {
-"base": "DAZN 1 Spain\u24e7 FHD",
-"broadcast_match": "",
-"broadcast_networks": [
-"CBS"
-],
-"confidence": 98,
-"event_id": "401873137",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T21:25:00+00:00",
-"programme_title": "NFL (T26/27): Las Vegas Raiders - Denver Broncos",
-"start": "2026-12-20T21:25:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T00:54:00+00:00",
-"title": "NFL (T26/27): Las Vegas Raiders - Denver Broncos",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/60914.ts": {
-"base": "FOX Sports 1 Colombia\u24e7 HD",
-"broadcast_match": "",
-"broadcast_networks": [
-"CBS"
-],
-"confidence": 98,
-"event_id": "401873136",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T21:00:00+00:00",
-"programme_title": "Dallas Cowboys vs. Los Angeles Rams",
-"start": "2026-12-20T21:25:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T00:30:00+00:00",
-"title": "Dallas Cowboys vs. Los Angeles Rams",
-"verified": true
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/62614.ts": {
 "base": "NFL Network Canada\u24e7",
 "broadcast_match": "",
@@ -603,63 +572,6 @@
 "title": "NFL GameDay Final",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/63364.ts": {
-"base": "Arizona Cardinals (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fox"
-],
-"confidence": 98,
-"event_id": "401873135",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T21:05:00+00:00",
-"programme_title": "New York Jets @ Arizona Cardinals",
-"start": "2026-12-20T21:05:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T00:35:00+00:00",
-"title": "New York Jets @ Arizona Cardinals",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/63372.ts": {
-"base": "Dallas Cowboys (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"CBS"
-],
-"confidence": 98,
-"event_id": "401873136",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T21:25:00+00:00",
-"programme_title": "Dallas Cowboys @ Los Angeles Rams",
-"start": "2026-12-20T21:25:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T00:55:00+00:00",
-"title": "Dallas Cowboys @ Los Angeles Rams",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/63373.ts": {
-"base": "Denver Broncos (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"CBS"
-],
-"confidence": 98,
-"event_id": "401873137",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T21:25:00+00:00",
-"programme_title": "Denver Broncos @ Las Vegas Raiders",
-"start": "2026-12-20T21:25:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T00:55:00+00:00",
-"title": "Denver Broncos @ Las Vegas Raiders",
-"verified": true
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/63374.ts": {
 "base": "Detroit Lions (PXM)\u24e7",
 "broadcast_match": "",
@@ -677,25 +589,6 @@
 "status": "upcoming",
 "stop": "2026-12-21T04:50:00+00:00",
 "title": "Detroit Lions @ Minnesota Vikings",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/63381.ts": {
-"base": "Los Angeles Rams (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"CBS"
-],
-"confidence": 98,
-"event_id": "401873136",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T21:25:00+00:00",
-"programme_title": "Dallas Cowboys @ Los Angeles Rams",
-"start": "2026-12-20T21:25:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T00:55:00+00:00",
-"title": "Dallas Cowboys @ Los Angeles Rams",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/63383.ts": {
@@ -717,42 +610,23 @@
 "title": "Detroit Lions @ Minnesota Vikings",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/63388.ts": {
-"base": "Las Vegas Raiders (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"CBS"
-],
-"confidence": 98,
-"event_id": "401873137",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T21:25:00+00:00",
-"programme_title": "Denver Broncos @ Las Vegas Raiders",
-"start": "2026-12-20T21:25:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T00:55:00+00:00",
-"title": "Denver Broncos @ Las Vegas Raiders",
-"verified": true
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/78546.ts": {
 "base": "USA | SportsGrid\u24e7",
 "broadcast_match": "",
 "broadcast_networks": [
-"CBS"
+"NBC"
 ],
 "confidence": 98,
-"event_id": "401873136",
+"event_id": "401873138",
 "feed": false,
 "label": "Live: Football - NFL",
 "method": "schedule + guide",
-"programme_start": "2026-12-20T21:30:00+00:00",
-"programme_title": "Dallas Cowboys vs. Los Angeles Rams NFL Football In-Game Live Gameday",
-"start": "2026-12-20T21:25:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T01:00:00+00:00",
-"title": "Dallas Cowboys vs. Los Angeles Rams NFL Football In-Game Live Gameday",
+"programme_start": "2026-12-21T01:00:00+00:00",
+"programme_title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-21T03:00:00+00:00",
+"title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/91795.ts": {
@@ -801,23 +675,253 @@
 "base": "Sky Sports Action",
 "broadcast_match": "",
 "broadcast_networks": [
-"CBS"
+"NBC"
 ],
 "confidence": 98,
-"event_id": "401873137",
+"event_id": "401873138",
 "feed": true,
 "label": "Live: Football - NFL",
 "method": "schedule + guide",
-"programme_start": "2026-12-20T21:15:00+00:00",
-"programme_title": "Live NFL Broncos @ Raiders",
-"start": "2026-12-20T21:25:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T00:30:00+00:00",
-"title": "Live NFL Broncos @ Raiders",
+"programme_start": "2026-12-21T01:10:00+00:00",
+"programme_title": "Live NFL Lions @ Vikings",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-21T04:45:00+00:00",
+"title": "Live NFL Lions @ Vikings",
+"verified": true
+},
+"https://10.ftlly.com:443/disney40/mono.m3u8?token=81eb0b205de6039f90a0b56c031e651f49e8e7df-63-1797828308-1797810308": {
+"base": "[NFL] Minnesota Vikings vs Detroit Lions | Disney+ (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC"
+],
+"confidence": 98,
+"event_id": "401873138",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Detroit Lions at Minnesota Vikings",
+"verified": true
+},
+"https://11.ftlly.com:443/nba10/mono.m3u8?token=17f7a457398a76df1c7744ad0cfebadfffb92b03-4c-1797828307-1797810307": {
+"base": "[NBA] LA Clippers vs Indiana Pacers | NBA (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"DAZN IND",
+"ClipperVision"
+],
+"confidence": 98,
+"event_id": "401910158",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T03:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Indiana Pacers at LA Clippers",
+"verified": true
+},
+"https://13.ftlly.com:443/espn2/mono.m3u8?token=90ced0a8ebbdc25a23ae9584e5da5d506bff255f-9d-1797828308-1797810308": {
+"base": "[NFL] Minnesota Vikings vs Detroit Lions | ESPN 2 | OP2 (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC"
+],
+"confidence": 98,
+"event_id": "401873138",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Detroit Lions at Minnesota Vikings",
+"verified": true
+},
+"https://13.ftlly.com:443/espnmx/mono.m3u8?token=c53637ebc02143e730f9f2afcd7523dc7fbbdd44-21-1797828308-1797810308": {
+"base": "[NFL] Minnesota Vikings vs Detroit Lions | ESPN MX (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC"
+],
+"confidence": 98,
+"event_id": "401873138",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Detroit Lions at Minnesota Vikings",
+"verified": true
+},
+"https://14.ftlly.com:443/espnmx/mono.m3u8?token=12ab50c639f33a0cd87d3fbdc6000bb208e8c825-9a-1797828309-1797810309": {
+"base": "[NFL] Minnesota Vikings vs Detroit Lions | ESPN MX | OP2 (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC"
+],
+"confidence": 98,
+"event_id": "401873138",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Detroit Lions at Minnesota Vikings",
+"verified": true
+},
+"https://5.ftlly.com:443/espn2/mono.m3u8?token=903475d294e3f4fdbfa609a1825918f6b131f80d-96-1797828307-1797810307": {
+"base": "[NFL] Minnesota Vikings vs Detroit Lions | ESPN 2 (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC"
+],
+"confidence": 98,
+"event_id": "401873138",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Detroit Lions at Minnesota Vikings",
+"verified": true
+},
+"https://5.ftlly.com:443/espnmx/mono.m3u8?token=8c32fcb52d3f434da24ca2de8b6de84defa9a5d9-69-1797828309-1797810309": {
+"base": "[NFL] Minnesota Vikings vs Detroit Lions | ESPN MX | HD (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC"
+],
+"confidence": 98,
+"event_id": "401873138",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Detroit Lions at Minnesota Vikings",
+"verified": true
+},
+"https://6.ftlly.com:443/espn2/mono.m3u8?token=ebdbf20705277bb2daeb4edb349e0618e6d9e1aa-c8-1797828308-1797810308": {
+"base": "[NFL] Minnesota Vikings vs Detroit Lions | ESPN 2 | OP3 (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC"
+],
+"confidence": 98,
+"event_id": "401873138",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Detroit Lions at Minnesota Vikings",
+"verified": true
+},
+"https://7.ftlly.com:443/espn2/mono.m3u8?token=65ef1fa2edb3363640f17a656a090fa04479d10a-b0-1797828308-1797810308": {
+"base": "[NFL] Minnesota Vikings vs Detroit Lions | ESPN 2 | HD (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC"
+],
+"confidence": 98,
+"event_id": "401873138",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Detroit Lions at Minnesota Vikings",
+"verified": true
+},
+"https://8.ftlly.com:443/espnmx/mono.m3u8?token=4a4471bc3f468d6383174d3ab3589e76f6aa6964-4f-1797828309-1797810309": {
+"base": "[NFL] Minnesota Vikings vs Detroit Lions | ESPN MX | OP3 (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC"
+],
+"confidence": 98,
+"event_id": "401873138",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Detroit Lions at Minnesota Vikings",
+"verified": true
+},
+"https://99.envivos85x.beer:443/espn2/mono.m3u8?token=08593da5023b9ebe01b30c2d6f27338fb74b8798-93-1797828309-1797810309": {
+"base": "[NFL] Lions vs Vikings 3 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC"
+],
+"confidence": 98,
+"event_id": "401873138",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Detroit Lions at Minnesota Vikings",
 "verified": true
 },
 "https://99.envivos85x.beer:443/espn2/mono.m3u8?token=70aaeb7e1cbe3bcdf67ef9e018b595d514f1fddb-d3-1797808509-1797790509": {
 "base": "[NFL] Lions vs Vikings 3 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC"
+],
+"confidence": 98,
+"event_id": "401873138",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Detroit Lions at Minnesota Vikings",
+"verified": true
+},
+"https://99.envivos85x.beer:443/espn2ar/mono.m3u8?token=ec9121c109698b72ec2bdb21e03fbfc448cb295e-f9-1797828309-1797810309": {
+"base": "[NFL] Lions vs Vikings 2 (STRM85X)",
 "broadcast_match": "",
 "broadcast_networks": [
 "NBC"
@@ -854,6 +958,25 @@
 "title": "Detroit Lions at Minnesota Vikings",
 "verified": true
 },
+"https://99.envivos85x.beer:443/espn2cl/mono.m3u8?token=9558b0b5c85d9c4bb6adbd5494e1be1e961fac27-93-1797828309-1797810309": {
+"base": "[NFL] Lions vs Vikings 1 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC"
+],
+"confidence": 98,
+"event_id": "401873138",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Detroit Lions at Minnesota Vikings",
+"verified": true
+},
 "https://99.envivos85x.beer:443/espn2cl/mono.m3u8?token=c99699250b4c344030a992aea3adf5ac853ee323-37-1797808509-1797790509": {
 "base": "[NFL] Lions vs Vikings 1 (STRM85X)",
 "broadcast_match": "",
@@ -871,6 +994,27 @@
 "status": "upcoming",
 "stop": "",
 "title": "Detroit Lions at Minnesota Vikings",
+"verified": true
+},
+"https://99.envivos85x.beer:443/nba10/mono.m3u8?token=6e75a383de765d0a283c860903031b547108a843-4-1797828309-1797810309": {
+"base": "[NBA] Pacers vs Clippers 1 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"DAZN IND",
+"ClipperVision"
+],
+"confidence": 98,
+"event_id": "401910158",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T03:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Indiana Pacers at LA Clippers",
 "verified": true
 },
 "https://99.envivos85x.beer:443/nba10/mono.m3u8?token=abfc365d017a4cbf7498d46c7b58b68cab489433-3d-1797808510-1797790510": {
@@ -894,47 +1038,26 @@
 "title": "Indiana Pacers at LA Clippers",
 "verified": true
 },
-"https://99.envivos85x.beer:443/nba8/mono.m3u8?token=6dea88cf9a95eb7f020472e97d5cf7be3728273a-d-1797808509-1797790509": {
-"base": "[NBA] Pistons vs Celtics 1 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
-"confidence": 98,
-"event_id": "401910156",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Detroit Pistons at Boston Celtics",
-"verified": true
-},
-"https://99.envivos85x.beer:443/nba9/mono.m3u8?token=71e4a390a353641c27ab249eb7048cf9fe953272-35-1797808509-1797790509": {
-"base": "[NBA] Warriors vs Bucks 1 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"MyMi",
-"Bucks App"
-],
-"confidence": 98,
-"event_id": "401910157",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Golden State Warriors at Milwaukee Bucks",
-"verified": true
-},
 "https://99.envivos85x.beer:443/universo/mono.m3u8?token=2886c0e4d953222d7f885652c9bed25197717b24-f3-1797808509-1797790509": {
+"base": "[NFL] Lions vs Vikings 4 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC"
+],
+"confidence": 98,
+"event_id": "401873138",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Detroit Lions at Minnesota Vikings",
+"verified": true
+},
+"https://99.envivos85x.beer:443/universo/mono.m3u8?token=8b25da503865cfa432b1c356fda2ba567c675ee0-77-1797828309-1797810309": {
 "base": "[NFL] Lions vs Vikings 4 (STRM85X)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -993,143 +1116,41 @@
 "title": "Indiana Pacers at LA Clippers",
 "verified": true
 },
-"https://admin2.formaturamaxi.com.br/nba8.m3u8": {
-"base": "Detroit Pistons vs Boston Celtics - Dec 20 (7:00 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
-"confidence": 98,
-"event_id": "401910156",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Detroit Pistons at Boston Celtics",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/nba9.m3u8": {
-"base": "Golden State Warriors vs Milwaukee Bucks - Dec 20 (7:00 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"MyMi",
-"Bucks App"
-],
-"confidence": 98,
-"event_id": "401910157",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Golden State Warriors at Milwaukee Bucks",
-"verified": true
-},
 "https://amgx0019-amagicontentplu-sportsgridnetwork-tcl-ideo-dpenc.amagi.tv/playlist/amgx0019-amagicontentplu-sportsgridnetwork-tcl-ideo/playlist.m3u8?ap=1&app_bundle=REPLACE_ME&app_name=REPLACE_ME&app_store_url=REPLACE_ME&brand_name=TCL&cb=1797799741&channel_name=SportsGrid&coppa=0&device%5Bdid%5D=REPLACE_ME&device%5Bdnt%5D=REPLACE_ME&device_make=REPLACE_ME&device_model=REPLACE_ME&gdpr=0&gdpr_consent=0&gender=REPLACE_ME&genre=REPLACE_ME&ic=IAB17&ifa_type=REPLACEME&mute=0&network_name=TCL&placement=1&schain=REPLACE_ME&skip=0&url=REPLACE_ME&us_privacy=1YN-": {
 "base": "SportsGrid",
 "broadcast_match": "",
 "broadcast_networks": [
-"CBS"
+"NBC"
 ],
 "confidence": 98,
-"event_id": "401873136",
+"event_id": "401873138",
 "feed": false,
 "label": "Live: Football - NFL",
 "method": "schedule + guide",
-"programme_start": "2026-12-20T21:30:00+00:00",
-"programme_title": "Dallas Cowboys vs. Los Angeles Rams NFL Football In-Game Live Gameday",
-"start": "2026-12-20T21:25:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T01:00:00+00:00",
-"title": "Dallas Cowboys vs. Los Angeles Rams NFL Football In-Game Live Gameday",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/63095/load-playlist": {
-"base": "[NFL] Los Angeles Rams vs Dallas Cowboys (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"CBS"
-],
-"confidence": 98,
-"event_id": "401873136",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T21:25:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Dallas Cowboys at Los Angeles Rams",
+"programme_start": "2026-12-21T01:00:00+00:00",
+"programme_title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-21T03:00:00+00:00",
+"title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/63111/load-playlist": {
 "base": "[NHL] Detroit Red Wings vs Tampa Bay Lightning (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"The Spot - MTN",
-"DSN"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401892971",
 "feed": true,
-"label": "Live: Hockey - NHL",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-20T22:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Tampa Bay Lightning at Detroit Red Wings",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/63113/load-playlist": {
-"base": "[NHL] Winnipeg Jets vs Dallas Stars (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Prime Video (Local)"
-],
-"confidence": 98,
-"event_id": "401892973",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T22:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Dallas Stars at Winnipeg Jets",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/63114/load-playlist": {
-"base": "[NCAA Women] Louisville Cardinals vs Clemson Tigers (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN2"
-],
-"confidence": 98,
-"event_id": "401918267",
-"feed": false,
-"label": "Live: Basketball - Women's College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T22:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Clemson Tigers at Louisville Cardinals",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/63115/load-playlist": {
 "base": "[NBA] Miami Heat vs Sacramento Kings (iSTRMEAST)",
@@ -1148,25 +1169,6 @@
 "status": "in_progress",
 "stop": "",
 "title": "Sacramento Kings at Miami Heat",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/63117/load-playlist": {
-"base": "[NCAA Women] California Golden Bears vs Nebraska Cornhuskers (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"BTN"
-],
-"confidence": 98,
-"event_id": "401906071",
-"feed": false,
-"label": "Live: Basketball - Women's College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T23:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Nebraska Cornhuskers at California Golden Bears",
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/63118/load-playlist": {
@@ -1190,30 +1192,8 @@
 "title": "Los Angeles Kings at Buffalo Sabres",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/63119/load-playlist": {
-"base": "[NBA] Cleveland Cavaliers vs Utah Jazz (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"KJZZ-TV",
-"Jazz+",
-"DAZN CLE"
-],
-"confidence": 98,
-"event_id": "401910152",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T23:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Utah Jazz at Cleveland Cavaliers",
-"verified": true
-},
 "https://chatgpt.hereisman.net/playlist/63120/load-playlist": {
-"base": "[HD] New York Islanders vs New York Rangers \u2014 6:00 PM CT Dec 20 (Source 1)",
+"base": "[NHL] New York Islanders vs New York Rangers (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+",
@@ -1234,7 +1214,7 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/63121/load-playlist": {
-"base": "[HD] New Jersey Devils vs Nashville Predators \u2014 6:00 PM CT Dec 20 (Source 1)",
+"base": "[NHL] New Jersey Devils vs Nashville Predators (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+",
@@ -1255,7 +1235,7 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/63122/load-playlist": {
-"base": "[HD] Edmonton Oilers vs Anaheim Ducks \u2014 6:00 PM CT Dec 20 (Source 1)",
+"base": "[NHL] Edmonton Oilers vs Anaheim Ducks (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+",
@@ -1277,7 +1257,7 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/63123/load-playlist": {
-"base": "[HD] New Orleans Pelicans vs San Antonio Spurs \u2014 6:00 PM CT Dec 20 (Source 1)",
+"base": "[NBA] New Orleans Pelicans vs San Antonio Spurs (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "NBA League Pass",
@@ -1293,13 +1273,13 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-21T00:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "",
 "title": "San Antonio Spurs at New Orleans Pelicans",
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/63124/load-playlist": {
-"base": "[HD] Atlanta Hawks vs Oklahoma City Thunder \u2014 6:00 PM CT Dec 20 (Source 1)",
+"base": "[NBA] Atlanta Hawks vs Oklahoma City Thunder (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "NBA League Pass",
@@ -1314,9 +1294,47 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-21T00:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "",
 "title": "Oklahoma City Thunder at Atlanta Hawks",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63125/load-playlist": {
+"base": "[HD] Notre Dame Fighting Irish vs South Carolina Gamecocks \u2014 6:30 PM CT Dec 20 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN"
+],
+"confidence": 98,
+"event_id": "401915939",
+"feed": true,
+"label": "Live: Basketball - Women's College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T00:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Notre Dame Fighting Irish at South Carolina Gamecocks",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63126/load-playlist": {
+"base": "[HD] Missouri Tigers vs Illinois Fighting Illini \u2014 6:30 PM CT Dec 20 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN2"
+],
+"confidence": 98,
+"event_id": "401913533",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T00:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Illinois Fighting Illini at Missouri Tigers",
 "verified": true
 },
 "https://dbrb49pjoymg4.cloudfront.net/10001/99951383/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951383&ads.xumo_streamId=99951383&ads.channelId=99951383&ads.channelName=NBAFASTChannel&ads.caid=NBAFASTChannel&ads.csid=xumo_web_NBAFASTChannel_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4185&ads.xumo_contentName=NBAFASTChannel&ads.xumo_providerId=4185&ads.xumo_providerName=NBAFASTChannel&ads.asnw=&ads.xumo_channelName=NBAFASTChannel&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=5576ce3d-48fe-409f-a75f-9bb2f3e4c2a6&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo": {
@@ -1326,54 +1344,54 @@
 "NBA TV"
 ],
 "confidence": 98,
-"event_id": "401932989",
+"event_id": "401932991",
 "feed": false,
 "label": "Live: Basketball - G League",
 "method": "schedule + guide",
-"programme_start": "2026-12-20T22:00:00+00:00",
-"programme_title": "NBA G League Basketball: Winter Showcase: Long Island Nets vs. Rio Grande Valley Vipers",
-"start": "2026-12-20T22:00:00+00:00",
+"programme_start": "2026-12-21T00:30:00+00:00",
+"programme_title": "NBA G League Basketball: Winter Showcase: Oklahoma City Blue vs. Cleveland Charge",
+"start": "2026-12-21T00:30:00+00:00",
 "status": "in_progress",
-"stop": "2026-12-21T00:30:00+00:00",
-"title": "NBA G League Basketball: Winter Showcase: Long Island Nets vs. Rio Grande Valley Vipers",
+"stop": "2026-12-21T03:00:00+00:00",
+"title": "NBA G League Basketball: Winter Showcase: Oklahoma City Blue vs. Cleveland Charge",
 "verified": true
 },
 "https://dbrb49pjoymg4.cloudfront.net/10001/99951586/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951586&ads.xumo_streamId=99951586&ads.channelId=99951586&ads.channelName=SportsGrid&ads.caid=SportsGrid&ads.csid=xumo_web_SportsGrid_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4520&ads.xumo_contentName=SportsGrid&ads.xumo_providerId=4520&ads.xumo_providerName=SportsGrid&ads.asnw=&ads.xumo_channelName=SportsGrid&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=fbf32790-ae9e-44cb-9e7c-eaff17ac3574&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo": {
 "base": "SportsGrid",
 "broadcast_match": "",
 "broadcast_networks": [
-"CBS"
+"NBC"
 ],
 "confidence": 98,
-"event_id": "401873136",
+"event_id": "401873138",
 "feed": false,
 "label": "Live: Football - NFL",
 "method": "schedule + guide",
-"programme_start": "2026-12-20T21:30:00+00:00",
-"programme_title": "Dallas Cowboys vs. Los Angeles Rams NFL Football In-Game Live Gameday",
-"start": "2026-12-20T21:25:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T01:00:00+00:00",
-"title": "Dallas Cowboys vs. Los Angeles Rams NFL Football In-Game Live Gameday",
+"programme_start": "2026-12-21T01:00:00+00:00",
+"programme_title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-21T03:00:00+00:00",
+"title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
 "verified": true
 },
 "https://jmp2.uk/stvp-USBA300031OT": {
 "base": "SportsGrid",
 "broadcast_match": "",
 "broadcast_networks": [
-"CBS"
+"NBC"
 ],
 "confidence": 98,
-"event_id": "401873136",
+"event_id": "401873138",
 "feed": false,
 "label": "Live: Football - NFL",
 "method": "schedule + guide",
-"programme_start": "2026-12-20T21:30:00+00:00",
-"programme_title": "Dallas Cowboys vs. Los Angeles Rams NFL Football In-Game Live Gameday",
-"start": "2026-12-20T21:25:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T01:00:00+00:00",
-"title": "Dallas Cowboys vs. Los Angeles Rams NFL Football In-Game Live Gameday",
+"programme_start": "2026-12-21T01:00:00+00:00",
+"programme_title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-21T03:00:00+00:00",
+"title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
 "verified": true
 },
 "https://khala.futvivosk.com/global/espn2/index.m3u8?token=313577c847c591468a55b01ea61e1cac2a5ca798-69-1797836445-1797782445": {
@@ -1393,6 +1411,46 @@
 "status": "upcoming",
 "stop": "",
 "title": "Detroit Lions at Minnesota Vikings",
+"verified": true
+},
+"https://khala.futvivosk.com/global/espn2/index.m3u8?token=ec2a6bde6a09043cdaae96236c47f0638385f815-79-1797856219-1797802219": {
+"base": "[NFL] Detroit Lions vs Minnesota Vikings | ESPN 2 (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC"
+],
+"confidence": 98,
+"event_id": "401873138",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Detroit Lions at Minnesota Vikings",
+"verified": true
+},
+"https://khala.futvivosk.com/global/nba10/index.m3u8?token=8a1ab9f886da74c6b2748482b3359c91c4bc91eb-f7-1797856216-1797802216": {
+"base": "[NBA] Indiana Pacers vs Los Angeles Clippers | NBA League Pass 10 (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"DAZN IND",
+"ClipperVision"
+],
+"confidence": 98,
+"event_id": "401910158",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T03:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Indiana Pacers at LA Clippers",
 "verified": true
 },
 "https://khala.futvivosk.com/global/nba10/index.m3u8?token=b120a6935230b6cc5c022610f569478ae6bdfefc-a4-1797836440-1797782440": {
@@ -1416,44 +1474,23 @@
 "title": "Indiana Pacers at LA Clippers",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba8/index.m3u8?token=b90a493966eeadc59f4d8b72337cfb676d71c91b-c5-1797836438-1797782438": {
-"base": "[NBA] Detroit Pistons vs Boston Celtics | NBA League Pass 8 (STRMXHD)",
+"https://khala.futvivosk.com:443/espn2/mono.m3u8?token=7177be55195c43b81ea0f3b839dc8e6433c734fc-50-1797828306-1797810306": {
+"base": "[NFL] Lions vs Vikings 1 (STP)",
 "broadcast_match": "",
 "broadcast_networks": [
-"NBA League Pass"
+"NBC"
 ],
 "confidence": 98,
-"event_id": "401910156",
+"event_id": "401873138",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Live: Football - NFL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-21T01:00:00+00:00",
+"start": "2026-12-21T01:20:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Detroit Pistons at Boston Celtics",
-"verified": true
-},
-"https://khala.futvivosk.com/global/nba9/index.m3u8?token=cdfd4a8886b685e2b215b103795555b4fa325def-73-1797836439-1797782439": {
-"base": "[NBA] Golden State Warriors vs Milwaukee Bucks | NBA League Pass 9 (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"MyMi",
-"Bucks App"
-],
-"confidence": 98,
-"event_id": "401910157",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Golden State Warriors at Milwaukee Bucks",
+"title": "Detroit Lions at Minnesota Vikings",
 "verified": true
 },
 "https://khala.futvivosk.com:443/espn2/mono.m3u8?token=ea46fd7c39a98c74c8d04990a317c0735c0885a3-9c-1797808509-1797790509": {
@@ -1496,44 +1533,44 @@
 "title": "Indiana Pacers at LA Clippers",
 "verified": true
 },
-"https://khala.futvivosk.com:443/nba8/mono.m3u8?token=c355e0c79799b9058f3b426d9c8f37af24fea912-55-1797808509-1797790509": {
-"base": "[NBA] Pistons vs Celtics 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
-"confidence": 98,
-"event_id": "401910156",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Detroit Pistons at Boston Celtics",
-"verified": true
-},
-"https://khala.futvivosk.com:443/nba9/mono.m3u8?token=8255a1ef7efab9ff83b27480abf1059b9a9daabf-94-1797808509-1797790509": {
-"base": "[NBA] Warriors vs Bucks 1 (STP)",
+"https://khala.futvivosk.com:443/nba10/mono.m3u8?token=d39e5119ed333a7e9562c5332e132ed98439c889-f2-1797828306-1797810306": {
+"base": "[NBA] Pacers vs Clippers 1 (STP)",
 "broadcast_match": "",
 "broadcast_networks": [
 "NBA League Pass",
-"MyMi",
-"Bucks App"
+"DAZN IND",
+"ClipperVision"
 ],
 "confidence": 98,
-"event_id": "401910157",
+"event_id": "401910158",
 "feed": true,
 "label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-21T01:00:00+00:00",
+"start": "2026-12-21T03:00:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Golden State Warriors at Milwaukee Bucks",
+"title": "Indiana Pacers at LA Clippers",
+"verified": true
+},
+"https://khala.futvivosk.com:443/universo/mono.m3u8?token=0f7a389fc7c7cd3bdb1aad4409155f201cec6f52-d0-1797828306-1797810306": {
+"base": "[NFL] Lions vs Vikings 2 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC"
+],
+"confidence": 98,
+"event_id": "401873138",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Detroit Lions at Minnesota Vikings",
 "verified": true
 },
 "https://khala.futvivosk.com:443/universo/mono.m3u8?token=ad06d4f4d975390ef83765f894550bbfd294ee18-70-1797808509-1797790509": {
@@ -1553,26 +1590,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Detroit Lions at Minnesota Vikings",
-"verified": true
-},
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/02f5850b-99ba-4d74-a925-943212b44c05/master.m3u8": {
-"base": "[NHL Hockey] Winnipeg Jets vs Dallas Stars (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Prime Video (Local)"
-],
-"confidence": 98,
-"event_id": "401892973",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T22:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Dallas Stars at Winnipeg Jets",
 "verified": true
 },
 "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/24907e9d-f943-42d2-a5a5-c26cee2b0cea/master.m3u8": {
@@ -1616,125 +1633,8 @@
 "title": "Sacramento Kings at Miami Heat",
 "verified": true
 },
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/db45123a-9631-42d7-b437-9d2152544c9d/master.m3u8": {
-"base": "[NHL Hockey] Detroit Red Wings vs Tampa Bay Lightning (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"The Spot - MTN",
-"DSN"
-],
-"confidence": 98,
-"event_id": "401892971",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T22:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Tampa Bay Lightning at Detroit Red Wings",
-"verified": true
-},
-"https://node-025d151e.mlb9.com/6b28b95e.25ebf4c8i5c3b601d.1de52.80f5b5f9/free.live.nfl/master.m3u8": {
-"base": "[NFL] New York Jets vs Arizona Cardinals (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fox"
-],
-"confidence": 98,
-"event_id": "401873135",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T21:05:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "New York Jets at Arizona Cardinals",
-"verified": true
-},
-"https://node-025d151e.mlb9.com/6b28b95e.2f616d04i5c3b601d.1fa3b.d04007d5/free.live.nfl/master.m3u8": {
-"base": "[NFL] Denver Broncos vs Las Vegas Raiders (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [
-"CBS"
-],
-"confidence": 98,
-"event_id": "401873137",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T21:25:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Denver Broncos at Las Vegas Raiders",
-"verified": true
-},
-"https://node-88894cb5.mlb9.com/6b28ab4f.2331f1f8i5c3b601d.1f0b6.cba24f32/free.live.nba/master.m3u8": {
-"base": "[NBA] Houston Rockets vs Toronto Raptors (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910150",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T20:30:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Houston Rockets at Toronto Raptors",
-"verified": false
-},
-"https://node-8bba18be.mlb9.com/6b28c76e.630b2d2di5c3b601d.1fb91.5f5d1193/free.live.sportsnet/master.m3u8": {
-"base": "[NHL] Tampa Bay Lightning vs Detroit Red Wings (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"The Spot - MTN",
-"DSN"
-],
-"confidence": 98,
-"event_id": "401892971",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T22:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Tampa Bay Lightning at Detroit Red Wings",
-"verified": true
-},
-"https://node-8bba18be.mlb9.com/6b28c76e.ff78502ei5c3b601d.1fb92.6923c6e5/free.live.sportsnet/master.m3u8": {
-"base": "[NHL] Dallas Stars vs Winnipeg Jets (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Prime Video (Local)"
-],
-"confidence": 98,
-"event_id": "401892973",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T22:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Dallas Stars at Winnipeg Jets",
-"verified": true
-},
-"https://node-c899cd92.mlb9.com/6b28ce77.3451ea96i5c3b601d.1fb93.52b8844d/free.live.sportsnet/master.m3u8": {
-"base": "[NHL] Los Angeles Kings vs Buffalo Sabres (MP66)",
+"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3fe7970a-63f7-4067-8632-cf27c7591c06/master.m3u8": {
+"base": "[NHL Hockey] Buffalo Sabres vs Los Angeles Kings (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [
 "MSGB",
@@ -1753,6 +1653,148 @@
 "stop": "",
 "title": "Los Angeles Kings at Buffalo Sabres",
 "verified": true
+},
+"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/8695910a-a291-4efe-b1ab-41878eab22d2/master.m3u8": {
+"base": "[NHL Hockey] Edmonton Oilers vs Anaheim Ducks (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"KCOP",
+"Prime Video (Local)",
+"Fox 11 Plus"
+],
+"confidence": 98,
+"event_id": "401892976",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T00:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Anaheim Ducks at Edmonton Oilers",
+"verified": true
+},
+"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/eb54b575-ad95-4327-925b-fb4b897498db/master.m3u8": {
+"base": "[NHL Hockey] New Jersey Devils vs Nashville Predators (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"Scripps Sports",
+"MSGSN"
+],
+"confidence": 98,
+"event_id": "401892974",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T00:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Nashville Predators at New Jersey Devils",
+"verified": true
+},
+"https://node-025d151e.mlb9.com/6b28b95e.2f616d04i5c3b601d.1fa3b.d04007d5/free.live.nfl/master.m3u8": {
+"base": "[NFL] Denver Broncos vs Las Vegas Raiders (MP66)",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401873137",
+"feed": true,
+"label": "Sports - Completed Events",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T21:25:00+00:00",
+"status": "completed",
+"stop": "",
+"title": "Denver Broncos at Las Vegas Raiders",
+"verified": false
+},
+"https://node-59639d19.mlb9.com/6b28dc86.f54a60c6i5c3b601d.1f0fc.53cba7ee/free.live.nba/master.m3u8": {
+"base": "[NBA] San Antonio Spurs vs New Orleans Pelicans (MP66)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"DAZN SAS",
+"GCSEN",
+"Pelicans.com"
+],
+"confidence": 98,
+"event_id": "401910155",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T00:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "San Antonio Spurs at New Orleans Pelicans",
+"verified": true
+},
+"https://node-5d763f4c.mlb9.com/6b28dc87.394ac400i5c3b601d.1fe8e.143ae3ba/free.live.sportsnet/master.m3u8": {
+"base": "[NHL] Anaheim Ducks vs Edmonton Oilers (MP66)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"KCOP",
+"Prime Video (Local)",
+"Fox 11 Plus"
+],
+"confidence": 98,
+"event_id": "401892976",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T00:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Anaheim Ducks at Edmonton Oilers",
+"verified": true
+},
+"https://node-5d763f4c.mlb9.com/6b28dc87.9b0fb66fi5c3b601d.1fe8d.7c97551c/free.live.sportsnet/master.m3u8": {
+"base": "[NHL] New York Rangers vs New York Islanders (MP66)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"MSG",
+"MSG2"
+],
+"confidence": 98,
+"event_id": "401892975",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T00:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "New York Rangers at New York Islanders",
+"verified": true
+},
+"https://node-88894cb5.mlb9.com/6b28ab4f.2331f1f8i5c3b601d.1f0b6.cba24f32/free.live.nba/master.m3u8": {
+"base": "[NBA] Houston Rockets vs Toronto Raptors (MP66)",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401910150",
+"feed": true,
+"label": "Sports - Completed Events",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-20T20:30:00+00:00",
+"status": "completed",
+"stop": "",
+"title": "Houston Rockets at Toronto Raptors",
+"verified": false
 },
 "https://node-c899cd92.mlb9.com/6b28ce77.6d9e7a5ci5c3b601d.1f0e0.ad83f005/free.live.nba/master.m3u8": {
 "base": "[NBA] Utah Jazz vs Cleveland Cavaliers (MP66)",
@@ -1776,23 +1818,25 @@
 "title": "Utah Jazz at Cleveland Cavaliers",
 "verified": true
 },
-"https://node-d1d6a0d2.mlb9.com/6b28b95e.24f9f3d5i5c3b601d.1de57.2cb220e5/free.live.nfl/master.m3u8": {
-"base": "[NFL] Dallas Cowboys vs Los Angeles Rams (MP66)",
+"https://node-c899cd92.mlb9.com/6b28dc87.e8b77b84i5c3b601d.1f0f2.e3e8aab4/free.live.nba/master.m3u8": {
+"base": "[NBA] Oklahoma City Thunder vs Atlanta Hawks (MP66)",
 "broadcast_match": "",
 "broadcast_networks": [
-"CBS"
+"NBA League Pass",
+"KSBI",
+"Thunder App"
 ],
 "confidence": 98,
-"event_id": "401873136",
+"event_id": "401910154",
 "feed": true,
-"label": "Live: Football - NFL",
+"label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-20T21:25:00+00:00",
+"start": "2026-12-21T00:00:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "Dallas Cowboys at Los Angeles Rams",
+"title": "Oklahoma City Thunder at Atlanta Hawks",
 "verified": true
 },
 "https://node-f6ba8d9f.4587.website/6b28ce76.2711d990i5c3b601d.1f0cd.6d172e24/free.live.nba/master.m3u8": {
@@ -1818,19 +1862,62 @@
 "base": "SPORTSGRID (Roku)",
 "broadcast_match": "",
 "broadcast_networks": [
-"CBS"
+"NBC"
 ],
 "confidence": 98,
-"event_id": "401873136",
+"event_id": "401873138",
 "feed": false,
 "label": "Live: Football - NFL",
 "method": "schedule + guide",
-"programme_start": "2026-12-20T21:30:00+00:00",
-"programme_title": "Dallas Cowboys vs. Los Angeles Rams NFL Football In-Game Live Gameday",
-"start": "2026-12-20T21:25:00+00:00",
+"programme_start": "2026-12-21T01:00:00+00:00",
+"programme_title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-21T03:00:00+00:00",
+"title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
+"verified": true
+},
+"https://pullal-ibo.njyg56.com/live/sd-6wXrYB2qDoJrRDfX8A.m3u8?auth_key=1798156538-0-0-f9891b201d5442209ce830499e3e3542": {
+"base": "[NBA Basketball] New Orleans Pelicans vs San Antonio Spurs 2 (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"DAZN SAS",
+"GCSEN",
+"Pelicans.com"
+],
+"confidence": 98,
+"event_id": "401910155",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T00:00:00+00:00",
 "status": "in_progress",
-"stop": "2026-12-21T01:00:00+00:00",
-"title": "Dallas Cowboys vs. Los Angeles Rams NFL Football In-Game Live Gameday",
+"stop": "",
+"title": "San Antonio Spurs at New Orleans Pelicans",
+"verified": true
+},
+"https://pullal-ibo.njyg56.com/live/sd-6wXrYB2qEHt6jTQS7p.m3u8?auth_key=1798156538-0-0-1f4c4d29a3a7a5d7454cdeeea4ec63ea": {
+"base": "[NBA Basketball] Atlanta Hawks vs Oklahoma City Thunder 2 (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"KSBI",
+"Thunder App"
+],
+"confidence": 98,
+"event_id": "401910154",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T00:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Oklahoma City Thunder at Atlanta Hawks",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/2424": {
@@ -1903,93 +1990,6 @@
 "title": "Detroit Lions @ Minnesota Vikings",
 "verified": true
 },
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390429": {
-"base": "NFL: Titans",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873131",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T18:00:00+00:00",
-"programme_title": "Indianapolis Colts @ Tennessee Titans",
-"start": "2026-12-20T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-20T21:30:00+00:00",
-"title": "Indianapolis Colts @ Tennessee Titans",
-"verified": false
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390433": {
-"base": "NFL: Commanders",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873127",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T18:00:00+00:00",
-"programme_title": "Atlanta Falcons @ Washington Commanders",
-"start": "2026-12-20T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-20T21:30:00+00:00",
-"title": "Atlanta Falcons @ Washington Commanders",
-"verified": false
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390434": {
-"base": "NFL: Ravens",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873128",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T18:00:00+00:00",
-"programme_title": "Baltimore Ravens @ Pittsburgh Steelers",
-"start": "2026-12-20T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-20T21:30:00+00:00",
-"title": "Baltimore Ravens @ Pittsburgh Steelers",
-"verified": false
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390435": {
-"base": "NFL: Rams",
-"broadcast_match": "",
-"broadcast_networks": [
-"CBS"
-],
-"confidence": 98,
-"event_id": "401873136",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T21:25:00+00:00",
-"programme_title": "Dallas Cowboys @ Los Angeles Rams",
-"start": "2026-12-20T21:25:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T00:55:00+00:00",
-"title": "Dallas Cowboys @ Los Angeles Rams",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390438": {
-"base": "NFL: Panthers",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873129",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T18:00:00+00:00",
-"programme_title": "Cincinnati Bengals @ Carolina Panthers",
-"start": "2026-12-20T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-20T21:30:00+00:00",
-"title": "Cincinnati Bengals @ Carolina Panthers",
-"verified": false
-},
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390440": {
 "base": "NFL: Lions",
 "broadcast_match": "",
@@ -2008,167 +2008,6 @@
 "stop": "2026-12-21T04:50:00+00:00",
 "title": "Detroit Lions @ Minnesota Vikings",
 "verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390441": {
-"base": "NFL: Jets",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fox"
-],
-"confidence": 98,
-"event_id": "401873135",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T21:05:00+00:00",
-"programme_title": "New York Jets @ Arizona Cardinals",
-"start": "2026-12-20T21:05:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T00:35:00+00:00",
-"title": "New York Jets @ Arizona Cardinals",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390442": {
-"base": "NFL: Jaguars",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873132",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T18:00:00+00:00",
-"programme_title": "Jacksonville Jaguars @ Houston Texans",
-"start": "2026-12-20T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-20T21:30:00+00:00",
-"title": "Jacksonville Jaguars @ Houston Texans",
-"verified": false
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390443": {
-"base": "NFL: Giants",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873130",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T18:00:00+00:00",
-"programme_title": "Cleveland Browns @ New York Giants",
-"start": "2026-12-20T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-20T21:30:00+00:00",
-"title": "Cleveland Browns @ New York Giants",
-"verified": false
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390444": {
-"base": "NFL: Falcons",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873127",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T18:00:00+00:00",
-"programme_title": "Atlanta Falcons @ Washington Commanders",
-"start": "2026-12-20T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-20T21:30:00+00:00",
-"title": "Atlanta Falcons @ Washington Commanders",
-"verified": false
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390447": {
-"base": "NFL: Cowboys",
-"broadcast_match": "",
-"broadcast_networks": [
-"CBS"
-],
-"confidence": 98,
-"event_id": "401873136",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T21:25:00+00:00",
-"programme_title": "Dallas Cowboys @ Los Angeles Rams",
-"start": "2026-12-20T21:25:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T00:55:00+00:00",
-"title": "Dallas Cowboys @ Los Angeles Rams",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390451": {
-"base": "NFL: Cardinals",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fox"
-],
-"confidence": 98,
-"event_id": "401873135",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T21:05:00+00:00",
-"programme_title": "New York Jets @ Arizona Cardinals",
-"start": "2026-12-20T21:05:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T00:35:00+00:00",
-"title": "New York Jets @ Arizona Cardinals",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390453": {
-"base": "NFL: Browns",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873130",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T18:00:00+00:00",
-"programme_title": "Cleveland Browns @ New York Giants",
-"start": "2026-12-20T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-20T21:30:00+00:00",
-"title": "Cleveland Browns @ New York Giants",
-"verified": false
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390454": {
-"base": "NFL: Broncos",
-"broadcast_match": "",
-"broadcast_networks": [
-"CBS"
-],
-"confidence": 98,
-"event_id": "401873137",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T21:25:00+00:00",
-"programme_title": "Denver Broncos @ Las Vegas Raiders",
-"start": "2026-12-20T21:25:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T00:55:00+00:00",
-"title": "Denver Broncos @ Las Vegas Raiders",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390456": {
-"base": "NFL: Bengals",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873129",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T18:00:00+00:00",
-"programme_title": "Cincinnati Bengals @ Carolina Panthers",
-"start": "2026-12-20T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-20T21:30:00+00:00",
-"title": "Cincinnati Bengals @ Carolina Panthers",
-"verified": false
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/509710": {
 "base": "NHL Buffalo Sabres",
@@ -2207,7 +2046,7 @@
 "programme_start": "2026-12-21T00:00:00+00:00",
 "programme_title": "Oklahoma City Thunder @ Atlanta Hawks",
 "start": "2026-12-21T00:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "2026-12-21T03:30:00+00:00",
 "title": "Oklahoma City Thunder @ Atlanta Hawks",
 "verified": true
@@ -2226,7 +2065,7 @@
 "programme_start": "2026-12-21T01:00:00+00:00",
 "programme_title": "Detroit Pistons @ Boston Celtics",
 "start": "2026-12-21T01:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-21T04:30:00+00:00",
 "title": "Detroit Pistons @ Boston Celtics",
 "verified": true
@@ -2267,7 +2106,7 @@
 "programme_start": "2026-12-21T01:00:00+00:00",
 "programme_title": "Detroit Pistons @ Boston Celtics",
 "start": "2026-12-21T01:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-21T04:30:00+00:00",
 "title": "Detroit Pistons @ Boston Celtics",
 "verified": true
@@ -2349,7 +2188,7 @@
 "programme_start": "2026-12-21T01:00:00+00:00",
 "programme_title": "Golden State Warriors @ Milwaukee Bucks",
 "start": "2026-12-21T01:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-21T04:30:00+00:00",
 "title": "Golden State Warriors @ Milwaukee Bucks",
 "verified": true
@@ -2371,7 +2210,7 @@
 "programme_start": "2026-12-21T00:00:00+00:00",
 "programme_title": "San Antonio Spurs @ New Orleans Pelicans",
 "start": "2026-12-21T00:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "2026-12-21T03:30:00+00:00",
 "title": "San Antonio Spurs @ New Orleans Pelicans",
 "verified": true
@@ -2392,7 +2231,7 @@
 "programme_start": "2026-12-21T00:00:00+00:00",
 "programme_title": "Oklahoma City Thunder @ Atlanta Hawks",
 "start": "2026-12-21T00:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "2026-12-21T03:30:00+00:00",
 "title": "Oklahoma City Thunder @ Atlanta Hawks",
 "verified": true
@@ -2433,7 +2272,7 @@
 "programme_start": "2026-12-21T00:00:00+00:00",
 "programme_title": "San Antonio Spurs @ New Orleans Pelicans",
 "start": "2026-12-21T00:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "2026-12-21T03:30:00+00:00",
 "title": "San Antonio Spurs @ New Orleans Pelicans",
 "verified": true
@@ -2476,7 +2315,7 @@
 "programme_start": "2026-12-21T01:00:00+00:00",
 "programme_title": "Golden State Warriors @ Milwaukee Bucks",
 "start": "2026-12-21T01:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-21T04:30:00+00:00",
 "title": "Golden State Warriors @ Milwaukee Bucks",
 "verified": true
@@ -2636,76 +2475,6 @@
 "title": "Jacksonville Jaguars @ Houston Texans",
 "verified": false
 },
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390433": {
-"base": "NFL: Washington Commanders",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873127",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T18:00:00+00:00",
-"programme_title": "Atlanta Falcons @ Washington Commanders",
-"start": "2026-12-20T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-20T21:30:00+00:00",
-"title": "Atlanta Falcons @ Washington Commanders",
-"verified": false
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390434": {
-"base": "NFL: Baltimore Ravens",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873128",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T18:00:00+00:00",
-"programme_title": "Baltimore Ravens @ Pittsburgh Steelers",
-"start": "2026-12-20T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-20T21:30:00+00:00",
-"title": "Baltimore Ravens @ Pittsburgh Steelers",
-"verified": false
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390435": {
-"base": "NFL: Los Angeles Rams",
-"broadcast_match": "",
-"broadcast_networks": [
-"CBS"
-],
-"confidence": 98,
-"event_id": "401873136",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T21:25:00+00:00",
-"programme_title": "Dallas Cowboys @ Los Angeles Rams",
-"start": "2026-12-20T21:25:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T00:55:00+00:00",
-"title": "Dallas Cowboys @ Los Angeles Rams",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390438": {
-"base": "NFL: Carolina Panthers",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873129",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T18:00:00+00:00",
-"programme_title": "Cincinnati Bengals @ Carolina Panthers",
-"start": "2026-12-20T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-20T21:30:00+00:00",
-"title": "Cincinnati Bengals @ Carolina Panthers",
-"verified": false
-},
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390440": {
 "base": "NFL: Detroit Lions",
 "broadcast_match": "",
@@ -2724,167 +2493,6 @@
 "stop": "2026-12-21T04:50:00+00:00",
 "title": "Detroit Lions @ Minnesota Vikings",
 "verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390441": {
-"base": "NFL: New York Jets",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fox"
-],
-"confidence": 98,
-"event_id": "401873135",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T21:05:00+00:00",
-"programme_title": "New York Jets @ Arizona Cardinals",
-"start": "2026-12-20T21:05:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T00:35:00+00:00",
-"title": "New York Jets @ Arizona Cardinals",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390442": {
-"base": "NFL: Jacksonville Jaguars",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873132",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T18:00:00+00:00",
-"programme_title": "Jacksonville Jaguars @ Houston Texans",
-"start": "2026-12-20T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-20T21:30:00+00:00",
-"title": "Jacksonville Jaguars @ Houston Texans",
-"verified": false
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390443": {
-"base": "NFL: New York Giants",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873130",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T18:00:00+00:00",
-"programme_title": "Cleveland Browns @ New York Giants",
-"start": "2026-12-20T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-20T21:30:00+00:00",
-"title": "Cleveland Browns @ New York Giants",
-"verified": false
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390444": {
-"base": "NFL: Atlanta Falcons",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873127",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T18:00:00+00:00",
-"programme_title": "Atlanta Falcons @ Washington Commanders",
-"start": "2026-12-20T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-20T21:30:00+00:00",
-"title": "Atlanta Falcons @ Washington Commanders",
-"verified": false
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390447": {
-"base": "NFL: Dallas Cowboys",
-"broadcast_match": "",
-"broadcast_networks": [
-"CBS"
-],
-"confidence": 98,
-"event_id": "401873136",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T21:25:00+00:00",
-"programme_title": "Dallas Cowboys @ Los Angeles Rams",
-"start": "2026-12-20T21:25:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T00:55:00+00:00",
-"title": "Dallas Cowboys @ Los Angeles Rams",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390451": {
-"base": "NFL: Arizona Cardinals",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fox"
-],
-"confidence": 98,
-"event_id": "401873135",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T21:05:00+00:00",
-"programme_title": "New York Jets @ Arizona Cardinals",
-"start": "2026-12-20T21:05:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T00:35:00+00:00",
-"title": "New York Jets @ Arizona Cardinals",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390454": {
-"base": "NFL: Denver Broncos",
-"broadcast_match": "",
-"broadcast_networks": [
-"CBS"
-],
-"confidence": 98,
-"event_id": "401873137",
-"feed": true,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T21:25:00+00:00",
-"programme_title": "Denver Broncos @ Las Vegas Raiders",
-"start": "2026-12-20T21:25:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T00:55:00+00:00",
-"title": "Denver Broncos @ Las Vegas Raiders",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390456": {
-"base": "NFL: Cincinnati Bengals",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873129",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T18:00:00+00:00",
-"programme_title": "Cincinnati Bengals @ Carolina Panthers",
-"start": "2026-12-20T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-20T21:30:00+00:00",
-"title": "Cincinnati Bengals @ Carolina Panthers",
-"verified": false
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/401122": {
-"base": "NFL: New Orleans Saints",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873134",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-20T18:00:00+00:00",
-"programme_title": "New Orleans Saints @ Tampa Bay Buccaneers",
-"start": "2026-12-20T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-20T21:30:00+00:00",
-"title": "New Orleans Saints @ Tampa Bay Buccaneers",
-"verified": false
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/401125": {
 "base": "NFL TNF:",
@@ -2907,19 +2515,19 @@
 "base": "Sports Grid FHD",
 "broadcast_match": "",
 "broadcast_networks": [
-"CBS"
+"NBC"
 ],
 "confidence": 98,
-"event_id": "401873136",
+"event_id": "401873138",
 "feed": false,
 "label": "Live: Football - NFL",
 "method": "schedule + guide",
-"programme_start": "2026-12-20T21:30:00+00:00",
-"programme_title": "Dallas Cowboys vs. Los Angeles Rams NFL Football In-Game Live Gameday",
-"start": "2026-12-20T21:25:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T01:00:00+00:00",
-"title": "Dallas Cowboys vs. Los Angeles Rams NFL Football In-Game Live Gameday",
+"programme_start": "2026-12-21T01:00:00+00:00",
+"programme_title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-21T03:00:00+00:00",
+"title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
 "verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/88079": {
@@ -2972,7 +2580,7 @@
 "programme_start": "2026-12-21T00:00:00+00:00",
 "programme_title": "Oklahoma City Thunder @ Atlanta Hawks",
 "start": "2026-12-21T00:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "2026-12-21T03:30:00+00:00",
 "title": "Oklahoma City Thunder @ Atlanta Hawks",
 "verified": true
@@ -2991,7 +2599,7 @@
 "programme_start": "2026-12-21T01:00:00+00:00",
 "programme_title": "Detroit Pistons @ Boston Celtics",
 "start": "2026-12-21T01:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-21T04:30:00+00:00",
 "title": "Detroit Pistons @ Boston Celtics",
 "verified": true
@@ -3032,7 +2640,7 @@
 "programme_start": "2026-12-21T01:00:00+00:00",
 "programme_title": "Detroit Pistons @ Boston Celtics",
 "start": "2026-12-21T01:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-21T04:30:00+00:00",
 "title": "Detroit Pistons @ Boston Celtics",
 "verified": true
@@ -3114,7 +2722,7 @@
 "programme_start": "2026-12-21T01:00:00+00:00",
 "programme_title": "Golden State Warriors @ Milwaukee Bucks",
 "start": "2026-12-21T01:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-21T04:30:00+00:00",
 "title": "Golden State Warriors @ Milwaukee Bucks",
 "verified": true
@@ -3136,7 +2744,7 @@
 "programme_start": "2026-12-21T00:00:00+00:00",
 "programme_title": "San Antonio Spurs @ New Orleans Pelicans",
 "start": "2026-12-21T00:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "2026-12-21T03:30:00+00:00",
 "title": "San Antonio Spurs @ New Orleans Pelicans",
 "verified": true
@@ -3157,7 +2765,7 @@
 "programme_start": "2026-12-21T00:00:00+00:00",
 "programme_title": "Oklahoma City Thunder @ Atlanta Hawks",
 "start": "2026-12-21T00:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "2026-12-21T03:30:00+00:00",
 "title": "Oklahoma City Thunder @ Atlanta Hawks",
 "verified": true
@@ -3198,7 +2806,7 @@
 "programme_start": "2026-12-21T00:00:00+00:00",
 "programme_title": "San Antonio Spurs @ New Orleans Pelicans",
 "start": "2026-12-21T00:00:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "2026-12-21T03:30:00+00:00",
 "title": "San Antonio Spurs @ New Orleans Pelicans",
 "verified": true
@@ -3241,7 +2849,7 @@
 "programme_start": "2026-12-21T01:00:00+00:00",
 "programme_title": "Golden State Warriors @ Milwaukee Bucks",
 "start": "2026-12-21T01:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-21T04:30:00+00:00",
 "title": "Golden State Warriors @ Milwaukee Bucks",
 "verified": true
@@ -3250,82 +2858,38 @@
 "base": "SportsGrid (1080p)",
 "broadcast_match": "",
 "broadcast_networks": [
-"CBS"
+"NBC"
 ],
 "confidence": 98,
-"event_id": "401873136",
+"event_id": "401873138",
 "feed": false,
 "label": "Live: Football - NFL",
 "method": "schedule + guide",
-"programme_start": "2026-12-20T21:30:00+00:00",
-"programme_title": "Dallas Cowboys vs. Los Angeles Rams NFL Football In-Game Live Gameday",
-"start": "2026-12-20T21:25:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T01:00:00+00:00",
-"title": "Dallas Cowboys vs. Los Angeles Rams NFL Football In-Game Live Gameday",
+"programme_start": "2026-12-21T01:00:00+00:00",
+"programme_title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
+"start": "2026-12-21T01:20:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-21T03:00:00+00:00",
+"title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
 "verified": true
 },
 "https://sportsgrid-samsungus.amagi.tv/playlist.m3u8": {
 "base": "SportsGrid (1080p)",
 "broadcast_match": "",
 "broadcast_networks": [
-"CBS"
+"NBC"
 ],
 "confidence": 98,
-"event_id": "401873136",
+"event_id": "401873138",
 "feed": false,
 "label": "Live: Football - NFL",
 "method": "schedule + guide",
-"programme_start": "2026-12-20T21:30:00+00:00",
-"programme_title": "Dallas Cowboys vs. Los Angeles Rams NFL Football In-Game Live Gameday",
-"start": "2026-12-20T21:25:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T01:00:00+00:00",
-"title": "Dallas Cowboys vs. Los Angeles Rams NFL Football In-Game Live Gameday",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/4995.ts": {
-"base": "NHL: COLORADO AVALANCHE 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Altitude Sports",
-"KONG",
-"Prime Video (Local)"
-],
-"confidence": 98,
-"event_id": "401892977",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T01:00:00+00:00",
+"programme_start": "2026-12-21T01:00:00+00:00",
+"programme_title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
+"start": "2026-12-21T01:20:00+00:00",
 "status": "upcoming",
-"stop": "",
-"title": "Next game: Seattle Kraken at Colorado Avalanche at 12/20/2026 7:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5012.ts": {
-"base": "NHL: SEATTLE KRAKEN 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Altitude Sports",
-"KONG",
-"Prime Video (Local)"
-],
-"confidence": 98,
-"event_id": "401892977",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Seattle Kraken at Colorado Avalanche at 12/20/2026 7:00 PM CT",
+"stop": "2026-12-21T03:00:00+00:00",
+"title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/5031.ts": {
@@ -3366,65 +2930,6 @@
 "title": "Next game: Detroit Lions at Minnesota Vikings at 12/20/2026 7:20 PM CT",
 "verified": true
 },
-"https://vt-ip.vodep39240327.workers.dev/5054.ts": {
-"base": "NBA: BOSTON CELTICS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
-"confidence": 98,
-"event_id": "401910156",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Detroit Pistons at Boston Celtics at 12/20/2026 7:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5061.ts": {
-"base": "NBA: DETROIT PISTONS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
-"confidence": 98,
-"event_id": "401910156",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Detroit Pistons at Boston Celtics at 12/20/2026 7:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5062.ts": {
-"base": "NBA: GOLDEN STATE WARRIORS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"MyMi",
-"Bucks App"
-],
-"confidence": 98,
-"event_id": "401910157",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Golden State Warriors at Milwaukee Bucks at 12/20/2026 7:00 PM CT",
-"verified": true
-},
 "https://vt-ip.vodep39240327.workers.dev/5064.ts": {
 "base": "NBA: INDIANA PACERS 4K",
 "broadcast_match": "",
@@ -3446,47 +2951,23 @@
 "title": "Next game: Indiana Pacers at LA Clippers at 12/20/2026 9:00 PM CT",
 "verified": true
 },
-"https://vt-ip.vodep39240327.workers.dev/5069.ts": {
-"base": "NBA: MILWAUKEE BUCKS 4K",
+"https://webcast-origin.b-cdn.net/bcdn_token=FnYyDThoe6m2RcNY75pAJWF7eSWhzXlxsfVow2iwo-M&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEw-3Ghuy719EwUps0fBbs_%2F&expires=1797811326/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEw-3Ghuy719EwUps0fBbs_/79.m3u8": {
+"base": "[NFL] Lions vs Vikings (WEBCAST)",
 "broadcast_match": "",
 "broadcast_networks": [
-"NBA League Pass",
-"MyMi",
-"Bucks App"
+"NBC"
 ],
 "confidence": 98,
-"event_id": "401910157",
+"event_id": "401873138",
 "feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Golden State Warriors at Milwaukee Bucks at 12/20/2026 7:00 PM CT",
-"verified": true
-},
-"https://webcast-origin.b-cdn.net/bcdn_token=5XVf4ZURZmj5QgyBBtkkTaG0qwoxcPru2Fhvja1JXwc&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG1otfhCu0gmJFhRJqIdhEH%2F&expires=1797786134/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG1otfhCu0gmJFhRJqIdhEH/84.m3u8": {
-"base": "[NHL] Kraken vs Avalanche (WEBCAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Altitude Sports",
-"KONG",
-"Prime Video (Local)"
-],
-"confidence": 98,
-"event_id": "401892977",
-"feed": true,
-"label": "Live: Hockey - NHL",
+"label": "Live: Football - NFL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-21T01:00:00+00:00",
+"start": "2026-12-21T01:20:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Seattle Kraken at Colorado Avalanche",
+"title": "Detroit Lions at Minnesota Vikings",
 "verified": true
 },
 "https://webcast-origin.b-cdn.net/bcdn_token=R2NgLURiH_wOp4O2uWPneMwohy8WrIRfgoveMnLR7RU&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEw-3Ghuy719EwUps0fBbs_%2F&expires=1797798729/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEw-3Ghuy719EwUps0fBbs_/79.m3u8": {
@@ -3525,28 +3006,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Detroit Lions at Minnesota Vikings",
-"verified": true
-},
-"https://webcast-origin.b-cdn.net/bcdn_token=lmrcIAMIJu6l1kt2KgQ1kC_FmwUHf7RE8otrPuJ_onY&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG1otfhCu0gmJFhRJqIdhEH%2F&expires=1797798732/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG1otfhCu0gmJFhRJqIdhEH/84.m3u8": {
-"base": "[NHL] Kraken vs Avalanche (WEBCAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Altitude Sports",
-"KONG",
-"Prime Video (Local)"
-],
-"confidence": 98,
-"event_id": "401892977",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T01:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Seattle Kraken at Colorado Avalanche",
 "verified": true
 }
 }

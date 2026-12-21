@@ -11,7 +11,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-21T18:45:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "",
 "title": "Benfica at Rio Ave",
 "verified": true
@@ -627,25 +627,6 @@
 "title": "Premier League (T26/27): Chelsea - Aston Villa",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/491.ts": {
-"base": "DAZN LaLiga Spain\u24e7 FHD HEVC",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401882765",
-"feed": true,
-"label": "Live: Soccer - LaLiga",
-"method": "schedule + guide",
-"programme_start": "2026-12-21T20:00:00+00:00",
-"programme_title": "LALIGA EA SPORTS (T26/27): Athletic Club - Real Betis",
-"start": "2026-12-21T20:00:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-21T22:00:00+00:00",
-"title": "LALIGA EA SPORTS (T26/27): Athletic Club - Real Betis",
-"verified": true
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/60854.ts": {
 "base": "FOX Sports 2 Colombia\u24e7 HD",
 "broadcast_match": "",
@@ -786,6 +767,25 @@
 "title": "NHL: Carolina Hurricanes at Vegas Golden Knights",
 "verified": true
 },
+"https://11.ftlly.com:443/dsports/mono.m3u8?token=452ac70110a216e456b5f39485f633d11877198f-3f-1797894908-1797876908": {
+"base": "[LaLiga] Athletic Club vs Real Betis | DSports (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882765",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Real Betis at Athletic Club",
+"verified": true
+},
 "https://12.ftlly.com:443/espn/mono.m3u8?token=803bf944eb46735fb9addca5325624813d302421-ba-1797875107-1797857107": {
 "base": "[Premier League] Chelsea vs Aston Villa | ESPN (TVF90)",
 "broadcast_match": "",
@@ -804,6 +804,83 @@
 "status": "upcoming",
 "stop": "",
 "title": "Aston Villa at Chelsea",
+"verified": true
+},
+"https://12.ftlly.com:443/espndeportes/mono.m3u8?token=4280d1bfbd4816966c234b2f0a17063c431988a7-bd-1797894909-1797876909": {
+"base": "[LaLiga] Athletic Club vs Real Betis | ESPN Deportes  | OP3 (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882765",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Real Betis at Athletic Club",
+"verified": true
+},
+"https://14.ftlly.com:443/espn/mono.m3u8?token=1f0f57b6dd5e5f235063487596da8c3814ebf7b3-c-1797894905-1797876905": {
+"base": "[Premier League] Chelsea vs Aston Villa | ESPN (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Universo"
+],
+"confidence": 98,
+"event_id": "401879202",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Aston Villa at Chelsea",
+"verified": true
+},
+"https://14.ftlly.com:443/espndeportes/mono.m3u8?token=995f077a2453ea2bb8e3d8b3471da5771795c07a-6f-1797894909-1797876909": {
+"base": "[LaLiga] Athletic Club vs Real Betis | ESPN Deportes  | OP2 (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882765",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Real Betis at Athletic Club",
+"verified": true
+},
+"https://3.ftlly.com:443/dsports/mono.m3u8?token=d22458c4a713d3fa709429909799592d685be285-d0-1797894908-1797876908": {
+"base": "[LaLiga] Athletic Club vs Real Betis | DSports | OP2 (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882765",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Real Betis at Athletic Club",
 "verified": true
 },
 "https://4.ftlly.com:443/espn/mono.m3u8?token=99cac12458a2950049c8b23d544c0946e3e77de4-cd-1797875108-1797857108": {
@@ -826,8 +903,145 @@
 "title": "Aston Villa at Chelsea",
 "verified": true
 },
+"https://5.ftlly.com:443/espn/mono.m3u8?token=83c6b9364fb98e308bf8205d87b3804aec80b359-fa-1797894905-1797876905": {
+"base": "[Premier League] Chelsea vs Aston Villa | ESPN AR\u2503OP3 (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Universo"
+],
+"confidence": 98,
+"event_id": "401879202",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Aston Villa at Chelsea",
+"verified": true
+},
+"https://6.ftlly.com:443/espn/mono.m3u8?token=a4f617f35250b6b1ef2b8940ae4f3cffbe77efd8-b-1797894905-1797876905": {
+"base": "[Premier League] Chelsea vs Aston Villa | ESPN AR\u2503OP2 (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Universo"
+],
+"confidence": 98,
+"event_id": "401879202",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Aston Villa at Chelsea",
+"verified": true
+},
 "https://6.ftlly.com:443/espn/mono.m3u8?token=f903856efe64bc70776ae7d69281a9b722364712-13-1797875108-1797857108": {
 "base": "[Premier League] Chelsea vs Aston Villa | ESPN AR\u2503OP2 (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Universo"
+],
+"confidence": 98,
+"event_id": "401879202",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Aston Villa at Chelsea",
+"verified": true
+},
+"https://7.ftlly.com:443/espndeportes/mono.m3u8?token=b6ece2b4be29bdded619d5d87b5d9f468b79fcde-40-1797894909-1797876909": {
+"base": "[LaLiga] Athletic Club vs Real Betis | ESPN Deportes (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882765",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Real Betis at Athletic Club",
+"verified": true
+},
+"https://9.ftlly.com:443/dsports/mono.m3u8?token=5a868772d8dd42ee6da1978a89b88d7834704dc4-dc-1797894908-1797876908": {
+"base": "[LaLiga] Athletic Club vs Real Betis | DSports | OP3 (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882765",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Real Betis at Athletic Club",
+"verified": true
+},
+"https://93.domhsd.com:443/tntar/mono.m3u8?token=4ad41ec0ea91222aaa1fa940783a20fa2e394a80-1b-1797894906-1797876906": {
+"base": "[NBA] Knicks vs Cavaliers 2 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBCSN"
+],
+"confidence": 98,
+"event_id": "401910160",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-22T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "New York Knicks at Cleveland Cavaliers",
+"verified": true
+},
+"https://93.domhsd.com:443/universo/mono.m3u8?token=bd4938dc7650f399562b28ba357ed2109807c532-8a-1797894906-1797876906": {
+"base": "[Premier League] Chelsea vs Aston Villa 3 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Universo"
+],
+"confidence": 98,
+"event_id": "401879202",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Aston Villa at Chelsea",
+"verified": true
+},
+"https://99.envivos85x.beer:443/disney2/mono.m3u8?token=3eb708b62b659512fe09bbeb107751c3648e0b81-9f-1797894905-1797876905": {
+"base": "[Premier League] Chelsea vs Aston Villa 1 (STRM85X)",
 "broadcast_match": "",
 "broadcast_networks": [
 "USA Net",
@@ -885,6 +1099,44 @@
 "title": "Real Betis at Athletic Club",
 "verified": true
 },
+"https://99.envivos85x.beer:443/dsportsar/mono.m3u8?token=e276dcaeee97efe1a7763c8313c85b23c8e9b669-79-1797894905-1797876905": {
+"base": "[LaLiga] Athletic Club vs Real Betis 4 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882765",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Real Betis at Athletic Club",
+"verified": true
+},
+"https://99.envivos85x.beer:443/dsportscl/mono.m3u8?token=29e45a02399f451258fdb8d186207a79b2f989cb-a5-1797894905-1797876905": {
+"base": "[LaLiga] Athletic Club vs Real Betis 3 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882765",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Real Betis at Athletic Club",
+"verified": true
+},
 "https://99.envivos85x.beer:443/dsportscl/mono.m3u8?token=b9c54c08531433e6262f8bbaf258abc15fba9dbb-a7-1797875108-1797857108": {
 "base": "[LaLiga] Athletic Club vs Real Betis 3 (STRM85X)",
 "broadcast_match": "",
@@ -902,6 +1154,26 @@
 "status": "upcoming",
 "stop": "",
 "title": "Real Betis at Athletic Club",
+"verified": true
+},
+"https://99.envivos85x.beer:443/espn/mono.m3u8?token=a11a3eb1ebeebaff70161589fe5e399784e8f4fe-c2-1797894906-1797876906": {
+"base": "[Premier League] Chelsea vs Aston Villa 5 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Universo"
+],
+"confidence": 98,
+"event_id": "401879202",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Aston Villa at Chelsea",
 "verified": true
 },
 "https://99.envivos85x.beer:443/espn1cl/mono.m3u8?token=309ecf7407284ca3097cb32adedce6ff19bde407-b0-1797875108-1797857108": {
@@ -922,6 +1194,125 @@
 "status": "upcoming",
 "stop": "",
 "title": "Aston Villa at Chelsea",
+"verified": true
+},
+"https://99.envivos85x.beer:443/espn1cl/mono.m3u8?token=f5a66b87dae5bed0b81eace7e9471594b7d95030-78-1797894906-1797876906": {
+"base": "[Premier League] Chelsea vs Aston Villa 3 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Universo"
+],
+"confidence": 98,
+"event_id": "401879202",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Aston Villa at Chelsea",
+"verified": true
+},
+"https://99.envivos85x.beer:443/espn2/mono.m3u8?token=7379ac054834b067e72f22fbe1d9a905f044d722-e3-1797894907-1797876907": {
+"base": "[NFL] Patriots vs Chiefs 2 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN",
+"ABC"
+],
+"confidence": 98,
+"event_id": "401873139",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-22T01:15:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "New England Patriots at Kansas City Chiefs",
+"verified": true
+},
+"https://99.envivos85x.beer:443/espn2cl/mono.m3u8?token=7a7d281cfe4a74784ae949c0bbbd2065e9bb4ce0-b1-1797894906-1797876906": {
+"base": "[NFL] Patriots vs Chiefs 1 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN",
+"ABC"
+],
+"confidence": 98,
+"event_id": "401873139",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-22T01:15:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "New England Patriots at Kansas City Chiefs",
+"verified": true
+},
+"https://99.envivos85x.beer:443/espnar/mono.m3u8?token=d46a2c3ab5f75124e77e5d0cabc11f64cc3520a3-66-1797894906-1797876906": {
+"base": "[Premier League] Chelsea vs Aston Villa 4 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Universo"
+],
+"confidence": 98,
+"event_id": "401879202",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Aston Villa at Chelsea",
+"verified": true
+},
+"https://99.envivos85x.beer:443/espndeportes/mono.m3u8?token=2d9476ffadca95bd9559e5add464528327c7bb4e-fd-1797894907-1797876907": {
+"base": "[NFL] Patriots vs Chiefs 3 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN",
+"ABC"
+],
+"confidence": 98,
+"event_id": "401873139",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-22T01:15:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "New England Patriots at Kansas City Chiefs",
+"verified": true
+},
+"https://99.envivos85x.beer:443/espnplus1/mono.m3u8?token=274dbc284c8ee95f670f940b68fcc77cf474aa05-38-1797894905-1797876905": {
+"base": "[LaLiga] Athletic Club vs Real Betis 2 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882765",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Real Betis at Athletic Club",
 "verified": true
 },
 "https://99.envivos85x.beer:443/espnplus1/mono.m3u8?token=5a07231f75c4143b3eb4ce01aed6fcd7145cff1a-18-1797875108-1797857108": {
@@ -945,6 +1336,272 @@
 },
 "https://99.envivos85x.beer:443/foxone2/mono.m3u8?token=18e23ddb5c25f029af57687e2afeaf49a6ac1eea-a3-1797875108-1797857108": {
 "base": "[Premier League] Chelsea vs Aston Villa 2 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Universo"
+],
+"confidence": 98,
+"event_id": "401879202",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Aston Villa at Chelsea",
+"verified": true
+},
+"https://99.envivos85x.beer:443/foxone2/mono.m3u8?token=2df5b8901f8ba44f0ee9ed450bd46650480c2c4a-55-1797894906-1797876906": {
+"base": "[Premier League] Chelsea vs Aston Villa 2 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Universo"
+],
+"confidence": 98,
+"event_id": "401879202",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Aston Villa at Chelsea",
+"verified": true
+},
+"https://99.envivos85x.beer:443/ivc/mono.m3u8?token=879d2bbf273924e75644fea8fec3e3714dbaa0d6-67-1797894907-1797876907": {
+"base": "[NBA] Pacers vs Lakers 2 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA TV",
+"Spectrum Sports Net",
+"Spectrum Sports Net +",
+"DAZN IND"
+],
+"confidence": 98,
+"event_id": "401910167",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-22T03:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Indiana Pacers at Los Angeles Lakers",
+"verified": true
+},
+"https://99.envivos85x.beer:443/nba1/mono.m3u8?token=d809f72c39ad43a1934e8a7d2fcec503f1994b81-25-1797894906-1797876906": {
+"base": "[NBA] 76ers vs Hornets 1 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910159",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-22T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Philadelphia 76ers at Charlotte Hornets",
+"verified": true
+},
+"https://99.envivos85x.beer:443/nba10/mono.m3u8?token=6897a552e9ad52274518b305bb919f3610fbbccd-29-1797894907-1797876907": {
+"base": "[NBA] Nuggets vs Clippers 1 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"ClipperVision"
+],
+"confidence": 98,
+"event_id": "401910168",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-22T03:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Denver Nuggets at LA Clippers",
+"verified": true
+},
+"https://99.envivos85x.beer:443/nba2/mono.m3u8?token=d06511090ca7f6c2a5be0d7c2d81a4d102b3c820-11-1797894906-1797876906": {
+"base": "[NBA] Knicks vs Cavaliers 1 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBCSN"
+],
+"confidence": 98,
+"event_id": "401910160",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-22T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "New York Knicks at Cleveland Cavaliers",
+"verified": true
+},
+"https://99.envivos85x.beer:443/nba3/mono.m3u8?token=b8867f01c7d686bdf22aa78e55b676dd2ad7214e-7e-1797894906-1797876906": {
+"base": "[NBA] Kings vs Magic 1 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910161",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-22T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Sacramento Kings at Orlando Magic",
+"verified": true
+},
+"https://99.envivos85x.beer:443/nba5/mono.m3u8?token=6cddf8856ea097a24e575f16a9155fa1b64c61f4-60-1797894906-1797876906": {
+"base": "[NBA] Bulls vs Heat 1 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910163",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-22T00:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Chicago Bulls at Miami Heat",
+"verified": true
+},
+"https://99.envivos85x.beer:443/nba6/mono.m3u8?token=091fc46d8e03958d70d1dcd3672730c883ce12a4-62-1797894906-1797876906": {
+"base": "[NBA] Suns vs Timberwolves 1 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"Suns Live",
+"Arizona's Family CBS5",
+"KPHE",
+"KPHO"
+],
+"confidence": 98,
+"event_id": "401910164",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-22T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Phoenix Suns at Minnesota Timberwolves",
+"verified": true
+},
+"https://99.envivos85x.beer:443/nba7/mono.m3u8?token=febb0dd9318571529df688f314a20044e7bdf8ce-cf-1797894906-1797876906": {
+"base": "[NBA] Grizzlies vs Pelicans 1 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"DAZN MEM",
+"GCSEN",
+"Pelicans.com"
+],
+"confidence": 98,
+"event_id": "401910165",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-22T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Memphis Grizzlies at New Orleans Pelicans",
+"verified": true
+},
+"https://99.envivos85x.beer:443/nba8/mono.m3u8?token=cc97910c84a2861cdae3b4622879f94d6d942edc-dd-1797894906-1797876906": {
+"base": "[NBA] Bucks vs Spurs 1 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"MyMi",
+"Bucks App",
+"DAZN SAS"
+],
+"confidence": 98,
+"event_id": "401910166",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-22T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Milwaukee Bucks at San Antonio Spurs",
+"verified": true
+},
+"https://99.envivos85x.beer:443/nba9/mono.m3u8?token=f8fea215c368c627191f9780f38be1152de1efee-52-1797894907-1797876907": {
+"base": "[NBA] Pacers vs Lakers 1 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA TV",
+"Spectrum Sports Net",
+"Spectrum Sports Net +",
+"DAZN IND"
+],
+"confidence": 98,
+"event_id": "401910167",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-22T03:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Indiana Pacers at Los Angeles Lakers",
+"verified": true
+},
+"https://99.envivos85x.beer:443/tntar/mono.m3u8?token=52be951f699602366d390ac34cb186f7e8b22998-fa-1797894906-1797876906": {
+"base": "[NBA] Knicks vs Cavaliers 2 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBCSN"
+],
+"confidence": 98,
+"event_id": "401910160",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-22T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "New York Knicks at Cleveland Cavaliers",
+"verified": true
+},
+"https://99.envivos85x.beer:443/universo/mono.m3u8?token=7d83814ace21f78e6a23b2c52065f8098e1e4ec7-f1-1797894906-1797876906": {
+"base": "[Premier League] Chelsea vs Aston Villa 6 (STRM85X)",
 "broadcast_match": "",
 "broadcast_networks": [
 "USA Net",
@@ -1231,27 +1888,6 @@
 "title": "Indiana Pacers at Los Angeles Lakers",
 "verified": true
 },
-"https://admin2.formaturamaxi.com.br/nhl.m3u8": {
-"base": "Washington Capitals vs Toronto Maple Leafs - Dec 21 (1:00 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"NHL Net",
-"MNMT"
-],
-"confidence": 98,
-"event_id": "401892978",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T19:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Washington Capitals at Toronto Maple Leafs",
-"verified": true
-},
 "https://admin2.formaturamaxi.com.br/nhl2.m3u8": {
 "base": "St. Louis Blues vs Florida Panthers - Dec 21 (6:00 PM CT)",
 "broadcast_match": "",
@@ -1397,6 +2033,236 @@
 "title": "New England Patriots vs. Kansas City Chiefs NFL Football In-Game Live Monday Night Gameday",
 "verified": true
 },
+"https://chatgpt.hereisman.net/playlist/63143/load-playlist": {
+"base": "[HD] Toronto Maple Leafs vs Washington Capitals \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"NHL Net",
+"MNMT"
+],
+"confidence": 98,
+"event_id": "401892978",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T19:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Washington Capitals at Toronto Maple Leafs",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63148/load-playlist": {
+"base": "[HD] Notre Dame Fighting Irish vs Le Moyne Dolphins \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ACCNX"
+],
+"confidence": 98,
+"event_id": "401919791",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T19:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Le Moyne Dolphins at Notre Dame Fighting Irish",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63151/load-playlist": {
+"base": "[NCAA Women] Saint Joseph's Hawks vs Liberty Lady Flames (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401930118",
+"feed": false,
+"label": "Live: Basketball - Women's College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T18:25:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Liberty Flames at Saint Joseph's Hawks",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63152/load-playlist": {
+"base": "[HD] Bucknell Bison vs Delaware Blue Hens \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401919539",
+"feed": true,
+"label": "Live: Basketball - Women's College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T19:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Delaware Blue Hens at Bucknell Bison",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63153/load-playlist": {
+"base": "[NCAA Women] St. Bonaventure Bonnies vs Le Moyne Dolphins (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401911775",
+"feed": false,
+"label": "Live: Basketball - Women's College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T18:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Le Moyne Dolphins at St. Bonaventure Bonnies",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63154/load-playlist": {
+"base": "[NCAA Women] Georgia Tech Yellow Jackets vs West Georgia Wolves (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ACCNX"
+],
+"confidence": 98,
+"event_id": "401913722",
+"feed": false,
+"label": "Live: Basketball - Women's College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T18:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "West Georgia Wolves at Georgia Tech Yellow Jackets",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63156/load-playlist": {
+"base": "[NCAA Men] Miami vs SC Upstate (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ACCNX"
+],
+"confidence": 98,
+"event_id": "401921726",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T18:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "South Carolina Upstate Spartans at Miami Hurricanes",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63158/load-playlist": {
+"base": "[HD] Tennessee Lady Volunteers vs Morehead State Eagles \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"SECN+"
+],
+"confidence": 98,
+"event_id": "401912963",
+"feed": true,
+"label": "Live: Basketball - Women's College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T19:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Morehead State Eagles at Tennessee Lady Volunteers",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63159/load-playlist": {
+"base": "[NCAA Women] Mount Saint Mary's Mountaineers vs Canisius Golden Griffins (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401915603",
+"feed": false,
+"label": "Live: Basketball - Women's College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T18:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Canisius Golden Griffins at Mount St. Mary's Mountaineers",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63161/load-playlist": {
+"base": "[HD] Texas A&M Aggies vs North Florida Ospreys \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"SECN+"
+],
+"confidence": 98,
+"event_id": "401920814",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T19:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "North Florida Ospreys at Texas A&M Aggies",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63164/load-playlist": {
+"base": "[HD] Athletic Club vs Real Betis \u2014 2:00 PM CT Dec 21 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882765",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Real Betis at Athletic Club",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63165/load-playlist": {
+"base": "[HD] Missouri State Bears vs UIC Flames \u2014 2:00 PM CT Dec 21 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401928628",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "UIC Flames at Missouri State Bears",
+"verified": true
+},
 "https://dbrb49pjoymg4.cloudfront.net/10001/99951383/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951383&ads.xumo_streamId=99951383&ads.channelId=99951383&ads.channelName=NBAFASTChannel&ads.caid=NBAFASTChannel&ads.csid=xumo_web_NBAFASTChannel_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4185&ads.xumo_contentName=NBAFASTChannel&ads.xumo_providerId=4185&ads.xumo_providerName=NBAFASTChannel&ads.asnw=&ads.xumo_channelName=NBAFASTChannel&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=0994e486-63f5-4813-9237-651b090314d5&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo": {
 "base": "The NBA Channel",
 "broadcast_match": "",
@@ -1411,7 +2277,7 @@
 "programme_start": "2026-12-21T19:00:00+00:00",
 "programme_title": "NBA G League Basketball: Winter Showcase: Windy City Bulls vs. San Diego Clippers",
 "start": "2026-12-21T19:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-21T21:30:00+00:00",
 "title": "NBA G League Basketball: Winter Showcase: Windy City Bulls vs. San Diego Clippers",
 "verified": true
@@ -1819,8 +2685,292 @@
 "title": "Aston Villa at Chelsea",
 "verified": true
 },
+"https://khala.futvivosk.com:443/disney1/mono.m3u8?token=8f668263e12b2300e9475b4cdf4b245421deaf1d-6-1797894906-1797876906": {
+"base": "[Premier League] Chelsea vs Aston Villa 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Universo"
+],
+"confidence": 98,
+"event_id": "401879202",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Aston Villa at Chelsea",
+"verified": true
+},
+"https://khala.futvivosk.com:443/dsports/mono.m3u8?token=ed1f66cf85428d74a20b6a77abaf820fb26c1526-5f-1797894905-1797876905": {
+"base": "[LaLiga] Athletic Club vs Real Betis 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882765",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Real Betis at Athletic Club",
+"verified": true
+},
+"https://khala.futvivosk.com:443/espn/mono.m3u8?token=c99960c26f7bc7afbd3a14bcb461f4e2ef1eb6d5-d3-1797894906-1797876906": {
+"base": "[Premier League] Chelsea vs Aston Villa 2 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Universo"
+],
+"confidence": 98,
+"event_id": "401879202",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Aston Villa at Chelsea",
+"verified": true
+},
+"https://khala.futvivosk.com:443/espn2/mono.m3u8?token=e0f72897ed8cbaa6ff536df9fde14f8e7215942a-b1-1797894907-1797876907": {
+"base": "[NFL] Patriots vs Chiefs 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN",
+"ABC"
+],
+"confidence": 98,
+"event_id": "401873139",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-22T01:15:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "New England Patriots at Kansas City Chiefs",
+"verified": true
+},
+"https://khala.futvivosk.com:443/espndeportes/mono.m3u8?token=2563b253d452916a4333f74f986428ff99243cdb-d2-1797894907-1797876907": {
+"base": "[NFL] Patriots vs Chiefs 2 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN",
+"ABC"
+],
+"confidence": 98,
+"event_id": "401873139",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-22T01:15:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "New England Patriots at Kansas City Chiefs",
+"verified": true
+},
+"https://khala.futvivosk.com:443/nba1/mono.m3u8?token=b7b9b39df246e9de3f5a946d37072422df4054c0-27-1797894906-1797876906": {
+"base": "[NBA] 76ers vs Hornets 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910159",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-22T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Philadelphia 76ers at Charlotte Hornets",
+"verified": true
+},
+"https://khala.futvivosk.com:443/nba10/mono.m3u8?token=218c1825e2f99e50c38b3bfb5eeeed098d991fda-42-1797894908-1797876908": {
+"base": "[NBA] Nuggets vs Clippers 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"ClipperVision"
+],
+"confidence": 98,
+"event_id": "401910168",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-22T03:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Denver Nuggets at LA Clippers",
+"verified": true
+},
+"https://khala.futvivosk.com:443/nba2/mono.m3u8?token=1eea3f7fab4c1c8ad350195ca312ca3a7f9b5c0a-74-1797894906-1797876906": {
+"base": "[NBA] Knicks vs Cavaliers 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBCSN"
+],
+"confidence": 98,
+"event_id": "401910160",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-22T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "New York Knicks at Cleveland Cavaliers",
+"verified": true
+},
+"https://khala.futvivosk.com:443/nba3/mono.m3u8?token=d18129371e376f765b052be8ac3037e47fb87350-6f-1797894907-1797876907": {
+"base": "[NBA] Kings vs Magic 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910161",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-22T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Sacramento Kings at Orlando Magic",
+"verified": true
+},
+"https://khala.futvivosk.com:443/nba5/mono.m3u8?token=4a40d30232b57f53d2e0d96d3969c846a99a7794-43-1797894907-1797876907": {
+"base": "[NBA] Bulls vs Heat 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910163",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-22T00:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Chicago Bulls at Miami Heat",
+"verified": true
+},
+"https://khala.futvivosk.com:443/nba6/mono.m3u8?token=fec9f5d623c7c990d7692c195316a55b45df66b7-ee-1797894907-1797876907": {
+"base": "[NBA] Suns vs Timberwolves 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"Suns Live",
+"Arizona's Family CBS5",
+"KPHE",
+"KPHO"
+],
+"confidence": 98,
+"event_id": "401910164",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-22T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Phoenix Suns at Minnesota Timberwolves",
+"verified": true
+},
+"https://khala.futvivosk.com:443/nba7/mono.m3u8?token=3c83be71b817e416620c1615e6ee809fee962ce7-48-1797894907-1797876907": {
+"base": "[NBA] Grizzlies vs Pelicans 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"DAZN MEM",
+"GCSEN",
+"Pelicans.com"
+],
+"confidence": 98,
+"event_id": "401910165",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-22T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Memphis Grizzlies at New Orleans Pelicans",
+"verified": true
+},
+"https://khala.futvivosk.com:443/nba8/mono.m3u8?token=3271c72299b78151a4c89531bf73f31caeb107b2-4a-1797894907-1797876907": {
+"base": "[NBA] Bucks vs Spurs 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"MyMi",
+"Bucks App",
+"DAZN SAS"
+],
+"confidence": 98,
+"event_id": "401910166",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-22T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Milwaukee Bucks at San Antonio Spurs",
+"verified": true
+},
+"https://khala.futvivosk.com:443/nba9/mono.m3u8?token=64973c5c99b8573ac3544b9a10da1bc595c17033-36-1797894908-1797876908": {
+"base": "[NBA] Pacers vs Lakers 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA TV",
+"Spectrum Sports Net",
+"Spectrum Sports Net +",
+"DAZN IND"
+],
+"confidence": 98,
+"event_id": "401910167",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-22T03:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Indiana Pacers at Los Angeles Lakers",
+"verified": true
+},
 "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/ce4a3af0-672c-42af-9bde-8917266adbb8/master.m3u8": {
-"base": "Toronto Maple Leafs vs Washington Capitals [2:00 PM CT]",
+"base": "[NHL Hockey] Toronto Maple Leafs vs Washington Capitals (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+",
@@ -1835,9 +2985,47 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-21T19:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Washington Capitals at Toronto Maple Leafs",
+"verified": true
+},
+"https://pl.playlist6.space/playlist/63164/simplefuturetower92/caxi": {
+"base": "[HD] Athletic Club vs Real Betis \u2014 2:00 PM CT Dec 21 (Source 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401882765",
+"feed": true,
+"label": "Live: Soccer - LaLiga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Real Betis at Athletic Club",
+"verified": true
+},
+"https://pl.playlist6.space/playlist/63165/simplefuturetower92/caxi": {
+"base": "[HD] Missouri State Bears vs UIC Flames \u2014 2:00 PM CT Dec 21 (Source 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401928628",
+"feed": true,
+"label": "Live: Basketball - College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "UIC Flames at Missouri State Bears",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/2424": {
@@ -2942,6 +4130,26 @@
 "title": "Milwaukee Bucks @ San Antonio Spurs",
 "verified": true
 },
+"https://sportsgrid-plex.amagi.tv/playlist.m3u8": {
+"base": "SportsGrid (1080p)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN",
+"ABC"
+],
+"confidence": 98,
+"event_id": "401873139",
+"feed": false,
+"label": "Live: Football - NFL",
+"method": "schedule + guide",
+"programme_start": "2026-12-22T01:00:00+00:00",
+"programme_title": "New England Patriots vs. Kansas City Chiefs NFL Football In-Game Live Monday Night Gameday",
+"start": "2026-12-22T01:15:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-22T03:00:00+00:00",
+"title": "New England Patriots vs. Kansas City Chiefs NFL Football In-Game Live Monday Night Gameday",
+"verified": true
+},
 "https://temp2.formaturamaxi.com.br/nfl.m3u8": {
 "base": "New England Patriots vs Kansas City Chiefs - Dec 21 (7:15 PM CT)",
 "broadcast_match": "",
@@ -3089,27 +4297,6 @@
 "title": "Next game: St. Louis Blues at Florida Panthers at 12/21/2026 6:00 PM CT",
 "verified": true
 },
-"https://vt-ip.vodep39240327.workers.dev/5015.ts": {
-"base": "NHL: TORONTO MAPLE LEAFS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"NHL Net",
-"MNMT"
-],
-"confidence": 98,
-"event_id": "401892978",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T19:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Washington Capitals at Toronto Maple Leafs at 12/21/2026 1:00 PM CT",
-"verified": true
-},
 "https://vt-ip.vodep39240327.workers.dev/5016.ts": {
 "base": "NHL: UTAH MAMMOTH 4K",
 "broadcast_match": "",
@@ -3150,27 +4337,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: Utah Mammoth at Vancouver Canucks at 12/21/2026 8:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5019.ts": {
-"base": "NHL: WASHINGTON CAPITALS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"NHL Net",
-"MNMT"
-],
-"confidence": 98,
-"event_id": "401892978",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T19:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Washington Capitals at Toronto Maple Leafs at 12/21/2026 1:00 PM CT",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/5036.ts": {
@@ -3647,27 +4813,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "New England Patriots at Kansas City Chiefs",
-"verified": true
-},
-"https://webcast-origin.b-cdn.net/bcdn_token=SBDp_AskBCoxCW0WBYHQbR7I8vCZgd8kw9_5aPt7H4A&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEA0t2dzgdIdAKOwuMcH845%2F&expires=1797872525/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEA0t2dzgdIdAKOwuMcH845/167.m3u8": {
-"base": "[NHL] Capitals vs Maple Leafs (WEBCAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"NHL Net",
-"MNMT"
-],
-"confidence": 98,
-"event_id": "401892978",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T19:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Washington Capitals at Toronto Maple Leafs",
 "verified": true
 }
 }

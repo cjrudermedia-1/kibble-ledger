@@ -1,4 +1,41 @@
 {
+"http://193.47.62.50/hls/KERRRAA.m3u8": {
+"base": "Rio Ave vs Benfica [12:45 PM CT]",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401885360",
+"feed": true,
+"label": "Live: Soccer - Primeira Liga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T18:45:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Benfica at Rio Ave",
+"verified": true
+},
+"http://38.250.174.39:8199/play/a03i/index.m3u8": {
+"base": "ESPN 4 Latin America (1080p)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN",
+"ABC"
+],
+"confidence": 98,
+"event_id": "401873139",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + guide",
+"programme_start": "2026-12-22T01:00:00+00:00",
+"programme_title": "New England Patriots vs. Kansas City Chiefs",
+"start": "2026-12-22T01:15:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-22T04:15:00+00:00",
+"title": "New England Patriots vs. Kansas City Chiefs",
+"verified": true
+},
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5de94dacb394a300099fa22a/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2ac630-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=6c2b7359-0375-4f34-996b-4fb9429ead78": {
 "base": "PGA Tour",
 "broadcast_match": "",
@@ -668,24 +705,40 @@
 "title": "Premier League (T26/27): Chelsea - Aston Villa",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/60854.ts": {
-"base": "FOX Sports 2 Colombia\u24e7 HD",
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/491.ts": {
+"base": "DAZN LaLiga Spain\u24e7 FHD HEVC",
 "broadcast_match": "",
 "broadcast_networks": [
-"ESPN",
-"ABC"
+"ESPN+"
 ],
 "confidence": 98,
-"event_id": "401873139",
+"event_id": "401882765",
 "feed": true,
-"label": "Live: Football - NFL",
+"label": "Live: Soccer - LaLiga",
 "method": "schedule + guide",
-"programme_start": "2026-12-22T01:00:00+00:00",
-"programme_title": "New England Patriots vs. Kansas City Chiefs",
-"start": "2026-12-22T01:15:00+00:00",
+"programme_start": "2026-12-21T20:00:00+00:00",
+"programme_title": "LALIGA EA SPORTS (T26/27): Athletic Club - Real Betis",
+"start": "2026-12-21T20:00:00+00:00",
 "status": "upcoming",
-"stop": "2026-12-22T01:15:00+00:00",
-"title": "New England Patriots vs. Kansas City Chiefs",
+"stop": "2026-12-21T22:00:00+00:00",
+"title": "LALIGA EA SPORTS (T26/27): Athletic Club - Real Betis",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/63360.ts": {
+"base": "NFL Network (PXM)\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Football - NFL",
+"method": "verified live guide",
+"programme_start": "2026-12-22T04:15:00+00:00",
+"programme_title": "NFL GameDay Final",
+"start": "2026-12-22T04:15:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-22T05:15:00+00:00",
+"title": "NFL GameDay Final",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/63379.ts": {
@@ -746,28 +799,6 @@
 "status": "upcoming",
 "stop": "2026-12-22T03:00:00+00:00",
 "title": "New England Patriots vs. Kansas City Chiefs NFL Football In-Game Live Monday Night Gameday",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/91794.ts": {
-"base": "Super Sports CH 454\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Scripps Sports",
-"Blues App",
-"BN+"
-],
-"confidence": 98,
-"event_id": "401892979",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-22T00:00:00+00:00",
-"programme_title": "NHL: St. Louis Blues at Florida Panthers",
-"start": "2026-12-22T00:00:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-22T03:30:00+00:00",
-"title": "NHL: St. Louis Blues at Florida Panthers",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/91795.ts": {
@@ -1507,23 +1538,6 @@
 "status": "upcoming",
 "stop": "2026-12-22T03:00:00+00:00",
 "title": "New England Patriots vs. Kansas City Chiefs NFL Football In-Game Live Monday Night Gameday",
-"verified": true
-},
-"https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=keAH2grs-TWmEA2MUMZc": {
-"base": "PGA TOUR",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-21T17:00:00+00:00",
-"programme_title": "The Showdown at the Grant Thornton Invitational",
-"start": "2026-12-21T17:00:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-21T18:00:00+00:00",
-"title": "The Showdown at the Grant Thornton Invitational",
 "verified": true
 },
 "https://khala.futvivosk.com/global/disney1/index.m3u8?token=d56226cb50caedf5ed34af6ba20ae747dd5bfe13-bc-1797906606-1797852606": {
@@ -2311,7 +2325,7 @@
 "programme_start": "2026-12-21T16:08:00+00:00",
 "programme_title": "Race for the Emirates NBA Cup",
 "start": "2026-12-21T16:08:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-21T16:57:00+00:00",
 "title": "Race for the Emirates NBA Cup",
 "verified": true
@@ -2331,6 +2345,40 @@
 "status": "upcoming",
 "stop": "2026-12-21T18:00:00+00:00",
 "title": "The Showdown at the Grant Thornton Invitational",
+"verified": true
+},
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/2424": {
+"base": "NFL Network HD",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Football - NFL",
+"method": "verified live guide",
+"programme_start": "2026-12-22T04:15:00+00:00",
+"programme_title": "NFL GameDay Final",
+"start": "2026-12-22T04:15:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-22T05:15:00+00:00",
+"title": "NFL GameDay Final",
+"verified": true
+},
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/3670": {
+"base": "NFL Network HD (bkup)",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Football - NFL",
+"method": "verified live guide",
+"programme_start": "2026-12-22T04:15:00+00:00",
+"programme_title": "NFL GameDay Final",
+"start": "2026-12-22T04:15:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-22T05:15:00+00:00",
+"title": "NFL GameDay Final",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390437": {
@@ -2806,6 +2854,57 @@
 "title": "Milwaukee Bucks @ San Antonio Spurs",
 "verified": true
 },
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/2424": {
+"base": "NFL Network SD US",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Football - NFL",
+"method": "verified live guide",
+"programme_start": "2026-12-22T04:15:00+00:00",
+"programme_title": "NFL GameDay Final",
+"start": "2026-12-22T04:15:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-22T05:15:00+00:00",
+"title": "NFL GameDay Final",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/3670": {
+"base": "NFL Network HD2 US",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Football - NFL",
+"method": "verified live guide",
+"programme_start": "2026-12-22T04:15:00+00:00",
+"programme_title": "NFL GameDay Final",
+"start": "2026-12-22T04:15:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-22T05:15:00+00:00",
+"title": "NFL GameDay Final",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/3754": {
+"base": "NFL Network HD US",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Football - NFL",
+"method": "verified live guide",
+"programme_start": "2026-12-22T04:15:00+00:00",
+"programme_title": "NFL GameDay Final",
+"start": "2026-12-22T04:15:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-22T05:15:00+00:00",
+"title": "NFL GameDay Final",
+"verified": true
+},
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390437": {
 "base": "NFL: New England Patriots",
 "broadcast_match": "",
@@ -2844,6 +2943,23 @@
 "status": "upcoming",
 "stop": "2026-12-22T04:45:00+00:00",
 "title": "New England Patriots @ Kansas City Chiefs",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/401125": {
+"base": "NFL TNF:",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Football - NFL",
+"method": "verified live guide",
+"programme_start": "2026-12-22T04:15:00+00:00",
+"programme_title": "NFL GameDay Final",
+"start": "2026-12-22T04:15:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-22T05:15:00+00:00",
+"title": "NFL GameDay Final",
 "verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/4221": {
@@ -3317,6 +3433,26 @@
 "status": "upcoming",
 "stop": "",
 "title": "New England Patriots at Kansas City Chiefs",
+"verified": true
+},
+"https://vizioaaaa-sportsgrid-vizio-ugub0.amagi.tv/playlist/vizioAAAA-sportsgrid-vizio/playlist.m3u8": {
+"base": "SportsGrid (1080p)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN",
+"ABC"
+],
+"confidence": 98,
+"event_id": "401873139",
+"feed": false,
+"label": "Live: Football - NFL",
+"method": "schedule + guide",
+"programme_start": "2026-12-22T01:00:00+00:00",
+"programme_title": "New England Patriots vs. Kansas City Chiefs NFL Football In-Game Live Monday Night Gameday",
+"start": "2026-12-22T01:15:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-22T03:00:00+00:00",
+"title": "New England Patriots vs. Kansas City Chiefs NFL Football In-Game Live Monday Night Gameday",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/4993.ts": {

@@ -1,21 +1,4 @@
 {
-"http://193.47.62.41/hls/FAFAFA.m3u8": {
-"base": "[NBA Basketball] Cleveland Cavaliers vs Utah Jazz 1 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910152",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T23:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Utah Jazz at Cleveland Cavaliers",
-"verified": false
-},
 "http://193.47.62.41/hls/ILLLAA.m3u8": {
 "base": "[NBA Basketball] Los Angeles Clippers vs Indiana Pacers (FAWA)",
 "broadcast_match": "",
@@ -32,7 +15,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-21T03:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "",
 "title": "Indiana Pacers at LA Clippers",
 "verified": true
@@ -59,61 +42,35 @@
 "http://193.47.62.41/hls/STTT.m3u8": {
 "base": "[NBA Basketball] Atlanta Hawks vs Oklahoma City Thunder 1 (FAWA)",
 "broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"KSBI",
-"Thunder App"
-],
-"confidence": 98,
-"event_id": "401910154",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Oklahoma City Thunder at Atlanta Hawks",
-"verified": true
-},
-"http://193.47.62.41/hls/STTTA.m3u8": {
-"base": "[NBA Basketball] New Orleans Pelicans vs San Antonio Spurs 1 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"DAZN SAS",
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401910155",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "San Antonio Spurs at New Orleans Pelicans",
-"verified": true
-},
-"http://193.47.62.44/hls/FAFAFAQ.m3u8": {
-"base": "[NBA Basketball] Miami Heat vs Sacramento Kings 1 (FAWA)",
-"broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 98,
-"event_id": "401910153",
+"event_id": "401910154",
 "feed": true,
 "label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-20T23:00:00+00:00",
+"start": "2026-12-21T00:00:00+00:00",
 "status": "completed",
 "stop": "",
-"title": "Sacramento Kings at Miami Heat",
+"title": "Oklahoma City Thunder at Atlanta Hawks",
+"verified": false
+},
+"http://193.47.62.41/hls/STTTA.m3u8": {
+"base": "[NBA Basketball] New Orleans Pelicans vs San Antonio Spurs 1 (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401910155",
+"feed": true,
+"label": "Sports - Completed Events",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T00:00:00+00:00",
+"status": "completed",
+"stop": "",
+"title": "San Antonio Spurs at New Orleans Pelicans",
 "verified": false
 },
 "http://193.47.62.44/hls/ILLL.m3u8": {
@@ -228,25 +185,6 @@
 "title": "2027 IIHF World Junior Championship",
 "verified": false
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/1256.ts": {
-"base": "USA | Sports Grid\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873138",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-21T01:00:00+00:00",
-"programme_title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
-"start": "2026-12-21T01:20:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T03:00:00+00:00",
-"title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
-"verified": true
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/174.ts": {
 "base": "Premier Sports 1 UK\u24e7 FHD",
 "broadcast_match": "",
@@ -263,27 +201,6 @@
 "stop": "2026-12-19T22:15:00+00:00",
 "title": "United Rugby Championship",
 "verified": false
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/37328.ts": {
-"base": "Atlanta Hawks (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"KSBI",
-"Thunder App"
-],
-"confidence": 98,
-"event_id": "401910154",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-21T00:00:00+00:00",
-"programme_title": "Oklahoma City Thunder @ Atlanta Hawks",
-"start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T03:30:00+00:00",
-"title": "Oklahoma City Thunder @ Atlanta Hawks",
-"verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/37329.ts": {
 "base": "Boston Celtics (PXM)\u24e7",
@@ -304,70 +221,22 @@
 "title": "Detroit Pistons @ Boston Celtics",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/37346.ts": {
-"base": "New Orleans Pelicans (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"DAZN SAS",
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401910155",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-21T00:00:00+00:00",
-"programme_title": "San Antonio Spurs @ New Orleans Pelicans",
-"start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T03:30:00+00:00",
-"title": "San Antonio Spurs @ New Orleans Pelicans",
-"verified": true
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/37348.ts": {
 "base": "Oklahoma City Thunder (PXM)\u24e7",
 "broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"KSBI",
-"Thunder App"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401910154",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + guide",
 "programme_start": "2026-12-21T00:00:00+00:00",
 "programme_title": "Oklahoma City Thunder @ Atlanta Hawks",
 "start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "2026-12-21T03:30:00+00:00",
 "title": "Oklahoma City Thunder @ Atlanta Hawks",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40069.ts": {
-"base": "San Antonio Spurs (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"DAZN SAS",
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401910155",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-21T00:00:00+00:00",
-"programme_title": "San Antonio Spurs @ New Orleans Pelicans",
-"start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T03:30:00+00:00",
-"title": "San Antonio Spurs @ New Orleans Pelicans",
-"verified": true
+"verified": false
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40070.ts": {
 "base": "Sacramento Kings (PXM)\u24e7",
@@ -423,7 +292,7 @@
 "programme_start": "2026-12-21T03:00:00+00:00",
 "programme_title": "Indiana Pacers @ LA Clippers",
 "start": "2026-12-21T03:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-21T06:30:00+00:00",
 "title": "Indiana Pacers @ LA Clippers",
 "verified": true
@@ -444,7 +313,7 @@
 "programme_start": "2026-12-21T03:00:00+00:00",
 "programme_title": "Indiana Pacers @ LA Clippers",
 "start": "2026-12-21T03:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-21T06:30:00+00:00",
 "title": "Indiana Pacers @ LA Clippers",
 "verified": true
@@ -580,46 +449,6 @@
 "title": "Detroit Lions @ Minnesota Vikings",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/78546.ts": {
-"base": "USA | SportsGrid\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873138",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-21T01:00:00+00:00",
-"programme_title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
-"start": "2026-12-21T01:20:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T03:00:00+00:00",
-"title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/91795.ts": {
-"base": "Super Sports CH 455\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Scripps Sports",
-"MSGSN"
-],
-"confidence": 98,
-"event_id": "401892974",
-"feed": false,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-21T00:00:00+00:00",
-"programme_title": "NHL: Nashville Predators at New Jersey Devils",
-"start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T03:30:00+00:00",
-"title": "NHL: Nashville Predators at New Jersey Devils",
-"verified": true
-},
 "http://stream.bottledesk.net/p/AQNASgYGemc/index.m3u8": {
 "base": "Sky Sports Action",
 "broadcast_match": "",
@@ -639,285 +468,90 @@
 "title": "Live NFL Lions @ Vikings",
 "verified": true
 },
-"https://11.ftlly.com:443/nba10/mono.m3u8?token=17f7a457398a76df1c7744ad0cfebadfffb92b03-4c-1797828307-1797810307": {
-"base": "[NBA] LA Clippers vs Indiana Pacers | NBA (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"DAZN IND",
-"ClipperVision"
-],
-"confidence": 98,
-"event_id": "401910158",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T03:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Indiana Pacers at LA Clippers",
-"verified": true
-},
-"https://99.envivos85x.beer:443/nba10/mono.m3u8?token=6e75a383de765d0a283c860903031b547108a843-4-1797828309-1797810309": {
-"base": "[NBA] Pacers vs Clippers 1 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"DAZN IND",
-"ClipperVision"
-],
-"confidence": 98,
-"event_id": "401910158",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T03:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Indiana Pacers at LA Clippers",
-"verified": true
-},
-"https://99.envivos85x.beer:443/nba10/mono.m3u8?token=abfc365d017a4cbf7498d46c7b58b68cab489433-3d-1797808510-1797790510": {
-"base": "[NBA] Pacers vs Clippers 1 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"DAZN IND",
-"ClipperVision"
-],
-"confidence": 98,
-"event_id": "401910158",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T03:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Indiana Pacers at LA Clippers",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/nba10.m3u8": {
-"base": "Indiana Pacers vs Los Angeles Clippers - Dec 20 (9:00 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"DAZN IND",
-"ClipperVision"
-],
-"confidence": 98,
-"event_id": "401910158",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T03:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Indiana Pacers at LA Clippers",
-"verified": true
-},
-"https://amgx0019-amagicontentplu-sportsgridnetwork-tcl-ideo-dpenc.amagi.tv/playlist/amgx0019-amagicontentplu-sportsgridnetwork-tcl-ideo/playlist.m3u8?ap=1&app_bundle=REPLACE_ME&app_name=REPLACE_ME&app_store_url=REPLACE_ME&brand_name=TCL&cb=1797799741&channel_name=SportsGrid&coppa=0&device%5Bdid%5D=REPLACE_ME&device%5Bdnt%5D=REPLACE_ME&device_make=REPLACE_ME&device_model=REPLACE_ME&gdpr=0&gdpr_consent=0&gender=REPLACE_ME&genre=REPLACE_ME&ic=IAB17&ifa_type=REPLACEME&mute=0&network_name=TCL&placement=1&schain=REPLACE_ME&skip=0&url=REPLACE_ME&us_privacy=1YN-": {
-"base": "SportsGrid",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873138",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-21T01:00:00+00:00",
-"programme_title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
-"start": "2026-12-21T01:20:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T03:00:00+00:00",
-"title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/63111/load-playlist": {
-"base": "[NHL] Detroit Red Wings vs Tampa Bay Lightning (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892971",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T22:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Tampa Bay Lightning at Detroit Red Wings",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/63115/load-playlist": {
-"base": "[NBA] Miami Heat vs Sacramento Kings (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910153",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T23:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Sacramento Kings at Miami Heat",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/63118/load-playlist": {
-"base": "[NHL] Buffalo Sabres vs Los Angeles Kings (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892972",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T23:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Los Angeles Kings at Buffalo Sabres",
-"verified": false
-},
 "https://chatgpt.hereisman.net/playlist/63120/load-playlist": {
 "base": "[NHL] New York Islanders vs New York Rangers (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSG",
-"MSG2"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401892975",
 "feed": true,
-"label": "Live: Hockey - NHL",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "New York Rangers at New York Islanders",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/63121/load-playlist": {
 "base": "[NHL] New Jersey Devils vs Nashville Predators (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Scripps Sports",
-"MSGSN"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401892974",
 "feed": true,
-"label": "Live: Hockey - NHL",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Nashville Predators at New Jersey Devils",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/63122/load-playlist": {
 "base": "[NHL] Edmonton Oilers vs Anaheim Ducks (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"KCOP",
-"Prime Video (Local)",
-"Fox 11 Plus"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401892976",
 "feed": true,
-"label": "Live: Hockey - NHL",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Anaheim Ducks at Edmonton Oilers",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/63123/load-playlist": {
 "base": "[NBA] New Orleans Pelicans vs San Antonio Spurs (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"DAZN SAS",
-"GCSEN",
-"Pelicans.com"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401910155",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "San Antonio Spurs at New Orleans Pelicans",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/63124/load-playlist": {
 "base": "[NBA] Atlanta Hawks vs Oklahoma City Thunder (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"KSBI",
-"Thunder App"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401910154",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Oklahoma City Thunder at Atlanta Hawks",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/63125/load-playlist": {
-"base": "[NCAA Women] Notre Dame Fighting Irish vs South Carolina Gamecocks (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401915939",
-"feed": false,
-"label": "Live: Basketball - Women's College Basketball",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T00:30:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Notre Dame Fighting Irish at South Carolina Gamecocks",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/63126/load-playlist": {
 "base": "[NCAA Men] Missouri vs Illinois (iSTRMEAST)",
@@ -936,25 +570,6 @@
 "status": "in_progress",
 "stop": "",
 "title": "Illinois Fighting Illini at Missouri Tigers",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/63127/load-playlist": {
-"base": "[HD] Boston Celtics vs Detroit Pistons \u2014 In Progress (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
-"confidence": 98,
-"event_id": "401910156",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Detroit Pistons at Boston Celtics",
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/63128/load-playlist": {
@@ -1001,7 +616,7 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/63132/load-playlist": {
-"base": "[HD] Minnesota Vikings vs Detroit Lions \u2014 7:20 PM CT Dec 20 (Source 1)",
+"base": "[HD] Minnesota Vikings vs Detroit Lions \u2014 In Progress (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
 "NBC"
@@ -1020,7 +635,7 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/63136/load-playlist": {
-"base": "[HD] Loyola Chicago Ramblers vs Nevada Wolf Pack \u2014 7:30 PM CT Dec 20 (Source 1)",
+"base": "[NCAA Men] Loyola Chicago vs Nevada (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "CBSSN"
@@ -1039,14 +654,14 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/63137/load-playlist": {
-"base": "[HD] Stanford Cardinal vs Ohio State Buckeyes \u2014 7:30 PM CT Dec 20 (Source 1)",
+"base": "[NCAA Women] Stanford Cardinal vs Ohio State Buckeyes (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "BTN"
 ],
 "confidence": 98,
 "event_id": "401915989",
-"feed": true,
+"feed": false,
 "label": "Live: Basketball - Women's College Basketball",
 "method": "schedule + event feed",
 "programme_start": "",
@@ -1055,6 +670,27 @@
 "status": "in_progress",
 "stop": "",
 "title": "Ohio State Buckeyes at Stanford Cardinal",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63138/load-playlist": {
+"base": "[HD] Milwaukee Bucks vs Golden State Warriors \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"MyMi",
+"Bucks App"
+],
+"confidence": 98,
+"event_id": "401910157",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T01:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Golden State Warriors at Milwaukee Bucks",
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/63139/load-playlist": {
@@ -1076,86 +712,27 @@
 "title": "Detroit Pistons at Boston Celtics",
 "verified": true
 },
-"https://dbrb49pjoymg4.cloudfront.net/10001/99951383/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951383&ads.xumo_streamId=99951383&ads.channelId=99951383&ads.channelName=NBAFASTChannel&ads.caid=NBAFASTChannel&ads.csid=xumo_web_NBAFASTChannel_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4185&ads.xumo_contentName=NBAFASTChannel&ads.xumo_providerId=4185&ads.xumo_providerName=NBAFASTChannel&ads.asnw=&ads.xumo_channelName=NBAFASTChannel&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=5576ce3d-48fe-409f-a75f-9bb2f3e4c2a6&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo": {
-"base": "The NBA Channel",
+"https://chatgpt.hereisman.net/playlist/63140/load-playlist": {
+"base": "[HD] USC Trojans vs Duke Blue Devils \u2014 9:00 PM CT Dec 20 (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
-"NBA TV"
+"ESPN"
 ],
 "confidence": 98,
-"event_id": "401932991",
-"feed": false,
-"label": "Live: Basketball - G League",
-"method": "schedule + guide",
-"programme_start": "2026-12-21T00:30:00+00:00",
-"programme_title": "NBA G League Basketball: Winter Showcase: Oklahoma City Blue vs. Cleveland Charge",
-"start": "2026-12-21T00:30:00+00:00",
+"event_id": "401915940",
+"feed": true,
+"label": "Live: Basketball - Women's College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T03:00:00+00:00",
 "status": "in_progress",
-"stop": "2026-12-21T03:00:00+00:00",
-"title": "NBA G League Basketball: Winter Showcase: Oklahoma City Blue vs. Cleveland Charge",
-"verified": true
-},
-"https://dbrb49pjoymg4.cloudfront.net/10001/99951586/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951586&ads.xumo_streamId=99951586&ads.channelId=99951586&ads.channelName=SportsGrid&ads.caid=SportsGrid&ads.csid=xumo_web_SportsGrid_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4520&ads.xumo_contentName=SportsGrid&ads.xumo_providerId=4520&ads.xumo_providerName=SportsGrid&ads.asnw=&ads.xumo_channelName=SportsGrid&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=fbf32790-ae9e-44cb-9e7c-eaff17ac3574&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo": {
-"base": "SportsGrid",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873138",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-21T01:00:00+00:00",
-"programme_title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
-"start": "2026-12-21T01:20:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T03:00:00+00:00",
-"title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
-"verified": true
-},
-"https://jmp2.uk/stvp-USBA300031OT": {
-"base": "SportsGrid",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873138",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-21T01:00:00+00:00",
-"programme_title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
-"start": "2026-12-21T01:20:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T03:00:00+00:00",
-"title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
-"verified": true
-},
-"https://khala.futvivosk.com/global/nba10/index.m3u8?token=8a1ab9f886da74c6b2748482b3359c91c4bc91eb-f7-1797856216-1797802216": {
-"base": "[NBA] Indiana Pacers vs Los Angeles Clippers | NBA League Pass 10 (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"DAZN IND",
-"ClipperVision"
-],
-"confidence": 98,
-"event_id": "401910158",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T03:00:00+00:00",
-"status": "upcoming",
 "stop": "",
-"title": "Indiana Pacers at LA Clippers",
+"title": "Duke Blue Devils at USC Trojans",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba10/index.m3u8?token=b120a6935230b6cc5c022610f569478ae6bdfefc-a4-1797836440-1797782440": {
-"base": "[NBA] Indiana Pacers vs Los Angeles Clippers | NBA League Pass 10 (STRMXHD)",
+"https://chatgpt.hereisman.net/playlist/63141/load-playlist": {
+"base": "[HD] Los Angeles Clippers vs Indiana Pacers \u2014 9:00 PM CT Dec 20 (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
 "NBA League Pass",
@@ -1170,49 +747,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-21T03:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Indiana Pacers at LA Clippers",
-"verified": true
-},
-"https://khala.futvivosk.com:443/nba10/mono.m3u8?token=8eb603206aaabbf0dc08fcb4ca45b64f8de1d424-43-1797808510-1797790510": {
-"base": "[NBA] Pacers vs Clippers 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"DAZN IND",
-"ClipperVision"
-],
-"confidence": 98,
-"event_id": "401910158",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T03:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Indiana Pacers at LA Clippers",
-"verified": true
-},
-"https://khala.futvivosk.com:443/nba10/mono.m3u8?token=d39e5119ed333a7e9562c5332e132ed98439c889-f2-1797828306-1797810306": {
-"base": "[NBA] Pacers vs Clippers 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"DAZN IND",
-"ClipperVision"
-],
-"confidence": 98,
-"event_id": "401910158",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T03:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "",
 "title": "Indiana Pacers at LA Clippers",
 "verified": true
@@ -1234,125 +769,56 @@
 "title": "Utah Jazz at Cleveland Cavaliers",
 "verified": false
 },
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3b08c5f3-2c65-4e9f-a607-7d87f8a92796/master.m3u8": {
-"base": "[NBA Basketball] Miami Heat vs Sacramento Kings 2 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910153",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T23:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Sacramento Kings at Miami Heat",
-"verified": false
-},
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3fe7970a-63f7-4067-8632-cf27c7591c06/master.m3u8": {
-"base": "[NHL Hockey] Buffalo Sabres vs Los Angeles Kings (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401892972",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T23:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Los Angeles Kings at Buffalo Sabres",
-"verified": false
-},
 "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/47da60f0-8fcc-4a9c-a74e-b67fac4705d3/master.m3u8": {
 "base": "New Orleans Pelicans vs San Antonio Spurs - CH 2 [7:00 PM CT]",
 "broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"DAZN SAS",
-"GCSEN",
-"Pelicans.com"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401910155",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "San Antonio Spurs at New Orleans Pelicans",
-"verified": true
-},
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/731eb3e9-ef69-4eae-93ef-321f23f36b06/master.m3u8": {
-"base": "[NBA Basketball] Los Angeles Clippers vs Indiana Pacers 2 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"DAZN IND",
-"ClipperVision"
-],
-"confidence": 98,
-"event_id": "401910158",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T03:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Indiana Pacers at LA Clippers",
-"verified": true
+"verified": false
 },
 "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/8695910a-a291-4efe-b1ab-41878eab22d2/master.m3u8": {
 "base": "[NHL Hockey] Edmonton Oilers vs Anaheim Ducks (FAWA)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"KCOP",
-"Prime Video (Local)",
-"Fox 11 Plus"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401892976",
 "feed": true,
-"label": "Live: Hockey - NHL",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Anaheim Ducks at Edmonton Oilers",
-"verified": true
+"verified": false
 },
 "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/eb54b575-ad95-4327-925b-fb4b897498db/master.m3u8": {
 "base": "[NHL Hockey] New Jersey Devils vs Nashville Predators (FAWA)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Scripps Sports",
-"MSGSN"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401892974",
 "feed": true,
-"label": "Live: Hockey - NHL",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Nashville Predators at New Jersey Devils",
-"verified": true
+"verified": false
 },
 "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/f78095de-b657-43f3-8239-815d87459a4b/master.m3u8": {
 "base": "Colorado Avalanche vs Seattle Kraken [8:00 PM CT]",
@@ -1379,23 +845,37 @@
 "https://node-59639d19.mlb9.com/6b28dc86.f54a60c6i5c3b601d.1f0fc.53cba7ee/free.live.nba/master.m3u8": {
 "base": "[NBA] San Antonio Spurs vs New Orleans Pelicans (MP66)",
 "broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"DAZN SAS",
-"GCSEN",
-"Pelicans.com"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401910155",
+"feed": true,
+"label": "Sports - Completed Events",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-21T00:00:00+00:00",
+"status": "completed",
+"stop": "",
+"title": "San Antonio Spurs at New Orleans Pelicans",
+"verified": false
+},
+"https://node-59639d19.mlb9.com/6b28ea96.dd62a963i5c3b601d.1f108.b5d9b144/free.live.nba/master.m3u8": {
+"base": "[NBA] Detroit Pistons vs Boston Celtics (MP66)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910156",
 "feed": true,
 "label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-21T00:00:00+00:00",
+"start": "2026-12-21T01:00:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "San Antonio Spurs at New Orleans Pelicans",
+"title": "Detroit Pistons at Boston Celtics",
 "verified": true
 },
 "https://node-59639d19.mlb9.com/6b28f19d.8cdb4d36i5c3b601d.1de64.a4c4476b/free.live.nfl/master.m3u8": {
@@ -1420,45 +900,19 @@
 "https://node-5d763f4c.mlb9.com/6b28dc87.394ac400i5c3b601d.1fe8e.143ae3ba/free.live.sportsnet/master.m3u8": {
 "base": "[NHL] Anaheim Ducks vs Edmonton Oilers (MP66)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"KCOP",
-"Prime Video (Local)",
-"Fox 11 Plus"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401892976",
 "feed": true,
-"label": "Live: Hockey - NHL",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Anaheim Ducks at Edmonton Oilers",
-"verified": true
-},
-"https://node-5d763f4c.mlb9.com/6b28dc87.9b0fb66fi5c3b601d.1fe8d.7c97551c/free.live.sportsnet/master.m3u8": {
-"base": "[NHL] New York Rangers vs New York Islanders (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSG",
-"MSG2"
-],
-"confidence": 98,
-"event_id": "401892975",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "New York Rangers at New York Islanders",
-"verified": true
+"verified": false
 },
 "https://node-7a1d2f4c.mlb9.com/6b28ea96.22acf3afi5c3b601d.1f111.21ba3935/free.live.nba/master.m3u8": {
 "base": "[NBA] Golden State Warriors vs Milwaukee Bucks (MP66)",
@@ -1481,23 +935,6 @@
 "title": "Golden State Warriors at Milwaukee Bucks",
 "verified": true
 },
-"https://node-88894cb5.mlb9.com/6b28ab4f.2331f1f8i5c3b601d.1f0b6.cba24f32/free.live.nba/master.m3u8": {
-"base": "[NBA] Houston Rockets vs Toronto Raptors (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910150",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-20T20:30:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Houston Rockets at Toronto Raptors",
-"verified": false
-},
 "https://node-c899cd92.mlb9.com/6b28ce77.6d9e7a5ci5c3b601d.1f0e0.ad83f005/free.live.nba/master.m3u8": {
 "base": "[NBA] Utah Jazz vs Cleveland Cavaliers (MP66)",
 "broadcast_match": "",
@@ -1518,42 +955,19 @@
 "https://node-c899cd92.mlb9.com/6b28dc87.e8b77b84i5c3b601d.1f0f2.e3e8aab4/free.live.nba/master.m3u8": {
 "base": "[NBA] Oklahoma City Thunder vs Atlanta Hawks (MP66)",
 "broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"KSBI",
-"Thunder App"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401910154",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Oklahoma City Thunder at Atlanta Hawks",
-"verified": true
-},
-"https://osm.sr.roku.com/osm/v1/hls/master/eedc2f7b-7c59-4577-926e-098836e2d1b7/live.m3u8?jwt=eyJraWQiOiI4YTRmMGI0YiIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiJjNjQ1NWMwMjU4ODM0OTg2ZGU0ZmFhY2M2NDNjMWYwZSIsImF1ZCI6Im9zbS5zci5yb2t1LmNvbSIsImNvbnRlbnRJZCI6IjYyZjFjZDBkNGMzOTVhMmE4YWI3MmNmZjY4ODY2NmEwIiwiZXhwIjoxNzk3ODI0NDM0LCJpYXQiOjE3OTc4MDI4MzQsInBsYXRmb3JtIjoid2ViIn0.MzPTWwwGIzZZF4vRNPvkaeZxD_zIKs7BA9SwA7hHdBk&traceId=c6455c0258834986de4faacc643c1f0e&cdn=gcp&ssai.ovp_mode=402&ssai.adslate=weather_slate_mode%3D1%26slate_mode%3D1%26coppa%3D0%26iab_content_cat%3D483%26slate_groups%3D%2A%26channelstore%3Dus%26shorts_slate_mode%3D0%26content_language%3Den%26provider_id%3Drokuavod%26platform%3Dweb%26weather_selection_id%3DAZZ543_Phoenix%26profile_id_enc%3DAAe2teZFqZQrlzJ73M6WvojSdMG19awg1Tn8Mg1vTgMDSGU6S068FV2imBBi7WheyCo&ads.queryString=version%3D1.0%26inv_type%3Dsb%26sz%3D1920x1080%26ssai_req%3D0%26coppa%3D0%26min_ad_duration%3D0%26max_ad_duration%3D90000%26is_raf%3D1%26is_roku%3D1%26rdid%3DROKU_ADS_TRACKING_ID%26ottid%3DOTT_ADS_TRACKING_ID%26is_lat%3D1%26is_roku_lat%3D1%26idtype%3DOTT_ID_TYPE%26correlator%3DOTT_ADS_TIMESTAMP%26scor%3DOTT_ADS_TIMESTAMP%26pod_min%3D0%26pod_ads%3D5%26pod%3DPROG_POD1%26ppos%3DPOD_POSITION%26ad_vertical%3DOTT_AD_VERTICAL%26ad_roll%3DAD_ROLL%26genre%3Dsports%26length%3DROKU_ADS_CONTENT_LENGTH%26device%3DOTT_DEVICE_MODEL%26ai%3Dsports_grid%26channel_id%3DROKU_CHANNEL_ID%26ott_app_id%3DOTT_ADS_APP_ID%26roku_cust_param%3Ddevice_lang%253Den_US%2526unlocked%253D0%2526pageid%253DROKU_PAGE_ID%2526channelStore%253Dus%2526tags%253DROKU_CONTENT_TAGS%2526bmodel%253Dbm1%26platform%3Dweb%26studio_id%3Dsports_grid%26season_id%3DROKU_ADS_SEASON_ID%26content_rating%3DTVPG%26content_type%3Dlivefeed%26iab_content_cat%3D483%26tag_type%3DVAST%26rtid%3DmTZDXNB4deEK7dK56smvOlHHYoQZI0sbznUVBImoMc8%26is_pod%3D0%26family_directed%3DOTT_CONTENT_FAMILY_DIRECTED%26givn%3DROKU_ADS_GOOGLE_GIVN%26pod1a%3DPROG_POD1%26prog_id%3DPROG_ID%26prog_provid%3DPROG_PROV_ID%26prog_is_live%3DIS_LIVE_EVENT%26prog_bm%3DPROG_BM%26prog_type%3DPROG_TYPE%26content_language%3Den%26content_subtitle%3DROKU_CONTENT_SUBTITLE%26tamRequestId%3D828bb239-0851-59fd-8b99-729ab4132764%26tamPolicyId%3D39%26nmafs%3D600%26abt%3DmidRoll%26aaa%3Dtrue%26roku_profile_id%3D4bcf114f-230c-4228-8757-b676bd420e46%26ovp_mode%3D1": {
-"base": "SPORTSGRID (Roku)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873138",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-21T01:00:00+00:00",
-"programme_title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
-"start": "2026-12-21T01:20:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T03:00:00+00:00",
-"title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
-"verified": true
+"verified": false
 },
 "https://pullal-ibo.njyg56.com/live/sd-6wXrYB2q4QDgaEnF5p.m3u8?auth_key=1798159938-0-0-c6c77f6a19f5a0e1c5a97007c65011bb": {
 "base": "[NBA Basketball] Milwaukee Bucks vs Golden State Warriors 2 (FAWA)",
@@ -1598,45 +1012,36 @@
 "https://pullal-ibo.njyg56.com/live/sd-6wXrYB2qDoJrRDfX8A.m3u8?auth_key=1798156538-0-0-f9891b201d5442209ce830499e3e3542": {
 "base": "[NBA Basketball] New Orleans Pelicans vs San Antonio Spurs 2 (FAWA)",
 "broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"DAZN SAS",
-"GCSEN",
-"Pelicans.com"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401910155",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "San Antonio Spurs at New Orleans Pelicans",
-"verified": true
+"verified": false
 },
 "https://pullal-ibo.njyg56.com/live/sd-6wXrYB2qEHt6jTQS7p.m3u8?auth_key=1798156538-0-0-1f4c4d29a3a7a5d7454cdeeea4ec63ea": {
 "base": "[NBA Basketball] Atlanta Hawks vs Oklahoma City Thunder 2 (FAWA)",
 "broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"KSBI",
-"Thunder App"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401910154",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Oklahoma City Thunder at Atlanta Hawks",
-"verified": true
+"verified": false
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/2424": {
 "base": "NFL Network HD",
@@ -1727,28 +1132,6 @@
 "title": "Detroit Lions @ Minnesota Vikings",
 "verified": true
 },
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/509719": {
-"base": "NHL Anaheim Ducks",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"KCOP",
-"Prime Video (Local)",
-"Fox 11 Plus"
-],
-"confidence": 98,
-"event_id": "401892976",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-21T00:00:00+00:00",
-"programme_title": "Anaheim Ducks at Edmonton Oilers",
-"start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T02:30:00+00:00",
-"title": "Anaheim Ducks at Edmonton Oilers",
-"verified": true
-},
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/509736": {
 "base": "NHL Colorado Avalanche",
 "broadcast_match": "",
@@ -1769,27 +1152,6 @@
 "status": "in_progress",
 "stop": "2026-12-21T03:30:00+00:00",
 "title": "Seattle Kraken at Colorado Avalanche",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89060": {
-"base": "[NBA] ATLANTA HAWKS",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"KSBI",
-"Thunder App"
-],
-"confidence": 98,
-"event_id": "401910154",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-21T00:00:00+00:00",
-"programme_title": "Oklahoma City Thunder @ Atlanta Hawks",
-"start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T03:30:00+00:00",
-"title": "Oklahoma City Thunder @ Atlanta Hawks",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89061": {
@@ -1863,7 +1225,7 @@
 "programme_start": "2026-12-21T03:00:00+00:00",
 "programme_title": "Indiana Pacers @ LA Clippers",
 "start": "2026-12-21T03:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-21T06:30:00+00:00",
 "title": "Indiana Pacers @ LA Clippers",
 "verified": true
@@ -1884,7 +1246,7 @@
 "programme_start": "2026-12-21T03:00:00+00:00",
 "programme_title": "Indiana Pacers @ LA Clippers",
 "start": "2026-12-21T03:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-21T06:30:00+00:00",
 "title": "Indiana Pacers @ LA Clippers",
 "verified": true
@@ -1908,71 +1270,6 @@
 "status": "in_progress",
 "stop": "2026-12-21T04:30:00+00:00",
 "title": "Golden State Warriors @ Milwaukee Bucks",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89077": {
-"base": "[NBA] NEW ORLEANS PELICANS",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"DAZN SAS",
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401910155",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-21T00:00:00+00:00",
-"programme_title": "San Antonio Spurs @ New Orleans Pelicans",
-"start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T03:30:00+00:00",
-"title": "San Antonio Spurs @ New Orleans Pelicans",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89079": {
-"base": "[NBA] OKLAHOMA CITY THUNDER",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"KSBI",
-"Thunder App"
-],
-"confidence": 98,
-"event_id": "401910154",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-21T00:00:00+00:00",
-"programme_title": "Oklahoma City Thunder @ Atlanta Hawks",
-"start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T03:30:00+00:00",
-"title": "Oklahoma City Thunder @ Atlanta Hawks",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89085": {
-"base": "[NBA] SAN ANTONIO SPURS",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"DAZN SAS",
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401910155",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-21T00:00:00+00:00",
-"programme_title": "San Antonio Spurs @ New Orleans Pelicans",
-"start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T03:30:00+00:00",
-"title": "San Antonio Spurs @ New Orleans Pelicans",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/92887": {
@@ -2119,46 +1416,6 @@
 "title": "NFL GameDay Final",
 "verified": true
 },
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/629721": {
-"base": "Sports Grid FHD",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873138",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-21T01:00:00+00:00",
-"programme_title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
-"start": "2026-12-21T01:20:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T03:00:00+00:00",
-"title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89060": {
-"base": "NBA Atlanta Hawks",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"KSBI",
-"Thunder App"
-],
-"confidence": 98,
-"event_id": "401910154",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-21T00:00:00+00:00",
-"programme_title": "Oklahoma City Thunder @ Atlanta Hawks",
-"start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T03:30:00+00:00",
-"title": "Oklahoma City Thunder @ Atlanta Hawks",
-"verified": true
-},
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89061": {
 "base": "NBA Boston Celtics",
 "broadcast_match": "",
@@ -2213,7 +1470,7 @@
 "programme_start": "2026-12-21T03:00:00+00:00",
 "programme_title": "Indiana Pacers @ LA Clippers",
 "start": "2026-12-21T03:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-21T06:30:00+00:00",
 "title": "Indiana Pacers @ LA Clippers",
 "verified": true
@@ -2234,7 +1491,7 @@
 "programme_start": "2026-12-21T03:00:00+00:00",
 "programme_title": "Indiana Pacers @ LA Clippers",
 "start": "2026-12-21T03:00:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2026-12-21T06:30:00+00:00",
 "title": "Indiana Pacers @ LA Clippers",
 "verified": true
@@ -2260,71 +1517,6 @@
 "title": "Golden State Warriors @ Milwaukee Bucks",
 "verified": true
 },
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89077": {
-"base": "NBA New Orleans Pelicans",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"DAZN SAS",
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401910155",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-21T00:00:00+00:00",
-"programme_title": "San Antonio Spurs @ New Orleans Pelicans",
-"start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T03:30:00+00:00",
-"title": "San Antonio Spurs @ New Orleans Pelicans",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89079": {
-"base": "NBA Oklahoma City Thunder",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"KSBI",
-"Thunder App"
-],
-"confidence": 98,
-"event_id": "401910154",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-21T00:00:00+00:00",
-"programme_title": "Oklahoma City Thunder @ Atlanta Hawks",
-"start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T03:30:00+00:00",
-"title": "Oklahoma City Thunder @ Atlanta Hawks",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89085": {
-"base": "NBA San Antonio Spurs",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"DAZN SAS",
-"GCSEN",
-"Pelicans.com"
-],
-"confidence": 98,
-"event_id": "401910155",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-21T00:00:00+00:00",
-"programme_title": "San Antonio Spurs @ New Orleans Pelicans",
-"start": "2026-12-21T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T03:30:00+00:00",
-"title": "San Antonio Spurs @ New Orleans Pelicans",
-"verified": true
-},
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/92887": {
 "base": "NBA Golden State Warriors",
 "broadcast_match": "",
@@ -2344,65 +1536,6 @@
 "status": "in_progress",
 "stop": "2026-12-21T04:30:00+00:00",
 "title": "Golden State Warriors @ Milwaukee Bucks",
-"verified": true
-},
-"https://sportsgrid-plex.amagi.tv/playlist.m3u8": {
-"base": "SportsGrid (1080p)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873138",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-21T01:00:00+00:00",
-"programme_title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
-"start": "2026-12-21T01:20:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T03:00:00+00:00",
-"title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
-"verified": true
-},
-"https://sportsgrid-samsungus.amagi.tv/playlist.m3u8": {
-"base": "SportsGrid (1080p)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBC"
-],
-"confidence": 98,
-"event_id": "401873138",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-21T01:00:00+00:00",
-"programme_title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
-"start": "2026-12-21T01:20:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-21T03:00:00+00:00",
-"title": "Detroit Lions vs. Minnesota Vikings NFL Football In-Game Live Gameday",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5064.ts": {
-"base": "NBA: INDIANA PACERS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"DAZN IND",
-"ClipperVision"
-],
-"confidence": 98,
-"event_id": "401910158",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-21T03:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Indiana Pacers at LA Clippers at 12/20/2026 9:00 PM CT",
 "verified": true
 }
 }

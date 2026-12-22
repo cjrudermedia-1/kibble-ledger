@@ -1,21 +1,21 @@
 {
-  "channels": 7779,
-  "current_generic_guide_channels": 2423,
-  "current_guide_channels": 7779,
-  "current_real_guide_channels": 5356,
-  "event_description_channels": 56,
-  "event_description_known_start_channels": 56,
-  "event_description_programmes": 115,
-  "event_description_unmatched_channels": 59,
-  "guide_built_at": "2026-12-21T21:44:47+00:00",
-  "guide_bytes": 26299918,
-  "guide_channels": 8285,
-  "guide_commit": "c280ea9d0412f2dda042c30c1f10f368709494ad",
-  "guide_sha256": "d10d1568f0d996843ecf777ad7bbb7af546db2844a247a8053650389b727807a",
+  "channels": 7757,
+  "current_generic_guide_channels": 2548,
+  "current_guide_channels": 7757,
+  "current_real_guide_channels": 5209,
+  "event_description_channels": 26,
+  "event_description_known_start_channels": 26,
+  "event_description_programmes": 42,
+  "event_description_unmatched_channels": 44,
+  "guide_built_at": "2026-12-22T04:09:10+00:00",
+  "guide_bytes": 25520639,
+  "guide_channels": 8270,
+  "guide_commit": "9a7bbc04a453ca82b3cd247be6f1b3b8e6028882",
+  "guide_sha256": "569150c9cc17e009d56f54b3c425bbce4972feb2688b2786f88de3da5613762d",
   "invalid_intervals": 0,
-  "live_event_channels": 115,
+  "live_event_channels": 70,
   "overlaps": 0,
-  "playlist_sha256": "31c53a1a0e433b6fa194fc07d02a75a139a734db3b8d083f02e62463088d14dc",
+  "playlist_sha256": "b3ba8af69260f563d8ebbc0de38dc3097fedd6c7cea688c21de9428de10c9ba2",
   "priority_networks": [
     {
       "category_evidence": {
@@ -27,9 +27,9 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-22T04:00:00+00:00",
-      "current_title": "Live: WGN News at Nine",
-      "generic_programmes": 16,
+      "current_stop": "2026-12-22T04:30:00+00:00",
+      "current_title": "Live: WGN News at Ten",
+      "generic_programmes": 22,
       "group": "General TV Networks",
       "guide_call_signs": [
         "WGN"
@@ -40,8 +40,32 @@
       "guide_verified": true,
       "id": "ch.d480ecde1499",
       "name": "CW",
-      "real_programmes": 72,
+      "real_programmes": 65,
       "source_tvg_id": "WGN-DT.us_locals1"
+    },
+    {
+      "category_evidence": {
+        "canonical_name": "FOX",
+        "category": "General TV Networks",
+        "confidence": 98,
+        "reason": "canonical alias: FOX",
+        "review": false,
+        "source_group": "General"
+      },
+      "current_real": false,
+      "current_stop": "2026-12-22T05:00:00+00:00",
+      "current_title": "Fox",
+      "generic_programmes": 75,
+      "group": "General TV Networks",
+      "guide_call_signs": [],
+      "guide_id": "",
+      "guide_method": "generic",
+      "guide_source": "",
+      "guide_verified": false,
+      "id": "ch.59587f162f2a",
+      "name": "Fox (CeresLabX US TV)",
+      "real_programmes": 0,
+      "source_tvg_id": "Fox.us@East"
     },
     {
       "category_evidence": {
@@ -53,9 +77,9 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-22T04:00:00+00:00",
-      "current_title": "Live: Boston 25 News at 10PM",
-      "generic_programmes": 16,
+      "current_stop": "2026-12-22T04:35:00+00:00",
+      "current_title": "Live: Boston 25 News at 11PM",
+      "generic_programmes": 22,
       "group": "General TV Networks",
       "guide_call_signs": [
         "WFXT"
@@ -66,12 +90,12 @@
       "guide_verified": true,
       "id": "ch.02092b497ca2",
       "name": "Fox (Doms9)",
-      "real_programmes": 65,
+      "real_programmes": 58,
       "source_tvg_id": "WFXT-DT.us_locals1"
     }
   ],
-  "programmes": 624444,
-  "real_guide_channels": 5561,
-  "source_commit": "aac369eec1c69d9b6c8b5f4139e0326673a14ed4",
-  "verified_at": "2026-12-22T03:03:47.072711+00:00"
+  "programmes": 622385,
+  "real_guide_channels": 5256,
+  "source_commit": "c92be8a670dad04110252a147589adbe584fb044",
+  "verified_at": "2026-12-22T04:13:42.013481+00:00"
 }

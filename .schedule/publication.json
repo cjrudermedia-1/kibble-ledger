@@ -1,48 +1,22 @@
 {
   "channels": 7699,
-  "current_generic_guide_channels": 2298,
+  "current_generic_guide_channels": 1874,
   "current_guide_channels": 7699,
-  "current_real_guide_channels": 5401,
-  "event_description_channels": 23,
-  "event_description_known_start_channels": 20,
-  "event_description_programmes": 23,
+  "current_real_guide_channels": 5825,
+  "event_description_channels": 19,
+  "event_description_known_start_channels": 18,
+  "event_description_programmes": 19,
   "event_description_unmatched_channels": 2,
-  "guide_built_at": "2026-12-24T16:12:45+00:00",
-  "guide_bytes": 30205069,
+  "guide_built_at": "2026-12-24T23:08:36+00:00",
+  "guide_bytes": 30996555,
   "guide_channels": 7993,
-  "guide_commit": "c2829e5b70e6caf6873df412ae328a3a78696836",
-  "guide_sha256": "f3c3b4fe7c161dab21ad863197dcb0e3d9a33571ae6a03bcbed2e917c0ed1cdd",
+  "guide_commit": "8ac50c9116984f7fc7fb91fe5a6cee13f2ec70ae",
+  "guide_sha256": "a4cf5f32175d5d30d4225c7b05d37cea6f0fe79af0dc0ae41d75a8f8ef759eb5",
   "invalid_intervals": 0,
-  "live_event_channels": 25,
+  "live_event_channels": 21,
   "overlaps": 0,
-  "playlist_sha256": "939cfc2ed521ad410bb1c717d630ccd6dff87bacacf37ae9294df7e794e9ee1a",
+  "playlist_sha256": "e4ca3f489eff84389b627785ec9db19f928f4cfb31ab2fbf91bbcc2e3cc39da8",
   "priority_networks": [
-    {
-      "category_evidence": {
-        "canonical_name": "CW",
-        "category": "General TV Networks",
-        "confidence": 98,
-        "reason": "canonical alias: CW",
-        "review": false,
-        "source_group": "TV"
-      },
-      "current_real": true,
-      "current_stop": "2026-12-24T23:00:00+00:00",
-      "current_title": "Live: WGN Early Evening News",
-      "generic_programmes": 10,
-      "group": "General TV Networks",
-      "guide_call_signs": [
-        "WGN"
-      ],
-      "guide_id": "WGN-DT.us_locals1",
-      "guide_method": "id",
-      "guide_source": "EPG doms9",
-      "guide_verified": true,
-      "id": "ch.d480ecde1499",
-      "name": "CW",
-      "real_programmes": 81,
-      "source_tvg_id": "WGN-DT.us_locals1"
-    },
     {
       "category_evidence": {
         "canonical_name": "FOX",
@@ -53,9 +27,9 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-24T23:00:00+00:00",
-      "current_title": "Live: Boston 25 News at 5PM",
-      "generic_programmes": 10,
+      "current_stop": "2026-12-25T00:00:00+00:00",
+      "current_title": "Live: Boston 25 News at 6PM",
+      "generic_programmes": 17,
       "group": "General TV Networks",
       "guide_call_signs": [
         "WFXT"
@@ -66,12 +40,12 @@
       "guide_verified": true,
       "id": "ch.02092b497ca2",
       "name": "Fox (Doms9)",
-      "real_programmes": 74,
+      "real_programmes": 68,
       "source_tvg_id": "WFXT-DT.us_locals1"
     }
   ],
-  "programmes": 596476,
-  "real_guide_channels": 5463,
-  "source_commit": "78ec1406c9f49fb68449179b3c82d19e9dc6a941",
-  "verified_at": "2026-12-24T22:02:06.152057+00:00"
+  "programmes": 595966,
+  "real_guide_channels": 5900,
+  "source_commit": "40d3cd29eedc62ae06764518b96ce04d44ba32f0",
+  "verified_at": "2026-12-24T23:11:55.978694+00:00"
 }

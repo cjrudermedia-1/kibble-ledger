@@ -1,0 +1,33 @@
+name: Historical backup integrity
+on:
+  schedule:
+    - cron: "17 11 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ledger-historical-backup
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verify restore point against the previous publication
+        run: |
+          set -euo pipefail
+          # Read one consistent snapshot. A new publication may move the backup
+          # ref during this check, so retry against the newly published record.
+          for attempt in 1 2 3; do
+            git fetch -q --depth=1 origin +refs/heads/main:refs/remotes/origin/main +refs/heads/guide-backup:refs/remotes/origin/guide-backup
+            git reset -q --hard origin/main
+            main=$(python3 -c 'import json,re; d=json.load(open(".schedule/backup-publication.json")); s=d["main_commit"]; assert re.fullmatch(r"[0-9a-f]{40}",s); print(s)')
+            git fetch -q --depth=1 origin "$main"
+            if python3 scripts/backup_integrity.py audit; then exit 0; fi
+            if [ "$attempt" -lt 3 ]; then sleep 10; fi
+          done
+          exit 1

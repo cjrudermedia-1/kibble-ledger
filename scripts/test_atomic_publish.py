@@ -66,6 +66,14 @@ def main():
         after=dict((ref,sha) for sha,ref in (line.split() for line in second.splitlines()))
         if after.get("refs/heads/guide-backup")!=before["refs/heads/guide"]:
             raise RuntimeError("Last verified guide backup was not retained")
+        backup=json.loads((repo/".schedule/backup-publication.json").read_text())
+        if backup["guide_commit"]!=before["refs/heads/guide"] or backup["main_commit"]!=before["refs/heads/main"]:
+            raise RuntimeError("Backup does not identify the exact previous pair")
+        git("fetch","origin","+refs/heads/guide-backup:refs/remotes/origin/guide-backup")
+        result=cmd("python3","scripts/backup_integrity.py","audit",check=False)
+        if result.returncode:raise RuntimeError(result.stdout+result.stderr)
+        result=cmd("python3","scripts/backup_integrity.py","audit","--backup-ref","origin/main",check=False)
+        assert result.returncode!=0
         # A new guide is not needed; existing guide can be reused with matching IDs.
         base=git("rev-parse","HEAD")
         result=cmd("bash","scripts/publish_pair.sh",base,"false",expected,check=False)

@@ -1,6 +1,7 @@
 """Bounded, disposable validated XMLTV source cache; never trusted without parsing."""
 import hashlib
 import json
+import math
 import os
 import shutil
 import time
@@ -23,15 +24,29 @@ def paths(url):
 
 def meta(path):
     try:
+        if path.is_symlink() or path.stat().st_size>32768:return {}
         data=json.loads(path.read_text())
-        return data if isinstance(data,dict) else {}
+        if not isinstance(data,dict):return {}
+        # A disposable cache must not crash a build or create an unbounded
+        # cooldown when a restored metadata file is malformed.
+        cleaned={}
+        now=time.time()
+        for key in ("fetched","retry_after"):
+            value=data.get(key)
+            if isinstance(value,(int,float)) and not isinstance(value,bool) and 0<=value<=now+COOLDOWN+60 and math.isfinite(value):
+                cleaned[key]=value
+        for key in ("ETag","Last-Modified"):
+            value=data.get(key)
+            if isinstance(value,str) and 0<len(value)<=4096 and not any(ord(c)<32 or ord(c)==127 for c in value):
+                cleaned[key]=value
+        return cleaned
     except (OSError,ValueError,AttributeError):return {}
 
 def valid(blob,data,age):
     now=time.time()
     try:
-        return (blob.is_file() and 0<=now-float(data.get("fetched",0))<=age
-                and blob.stat().st_size<=128*1024*1024)
+        return (blob.is_file() and not blob.is_symlink() and 0<=now-float(data.get("fetched",0))<=age
+                and 0<blob.stat().st_size<=128*1024*1024)
     except (OSError,ValueError,TypeError,AttributeError):return False
 
 def obtain(url,dest,download):

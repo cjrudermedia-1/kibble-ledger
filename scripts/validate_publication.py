@@ -24,6 +24,20 @@ def digest(path):
             h.update(data)
     return h.hexdigest()
 
+LOOP_GROUPS = {"24/7 - Movies", "24/7 - Series"}
+LOOP_EXCEPTIONS = {"Music", "Ambient & Relaxation", "Not Working"}
+
+def validate_group(name,group):
+    if re.match(r"^\s*EN\s*-",group,re.I) or group == "Sports - Events":
+        raise ValueError("Deprecated publication group")
+    if re.match(r"^\s*24/7\b",name,re.I):
+        raise ValueError("Continuous channel marker must be last")
+    loop = name.rstrip().endswith(" (24/7)")
+    if group in LOOP_GROUPS and not loop:
+        raise ValueError("Continuous channel group requires a trailing marker")
+    if loop and group not in LOOP_GROUPS | LOOP_EXCEPTIONS:
+        raise ValueError("Continuous channel is outside its designated group")
+
 def validate(playlist,epg,expected_url="",now=None,strict=True,qa_path=None):
     now=now or dt.datetime.now(dt.timezone.utc)
     text=Path(playlist).read_text(encoding="utf-8-sig")
@@ -37,7 +51,7 @@ def validate(playlist,epg,expected_url="",now=None,strict=True,qa_path=None):
         raise ValueError("Empty or incomplete M3U")
     if len(text.encode("utf-8"))>run.MAX_OUTPUT_BYTES:
         raise ValueError("M3U exceeds safe output size")
-    ids=set(); urls=set()
+    ids=set(); urls=set(); group_counts=Counter()
     for e in entries:
         key=e.url.split("|",1)[0]
         try: u=urlsplit(key)
@@ -53,6 +67,8 @@ def validate(playlist,epg,expected_url="",now=None,strict=True,qa_path=None):
             raise ValueError(f"Non-live-TV entry for {cid}")
         if run.live_tv_group(e.attr("group-title"))!=e.attr("group-title"):
             raise ValueError(f"Noncanonical live-TV group for {cid}")
+        validate_group(e.name,e.attr("group-title"))
+        group_counts[e.attr("group-title")]+=1
         if cid!=run.stable_id(key) or cid in ids or key in urls:
             raise ValueError("Duplicate or inconsistent permanent channel identity")
         ids.add(cid); urls.add(key)
@@ -141,7 +157,11 @@ def validate(playlist,epg,expected_url="",now=None,strict=True,qa_path=None):
         for row in priority:
             if not row["current_real"] or not row["guide_verified"]:
                 print(f"::warning::Priority network {row['name']} has no verified current real listing; next guide refresh retries.",file=sys.stderr)
+    real_by_group=Counter(e.attr("group-title") for e in entries if e.attr("tvg-id") in current_real)
     return {"channels":len(ids),"guide_channels":len(channel_ids),"guide_bytes":guide_bytes,"real_guide_channels":len(ids&actual),
+            "group_counts":dict(sorted(group_counts.items())),
+            "current_real_by_group":dict(sorted(real_by_group.items())),
+            "current_generic_by_group":{g:count-real_by_group[g] for g,count in sorted(group_counts.items())},
             "current_real_guide_channels":len(current_real),"current_generic_guide_channels":len(ids-current_real),
             "priority_networks":priority,
             "current_guide_channels":len(ids&current),"programmes":total,"invalid_intervals":bad_intervals,

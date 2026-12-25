@@ -31,6 +31,7 @@ jobs:
           python3 scripts/test_event_epg.py
           python3 scripts/test_optimization.py
           python3 scripts/test_lineup_policy.py
+          python3 scripts/test_watchdog.py
       - name: Obtain digest-verified published guide
         run: |
           mkdir -p work
@@ -108,6 +109,7 @@ jobs:
           python3 scripts/test_event_epg.py
           python3 scripts/test_optimization.py
           python3 scripts/test_lineup_policy.py
+          python3 scripts/test_watchdog.py
 
   preference-source-preview:
     if: github.event_name == 'pull_request' && startsWith(github.head_ref, 'review/lineup-preferences')

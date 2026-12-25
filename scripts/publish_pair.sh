@@ -39,6 +39,8 @@ if [ "$guide_built" = true ] || [ "$overlay" = changed ]; then
   if [ -n "$old_guide" ]; then
     git fetch -q --depth=1 origin +refs/heads/guide:refs/remotes/origin/guide
     test "$(git rev-parse refs/remotes/origin/guide)" = "$old_guide" || { echo "::error::Guide changed during backup preparation"; exit 1; }
+    # Preserve the exact recoverable pair, not just an unverified guide ref.
+    python3 scripts/backup_integrity.py record origin/main "$old_guide"
     backup_lease+=(--force-with-lease="refs/heads/guide-backup:$old_backup")
     backup_ref+=("$old_guide:refs/heads/guide-backup")
   fi
@@ -48,11 +50,8 @@ if [ "$guide_built" = true ] || [ "$overlay" = changed ]; then
 else
   guide_commit="$old_guide"
 fi
-# Existing public guide may predate strict interval rules; require identity/current
-# coverage regardless. All new guides must satisfy the strict validator.
-args=()
-if [ "$guide_built" != true ]; then args+=(--legacy-guide); fi
-python3 scripts/validate_publication.py --expected-url "$guide_url" --manifest .schedule/publication.json --guide-commit "$guide_commit" --source-commit "$base" "${args[@]}"
+# Reused and overlaid guides must meet the same strict publication rules.
+python3 scripts/validate_publication.py --expected-url "$guide_url" --manifest .schedule/publication.json --guide-commit "$guide_commit" --source-commit "$base"
 mkdir -p .schedule
 date -u +%s > .schedule/last-run
 saved=$(mktemp -d)

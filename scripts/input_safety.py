@@ -59,9 +59,18 @@ class PublicRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self,req,fp,code,msg,headers,newurl):
         require_url(newurl)
         next_req=super().redirect_request(req,fp,code,msg,headers,newurl)
-        if next_req and urlsplit(req.full_url).netloc!=urlsplit(newurl).netloc:
-            for h in ("Authorization","Cookie","Proxy-Authorization","Origin"):
-                next_req.remove_header(h)
+        # Redirects across scheme, host or effective port must not carry
+        # credentials, referer tokens, cache validators or custom headers.
+        # urllib normalizes header casing, so compare case-insensitively and
+        # remove the actual stored key rather than a guessed capitalization.
+        def origin(url):
+            u=urlsplit(url)
+            return u.scheme, u.hostname, u.port or (443 if u.scheme=="https" else 80)
+        if next_req and origin(req.full_url)!=origin(newurl):
+            safe={"user-agent","accept","accept-encoding","range"}
+            for h in set(next_req.headers) | set(next_req.unredirected_hdrs):
+                if h.lower() not in safe:
+                    next_req.remove_header(h)
         return next_req
 
 _OPENER=urllib.request.build_opener(PublicRedirect())

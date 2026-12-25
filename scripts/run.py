@@ -716,6 +716,20 @@ def _hls_extra_opts() -> list[str]:
 _HLS_OPTS: list[str] | None = None
 
 
+def safe_decode_reason(stderr: str) -> str:
+    """Return only fixed diagnostics: FFmpeg can echo URL fragments and tokens."""
+    message = stderr.lower()
+    for status in (403, 404, 410, 429):
+        # Match the status with its surrounding HTTP context, not URL digits.
+        phrase = {403:"forbidden",404:"not found",410:"gone",429:"too many"}[status]
+        if f"http {status}" in message or f"{status} {phrase}" in message:
+            return f"HTTP {status}"
+    for sig in DEAD_SIGNS + UNKNOWN_SIGNS:
+        if sig in message:
+            return sig
+    return "unclassified decoder error"
+
+
 def check_decode(entry: Entry, media_url: str | None = None) -> tuple[str, str]:
     """Open and decode a few seconds like a player would; the picture must render.
     media_url is the single HLS variant the speed test chose. Decoding that
@@ -753,17 +767,17 @@ def check_decode(entry: Entry, media_url: str | None = None) -> tuple[str, str]:
     frames = max((int(n) for n in FRAME_RE.findall(proc.stdout)), default=0)
     decoded_us = max((int(n) for n in OUT_RE.findall(proc.stdout)), default=0)
     err = proc.stderr.lower()
-    tail = " ".join(proc.stderr.split())[-150:]
+    detail = safe_decode_reason(err)
     if frames > 0 and decoded_us <= 0:
         decoded_us = int(frames / 30 * 1_000_000)  # picture decoded, clock not reported
     if decoded_us <= 0:
         if any(sig in err for sig in DEAD_SIGNS):
-            return DEAD, tail
+            return DEAD, detail
         if "does not contain any stream" in err:
             return UNKNOWN, "no audio or video track found"
         if not err.strip() or any(sig in err for sig in UNKNOWN_SIGNS):
-            return UNKNOWN, tail or "nothing decoded"
-        return BROKEN, f"could not decode: {tail}"
+            return UNKNOWN, detail if err.strip() else "nothing decoded"
+        return BROKEN, f"could not decode: {detail}"
     clean_end = proc.returncode == 0 and not err.strip()
     if decoded_us < DECODE_SECONDS * 1_000_000 * 0.5 and not clean_end:
         return BROKEN, f"only {decoded_us / 1e6:.1f}s decoded of {DECODE_SECONDS:g}s"

@@ -37,6 +37,27 @@
 "title": "The Showdown at the Grant Thornton Invitational",
 "verified": true
 },
+"http://edge02.cdn.omxx.net/live/en/us/unit/espn/index.m3u8": {
+"base": "ESPN (720p)",
+"broadcast_match": "ESPN",
+"broadcast_networks": [
+"ABC",
+"ESPN",
+"ERADM"
+],
+"confidence": 98,
+"event_id": "401909097",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-25T17:00:00+00:00",
+"programme_title": "New York Knicks x San Antonio Spurs",
+"start": "2026-12-25T17:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-25T19:30:00+00:00",
+"title": "New York Knicks x San Antonio Spurs",
+"verified": true
+},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/1256.ts": {
 "base": "USA | Sports Grid\u24e7",
 "broadcast_match": "",
@@ -237,25 +258,6 @@
 "title": "Utah Jazz @ New York Knicks",
 "verified": false
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/60914.ts": {
-"base": "FOX Sports 1 Colombia\u24e7 HD",
-"broadcast_match": "",
-"broadcast_networks": [
-"Fox"
-],
-"confidence": 98,
-"event_id": "401873143",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-26T01:00:00+00:00",
-"programme_title": "Los Angeles Rams vs. Seattle Seahawks",
-"start": "2026-12-26T01:15:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-26T04:30:00+00:00",
-"title": "Los Angeles Rams vs. Seattle Seahawks",
-"verified": true
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/63367.ts": {
 "base": "Buffalo Bills (PXM)\u24e7",
 "broadcast_match": "",
@@ -311,25 +313,6 @@
 "status": "upcoming",
 "stop": "2026-12-26T01:00:00+00:00",
 "title": "Buffalo Bills @ Denver Broncos",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/63375.ts": {
-"base": "Green Bay Packers (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"Netflix"
-],
-"confidence": 98,
-"event_id": "401873141",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-25T18:00:00+00:00",
-"programme_title": "Green Bay Packers @ Chicago Bears",
-"start": "2026-12-25T18:00:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-25T21:30:00+00:00",
-"title": "Green Bay Packers @ Chicago Bears",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/63381.ts": {
@@ -408,6 +391,46 @@
 "title": "Buffalo Bills vs. Denver Broncos NFL Football In-Game Live Gameday",
 "verified": true
 },
+"https://chatgpt.hereisman.net/playlist/63392/load-playlist": {
+"base": "[HD] New York Knicks vs San Antonio Spurs \u2014 11:00 AM CT Dec 25 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ABC",
+"ESPN",
+"ERADM"
+],
+"confidence": 98,
+"event_id": "401909097",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-25T17:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "San Antonio Spurs at New York Knicks",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63394/load-playlist": {
+"base": "[HD] Chicago Bears vs Green Bay Packers \u2014 12:00 PM CT Dec 25 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Netflix"
+],
+"confidence": 98,
+"event_id": "401873141",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-25T18:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Green Bay Packers at Chicago Bears",
+"verified": true
+},
 "https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8": {
 "base": "PGA Tour",
 "broadcast_match": "",
@@ -451,23 +474,6 @@
 "confidence": 95,
 "event_id": "",
 "feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-25T17:00:00+00:00",
-"programme_title": "The Showdown at the Grant Thornton Invitational",
-"start": "2026-12-25T17:00:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-25T18:00:00+00:00",
-"title": "The Showdown at the Grant Thornton Invitational",
-"verified": true
-},
-"https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=Y3i2cNJ3hV6AdDcgbPVX": {
-"base": "PGA TOUR",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": true,
 "label": "Live: Golf - PGA Tour",
 "method": "verified live guide",
 "programme_start": "2026-12-25T17:00:00+00:00",
@@ -578,6 +584,46 @@
 "status": "upcoming",
 "stop": "2026-12-25T18:00:00+00:00",
 "title": "The Showdown at the Grant Thornton Invitational",
+"verified": true
+},
+"https://pl.playlist6.space/playlist/63392/simplefuturetower92/caxi": {
+"base": "[HD] New York Knicks vs San Antonio Spurs \u2014 11:00 AM CT Dec 25 (Source 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ABC",
+"ESPN",
+"ERADM"
+],
+"confidence": 98,
+"event_id": "401909097",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-25T17:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "San Antonio Spurs at New York Knicks",
+"verified": true
+},
+"https://pl.playlist6.space/playlist/63394/simplefuturetower92/caxi": {
+"base": "[HD] Chicago Bears vs Green Bay Packers \u2014 12:00 PM CT Dec 25 (Source 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Netflix"
+],
+"confidence": 98,
+"event_id": "401873141",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-25T18:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Green Bay Packers at Chicago Bears",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/3670": {
@@ -1207,25 +1253,6 @@
 "verified": true
 },
 "https://sportsgrid-plex.amagi.tv/playlist.m3u8": {
-"base": "SportsGrid (1080p)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Netflix"
-],
-"confidence": 98,
-"event_id": "401873142",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-25T21:30:00+00:00",
-"programme_title": "Buffalo Bills vs. Denver Broncos NFL Football In-Game Live Gameday",
-"start": "2026-12-25T21:30:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-26T01:00:00+00:00",
-"title": "Buffalo Bills vs. Denver Broncos NFL Football In-Game Live Gameday",
-"verified": true
-},
-"https://vizioaaaa-sportsgrid-vizio-ugub0.amagi.tv/playlist/vizioAAAA-sportsgrid-vizio/playlist.m3u8": {
 "base": "SportsGrid (1080p)",
 "broadcast_match": "",
 "broadcast_networks": [

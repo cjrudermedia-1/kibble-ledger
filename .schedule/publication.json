@@ -1,22 +1,48 @@
 {
-  "channels": 7684,
-  "current_generic_guide_channels": 2349,
-  "current_guide_channels": 7684,
-  "current_real_guide_channels": 5335,
-  "event_description_channels": 19,
-  "event_description_known_start_channels": 18,
-  "event_description_programmes": 27,
+  "channels": 7654,
+  "current_generic_guide_channels": 2470,
+  "current_guide_channels": 7654,
+  "current_real_guide_channels": 5184,
+  "event_description_channels": 16,
+  "event_description_known_start_channels": 15,
+  "event_description_programmes": 24,
   "event_description_unmatched_channels": 1,
   "guide_built_at": "2026-12-24T23:08:36+00:00",
-  "guide_bytes": 30800067,
-  "guide_channels": 7978,
-  "guide_commit": "42bf033a56d7a388fe82569e6ad148f24c055f94",
-  "guide_sha256": "9a00f4e9528d8f0987a21719913ca32222f9183deba85a2c595f6cb4231b6278",
+  "guide_bytes": 30554858,
+  "guide_channels": 7968,
+  "guide_commit": "f0b50ad842bf78bb0fa21d6651b37dd0e1e3f1bb",
+  "guide_sha256": "9b4b3be3ab151015e2c49f35a5c3d155827dbfee7c5482c39b4e07e8c0f55c90",
   "invalid_intervals": 0,
-  "live_event_channels": 20,
+  "live_event_channels": 17,
   "overlaps": 0,
-  "playlist_sha256": "edc7ad25c9e8190b0d3e81baa2826ab992898f61ef926be07957e0f506526c0d",
+  "playlist_sha256": "9137c9f33fdeaed4a857358f68a1aff99530e3ff26f46e41dcd86006d29a07ce",
   "priority_networks": [
+    {
+      "category_evidence": {
+        "canonical_name": "CW",
+        "category": "General TV Networks",
+        "confidence": 98,
+        "reason": "canonical alias: CW",
+        "review": false,
+        "source_group": "TV"
+      },
+      "current_real": true,
+      "current_stop": "2026-12-25T06:00:00+00:00",
+      "current_title": "Bozo, Gar & Ray: WGN TV Classics",
+      "generic_programmes": 17,
+      "group": "General TV Networks",
+      "guide_call_signs": [
+        "WGN"
+      ],
+      "guide_id": "WGN-DT.us_locals1",
+      "guide_method": "id",
+      "guide_source": "EPG doms9",
+      "guide_verified": true,
+      "id": "ch.d480ecde1499",
+      "name": "CW",
+      "real_programmes": 74,
+      "source_tvg_id": "WGN-DT.us_locals1"
+    },
     {
       "category_evidence": {
         "canonical_name": "FOX",
@@ -27,8 +53,8 @@
         "source_group": "TV"
       },
       "current_real": true,
-      "current_stop": "2026-12-25T04:00:00+00:00",
-      "current_title": "Live: Boston 25 News at 10PM",
+      "current_stop": "2026-12-25T04:35:00+00:00",
+      "current_title": "Live: Boston 25 News at 11PM",
       "generic_programmes": 17,
       "group": "General TV Networks",
       "guide_call_signs": [
@@ -44,8 +70,8 @@
       "source_tvg_id": "WFXT-DT.us_locals1"
     }
   ],
-  "programmes": 595403,
-  "real_guide_channels": 5559,
-  "source_commit": "70d2f2db5187232c63f5815fa1f7c9c1e06002e7",
-  "verified_at": "2026-12-25T03:02:42.899111+00:00"
+  "programmes": 594843,
+  "real_guide_channels": 5243,
+  "source_commit": "a08ce1b8ec39cd2f46d57ea8ed11af1d2a35f091",
+  "verified_at": "2026-12-25T04:08:01.049960+00:00"
 }

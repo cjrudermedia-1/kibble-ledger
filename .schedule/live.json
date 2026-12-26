@@ -1,21 +1,4 @@
 {
-"http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5de94dacb394a300099fa22a/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2ac630-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=6c2b7359-0375-4f34-996b-4fb9429ead78": {
-"base": "PGA Tour",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-26T17:00:00+00:00",
-"programme_title": "The Showdown at the Grant Thornton Invitational",
-"start": "2026-12-26T17:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-26T18:00:00+00:00",
-"title": "The Showdown at the Grant Thornton Invitational",
-"verified": true
-},
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/63a0e33a45264d000850ed7e/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c291880-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=38bc0031-c914-4d68-b55f-12d8ef870e44": {
 "base": "Golazo Network",
 "broadcast_match": "",
@@ -38,6 +21,7 @@
 "broadcast_match": "",
 "broadcast_networks": [
 "NBC",
+"Universo",
 "Tele"
 ],
 "confidence": 98,
@@ -58,6 +42,7 @@
 "broadcast_match": "",
 "broadcast_networks": [
 "NBC",
+"Universo",
 "Tele"
 ],
 "confidence": 98,
@@ -78,6 +63,7 @@
 "broadcast_match": "",
 "broadcast_networks": [
 "NBC",
+"Universo",
 "Tele"
 ],
 "confidence": 98,
@@ -401,6 +387,28 @@
 "title": "San Antonio Spurs @ New York Knicks",
 "verified": false
 },
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/37357.ts": {
+"base": "Washington Wizards (PXM)\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"KUNP 16",
+"BlazerVision",
+"MNMT"
+],
+"confidence": 98,
+"event_id": "401910187",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-26T18:00:00+00:00",
+"programme_title": "Portland Trail Blazers @ Washington Wizards",
+"start": "2026-12-26T18:00:00+00:00",
+"status": "in_progress",
+"stop": "2026-12-26T21:30:00+00:00",
+"title": "Portland Trail Blazers @ Washington Wizards",
+"verified": true
+},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40065": {
 "base": "MT | Billings | TheSpot KTVQ-DT2",
 "broadcast_match": "",
@@ -458,7 +466,7 @@
 "programme_start": "2026-12-26T18:00:00+00:00",
 "programme_title": "Portland Trail Blazers @ Washington Wizards",
 "start": "2026-12-26T18:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-26T21:30:00+00:00",
 "title": "Portland Trail Blazers @ Washington Wizards",
 "verified": true
@@ -792,6 +800,7 @@
 "broadcast_match": "",
 "broadcast_networks": [
 "NBC",
+"Universo",
 "Tele"
 ],
 "confidence": 98,
@@ -1309,11 +1318,401 @@
 "title": "NHL: Utah Mammoth at Los Angeles Kings",
 "verified": true
 },
+"https://admin.formaturamaxi.com.br/celtics.m3u8": {
+"base": "New Orleans Pelicans vs Brooklyn Nets - Dec 26 (5:00 PM CT) (Stream 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"GCSEN",
+"Pelicans.com",
+"DAZN (YES)"
+],
+"confidence": 98,
+"event_id": "401910190",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-26T23:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "New Orleans Pelicans at Brooklyn Nets",
+"verified": true
+},
+"https://admin.formaturamaxi.com.br/nhl3.m3u8": {
+"base": "New Jersey Devils vs Buffalo Sabres - Dec 26 (6:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"MSG",
+"MSGB"
+],
+"confidence": 98,
+"event_id": "401892996",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "New Jersey Devils at Buffalo Sabres",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/76ers.m3u8": {
+"base": "Memphis Grizzlies vs Los Angeles Clippers - Dec 26 (9:30 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"DAZN MEM",
+"ClipperVision"
+],
+"confidence": 98,
+"event_id": "401910194",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T03:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Memphis Grizzlies at LA Clippers",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/abbiecadabri.m3u8": {
+"base": "Cincinnati Bengals vs Indianapolis Colts - Dec 26 (3:30 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NFL Net"
+],
+"confidence": 98,
+"event_id": "401873145",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-26T21:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Cincinnati Bengals at Indianapolis Colts",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/nba2.m3u8": {
+"base": "Charlotte Hornets vs Atlanta Hawks - Dec 26 (2:30 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910188",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-26T20:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Charlotte Hornets at Atlanta Hawks",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/nba3.m3u8": {
+"base": "Indiana Pacers vs Utah Jazz - Dec 26 (4:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"DAZN IND",
+"KJZZ-TV",
+"Jazz+"
+],
+"confidence": 98,
+"event_id": "401910189",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-26T22:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Indiana Pacers at Utah Jazz",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/nba4.m3u8": {
+"base": "New Orleans Pelicans vs Brooklyn Nets - Dec 26 (5:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"GCSEN",
+"Pelicans.com",
+"DAZN (YES)"
+],
+"confidence": 98,
+"event_id": "401910190",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-26T23:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "New Orleans Pelicans at Brooklyn Nets",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/nba5.m3u8": {
+"base": "Toronto Raptors vs Orlando Magic - Dec 26 (6:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910191",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Toronto Raptors at Orlando Magic",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/nba6.m3u8": {
+"base": "Detroit Pistons vs Chicago Bulls - Dec 26 (7:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910192",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Detroit Pistons at Chicago Bulls",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/nba7.m3u8": {
+"base": "Phoenix Suns vs Dallas Mavericks - Dec 26 (7:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA TV",
+"KFAA-TV",
+"MavsTV",
+"Suns Live",
+"Arizona's Family CBS5"
+],
+"confidence": 98,
+"event_id": "401910193",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Phoenix Suns at Dallas Mavericks",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/nba8.m3u8": {
+"base": "Memphis Grizzlies vs Los Angeles Clippers - Dec 26 (9:30 PM CT) (Stream 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"DAZN MEM",
+"ClipperVision"
+],
+"confidence": 98,
+"event_id": "401910194",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T03:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Memphis Grizzlies at LA Clippers",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/nfl.m3u8": {
+"base": "Cincinnati Bengals vs Indianapolis Colts - Dec 26 (3:30 PM CT) (Stream 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NFL Net"
+],
+"confidence": 98,
+"event_id": "401873145",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-26T21:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Cincinnati Bengals at Indianapolis Colts",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/nfl2.m3u8": {
+"base": "Washington Commanders vs Minnesota Vikings - Dec 26 (7:00 PM CT) (Stream 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NFL Net"
+],
+"confidence": 98,
+"event_id": "401873147",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Washington Commanders at Minnesota Vikings",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/nhl.m3u8": {
+"base": "Tampa Bay Lightning vs Florida Panthers - Dec 26 (5:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"Scripps Sports",
+"The Spot - MTN"
+],
+"confidence": 98,
+"event_id": "401892994",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-26T23:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Tampa Bay Lightning at Florida Panthers",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/nhl2.m3u8": {
+"base": "New York Islanders vs Boston Bruins - Dec 26 (6:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"MSGSN",
+"NESN"
+],
+"confidence": 98,
+"event_id": "401892995",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "New York Islanders at Boston Bruins",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/nhl4.m3u8": {
+"base": "Toronto Maple Leafs vs Montreal Canadiens - Dec 26 (6:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401892997",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Toronto Maple Leafs at Montreal Canadiens",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/nhl5.m3u8": {
+"base": "Pittsburgh Penguins vs Carolina Hurricanes - Dec 26 (6:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"CARNHL",
+"WRAL-TV"
+],
+"confidence": 98,
+"event_id": "401892999",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Pittsburgh Penguins at Carolina Hurricanes",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/nhl6.m3u8": {
+"base": "Detroit Red Wings vs Nashville Predators - Dec 26 (6:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"Scripps Sports",
+"DSN"
+],
+"confidence": 98,
+"event_id": "401893000",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Detroit Red Wings at Nashville Predators",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/nhl7.m3u8": {
+"base": "Winnipeg Jets vs Minnesota Wild - Dec 26 (6:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"MINNHL"
+],
+"confidence": 98,
+"event_id": "401893001",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Winnipeg Jets at Minnesota Wild",
+"verified": true
+},
 "https://amg01438-amg01438c15-vizio-us-10864.playouts.now.amagi.tv/playlist.m3u8": {
 "base": "NBC (1080p)",
 "broadcast_match": "NBC",
 "broadcast_networks": [
 "NBC",
+"Universo",
 "Tele"
 ],
 "confidence": 98,
@@ -1329,108 +1728,47 @@
 "title": "Hull City vs. Liverpool",
 "verified": true
 },
-"https://amgx0019-amagicontentplu-sportsgridnetwork-tcl-ideo-dpenc.amagi.tv/playlist/amgx0019-amagicontentplu-sportsgridnetwork-tcl-ideo/playlist.m3u8?ap=1&app_bundle=REPLACE_ME&app_name=REPLACE_ME&app_store_url=REPLACE_ME&brand_name=TCL&cb=1798255670&channel_name=SportsGrid&coppa=0&device%5Bdid%5D=REPLACE_ME&device%5Bdnt%5D=REPLACE_ME&device_make=REPLACE_ME&device_model=REPLACE_ME&gdpr=0&gdpr_consent=0&gender=REPLACE_ME&genre=REPLACE_ME&ic=IAB17&ifa_type=REPLACEME&mute=0&network_name=TCL&placement=1&schain=REPLACE_ME&skip=0&url=REPLACE_ME&us_privacy=1YN-": {
-"base": "SportsGrid",
+"https://chatgpt.hereisman.net/playlist/63426/load-playlist": {
+"base": "[HD] Washington Wizards vs Portland Trail Blazers \u2014 In Progress (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
-"NFL Net"
+"NBA League Pass",
+"KUNP 16",
+"BlazerVision",
+"MNMT"
 ],
 "confidence": 98,
-"event_id": "401873145",
-"feed": false,
-"label": "Live: Football - NFL",
-"method": "schedule + guide",
-"programme_start": "2026-12-26T21:00:00+00:00",
-"programme_title": "Cincinnati Bengals vs. Indianapolis Colts NFL Football In-Game Live Gameday",
-"start": "2026-12-26T21:30:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-27T01:00:00+00:00",
-"title": "Cincinnati Bengals vs. Indianapolis Colts NFL Football In-Game Live Gameday",
+"event_id": "401910187",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-26T18:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Portland Trail Blazers at Washington Wizards",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/63417/load-playlist-multi": {
-"base": "[Premier League] Fulham vs Brighton & Hove Albion (iSTRMEAST)",
+"https://chatgpt.hereisman.net/playlist/63427/load-playlist": {
+"base": "[HD] Hull City vs Liverpool FC \u2014 In Progress (Source 1)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"NBC",
+"Universo",
+"Tele"
+],
 "confidence": 98,
-"event_id": "401878734",
+"event_id": "401878733",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Soccer - Premier League",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-26T15:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Brighton & Hove Albion at Fulham",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/63418/load-playlist-multi": {
-"base": "[Premier League] Ipswich Town vs Brentford (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401879196",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T15:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Brentford at Ipswich Town",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/63420/load-playlist-multi": {
-"base": "[Premier League] Everton vs Sunderland (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401879197",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T15:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Sunderland at Everton",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/63421/load-playlist-multi": {
-"base": "[Premier League] Tottenham Hotspur vs Bournemouth (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401878731",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T15:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "AFC Bournemouth at Tottenham Hotspur",
-"verified": false
-},
-"https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8": {
-"base": "PGA Tour",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-26T17:00:00+00:00",
-"programme_title": "The Showdown at the Grant Thornton Invitational",
-"start": "2026-12-26T17:00:00+00:00",
+"start": "2026-12-26T17:30:00+00:00",
 "status": "in_progress",
-"stop": "2026-12-26T18:00:00+00:00",
-"title": "The Showdown at the Grant Thornton Invitational",
+"stop": "",
+"title": "Liverpool at Hull City",
 "verified": true
 },
 "https://dbrb49pjoymg4.cloudfront.net/10001/99951586/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951586&ads.xumo_streamId=99951586&ads.channelId=99951586&ads.channelName=SportsGrid&ads.caid=SportsGrid&ads.csid=xumo_web_SportsGrid_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4520&ads.xumo_contentName=SportsGrid&ads.xumo_providerId=4520&ads.xumo_providerName=SportsGrid&ads.asnw=&ads.xumo_channelName=SportsGrid&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=d7bb3a7f-f449-4f7e-842f-73808aa0ff4b&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo": {
@@ -1450,57 +1788,6 @@
 "status": "upcoming",
 "stop": "2026-12-27T01:00:00+00:00",
 "title": "Cincinnati Bengals vs. Indianapolis Colts NFL Football In-Game Live Gameday",
-"verified": true
-},
-"https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=2fcmjrs_eJjBXrxsDvwt": {
-"base": "PGA TOUR",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-26T17:00:00+00:00",
-"programme_title": "The Showdown at the Grant Thornton Invitational",
-"start": "2026-12-26T17:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-26T18:00:00+00:00",
-"title": "The Showdown at the Grant Thornton Invitational",
-"verified": true
-},
-"https://jmp2.uk/stvp-GB300036IM": {
-"base": "PGA Tour",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-26T17:00:00+00:00",
-"programme_title": "The Showdown at the Grant Thornton Invitational",
-"start": "2026-12-26T17:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-26T18:00:00+00:00",
-"title": "The Showdown at the Grant Thornton Invitational",
-"verified": true
-},
-"https://jmp2.uk/stvp-KRBD3100007WB": {
-"base": "PGA Tour",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-26T17:00:00+00:00",
-"programme_title": "The Showdown at the Grant Thornton Invitational",
-"start": "2026-12-26T17:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-26T18:00:00+00:00",
-"title": "The Showdown at the Grant Thornton Invitational",
 "verified": true
 },
 "https://jmp2.uk/stvp-USBA300031OT": {
@@ -1659,28 +1946,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Manchester City at Newcastle United",
-"verified": true
-},
-"https://khala.futvivosk.com/global/nba1/index.m3u8?token=2ab704630d93bbc63ce8a0bedcfd318320af6f96-26-1798338606-1798284606": {
-"base": "[NBA] Portland Trail Blazers vs Washington Wizards | NBA League Pass 1 (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"KUNP 16",
-"BlazerVision",
-"MNMT"
-],
-"confidence": 98,
-"event_id": "401910187",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T18:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Portland Trail Blazers at Washington Wizards",
 "verified": true
 },
 "https://khala.futvivosk.com/global/nba2/index.m3u8?token=1b55ceab539e922a45d63c3c19eaed26dfd96b91-0a-1798338607-1798284607": {
@@ -1906,6 +2171,25 @@
 "status": "upcoming",
 "stop": "",
 "title": "Manchester City at Newcastle United",
+"verified": true
+},
+"https://osm.sr.roku.com/osm/v1/hls/master/eedc2f7b-7c59-4577-926e-098836e2d1b7/live.m3u8?jwt=eyJraWQiOiI4YTRmMGI0YiIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiI0OTVkNzc4MzUyNjZlYmMzNzE4YzNmZjdhZDhhNzk3NyIsImF1ZCI6Im9zbS5zci5yb2t1LmNvbSIsImNvbnRlbnRJZCI6IjYyZjFjZDBkNGMzOTVhMmE4YWI3MmNmZjY4ODY2NmEwIiwiZXhwIjoxNzk4MzEyNjI3LCJpYXQiOjE3OTgyOTEwMjcsInBsYXRmb3JtIjoid2ViIn0.rBQafilHRmaW6YNgJxk-Kmrp2w_XoXs5OEi-InJZ4jw&traceId=495d77835266ebc3718c3ff7ad8a7977&cdn=gcp&ssai.ovp_mode=402&ssai.adslate=weather_slate_mode%3D1%26slate_mode%3D1%26coppa%3D0%26iab_content_cat%3D483%26slate_groups%3D%2A%26channelstore%3Dus%26shorts_slate_mode%3D0%26content_language%3Den%26provider_id%3Drokuavod%26platform%3Dweb%26profile_id_enc%3DAAPoH5QCYWsilPCJ8MRHJh3-79pzSoBTpPU8hrTn2W9VoCluC8T_HgtbdCZ57vn10QM&ads.queryString=version%3D1.0%26inv_type%3Dsb%26sz%3D1920x1080%26ssai_req%3D0%26coppa%3D0%26min_ad_duration%3D0%26max_ad_duration%3D90000%26is_raf%3D1%26is_roku%3D1%26rdid%3DROKU_ADS_TRACKING_ID%26ottid%3DOTT_ADS_TRACKING_ID%26is_lat%3D1%26is_roku_lat%3D1%26idtype%3DOTT_ID_TYPE%26correlator%3DOTT_ADS_TIMESTAMP%26scor%3DOTT_ADS_TIMESTAMP%26pod_min%3D0%26pod_ads%3D5%26pod%3DPROG_POD1%26ppos%3DPOD_POSITION%26ad_vertical%3DOTT_AD_VERTICAL%26ad_roll%3DAD_ROLL%26genre%3Dsports%26length%3DROKU_ADS_CONTENT_LENGTH%26device%3DOTT_DEVICE_MODEL%26ai%3Dsports_grid%26channel_id%3DROKU_CHANNEL_ID%26ott_app_id%3DOTT_ADS_APP_ID%26roku_cust_param%3Ddevice_lang%253Den_US%2526unlocked%253D0%2526pageid%253DROKU_PAGE_ID%2526channelStore%253Dus%2526tags%253DROKU_CONTENT_TAGS%2526bmodel%253Dbm1%26platform%3Dweb%26studio_id%3Dsports_grid%26season_id%3DROKU_ADS_SEASON_ID%26content_rating%3DTVPG%26content_type%3Dlivefeed%26iab_content_cat%3D483%26tag_type%3DVAST%26rtid%3DmTZDXNB4deEK7dK56smvOlHHYoQZI0sbznUVBImoMc8%26is_pod%3D0%26family_directed%3DOTT_CONTENT_FAMILY_DIRECTED%26givn%3DROKU_ADS_GOOGLE_GIVN%26pod1a%3DPROG_POD1%26prog_id%3DPROG_ID%26prog_provid%3DPROG_PROV_ID%26prog_is_live%3DIS_LIVE_EVENT%26prog_bm%3DPROG_BM%26prog_type%3DPROG_TYPE%26content_language%3Den%26content_subtitle%3DROKU_CONTENT_SUBTITLE%26tamRequestId%3D3fb94665-0e34-507a-b50c-9d2c79c769d4%26tamPolicyId%3D39%26nmafs%3D600%26abt%3DmidRoll%26aaa%3Dtrue%26roku_profile_id%3D102f0dcf-89b2-484c-91d2-898cfde295a2%26ovp_mode%3D1": {
+"base": "SPORTSGRID (Roku)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NFL Net"
+],
+"confidence": 98,
+"event_id": "401873145",
+"feed": false,
+"label": "Live: Football - NFL",
+"method": "schedule + guide",
+"programme_start": "2026-12-26T21:00:00+00:00",
+"programme_title": "Cincinnati Bengals vs. Indianapolis Colts NFL Football In-Game Live Gameday",
+"start": "2026-12-26T21:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-27T01:00:00+00:00",
+"title": "Cincinnati Bengals vs. Indianapolis Colts NFL Football In-Game Live Gameday",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/149310": {
@@ -2540,7 +2824,7 @@
 "programme_start": "2026-12-26T18:00:00+00:00",
 "programme_title": "Portland Trail Blazers @ Washington Wizards",
 "start": "2026-12-26T18:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-26T21:30:00+00:00",
 "title": "Portland Trail Blazers @ Washington Wizards",
 "verified": true
@@ -2603,7 +2887,7 @@
 "programme_start": "2026-12-26T18:00:00+00:00",
 "programme_title": "Portland Trail Blazers @ Washington Wizards",
 "start": "2026-12-26T18:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-26T21:30:00+00:00",
 "title": "Portland Trail Blazers @ Washington Wizards",
 "verified": true
@@ -3441,7 +3725,7 @@
 "programme_start": "2026-12-26T18:00:00+00:00",
 "programme_title": "Portland Trail Blazers @ Washington Wizards",
 "start": "2026-12-26T18:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-26T21:30:00+00:00",
 "title": "Portland Trail Blazers @ Washington Wizards",
 "verified": true
@@ -3504,7 +3788,7 @@
 "programme_start": "2026-12-26T18:00:00+00:00",
 "programme_title": "Portland Trail Blazers @ Washington Wizards",
 "start": "2026-12-26T18:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-26T21:30:00+00:00",
 "title": "Portland Trail Blazers @ Washington Wizards",
 "verified": true
@@ -4286,28 +4570,6 @@
 "title": "Next game: Phoenix Suns at Dallas Mavericks at 12/26/2026 7:00 PM CT",
 "verified": true
 },
-"https://vt-ip.vodep39240327.workers.dev/5077.ts": {
-"base": "NBA: PORTLAND TRAIL BLAZERS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"KUNP 16",
-"BlazerVision",
-"MNMT"
-],
-"confidence": 98,
-"event_id": "401910187",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T18:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Portland Trail Blazers at Washington Wizards at 12/26/2026 12:00 PM CT",
-"verified": true
-},
 "https://vt-ip.vodep39240327.workers.dev/5080.ts": {
 "base": "NBA: TORONTO RAPTORS 4K",
 "broadcast_match": "",
@@ -4349,26 +4611,165 @@
 "title": "Next game: Indiana Pacers at Utah Jazz at 12/26/2026 4:00 PM CT",
 "verified": true
 },
-"https://vt-ip.vodep39240327.workers.dev/5082.ts": {
-"base": "NBA: WASHINGTON WIZARDS 4K",
+"https://webcast-origin.b-cdn.net/bcdn_token=DEx2x6pQnAXY9Sqf4aznMa4z_Jd6j7-hYkf96HNzG8I&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHAFaA0fffd_iHiSyVq4cDw%2F&expires=1798304527/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHAFaA0fffd_iHiSyVq4cDw/168.m3u8": {
+"base": "[NHL] Islanders vs Bruins (WEBCAST)",
 "broadcast_match": "",
 "broadcast_networks": [
-"NBA League Pass",
-"KUNP 16",
-"BlazerVision",
-"MNMT"
+"ESPN+",
+"MSGSN",
+"NESN"
 ],
 "confidence": 98,
-"event_id": "401910187",
+"event_id": "401892995",
 "feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-26T18:00:00+00:00",
+"start": "2026-12-27T00:00:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Next game: Portland Trail Blazers at Washington Wizards at 12/26/2026 12:00 PM CT",
+"title": "New York Islanders at Boston Bruins",
+"verified": true
+},
+"https://webcast-origin.b-cdn.net/bcdn_token=HhThgKiUKJ4fBnBefw6RaVg7DgbUVpsDwk30hMl9qF8&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhF4tv4QUEipWRQWS2zEeu5l%2F&expires=1798304528/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhF4tv4QUEipWRQWS2zEeu5l/92.m3u8": {
+"base": "[NHL] Penguins vs Hurricanes (WEBCAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"CARNHL",
+"WRAL-TV"
+],
+"confidence": 98,
+"event_id": "401892999",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Pittsburgh Penguins at Carolina Hurricanes",
+"verified": true
+},
+"https://webcast-origin.b-cdn.net/bcdn_token=HmiLsphjT7LX4lifpJm1zJc19tOLiw1ny61jP4rZFxQ&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFBWOC94dzb7i-NE7xWFx2d%2F&expires=1798304528/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFBWOC94dzb7i-NE7xWFx2d/87.m3u8": {
+"base": "[NHL] Maple Leafs vs Canadiens (WEBCAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401892997",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Toronto Maple Leafs at Montreal Canadiens",
+"verified": true
+},
+"https://webcast-origin.b-cdn.net/bcdn_token=SG6e9Hmwr1QGyrOEiTZwCGMbJ-FHMDkmiU-5RV2mSEM&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHjyqzVD3OO_O4bVu-oxuOW%2F&expires=1798304530/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHjyqzVD3OO_O4bVu-oxuOW/91.m3u8": {
+"base": "[NHL] Canucks vs Flames (WEBCAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401893002",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T03:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Vancouver Canucks at Calgary Flames",
+"verified": true
+},
+"https://webcast-origin.b-cdn.net/bcdn_token=Z8RB9xgZ8ysUkFsxpW9jTXuPh_LKoQWUg0n3DVCcvqk&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEJI3erZTUQr_clOo-4iLLi%2F&expires=1798304527/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEJI3erZTUQr_clOo-4iLLi/170.m3u8": {
+"base": "[NHL] Lightning vs Panthers (WEBCAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"Scripps Sports",
+"The Spot - MTN"
+],
+"confidence": 98,
+"event_id": "401892994",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-26T23:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Tampa Bay Lightning at Florida Panthers",
+"verified": true
+},
+"https://webcast-origin.b-cdn.net/bcdn_token=bkWw2VR6XREfleogpYG8JYYL9YWlX0HCK9pyVXBll-E&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFeh_9ovTu2qoV--rhAa4zW%2F&expires=1798304526/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFeh_9ovTu2qoV--rhAa4zW/60.m3u8": {
+"base": "[NFL] Bengals vs Colts (WEBCAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NFL Net"
+],
+"confidence": 98,
+"event_id": "401873145",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-26T21:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Cincinnati Bengals at Indianapolis Colts",
+"verified": true
+},
+"https://webcast-origin.b-cdn.net/bcdn_token=d4Ayzerl2Ib-5dAs3c6_Ycbr5yQd941wycQavHzsAnY&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGx0YnLdRXnknjnziBrAREe%2F&expires=1798304529/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGx0YnLdRXnknjnziBrAREe/105.m3u8": {
+"base": "[NHL] Jets vs Wild (WEBCAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"MINNHL"
+],
+"confidence": 98,
+"event_id": "401893001",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Winnipeg Jets at Minnesota Wild",
+"verified": true
+},
+"https://webcast-origin.b-cdn.net/bcdn_token=hAsVvRjtXGS7Osh9YQU9MbYdZkUGojRep9tdBMkR32o&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGDkkeTXzhjueMM4dscPO4G%2F&expires=1798304528/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhGDkkeTXzhjueMM4dscPO4G/101.m3u8": {
+"base": "[NHL] Devils vs Sabres (WEBCAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"MSG",
+"MSGB"
+],
+"confidence": 98,
+"event_id": "401892996",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "New Jersey Devils at Buffalo Sabres",
 "verified": true
 }
 }

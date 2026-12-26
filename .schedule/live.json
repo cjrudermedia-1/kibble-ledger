@@ -33,26 +33,6 @@
 "title": "Brian Campbell Wins the 2025 Mexico Open at VidantaWorld",
 "verified": true
 },
-"http://edge02.cdn.omxx.net/live/en/us/unit/espn/index.m3u8": {
-"base": "ESPN (720p)",
-"broadcast_match": "ESPN",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909099",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-25T22:00:00+00:00",
-"programme_title": "Los Angeles Lakers x Philadelphia 76ers",
-"start": "2026-12-25T22:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-26T00:30:00+00:00",
-"title": "Los Angeles Lakers x Philadelphia 76ers",
-"verified": true
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/1256.ts": {
 "base": "USA | Sports Grid\u24e7",
 "broadcast_match": "",
@@ -299,23 +279,6 @@
 "stop": "2026-12-26T01:00:00+00:00",
 "title": "Buffalo Bills @ Denver Broncos",
 "verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/63375.ts": {
-"base": "Green Bay Packers (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873141",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-25T18:00:00+00:00",
-"programme_title": "Green Bay Packers @ Chicago Bears",
-"start": "2026-12-25T18:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-25T21:30:00+00:00",
-"title": "Green Bay Packers @ Chicago Bears",
-"verified": false
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/63381.ts": {
 "base": "Los Angeles Rams (PXM)\u24e7",
@@ -925,6 +888,86 @@
 "title": "Oklahoma City Thunder at Minnesota Timberwolves",
 "verified": true
 },
+"https://99.envivos85x.beer:443/espn2/mono.m3u8?token=9a457e9b5363c19e896a6fd1870e78e028748c4a-1f-1798258506-1798240506": {
+"base": "[NBA] Thunder vs Timberwolves 2 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ABC",
+"ESPN"
+],
+"confidence": 98,
+"event_id": "401909100",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-26T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Oklahoma City Thunder at Minnesota Timberwolves",
+"verified": true
+},
+"https://99.envivos85x.beer:443/espn2/mono.m3u8?token=b021520c9110aaf6dd74a9d6998677b91a7540f7-27-1798258506-1798240506": {
+"base": "[NBA] Nuggets vs Warriors 2 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ABC",
+"ESPN"
+],
+"confidence": 98,
+"event_id": "401909101",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-26T03:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Denver Nuggets at Golden State Warriors",
+"verified": true
+},
+"https://99.envivos85x.beer:443/espn2ar/mono.m3u8?token=38e2b4f869764875dbf34a035a40da47d18f26cf-ba-1798258506-1798240506": {
+"base": "[NBA] Nuggets vs Warriors 1 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ABC",
+"ESPN"
+],
+"confidence": 98,
+"event_id": "401909101",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-26T03:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Denver Nuggets at Golden State Warriors",
+"verified": true
+},
+"https://99.envivos85x.beer:443/espn2ar/mono.m3u8?token=a67d9d26891789fdcfe5593c263def9aa195f5fa-73-1798258506-1798240506": {
+"base": "[NBA] Thunder vs Timberwolves 1 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ABC",
+"ESPN"
+],
+"confidence": 98,
+"event_id": "401909100",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-26T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Oklahoma City Thunder at Minnesota Timberwolves",
+"verified": true
+},
 "https://99.envivos85x.beer:443/espn2ar/mono.m3u8?token=c0992760637055a4ce4376ca19bd903edad5bebe-7e-1798238705-1798220705": {
 "base": "[NBA] Thunder vs Timberwolves 1 (STRM85X)",
 "broadcast_match": "",
@@ -943,6 +986,63 @@
 "status": "upcoming",
 "stop": "",
 "title": "Oklahoma City Thunder at Minnesota Timberwolves",
+"verified": true
+},
+"https://99.envivos85x.beer:443/espn5/mono.m3u8?token=843043af217faa57c08c168a1e3c6431c472b59d-ef-1798258506-1798240506": {
+"base": "[NFL] Rams vs Seahawks 1 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Fox"
+],
+"confidence": 98,
+"event_id": "401873143",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-26T01:15:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Los Angeles Rams at Seattle Seahawks",
+"verified": true
+},
+"https://99.envivos85x.beer:443/fox3ar/mono.m3u8?token=1804a7913052b45bb951d299b67f05fe0e7248a8-28-1798258506-1798240506": {
+"base": "[NFL] Rams vs Seahawks 3 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Fox"
+],
+"confidence": 98,
+"event_id": "401873143",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-26T01:15:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Los Angeles Rams at Seattle Seahawks",
+"verified": true
+},
+"https://99.envivos85x.beer:443/foxdeportes/mono.m3u8?token=73b6921ee3ff27f73b6b81b6c89e69d8fc28e709-1b-1798258506-1798240506": {
+"base": "[NFL] Rams vs Seahawks 2 (STRM85X)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Fox"
+],
+"confidence": 98,
+"event_id": "401873143",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-26T01:15:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Los Angeles Rams at Seattle Seahawks",
 "verified": true
 },
 "https://amgx0019-amagicontentplu-sportsgridnetwork-tcl-ideo-dpenc.amagi.tv/playlist/amgx0019-amagicontentplu-sportsgridnetwork-tcl-ideo/playlist.m3u8?ap=1&app_bundle=REPLACE_ME&app_name=REPLACE_ME&app_store_url=REPLACE_ME&brand_name=TCL&cb=1798202511&channel_name=SportsGrid&coppa=0&device%5Bdid%5D=REPLACE_ME&device%5Bdnt%5D=REPLACE_ME&device_make=REPLACE_ME&device_model=REPLACE_ME&gdpr=0&gdpr_consent=0&gender=REPLACE_ME&genre=REPLACE_ME&ic=IAB17&ifa_type=REPLACEME&mute=0&network_name=TCL&placement=1&schain=REPLACE_ME&skip=0&url=REPLACE_ME&us_privacy=1YN-": {
@@ -1002,7 +1102,27 @@
 "title": "Buffalo Bills at Denver Broncos",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/63408/load-playlist": {
+"https://chatgpt.hereisman.net/playlist/63405/load-playlist": {
+"base": "[NBA] Los Angeles Lakers vs Philadelphia 76ers (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ABC",
+"ESPN"
+],
+"confidence": 98,
+"event_id": "401909099",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-25T22:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Philadelphia 76ers at Los Angeles Lakers",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63406/load-playlist": {
 "base": "[HD] Los Angeles Lakers vs Philadelphia 76ers \u2014 In Progress (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -1116,6 +1236,23 @@
 "confidence": 95,
 "event_id": "",
 "feed": false,
+"label": "Live: Golf - PGA Tour",
+"method": "verified live guide",
+"programme_start": "2026-12-26T07:00:00+00:00",
+"programme_title": "Brian Campbell Wins the 2025 Mexico Open at VidantaWorld",
+"start": "2026-12-26T07:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-26T08:00:00+00:00",
+"title": "Brian Campbell Wins the 2025 Mexico Open at VidantaWorld",
+"verified": true
+},
+"https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=9zoS2iz65_fyLHmhZysa": {
+"base": "PGA TOUR",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": true,
 "label": "Live: Golf - PGA Tour",
 "method": "verified live guide",
 "programme_start": "2026-12-26T07:00:00+00:00",
@@ -1282,6 +1419,26 @@
 "title": "Los Angeles Rams at Seattle Seahawks",
 "verified": true
 },
+"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/47e0e314-1345-422d-a5be-5126d103cb48/master.m3u8": {
+"base": "[NBA Basketball] Golden State Warriors vs Denver Nuggets 2 (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ABC",
+"ESPN"
+],
+"confidence": 98,
+"event_id": "401909101",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-26T03:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Denver Nuggets at Golden State Warriors",
+"verified": true
+},
 "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/5bcaad52-3842-444c-bf7c-57694436ed65/master.m3u8": {
 "base": "[NBA Basketball] Los Angeles Lakers vs Philadelphia 76ers 2 (FAWA)",
 "broadcast_match": "",
@@ -1300,6 +1457,26 @@
 "status": "in_progress",
 "stop": "",
 "title": "Philadelphia 76ers at Los Angeles Lakers",
+"verified": true
+},
+"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/c7bce054-2b0c-4137-8c8a-a4400907a508/master.m3u8": {
+"base": "[NBA Basketball] Minnesota Timberwolves vs Oklahoma City Thunder 2 (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ABC",
+"ESPN"
+],
+"confidence": 98,
+"event_id": "401909100",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-26T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Oklahoma City Thunder at Minnesota Timberwolves",
 "verified": true
 },
 "https://node-59639d19.mlb9.com/6b2f50de.c41b82a3i5c3b601d.1fa5a.feadf86c/free.live.nfl/master.m3u8": {
@@ -1552,6 +1729,23 @@
 "status": "upcoming",
 "stop": "2026-12-26T07:00:00+00:00",
 "title": "Denver Nuggets @ Golden State Warriors",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/2185": {
+"base": "Sky Sports Main Event HD",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Soccer - EFL Championship",
+"method": "verified live guide",
+"programme_start": "2026-12-26T12:00:00+00:00",
+"programme_title": "EFL Championship",
+"start": "2026-12-26T12:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-26T14:45:00+00:00",
+"title": "EFL Championship",
 "verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/3670": {

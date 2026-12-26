@@ -1,20 +1,23 @@
 {
 "http://193.47.62.55/hls/CCCC.m3u8": {
-"base": "[NBA Basketball] Boston Celtics vs Miami Heat 1 (FAWA)",
+"base": "[NBA Basketball] Golden State Warriors vs Denver Nuggets 1 (FAWA)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"ABC",
+"ESPN"
+],
 "confidence": 98,
-"event_id": "401909098",
+"event_id": "401909101",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-25T19:30:00+00:00",
-"status": "completed",
+"start": "2026-12-26T03:30:00+00:00",
+"status": "in_progress",
 "stop": "",
-"title": "Miami Heat at Boston Celtics",
-"verified": false
+"title": "Denver Nuggets at Golden State Warriors",
+"verified": true
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5de94dacb394a300099fa22a/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2ac630-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=6c2b7359-0375-4f34-996b-4fb9429ead78": {
 "base": "PGA Tour",
@@ -50,26 +53,6 @@
 "title": "EFL Championship",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/37345.ts": {
-"base": "Minnesota Timberwolves (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909100",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-26T01:00:00+00:00",
-"programme_title": "Oklahoma City Thunder @ Minnesota Timberwolves",
-"start": "2026-12-26T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-26T04:30:00+00:00",
-"title": "Oklahoma City Thunder @ Minnesota Timberwolves",
-"verified": true
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/37347.ts": {
 "base": "New York Knicks (PXM)\u24e7",
 "broadcast_match": "",
@@ -87,26 +70,6 @@
 "title": "San Antonio Spurs @ New York Knicks",
 "verified": false
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/37348.ts": {
-"base": "Oklahoma City Thunder (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909100",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-26T01:00:00+00:00",
-"programme_title": "Oklahoma City Thunder @ Minnesota Timberwolves",
-"start": "2026-12-26T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-26T04:30:00+00:00",
-"title": "Oklahoma City Thunder @ Minnesota Timberwolves",
-"verified": true
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40074.ts": {
 "base": "Denver Nuggets (PXM)\u24e7",
 "broadcast_match": "",
@@ -122,7 +85,7 @@
 "programme_start": "2026-12-26T03:30:00+00:00",
 "programme_title": "Denver Nuggets @ Golden State Warriors",
 "start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-26T07:00:00+00:00",
 "title": "Denver Nuggets @ Golden State Warriors",
 "verified": true
@@ -159,7 +122,7 @@
 "programme_start": "2026-12-26T03:30:00+00:00",
 "programme_title": "Denver Nuggets @ Golden State Warriors",
 "start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-26T07:00:00+00:00",
 "title": "Denver Nuggets @ Golden State Warriors",
 "verified": true
@@ -298,345 +261,22 @@
 "title": "Premier League (T26/27): Everton - Sunderland",
 "verified": true
 },
-"https://1.ftlly.com:443/espn2/mono.m3u8?token=2992be874423bdf5461a24e828616586c7393be5-d3-1798249514-1798231514": {
-"base": "[NBA] Golden State Warriors vs Denver Nuggets | ESPN 2 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Denver Nuggets at Golden State Warriors",
-"verified": true
-},
-"https://12.ftlly.com:443/espn_usa/mono.m3u8?token=e8fe3cf5442eddec7d6dfc76b7965817ac1f4576-eb-1798249516-1798231516": {
-"base": "[NBA] Golden State Warriors vs Denver Nuggets | ESPN USA (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Denver Nuggets at Golden State Warriors",
-"verified": true
-},
-"https://13.ftlly.com:443/disney6/mono.m3u8?token=56f0ef2ffbc5cb88122fce056d9d2a88183c7360-bd-1798249515-1798231515": {
-"base": "[NBA] Golden State Warriors vs Denver Nuggets | Disney+ (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Denver Nuggets at Golden State Warriors",
-"verified": true
-},
-"https://14.ftlly.com:443/disney6/mono.m3u8?token=e496e7e96bdf557530d7e854181ec6e08099bbb7-53-1798269315-1798251315": {
-"base": "[NBA] Golden State Warriors vs Denver Nuggets | Disney+ (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Denver Nuggets at Golden State Warriors",
-"verified": true
-},
-"https://14.ftlly.com:443/espn_usa/mono.m3u8?token=724e9d52e02eb46f0796e99ec0eb6441a3775e2f-40-1798269316-1798251316": {
-"base": "[NBA] Golden State Warriors vs Denver Nuggets | ESPN USA (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Denver Nuggets at Golden State Warriors",
-"verified": true
-},
-"https://3.ftlly.com:443/nba05/mono.m3u8?token=c423166754ccfc1fa4cfc20b32701fffa06cb345-40-1798249515-1798231515": {
-"base": "[NBA] Golden State Warriors vs Denver Nuggets | NBA (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Denver Nuggets at Golden State Warriors",
-"verified": true
-},
-"https://4.ftlly.com:443/nba05/mono.m3u8?token=c60506bc8bed8639ae37db1077ea7b46f361c79a-9-1798269316-1798251316": {
-"base": "[NBA] Golden State Warriors vs Denver Nuggets | NBA (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Denver Nuggets at Golden State Warriors",
-"verified": true
-},
-"https://5.ftlly.com:443/espn2/mono.m3u8?token=859856afc1982b7be1fc7afcea37a731b601a403-d2-1798269316-1798251316": {
-"base": "[NBA] Golden State Warriors vs Denver Nuggets | ESPN 2 | HD (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Denver Nuggets at Golden State Warriors",
-"verified": true
-},
-"https://5.ftlly.com:443/espn2/mono.m3u8?token=a4bdbb96febea37d3480f9bc2ac6c86c618308e9-4f-1798249515-1798231515": {
-"base": "[NBA] Golden State Warriors vs Denver Nuggets | ESPN 2 | HD (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Denver Nuggets at Golden State Warriors",
-"verified": true
-},
-"https://7.ftlly.com:443/espn2/mono.m3u8?token=b8ecbef63b7f386fa660804e2da0b1334a915f94-69-1798269315-1798251315": {
-"base": "[NBA] Golden State Warriors vs Denver Nuggets | ESPN 2 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Denver Nuggets at Golden State Warriors",
-"verified": true
-},
-"https://7.ftlly.com:443/espn2/mono.m3u8?token=c518ee5cb38bd8b67360fce64a0b5cc569ee4e73-a9-1798249515-1798231515": {
-"base": "[NBA] Golden State Warriors vs Denver Nuggets | ESPN 2 | OP3 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Denver Nuggets at Golden State Warriors",
-"verified": true
-},
-"https://9.ftlly.com:443/espn2/mono.m3u8?token=615907875eb4aac14c1644ca8011fa17837847ba-c3-1798269315-1798251315": {
-"base": "[NBA] Golden State Warriors vs Denver Nuggets | ESPN 2 | OP2 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Denver Nuggets at Golden State Warriors",
-"verified": true
-},
-"https://9.ftlly.com:443/espn2/mono.m3u8?token=cc5deb3c8c13dc33d8dc1f38d229a26876f56844-71-1798249515-1798231515": {
-"base": "[NBA] Golden State Warriors vs Denver Nuggets | ESPN 2 | OP2 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Denver Nuggets at Golden State Warriors",
-"verified": true
-},
-"https://9.ftlly.com:443/espn2/mono.m3u8?token=fb0fa42b0094e9d2f8caef58f3d7628ebb3e7769-cd-1798269316-1798251316": {
-"base": "[NBA] Golden State Warriors vs Denver Nuggets | ESPN 2 | OP3 (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Denver Nuggets at Golden State Warriors",
-"verified": true
-},
-"https://99.envivos85x.beer:443/espn2/mono.m3u8?token=b021520c9110aaf6dd74a9d6998677b91a7540f7-27-1798258506-1798240506": {
-"base": "[NBA] Nuggets vs Warriors 2 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Denver Nuggets at Golden State Warriors",
-"verified": true
-},
-"https://99.envivos85x.beer:443/espn2ar/mono.m3u8?token=38e2b4f869764875dbf34a035a40da47d18f26cf-ba-1798258506-1798240506": {
-"base": "[NBA] Nuggets vs Warriors 1 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Denver Nuggets at Golden State Warriors",
-"verified": true
-},
 "https://chatgpt.hereisman.net/playlist/63414/load-playlist": {
 "base": "[NBA] Minnesota Timberwolves vs Oklahoma City Thunder (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401909100",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-26T01:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Oklahoma City Thunder at Minnesota Timberwolves",
-"verified": true
+"verified": false
 },
 "https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8": {
 "base": "PGA Tour",
@@ -645,23 +285,6 @@
 "confidence": 95,
 "event_id": "",
 "feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-26T07:00:00+00:00",
-"programme_title": "Brian Campbell Wins the 2025 Mexico Open at VidantaWorld",
-"start": "2026-12-26T07:00:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-26T08:00:00+00:00",
-"title": "Brian Campbell Wins the 2025 Mexico Open at VidantaWorld",
-"verified": true
-},
-"https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=u4yEEh_bkoidDSmtb5S4": {
-"base": "PGA TOUR",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": true,
 "label": "Live: Golf - PGA Tour",
 "method": "verified live guide",
 "programme_start": "2026-12-26T07:00:00+00:00",
@@ -707,6 +330,23 @@
 "verified": true
 },
 "https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=C3zHHa6e921dTtyBzCCi": {
+"base": "PGA TOUR",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 95,
+"event_id": "",
+"feed": false,
+"label": "Live: Golf - PGA Tour",
+"method": "verified live guide",
+"programme_start": "2026-12-26T07:00:00+00:00",
+"programme_title": "Brian Campbell Wins the 2025 Mexico Open at VidantaWorld",
+"start": "2026-12-26T07:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-26T08:00:00+00:00",
+"title": "Brian Campbell Wins the 2025 Mexico Open at VidantaWorld",
+"verified": true
+},
+"https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=xGdv5jnFKP_CAgEuJEb1": {
 "base": "PGA TOUR",
 "broadcast_match": "",
 "broadcast_networks": [],
@@ -895,46 +535,6 @@
 "title": "Leeds United at Aston Villa",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba5/index.m3u8?token=05f123bf65cea42260bb6327c0cca2f87f772ece-a8-1798295409-1798241409": {
-"base": "[NBA] Denver Nuggets vs Golden State Warriors | NBA League Pass 5 (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Denver Nuggets at Golden State Warriors",
-"verified": true
-},
-"https://khala.futvivosk.com/global/nba5/index.m3u8?token=ac1aaca3df16918ce2c46c10e49292a1473c0d97-7b-1798275610-1798221610": {
-"base": "[NBA] Denver Nuggets vs Golden State Warriors | NBA League Pass 5 (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Denver Nuggets at Golden State Warriors",
-"verified": true
-},
 "https://khala.futvivosk.com/global/universo/index.m3u8?token=67dbd8c6e3a677ee0844618b60360d60a1b0e8f6-ee-1798282821-1798228821": {
 "base": "[Premier League] Everton vs Sunderland | Universo (STRMXHD)",
 "broadcast_match": "",
@@ -975,46 +575,6 @@
 "title": "Leeds United at Aston Villa",
 "verified": true
 },
-"https://khala.futvivosk.com:443/espn2/mono.m3u8?token=609a9b99e3a95a1efabc446e63ce992b197eef0e-0-1798267505-1798249505": {
-"base": "[NBA] Nuggets vs Warriors 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Denver Nuggets at Golden State Warriors",
-"verified": true
-},
-"https://khala.futvivosk.com:443/espn2/mono.m3u8?token=b281a39bbc54a15b85be6d0d23b933d2dee7e831-91-1798247706-1798229706": {
-"base": "[NBA] Nuggets vs Warriors 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Denver Nuggets at Golden State Warriors",
-"verified": true
-},
 "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/47e0e314-1345-422d-a5be-5126d103cb48/master.m3u8": {
 "base": "[NBA Basketball] Golden State Warriors vs Denver Nuggets 2 (FAWA)",
 "broadcast_match": "",
@@ -1030,29 +590,28 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Denver Nuggets at Golden State Warriors",
 "verified": true
 },
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/c7bce054-2b0c-4137-8c8a-a4400907a508/master.m3u8": {
-"base": "[NBA Basketball] Minnesota Timberwolves vs Oklahoma City Thunder 2 (FAWA)",
+"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/adfb0913-43b5-4b74-b52b-85b7f139d845/master.m3u8": {
+"base": "[NFL American Football] Seattle Seahawks vs Los Angeles Rams 2 (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [
-"ABC",
-"ESPN"
+"Fox"
 ],
 "confidence": 98,
-"event_id": "401909100",
+"event_id": "401873143",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Live: Football - NFL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-26T01:00:00+00:00",
+"start": "2026-12-26T01:15:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "Oklahoma City Thunder at Minnesota Timberwolves",
+"title": "Los Angeles Rams at Seattle Seahawks",
 "verified": true
 },
 "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615": {
@@ -1073,26 +632,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Sunderland at Everton",
-"verified": true
-},
-"https://node-59639d19.mlb9.com/6b2f891e.e531f8bai5c3b601d.1ffdc.22b8b100/free.live.nba/master.m3u8": {
-"base": "[NBA] Oklahoma City Thunder vs Minnesota Timberwolves (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909100",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Oklahoma City Thunder at Minnesota Timberwolves",
 "verified": true
 },
 "https://node-8bba18be.mlb9.com/6b2f891f.9b24aaf4i5c3b601d.1fa64.bd85900d/free.live.nfl/master.m3u8": {
@@ -1184,49 +723,9 @@
 "programme_start": "2026-12-26T03:30:00+00:00",
 "programme_title": "Denver Nuggets @ Golden State Warriors",
 "start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-26T07:00:00+00:00",
 "title": "Denver Nuggets @ Golden State Warriors",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89076": {
-"base": "[NBA] MINNESOTA TIMBERWOLVES",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909100",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-26T01:00:00+00:00",
-"programme_title": "Oklahoma City Thunder @ Minnesota Timberwolves",
-"start": "2026-12-26T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-26T04:30:00+00:00",
-"title": "Oklahoma City Thunder @ Minnesota Timberwolves",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89079": {
-"base": "[NBA] OKLAHOMA CITY THUNDER",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909100",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-26T01:00:00+00:00",
-"programme_title": "Oklahoma City Thunder @ Minnesota Timberwolves",
-"start": "2026-12-26T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-26T04:30:00+00:00",
-"title": "Oklahoma City Thunder @ Minnesota Timberwolves",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/92887": {
@@ -1244,7 +743,7 @@
 "programme_start": "2026-12-26T03:30:00+00:00",
 "programme_title": "Denver Nuggets @ Golden State Warriors",
 "start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-26T07:00:00+00:00",
 "title": "Denver Nuggets @ Golden State Warriors",
 "verified": true
@@ -1302,49 +801,9 @@
 "programme_start": "2026-12-26T03:30:00+00:00",
 "programme_title": "Denver Nuggets @ Golden State Warriors",
 "start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-26T07:00:00+00:00",
 "title": "Denver Nuggets @ Golden State Warriors",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89076": {
-"base": "NBA Minnesota Timberwolves",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909100",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-26T01:00:00+00:00",
-"programme_title": "Oklahoma City Thunder @ Minnesota Timberwolves",
-"start": "2026-12-26T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-26T04:30:00+00:00",
-"title": "Oklahoma City Thunder @ Minnesota Timberwolves",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89079": {
-"base": "NBA Oklahoma City Thunder",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909100",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-26T01:00:00+00:00",
-"programme_title": "Oklahoma City Thunder @ Minnesota Timberwolves",
-"start": "2026-12-26T01:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-26T04:30:00+00:00",
-"title": "Oklahoma City Thunder @ Minnesota Timberwolves",
 "verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/92887": {
@@ -1362,49 +821,9 @@
 "programme_start": "2026-12-26T03:30:00+00:00",
 "programme_title": "Denver Nuggets @ Golden State Warriors",
 "start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-26T07:00:00+00:00",
 "title": "Denver Nuggets @ Golden State Warriors",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5060.ts": {
-"base": "NBA: DENVER NUGGETS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Denver Nuggets at Golden State Warriors at 12/25/2026 9:30 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5062.ts": {
-"base": "NBA: GOLDEN STATE WARRIORS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"ABC",
-"ESPN"
-],
-"confidence": 98,
-"event_id": "401909101",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T03:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Denver Nuggets at Golden State Warriors at 12/25/2026 9:30 PM CT",
 "verified": true
 }
 }

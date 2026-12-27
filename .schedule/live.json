@@ -1,20 +1,22 @@
 {
-"http://193.47.62.41/hls/CZZZAAQQAA.m3u8": {
-"base": "[NBA Basketball] Utah Jazz vs Indiana Pacers (FAWA)",
+"http://193.47.62.41/hls/VRVRVRAAAA.m3u8": {
+"base": "[NBA Basketball] Chicago Bulls vs Detroit Pistons 1 (FAWA)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"NBA League Pass"
+],
 "confidence": 98,
-"event_id": "401910189",
+"event_id": "401910192",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-26T22:00:00+00:00",
-"status": "completed",
+"start": "2026-12-27T01:00:00+00:00",
+"status": "in_progress",
 "stop": "",
-"title": "Indiana Pacers at Utah Jazz",
-"verified": false
+"title": "Detroit Pistons at Chicago Bulls",
+"verified": true
 },
 "http://193.47.62.44/hls/VRVRVR.m3u8": {
 "base": "[NBA Basketball] Brooklyn Nets vs New Orleans Pelicans 1 (FAWA)",
@@ -33,24 +35,45 @@
 "title": "New Orleans Pelicans at Brooklyn Nets",
 "verified": false
 },
-"http://193.47.62.59/hls/VRVRVRAA.m3u8": {
-"base": "[NBA Basketball] Orlando Magic vs Toronto Raptors 1 (FAWA)",
+"http://193.47.62.44/hls/VRVRVRA.m3u8": {
+"base": "[NBA Basketball] Dallas Mavericks vs Phoenix Suns 1 (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [
-"NBA League Pass"
+"NBA TV",
+"KFAA-TV",
+"MavsTV",
+"Suns Live",
+"Arizona's Family CBS5"
 ],
 "confidence": 98,
-"event_id": "401910191",
+"event_id": "401910193",
 "feed": true,
 "label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-27T00:00:00+00:00",
+"start": "2026-12-27T01:00:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "Toronto Raptors at Orlando Magic",
+"title": "Phoenix Suns at Dallas Mavericks",
 "verified": true
+},
+"http://193.47.62.59/hls/VRVRVRAA.m3u8": {
+"base": "[NBA Basketball] Orlando Magic vs Toronto Raptors 1 (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401910191",
+"feed": true,
+"label": "Sports - Completed Events",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T00:00:00+00:00",
+"status": "completed",
+"stop": "",
+"title": "Toronto Raptors at Orlando Magic",
+"verified": false
 },
 "http://193.47.62.59/hls/VRVRVRAAA.m3u8": {
 "base": "[NBA Basketball] Los Angeles Clippers vs Memphis Grizzlies 1 (FAWA)",
@@ -88,6 +111,66 @@
 "status": "in_progress",
 "stop": "2026-12-27T03:00:00+00:00",
 "title": "EFL Championship",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/104698.ts": {
+"base": "DAZN 1 Spain\u24e7 SD",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Tele"
+],
+"confidence": 98,
+"event_id": "401878736",
+"feed": false,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + guide",
+"programme_start": "2026-12-27T13:50:00+00:00",
+"programme_title": "Premier League (T26/27): Coventry - Chelsea",
+"start": "2026-12-27T14:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-27T15:56:00+00:00",
+"title": "Premier League (T26/27): Coventry - Chelsea",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/104699.ts": {
+"base": "DAZN 1 Spain\u24e7 FHD HEVC",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Tele"
+],
+"confidence": 98,
+"event_id": "401878736",
+"feed": false,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + guide",
+"programme_start": "2026-12-27T13:50:00+00:00",
+"programme_title": "Premier League (T26/27): Coventry - Chelsea",
+"start": "2026-12-27T14:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-27T15:56:00+00:00",
+"title": "Premier League (T26/27): Coventry - Chelsea",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/104721.ts": {
+"base": "DAZN 1 Spain\u24e7 HD",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Tele"
+],
+"confidence": 98,
+"event_id": "401878736",
+"feed": false,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + guide",
+"programme_start": "2026-12-27T13:50:00+00:00",
+"programme_title": "Premier League (T26/27): Coventry - Chelsea",
+"start": "2026-12-27T14:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-27T15:56:00+00:00",
+"title": "Premier League (T26/27): Coventry - Chelsea",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/1137.ts": {
@@ -301,27 +384,6 @@
 "title": "NHL Hockey Winnipeg Jets at Minnesota Wild",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/11738.ts": {
-"base": "AL | Huntsville | NBC WAFF\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Scripps Sports",
-"DSN"
-],
-"confidence": 98,
-"event_id": "401893000",
-"feed": false,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "NHL Hockey Detroit Red Wings at Nashville Predators",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T02:30:00+00:00",
-"title": "NHL Hockey Detroit Red Wings at Nashville Predators",
-"verified": true
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/1256.ts": {
 "base": "USA | Sports Grid\u24e7",
 "broadcast_match": "",
@@ -415,25 +477,6 @@
 "status": "upcoming",
 "stop": "2026-12-27T05:30:00+00:00",
 "title": "NHL Hockey: Vegas Golden Knights @ San Jose Sharks",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40068.ts": {
-"base": "Toronto Raptors (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
-"confidence": 98,
-"event_id": "401910191",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "Toronto Raptors @ Orlando Magic",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T03:30:00+00:00",
-"title": "Toronto Raptors @ Orlando Magic",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40072.ts": {
@@ -579,25 +622,6 @@
 "title": "Detroit Pistons @ Chicago Bulls",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40086.ts": {
-"base": "Orlando Magic (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
-"confidence": 98,
-"event_id": "401910191",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "Toronto Raptors @ Orlando Magic",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T03:30:00+00:00",
-"title": "Toronto Raptors @ Orlando Magic",
-"verified": true
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40089.ts": {
 "base": "Utah Jazz\u24e7",
 "broadcast_match": "",
@@ -690,6 +714,46 @@
 "status": "in_progress",
 "stop": "2026-12-27T03:00:00+00:00",
 "title": "NHL Hockey Winnipeg Jets at Minnesota Wild",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/48879.ts": {
+"base": "DAZN 1 Spain\u24e7 FHD",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Tele"
+],
+"confidence": 98,
+"event_id": "401878736",
+"feed": false,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + guide",
+"programme_start": "2026-12-27T13:50:00+00:00",
+"programme_title": "Premier League (T26/27): Coventry - Chelsea",
+"start": "2026-12-27T14:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-27T15:56:00+00:00",
+"title": "Premier League (T26/27): Coventry - Chelsea",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/60856.ts": {
+"base": "ESPN 1 Colombia\u24e7 HD",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Tele"
+],
+"confidence": 98,
+"event_id": "401878736",
+"feed": false,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + guide",
+"programme_start": "2026-12-27T13:50:00+00:00",
+"programme_title": "Coventry City vs. Chelsea",
+"start": "2026-12-27T14:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-27T15:55:00+00:00",
+"title": "Coventry City vs. Chelsea",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/63383.ts": {
@@ -812,27 +876,6 @@
 "title": "NHL Hockey Detroit Red Wings at Nashville Predators",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/66996.ts": {
-"base": "Florida Panthers (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Scripps Sports",
-"The Spot - MTN"
-],
-"confidence": 98,
-"event_id": "401892994",
-"feed": false,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-26T23:00:00+00:00",
-"programme_title": "NHL Hockey Tampa Bay Lightning at Florida Panthers",
-"start": "2026-12-26T23:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T02:30:00+00:00",
-"title": "NHL Hockey Tampa Bay Lightning at Florida Panthers",
-"verified": true
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/66998.ts": {
 "base": "Minnesota Wild (PXM)\u24e7",
 "broadcast_match": "",
@@ -870,48 +913,6 @@
 "status": "in_progress",
 "stop": "2026-12-27T03:30:00+00:00",
 "title": "NHL Hockey Toronto Maple Leafs at Montreal Canadiens",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/67001.ts": {
-"base": "New Jersey Devils (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSG",
-"MSGB"
-],
-"confidence": 98,
-"event_id": "401892996",
-"feed": false,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "NHL Hockey New Jersey Devils at Buffalo Sabres",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T03:30:00+00:00",
-"title": "NHL Hockey New Jersey Devils at Buffalo Sabres",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/67006.ts": {
-"base": "Pittsburgh Penguins (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"CARNHL",
-"WRAL-TV"
-],
-"confidence": 98,
-"event_id": "401892999",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "NHL Hockey Pittsburgh Penguins at Carolina Hurricanes",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T03:30:00+00:00",
-"title": "NHL Hockey Pittsburgh Penguins at Carolina Hurricanes",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/67007.ts": {
@@ -1013,26 +1014,6 @@
 "title": "NHL Hockey Columbus Blue Jackets at Washington Capitals",
 "verified": true
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/67014.ts": {
-"base": "Winnipeg Jets (PXM)\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MINNHL"
-],
-"confidence": 98,
-"event_id": "401893001",
-"feed": false,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "NHL Hockey Winnipeg Jets at Minnesota Wild",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T03:30:00+00:00",
-"title": "NHL Hockey Winnipeg Jets at Minnesota Wild",
-"verified": true
-},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/78546.ts": {
 "base": "USA | SportsGrid\u24e7",
 "broadcast_match": "",
@@ -1055,86 +1036,19 @@
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/91794.ts": {
 "base": "Super Sports CH 454\u24e7",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Scripps Sports",
-"The Spot - MTN"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401892994",
 "feed": true,
-"label": "Live: Hockey - NHL",
+"label": "Sports - Completed Events",
 "method": "schedule + guide",
 "programme_start": "2026-12-26T23:00:00+00:00",
 "programme_title": "NHL: Tampa Bay Lightning at Florida Panthers",
 "start": "2026-12-26T23:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "2026-12-27T02:30:00+00:00",
 "title": "NHL: Tampa Bay Lightning at Florida Panthers",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/91795.ts": {
-"base": "Super Sports CH 455\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSGSN",
-"NESN"
-],
-"confidence": 98,
-"event_id": "401892995",
-"feed": false,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "NHL: New York Islanders at Boston Bruins",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T03:30:00+00:00",
-"title": "NHL: New York Islanders at Boston Bruins",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/91796.ts": {
-"base": "Super Sports CH 456\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSG",
-"MSGB"
-],
-"confidence": 98,
-"event_id": "401892996",
-"feed": false,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "NHL: New Jersey Devils at Buffalo Sabres",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T03:30:00+00:00",
-"title": "NHL: New Jersey Devils at Buffalo Sabres",
-"verified": true
-},
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/91798.ts": {
-"base": "Super Sports CH 458\u24e7",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Scripps Sports",
-"DSN"
-],
-"confidence": 98,
-"event_id": "401893000",
-"feed": false,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "NHL: Detroit Red Wings at Nashville Predators",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T03:30:00+00:00",
-"title": "NHL: Detroit Red Wings at Nashville Predators",
-"verified": true
+"verified": false
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/91800.ts": {
 "base": "Super Sports CH 460\u24e7",
@@ -1240,67 +1154,8 @@
 "title": "Washington Commanders vs. Minnesota Vikings NFL Football In-Game Live Gameday",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/63441/load-playlist": {
-"base": "[NHL] Florida Panthers vs Tampa Bay Lightning (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Scripps Sports",
-"The Spot - MTN"
-],
-"confidence": 98,
-"event_id": "401892994",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T23:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Tampa Bay Lightning at Florida Panthers",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/63442/load-playlist": {
-"base": "[NBA] Brooklyn Nets vs New Orleans Pelicans (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910190",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T23:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "New Orleans Pelicans at Brooklyn Nets",
-"verified": false
-},
 "https://chatgpt.hereisman.net/playlist/63444/load-playlist": {
 "base": "[NHL] Boston Bruins vs New York Islanders (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSGSN",
-"NESN"
-],
-"confidence": 98,
-"event_id": "401892995",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "New York Islanders at Boston Bruins",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/63445/load-playlist": {
-"base": "[HD] Boston Bruins vs New York Islanders \u2014 In Progress (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+",
@@ -1343,42 +1198,36 @@
 "https://chatgpt.hereisman.net/playlist/63447/load-playlist": {
 "base": "[NHL] Buffalo Sabres vs New Jersey Devils (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSG",
-"MSGB"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401892996",
 "feed": true,
-"label": "Live: Hockey - NHL",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "New Jersey Devils at Buffalo Sabres",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/63448/load-playlist": {
 "base": "[NBA] Orlando Magic vs Toronto Raptors (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401910191",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Toronto Raptors at Orlando Magic",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/63449/load-playlist": {
 "base": "[NHL] Carolina Hurricanes vs Pittsburgh Penguins (iSTRMEAST)",
@@ -1441,8 +1290,27 @@
 "title": "Detroit Red Wings at Nashville Predators",
 "verified": true
 },
+"https://chatgpt.hereisman.net/playlist/63455/load-playlist": {
+"base": "[NFL] Minnesota Vikings vs Washington Commanders (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NFL Net"
+],
+"confidence": 98,
+"event_id": "401873147",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T01:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Washington Commanders at Minnesota Vikings",
+"verified": true
+},
 "https://chatgpt.hereisman.net/playlist/63457/load-playlist": {
-"base": "[HD] Washington Capitals vs Columbus Blue Jackets \u2014 7:00 PM CT Dec 26 (Source 1)",
+"base": "[NHL] Washington Capitals vs Columbus Blue Jackets (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+",
@@ -1463,7 +1331,7 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/63458/load-playlist": {
-"base": "[HD] Chicago Bulls vs Detroit Pistons \u2014 7:00 PM CT Dec 26 (Source 1)",
+"base": "[NBA] Chicago Bulls vs Detroit Pistons (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "NBA League Pass"
@@ -1482,7 +1350,7 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/63459/load-playlist": {
-"base": "[HD] Dallas Mavericks vs Phoenix Suns \u2014 7:00 PM CT Dec 26 (Source 1)",
+"base": "[NBA] Dallas Mavericks vs Phoenix Suns (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "NBA TV",
@@ -1504,6 +1372,87 @@
 "title": "Phoenix Suns at Dallas Mavericks",
 "verified": true
 },
+"https://chatgpt.hereisman.net/playlist/63462/load-playlist": {
+"base": "[HD] Calgary Flames vs Vancouver Canucks \u2014 9:00 PM CT Dec 26 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401893002",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T03:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Vancouver Canucks at Calgary Flames",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63463/load-playlist": {
+"base": "[HD] San Jose Sharks vs Vegas Golden Knights \u2014 9:00 PM CT Dec 26 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"NBC Sports BA",
+"Scripps Sports"
+],
+"confidence": 98,
+"event_id": "401893004",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T03:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Vegas Golden Knights at San Jose Sharks",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63464/load-playlist": {
+"base": "[HD] Los Angeles Kings vs Utah Mammoth \u2014 9:00 PM CT Dec 26 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"Utah 16",
+"Mammoth+",
+"ABTV"
+],
+"confidence": 98,
+"event_id": "401893003",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T03:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Utah Mammoth at Los Angeles Kings",
+"verified": true
+},
+"https://fernrelay.s3.eu-north-1.amazonaws.com/bulls.m3u8": {
+"base": "[NBA] Chicago Bulls Vs Detroit Pistons (SPRTSPASS)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910192",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T01:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Detroit Pistons at Chicago Bulls",
+"verified": true
+},
 "https://jmp2.uk/stvp-USBA300031OT": {
 "base": "SportsGrid",
 "broadcast_match": "",
@@ -1521,6 +1470,87 @@
 "status": "in_progress",
 "stop": "2026-12-27T03:00:00+00:00",
 "title": "Washington Commanders vs. Minnesota Vikings NFL Football In-Game Live Gameday",
+"verified": true
+},
+"https://khala.futvivosk.com/global/disney1/index.m3u8?token=85175705aa9371dea369b40dede953a50b21e196-5d-1798369229-1798315229": {
+"base": "[Premier League] Coventry City vs Chelsea | Disney + (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Tele"
+],
+"confidence": 98,
+"event_id": "401878736",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T14:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Chelsea at Coventry City",
+"verified": true
+},
+"https://khala.futvivosk.com/global/espn/index.m3u8?token=1b33a35f9ca612924ecdc280d58a4d543f120cd5-ab-1798369229-1798315229": {
+"base": "[Premier League] Coventry City vs Chelsea | ESPN (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Tele"
+],
+"confidence": 98,
+"event_id": "401878736",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T14:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Chelsea at Coventry City",
+"verified": true
+},
+"https://khala.futvivosk.com/global/espnar/index.m3u8?token=5f32c0b73f2792ddeb44dc773fc6b7061b84d589-93-1798369230-1798315230": {
+"base": "[Premier League] Coventry City vs Chelsea | ESPN AR (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Tele"
+],
+"confidence": 98,
+"event_id": "401878736",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T14:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Chelsea at Coventry City",
+"verified": true
+},
+"https://khala.futvivosk.com/global/nba8/index.m3u8?token=57a96d46f643e8ab0811f9ab0dd89e8499800e51-49-1798378212-1798324212": {
+"base": "[NBA] Memphis Grizzlies vs Los Angeles Clippers | NBA League Pass 8 (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"DAZN MEM",
+"ClipperVision"
+],
+"confidence": 98,
+"event_id": "401910194",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T03:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Memphis Grizzlies at LA Clippers",
 "verified": true
 },
 "https://khala.futvivosk.com/global/nba8/index.m3u8?token=66396ca88472630f08123dc78e31ed3fb811c3cd-ae-1798358414-1798304414": {
@@ -1544,24 +1574,42 @@
 "title": "Memphis Grizzlies at LA Clippers",
 "verified": true
 },
+"https://khala.futvivosk.com/global/telemundo/index.m3u8?token=faafb7aec1aff26863eb7b6e7be6f1ec44b0c85d-83-1798369231-1798315231": {
+"base": "[Premier League] Coventry City vs Chelsea | Telemundo (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Tele"
+],
+"confidence": 98,
+"event_id": "401878736",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T14:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Chelsea at Coventry City",
+"verified": true
+},
 "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/02d6fc10-957c-4023-a1fd-29fd2ed1671f/master.m3u8": {
 "base": "[NBA Basketball] Orlando Magic vs Toronto Raptors 2 (FAWA)",
 "broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401910191",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Toronto Raptors at Orlando Magic",
-"verified": true
+"verified": false
 },
 "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/042cbce1-db63-43f8-891d-d98f97e9566b/master.m3u8": {
 "base": "[NHL Hockey] Minnesota Wild vs Winnipeg Jets (FAWA)",
@@ -1621,27 +1669,6 @@
 "title": "Vancouver Canucks at Calgary Flames",
 "verified": true
 },
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/33fba811-faa7-47ce-b909-d2c1b3568d38/master.m3u8": {
-"base": "[NHL Hockey] Florida Panthers vs Tampa Bay Lightning (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Scripps Sports",
-"The Spot - MTN"
-],
-"confidence": 98,
-"event_id": "401892994",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T23:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Tampa Bay Lightning at Florida Panthers",
-"verified": true
-},
 "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/38ae1306-ec98-4b39-bf19-6749201e1174/master.m3u8": {
 "base": "[NBA Basketball] Los Angeles Clippers vs Memphis Grizzlies 2 (FAWA)",
 "broadcast_match": "",
@@ -1661,46 +1688,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Memphis Grizzlies at LA Clippers",
-"verified": true
-},
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3e834011-871c-43fd-a566-53005d529781/master.m3u8": {
-"base": "[NBA Basketball] Brooklyn Nets vs New Orleans Pelicans 2 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910190",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T23:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "New Orleans Pelicans at Brooklyn Nets",
-"verified": false
-},
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/453c0529-b2a5-434c-b4b0-e3d4007330c9/master.m3u8": {
-"base": "[NBA Basketball] Dallas Mavericks vs Phoenix Suns 2 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA TV",
-"KFAA-TV",
-"MavsTV",
-"Suns Live",
-"Arizona's Family CBS5"
-],
-"confidence": 98,
-"event_id": "401910193",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-27T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Phoenix Suns at Dallas Mavericks",
 "verified": true
 },
 "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/6a083743-98e3-4025-b003-07ee78004999/master.m3u8": {
@@ -1807,67 +1794,6 @@
 "title": "Vegas Golden Knights at San Jose Sharks",
 "verified": true
 },
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9932c02d-2a45-4d4c-8a96-c0df550c996d/master.m3u8": {
-"base": "[NHL Hockey] Washington Capitals vs Columbus Blue Jackets (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"CBJNHL",
-"MNMT"
-],
-"confidence": 98,
-"event_id": "401892998",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-27T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Columbus Blue Jackets at Washington Capitals",
-"verified": true
-},
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b100aeed-9f43-4615-a07d-c03f9a8078d7/master.m3u8": {
-"base": "[NHL Hockey] Buffalo Sabres vs New Jersey Devils (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSG",
-"MSGB"
-],
-"confidence": 98,
-"event_id": "401892996",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "New Jersey Devils at Buffalo Sabres",
-"verified": true
-},
-"https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/dc16dd40-386b-48f0-a2ed-5d42321e41d0/master.m3u8": {
-"base": "[NBA Basketball] Chicago Bulls vs Detroit Pistons 2 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
-"confidence": 98,
-"event_id": "401910192",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-27T01:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Detroit Pistons at Chicago Bulls",
-"verified": true
-},
 "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/f555626f-5aae-426c-933c-0577bb8dabb7/master.m3u8": {
 "base": "[NHL Hockey] Nashville Predators vs Detroit Red Wings (FAWA)",
 "broadcast_match": "",
@@ -1892,23 +1818,19 @@
 "https://node-45c41db2.mlb9.com/6b30cc8e.247f15f3i5c3b601d.20ca6.18740657/free.live.sportsnet/master.m3u8": {
 "base": "[NHL] New Jersey Devils vs Buffalo Sabres (MP66)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSG",
-"MSGB"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401892996",
 "feed": true,
-"label": "Live: Hockey - NHL",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "New Jersey Devils at Buffalo Sabres",
-"verified": true
+"verified": false
 },
 "https://node-45c41db2.mlb9.com/6b30cc8e.c0e30a7ei5c3b601d.20ca8.ed40f38d/free.live.sportsnet/master.m3u8": {
 "base": "[NHL] Winnipeg Jets vs Minnesota Wild (MP66)",
@@ -2012,61 +1934,82 @@
 "title": "Detroit Red Wings at Nashville Predators",
 "verified": true
 },
-"https://node-59639d19.mlb9.com/6b30b776.9ce786b4i5c3b601d.20317.178533d4/free.live.nba/master.m3u8": {
-"base": "[NBA] New Orleans Pelicans vs Brooklyn Nets (MP66)",
+"https://node-64cdcce9.mlb9.com/6b30c585.89c67738i5c3b601d.20b34.5b18fba1/free.live.sportsnet/master.m3u8": {
+"base": "[NBA] Toronto Raptors vs Orlando Magic (MP66)",
 "broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 98,
-"event_id": "401910190",
+"event_id": "401910191",
 "feed": true,
 "label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-26T23:00:00+00:00",
+"start": "2026-12-27T00:00:00+00:00",
 "status": "completed",
 "stop": "",
-"title": "New Orleans Pelicans at Brooklyn Nets",
+"title": "Toronto Raptors at Orlando Magic",
 "verified": false
 },
-"https://node-64cdcce9.mlb9.com/6b30be7e.98c7f98ai5c3b601d.20b31.3f63b48a/free.live.sportsnet/master.m3u8": {
-"base": "[NHL] Tampa Bay Lightning vs Florida Panthers (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Scripps Sports",
-"The Spot - MTN"
-],
-"confidence": 98,
-"event_id": "401892994",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-26T23:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Tampa Bay Lightning at Florida Panthers",
-"verified": true
-},
-"https://node-64cdcce9.mlb9.com/6b30c585.89c67738i5c3b601d.20b34.5b18fba1/free.live.sportsnet/master.m3u8": {
-"base": "[NBA] Toronto Raptors vs Orlando Magic (MP66)",
+"https://node-8bba18be.mlb9.com/6b30d395.5a953259i5c3b601d.2032b.e52452a7/free.live.nba/master.m3u8": {
+"base": "[NBA] Detroit Pistons vs Chicago Bulls (MP66)",
 "broadcast_match": "",
 "broadcast_networks": [
 "NBA League Pass"
 ],
 "confidence": 98,
-"event_id": "401910191",
+"event_id": "401910192",
 "feed": true,
 "label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-27T00:00:00+00:00",
+"start": "2026-12-27T01:00:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "Toronto Raptors at Orlando Magic",
+"title": "Detroit Pistons at Chicago Bulls",
+"verified": true
+},
+"https://node-8bba18be.mlb9.com/6b30d395.ad40f096i5c3b601d.2033c.4e8834cf/free.live.nba/master.m3u8": {
+"base": "[NBA] Phoenix Suns vs Dallas Mavericks (MP66)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA TV",
+"KFAA-TV",
+"MavsTV",
+"Suns Live",
+"Arizona's Family CBS5"
+],
+"confidence": 98,
+"event_id": "401910193",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T01:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Phoenix Suns at Dallas Mavericks",
+"verified": true
+},
+"https://node-9b5feb01.mlb9.com/6b30d396.572d0fc5i5c3b601d.1f9da.54cb6152/free.live.nfl/master.m3u8": {
+"base": "[NFL] Washington Commanders vs Minnesota Vikings (MP66)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NFL Net"
+],
+"confidence": 98,
+"event_id": "401873147",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T01:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Washington Commanders at Minnesota Vikings",
 "verified": true
 },
 "https://osm.sr.roku.com/osm/v1/hls/master/eedc2f7b-7c59-4577-926e-098836e2d1b7/live.m3u8?jwt=eyJraWQiOiI4YTRmMGI0YiIsInR5cCI6IkpXVCIsImFsZyI6IkhTMjU2In0.eyJzdWIiOiI2YmM5ZWZhN2Q2YjEwZWQ5OThhMzIzN2Y3NGJjNWI3OSIsImF1ZCI6Im9zbS5zci5yb2t1LmNvbSIsImNvbnRlbnRJZCI6IjYyZjFjZDBkNGMzOTVhMmE4YWI3MmNmZjY4ODY2NmEwIiwiZXhwIjoxNzk4MzQzODk1LCJpYXQiOjE3OTgzMjIyOTUsInBsYXRmb3JtIjoid2ViIn0.LjxAnknkQ0i8ELUvNnm56o1dXHqHE44q9r03tWuBJGg&traceId=6bc9efa7d6b10ed998a3237f74bc5b79&cdn=gcp&ssai.ovp_mode=402&ssai.adslate=weather_slate_mode%3D1%26slate_mode%3D1%26coppa%3D0%26iab_content_cat%3D483%26slate_groups%3D%2A%26channelstore%3Dus%26shorts_slate_mode%3D0%26content_language%3Den%26provider_id%3Drokuavod%26platform%3Dweb%26weather_selection_id%3DAZZ543_Phoenix%26profile_id_enc%3DAAfDTCDv2E1KcodHBGcn8opUjxRHWszYt0bv7aIH17UYg3tDKzwOfx3M0r9oszPjkDY&ads.queryString=version%3D1.0%26inv_type%3Dsb%26sz%3D1920x1080%26ssai_req%3D0%26coppa%3D0%26min_ad_duration%3D0%26max_ad_duration%3D90000%26is_raf%3D1%26is_roku%3D1%26rdid%3DROKU_ADS_TRACKING_ID%26ottid%3DOTT_ADS_TRACKING_ID%26is_lat%3D1%26is_roku_lat%3D1%26idtype%3DOTT_ID_TYPE%26correlator%3DOTT_ADS_TIMESTAMP%26scor%3DOTT_ADS_TIMESTAMP%26pod_min%3D0%26pod_ads%3D5%26pod%3DPROG_POD1%26ppos%3DPOD_POSITION%26ad_vertical%3DOTT_AD_VERTICAL%26ad_roll%3DAD_ROLL%26genre%3Dsports%26length%3DROKU_ADS_CONTENT_LENGTH%26device%3DOTT_DEVICE_MODEL%26ai%3Dsports_grid%26channel_id%3DROKU_CHANNEL_ID%26ott_app_id%3DOTT_ADS_APP_ID%26roku_cust_param%3Ddevice_lang%253Den_US%2526unlocked%253D0%2526pageid%253DROKU_PAGE_ID%2526channelStore%253Dus%2526tags%253DROKU_CONTENT_TAGS%2526bmodel%253Dbm1%26platform%3Dweb%26studio_id%3Dsports_grid%26season_id%3DROKU_ADS_SEASON_ID%26content_rating%3DTVPG%26content_type%3Dlivefeed%26iab_content_cat%3D483%26tag_type%3DVAST%26rtid%3DmTZDXNB4deEK7dK56smvOlHHYoQZI0sbznUVBImoMc8%26is_pod%3D0%26family_directed%3DOTT_CONTENT_FAMILY_DIRECTED%26givn%3DROKU_ADS_GOOGLE_GIVN%26pod1a%3DPROG_POD1%26prog_id%3DPROG_ID%26prog_provid%3DPROG_PROV_ID%26prog_is_live%3DIS_LIVE_EVENT%26prog_bm%3DPROG_BM%26prog_type%3DPROG_TYPE%26content_language%3Den%26content_subtitle%3DROKU_CONTENT_SUBTITLE%26tamRequestId%3Df212fe44-2bb1-5f60-a749-a69b1cf37e40%26tamPolicyId%3D39%26nmafs%3D600%26abt%3DmidRoll%26aaa%3Dtrue%26roku_profile_id%3D7f7a0fc1-1f0d-40a8-a4d7-a1e935bf8df3%26ovp_mode%3D1": {
@@ -2088,25 +2031,66 @@
 "title": "Washington Commanders vs. Minnesota Vikings NFL Football In-Game Live Gameday",
 "verified": true
 },
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/149310": {
-"base": "NESN FHD",
+"https://pl.playlist6.space/playlist/63462/simplefuturetower92/caxi": {
+"base": "[HD] Calgary Flames vs Vancouver Canucks \u2014 9:00 PM CT Dec 26 (Source 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+"
+],
+"confidence": 98,
+"event_id": "401893002",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T03:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Vancouver Canucks at Calgary Flames",
+"verified": true
+},
+"https://pl.playlist6.space/playlist/63463/simplefuturetower92/caxi": {
+"base": "[HD] San Jose Sharks vs Vegas Golden Knights \u2014 9:00 PM CT Dec 26 (Source 2)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+",
-"MSGSN",
-"NESN"
+"NBC Sports BA",
+"Scripps Sports"
 ],
 "confidence": 98,
-"event_id": "401892995",
-"feed": false,
+"event_id": "401893004",
+"feed": true,
 "label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "NHL Hockey New York Islanders at Boston Bruins",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T02:30:00+00:00",
-"title": "NHL Hockey New York Islanders at Boston Bruins",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T03:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Vegas Golden Knights at San Jose Sharks",
+"verified": true
+},
+"https://pl.playlist6.space/playlist/63464/simplefuturetower92/caxi": {
+"base": "[HD] Los Angeles Kings vs Utah Mammoth \u2014 9:00 PM CT Dec 26 (Source 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"Utah 16",
+"Mammoth+",
+"ABTV"
+],
+"confidence": 98,
+"event_id": "401893003",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T03:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Utah Mammoth at Los Angeles Kings",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/2441": {
@@ -2210,63 +2194,6 @@
 "title": "Washington Commanders @ Minnesota Vikings",
 "verified": true
 },
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390456": {
-"base": "NFL: Bengals",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873145",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-26T21:30:00+00:00",
-"programme_title": "Cincinnati Bengals @ Indianapolis Colts",
-"start": "2026-12-26T21:30:00+00:00",
-"status": "completed",
-"stop": "2026-12-27T01:00:00+00:00",
-"title": "Cincinnati Bengals @ Indianapolis Colts",
-"verified": false
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/509725": {
-"base": "NHL Carolina Hurricanes",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"CARNHL",
-"WRAL-TV"
-],
-"confidence": 98,
-"event_id": "401892999",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "Pittsburgh Penguins at Carolina Hurricanes",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T02:30:00+00:00",
-"title": "Pittsburgh Penguins at Carolina Hurricanes",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/509731": {
-"base": "NHL Toronto Maple Leafs",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
-"confidence": 98,
-"event_id": "401892997",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "Toronto Maple Leafs at Montreal Canadiens",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T02:30:00+00:00",
-"title": "Toronto Maple Leafs at Montreal Canadiens",
-"verified": true
-},
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/663881": {
 "base": "Monumental Sports Network",
 "broadcast_match": "",
@@ -2307,90 +2234,6 @@
 "status": "upcoming",
 "stop": "2026-12-27T05:30:00+00:00",
 "title": "NHL Hockey Vegas Golden Knights at San Jose Sharks",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/70152": {
-"base": "SC | Myrtle Beach | NBC WMBF",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"CARNHL",
-"WRAL-TV"
-],
-"confidence": 98,
-"event_id": "401892999",
-"feed": false,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "NHL Hockey Pittsburgh Penguins at Carolina Hurricanes",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T02:30:00+00:00",
-"title": "NHL Hockey Pittsburgh Penguins at Carolina Hurricanes",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/706915": {
-"base": "MSGSN HD",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSGSN",
-"NESN"
-],
-"confidence": 98,
-"event_id": "401892995",
-"feed": false,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "NHL Hockey New York Islanders at Boston Bruins",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T02:30:00+00:00",
-"title": "NHL Hockey New York Islanders at Boston Bruins",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/723848": {
-"base": "NC | Kannapolis | WAXN",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"CARNHL",
-"WRAL-TV"
-],
-"confidence": 98,
-"event_id": "401892999",
-"feed": false,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "NHL Hockey Pittsburgh Penguins at Carolina Hurricanes",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T02:30:00+00:00",
-"title": "NHL Hockey Pittsburgh Penguins at Carolina Hurricanes",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/75355": {
-"base": "AL | Huntsville | NBC WAFF",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Scripps Sports",
-"DSN"
-],
-"confidence": 98,
-"event_id": "401893000",
-"feed": false,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "NHL Hockey Detroit Red Wings at Nashville Predators",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T02:30:00+00:00",
-"title": "NHL Hockey Detroit Red Wings at Nashville Predators",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89064": {
@@ -2513,25 +2356,6 @@
 "title": "Memphis Grizzlies @ LA Clippers",
 "verified": true
 },
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89080": {
-"base": "[NBA] ORLANDO MAGIC",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
-"confidence": 98,
-"event_id": "401910191",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "Toronto Raptors @ Orlando Magic",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T03:30:00+00:00",
-"title": "Toronto Raptors @ Orlando Magic",
-"verified": true
-},
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89082": {
 "base": "[NBA] PHOENIX SUNS",
 "broadcast_match": "",
@@ -2553,88 +2377,6 @@
 "status": "in_progress",
 "stop": "2026-12-27T04:30:00+00:00",
 "title": "Phoenix Suns @ Dallas Mavericks",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89086": {
-"base": "[NBA] TORONTO RAPTORS",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
-"confidence": 98,
-"event_id": "401910191",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "Toronto Raptors @ Orlando Magic",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T03:30:00+00:00",
-"title": "Toronto Raptors @ Orlando Magic",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89677": {
-"base": "NC | Wilmington | NBC WECT",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"CARNHL",
-"WRAL-TV"
-],
-"confidence": 98,
-"event_id": "401892999",
-"feed": false,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "NHL Hockey Pittsburgh Penguins at Carolina Hurricanes",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T02:30:00+00:00",
-"title": "NHL Hockey Pittsburgh Penguins at Carolina Hurricanes",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/149310": {
-"base": "NESN FHD",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSGSN",
-"NESN"
-],
-"confidence": 98,
-"event_id": "401892995",
-"feed": false,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "NHL Hockey New York Islanders at Boston Bruins",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T02:30:00+00:00",
-"title": "NHL Hockey New York Islanders at Boston Bruins",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/149311": {
-"base": "SportsNet Pittsburgh",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"CARNHL",
-"WRAL-TV"
-],
-"confidence": 98,
-"event_id": "401892999",
-"feed": false,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "NHL Hockey Pittsburgh Penguins at Carolina Hurricanes",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T02:30:00+00:00",
-"title": "NHL Hockey Pittsburgh Penguins at Carolina Hurricanes",
 "verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/2441": {
@@ -2853,65 +2595,6 @@
 "title": "Washington Commanders @ Minnesota Vikings",
 "verified": true
 },
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/390456": {
-"base": "NFL: Cincinnati Bengals",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401873145",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + guide",
-"programme_start": "2026-12-26T21:30:00+00:00",
-"programme_title": "Cincinnati Bengals @ Indianapolis Colts",
-"start": "2026-12-26T21:30:00+00:00",
-"status": "completed",
-"stop": "2026-12-27T01:00:00+00:00",
-"title": "Cincinnati Bengals @ Indianapolis Colts",
-"verified": false
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/401164": {
-"base": "SportsNet Pittsburgh SD",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"CARNHL",
-"WRAL-TV"
-],
-"confidence": 98,
-"event_id": "401892999",
-"feed": false,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "NHL Hockey Pittsburgh Penguins at Carolina Hurricanes",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T02:30:00+00:00",
-"title": "NHL Hockey Pittsburgh Penguins at Carolina Hurricanes",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/4435": {
-"base": "MSG",
-"broadcast_match": "MSG",
-"broadcast_networks": [
-"ESPN+",
-"MSG",
-"MSGB"
-],
-"confidence": 98,
-"event_id": "401892996",
-"feed": false,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "NHL Hockey New Jersey Devils at Buffalo Sabres",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T02:30:00+00:00",
-"title": "NHL Hockey New Jersey Devils at Buffalo Sabres",
-"verified": true
-},
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/509726": {
 "base": "NHL Washington Capitals",
 "broadcast_match": "",
@@ -2933,27 +2616,6 @@
 "title": "NHL Hockey Columbus Blue Jackets at Washington Capitals",
 "verified": true
 },
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/509727": {
-"base": "NHL Tampa Bay Lightning",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Scripps Sports",
-"The Spot - MTN"
-],
-"confidence": 98,
-"event_id": "401892994",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-26T23:00:00+00:00",
-"programme_title": "NHL Hockey Tampa Bay Lightning at Florida Panthers",
-"start": "2026-12-26T23:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T02:30:00+00:00",
-"title": "NHL Hockey Tampa Bay Lightning at Florida Panthers",
-"verified": true
-},
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/629721": {
 "base": "Sports Grid FHD",
 "broadcast_match": "",
@@ -2971,27 +2633,6 @@
 "status": "in_progress",
 "stop": "2026-12-27T03:00:00+00:00",
 "title": "Washington Commanders vs. Minnesota Vikings NFL Football In-Game Live Gameday",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/648959": {
-"base": "MSGSN 2 Zone 2 HD",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSGSN",
-"NESN"
-],
-"confidence": 98,
-"event_id": "401892995",
-"feed": false,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "NHL Hockey New York Islanders at Boston Bruins",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T02:30:00+00:00",
-"title": "NHL Hockey New York Islanders at Boston Bruins",
 "verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/663881": {
@@ -3034,48 +2675,6 @@
 "status": "upcoming",
 "stop": "2026-12-27T05:30:00+00:00",
 "title": "NHL Hockey Vegas Golden Knights at San Jose Sharks",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/70152": {
-"base": "SC | Myrtle Beach | NBC WMBF",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"CARNHL",
-"WRAL-TV"
-],
-"confidence": 98,
-"event_id": "401892999",
-"feed": false,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "NHL Hockey Pittsburgh Penguins at Carolina Hurricanes",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T02:30:00+00:00",
-"title": "NHL Hockey Pittsburgh Penguins at Carolina Hurricanes",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/75355": {
-"base": "AL | Huntsville | NBC WAFF",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Scripps Sports",
-"DSN"
-],
-"confidence": 98,
-"event_id": "401893000",
-"feed": false,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "NHL Hockey Detroit Red Wings at Nashville Predators",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T02:30:00+00:00",
-"title": "NHL Hockey Detroit Red Wings at Nashville Predators",
 "verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/803": {
@@ -3198,25 +2797,6 @@
 "title": "Memphis Grizzlies @ LA Clippers",
 "verified": true
 },
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89080": {
-"base": "NBA Orlando Magic",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
-"confidence": 98,
-"event_id": "401910191",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "Toronto Raptors @ Orlando Magic",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T03:30:00+00:00",
-"title": "Toronto Raptors @ Orlando Magic",
-"verified": true
-},
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89082": {
 "base": "NBA Phoenix Suns",
 "broadcast_match": "",
@@ -3238,46 +2818,6 @@
 "status": "in_progress",
 "stop": "2026-12-27T04:30:00+00:00",
 "title": "Phoenix Suns @ Dallas Mavericks",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89086": {
-"base": "NBA Toronto Raptors",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
-"confidence": 98,
-"event_id": "401910191",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "Toronto Raptors @ Orlando Magic",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T03:30:00+00:00",
-"title": "Toronto Raptors @ Orlando Magic",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89677": {
-"base": "NC | Wilmington | NBC WECT",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"CARNHL",
-"WRAL-TV"
-],
-"confidence": 98,
-"event_id": "401892999",
-"feed": false,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2026-12-27T00:00:00+00:00",
-"programme_title": "NHL Hockey Pittsburgh Penguins at Carolina Hurricanes",
-"start": "2026-12-27T00:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T02:30:00+00:00",
-"title": "NHL Hockey Pittsburgh Penguins at Carolina Hurricanes",
 "verified": true
 },
 "https://sportsgrid-plex.amagi.tv/playlist.m3u8": {

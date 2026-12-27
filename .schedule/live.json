@@ -1,6 +1,6 @@
 {
 "http://193.47.62.44/hls/JRRRAAAAQ.m3u8": {
-"base": "Santa Clara vs Estrela Estrela [10:30 AM CT]",
+"base": "[Portugal Primeira Liga] Santa Clara vs Estrela Estrela (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 98,
@@ -31,7 +31,7 @@
 "programme_start": "2026-12-27T16:20:00+00:00",
 "programme_title": "Premier League (T26/27): Manchester Utd. - Nottingham Forest",
 "start": "2026-12-27T16:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-27T18:25:00+00:00",
 "title": "Premier League (T26/27): Manchester Utd. - Nottingham Forest",
 "verified": true
@@ -51,7 +51,7 @@
 "programme_start": "2026-12-27T16:20:00+00:00",
 "programme_title": "Premier League (T26/27): Manchester Utd. - Nottingham Forest",
 "start": "2026-12-27T16:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-27T18:25:00+00:00",
 "title": "Premier League (T26/27): Manchester Utd. - Nottingham Forest",
 "verified": true
@@ -109,7 +109,7 @@
 "programme_start": "2026-12-27T16:20:00+00:00",
 "programme_title": "Premier League (T26/27): Manchester Utd. - Nottingham Forest",
 "start": "2026-12-27T16:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-27T18:25:00+00:00",
 "title": "Premier League (T26/27): Manchester Utd. - Nottingham Forest",
 "verified": true
@@ -974,7 +974,7 @@
 "programme_start": "2026-12-27T16:20:00+00:00",
 "programme_title": "Premier League (T26/27): Manchester Utd. - Nottingham Forest",
 "start": "2026-12-27T16:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2026-12-27T18:25:00+00:00",
 "title": "Premier League (T26/27): Manchester Utd. - Nottingham Forest",
 "verified": true
@@ -2254,23 +2254,6 @@
 "title": "San Francisco 49ers vs. Kansas City Chiefs NFL Football In-Game Live Gameday",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/63467/load-playlist": {
-"base": "[HD] Coventry City vs Chelsea \u2014 In Progress (Source 1)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401878736",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-27T14:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Chelsea at Coventry City",
-"verified": false
-},
 "https://chatgpt.hereisman.net/playlist/63471/load-playlist": {
 "base": "[HD] Pittsburgh Steelers vs Carolina Panthers \u2014 12:00 PM CT Dec 27 (Source 1)",
 "broadcast_match": "",
@@ -2328,7 +2311,7 @@
 "title": "Cleveland Browns at Baltimore Ravens",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/63477/load-playlist": {
+"https://chatgpt.hereisman.net/playlist/63478/load-playlist": {
 "base": "[HD] Miami Dolphins vs Los Angeles Chargers \u2014 12:00 PM CT Dec 27 (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -2404,6 +2387,25 @@
 "title": "San Francisco 49ers vs. Kansas City Chiefs NFL Football In-Game Live Gameday",
 "verified": true
 },
+"https://jmp2.uk/stvp-USBA300031OT": {
+"base": "SportsGrid",
+"broadcast_match": "",
+"broadcast_networks": [
+"CBS"
+],
+"confidence": 98,
+"event_id": "401873153",
+"feed": false,
+"label": "Live: Football - NFL",
+"method": "schedule + guide",
+"programme_start": "2026-12-27T21:30:00+00:00",
+"programme_title": "San Francisco 49ers vs. Kansas City Chiefs NFL Football In-Game Live Gameday",
+"start": "2026-12-27T21:25:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-28T01:00:00+00:00",
+"title": "San Francisco 49ers vs. Kansas City Chiefs NFL Football In-Game Live Gameday",
+"verified": true
+},
 "https://khala.futvivosk.com/global/canal5mx/index.m3u8?token=e1e4828f34295fc3af1e31d77e1c92638371cc0b-3c-1798425036-1798371036": {
 "base": "[NFL] San Francisco 49ers vs Kansas City Chiefs | Canal 5 MX (STRMXHD)",
 "broadcast_match": "",
@@ -2442,26 +2444,6 @@
 "title": "Carolina Panthers at Pittsburgh Steelers",
 "verified": true
 },
-"https://khala.futvivosk.com/global/disney3/index.m3u8?token=5b5afa7e8a22d57fb7dda67b53a552965264570e-dc-1798425052-1798371052": {
-"base": "[Premier League] Manchester United vs Nottingham Forest | Disney + (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"USA Net",
-"Tele"
-],
-"confidence": 98,
-"event_id": "401879195",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-27T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Nottingham Forest at Manchester United",
-"verified": true
-},
 "https://khala.futvivosk.com/global/disney4/index.m3u8?token=f7636be9f4add0474802658ed3663893734e0c15-e7-1798425055-1798371055": {
 "base": "[Premier League] Crystal Palace vs Arsenal | Disney + (STRMXHD)",
 "broadcast_match": "",
@@ -2480,26 +2462,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Arsenal at Crystal Palace",
-"verified": true
-},
-"https://khala.futvivosk.com/global/espn/index.m3u8?token=4bb356edf9a7a8571ed6633e1e5ff3a4ae9745ef-19-1798425053-1798371053": {
-"base": "[Premier League] Manchester United vs Nottingham Forest | ESPN (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"USA Net",
-"Tele"
-],
-"confidence": 98,
-"event_id": "401879195",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-27T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Nottingham Forest at Manchester United",
 "verified": true
 },
 "https://khala.futvivosk.com/global/espn/index.m3u8?token=66db1aff94a7652421f5bcf372204ad1d5a9418e-25-1798425056-1798371056": {
@@ -2635,26 +2597,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Arsenal at Crystal Palace",
-"verified": true
-},
-"https://khala.futvivosk.com/global/espnar/index.m3u8?token=b15f90d0f8b80d0ac010c01beb0f0a1cce9ad6e0-a5-1798425053-1798371053": {
-"base": "[Premier League] Manchester United vs Nottingham Forest | ESPN AR (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"USA Net",
-"Tele"
-],
-"confidence": 98,
-"event_id": "401879195",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-27T16:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Nottingham Forest at Manchester United",
 "verified": true
 },
 "https://khala.futvivosk.com/global/fox1ar/index.m3u8?token=dd95093834a22dc5dd42b5646158d1fa8fda4fc5-ba-1798425034-1798371034": {
@@ -3017,8 +2959,8 @@
 "title": "Arsenal at Crystal Palace",
 "verified": true
 },
-"https://khala.futvivosk.com/global/telemundo/index.m3u8?token=a66d182fa6013cd3002d2b61b534c6420db041bc-0e-1798425054-1798371054": {
-"base": "[Premier League] Manchester United vs Nottingham Forest | Telemundo (STRMXHD)",
+"https://live2.zktsva.app/live/126492.m3u8": {
+"base": "23:30 27/12 Manchester United vs Nottingham Forest (Ga Sieu Phe + Ga Sieu Quy) [HLS]",
 "broadcast_match": "",
 "broadcast_networks": [
 "USA Net",
@@ -3032,26 +2974,9 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-27T16:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Nottingham Forest at Manchester United",
-"verified": true
-},
-"https://pb-5pdyic0cu7tri.akamaized.net/NBA.m3u8": {
-"base": "The NBA Channel (1080p) [Geo-blocked]",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Basketball - NBA Cup",
-"method": "verified live guide",
-"programme_start": "2026-12-27T15:08:00+00:00",
-"programme_title": "Race for the Emirates NBA Cup",
-"start": "2026-12-27T15:08:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-27T16:03:00+00:00",
-"title": "Race for the Emirates NBA Cup",
 "verified": true
 },
 "https://pl.playlist6.space/playlist/63471/simplefuturetower92/caxi": {
@@ -3111,7 +3036,7 @@
 "title": "Cleveland Browns at Baltimore Ravens",
 "verified": true
 },
-"https://pl.playlist6.space/playlist/63477/simplefuturetower92/caxi": {
+"https://pl.playlist6.space/playlist/63478/simplefuturetower92/caxi": {
 "base": "[HD] Miami Dolphins vs Los Angeles Chargers \u2014 12:00 PM CT Dec 27 (Source 2)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -3187,6 +3112,27 @@
 "status": "upcoming",
 "stop": "2026-12-28T02:30:00+00:00",
 "title": "NHL Hockey Boston Bruins at New Jersey Devils",
+"verified": true
+},
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/3769": {
+"base": "NBC Sports Philadelphia",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"NBC Sports Phil",
+"CHSN"
+],
+"confidence": 98,
+"event_id": "401893005",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "2026-12-27T20:00:00+00:00",
+"programme_title": "NHL Hockey Philadelphia Flyers at Chicago Blackhawks",
+"start": "2026-12-27T20:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-27T22:30:00+00:00",
+"title": "NHL Hockey Philadelphia Flyers at Chicago Blackhawks",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/390429": {
@@ -3548,6 +3494,27 @@
 "status": "upcoming",
 "stop": "2026-12-28T00:30:00+00:00",
 "title": "Valley Suns vs. Capitanes de Ciudad de M\u00e9xico",
+"verified": true
+},
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/509714": {
+"base": "NHL Philadelphia Flyers",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"NBC Sports Phil",
+"CHSN"
+],
+"confidence": 98,
+"event_id": "401893005",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "2026-12-27T20:00:00+00:00",
+"programme_title": "Philadelphia Flyers at Chicago Blackhawks",
+"start": "2026-12-27T20:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-27T22:30:00+00:00",
+"title": "Philadelphia Flyers at Chicago Blackhawks",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/552925": {
@@ -4719,6 +4686,27 @@
 "title": "NHL Hockey New York Rangers at St. Louis Blues",
 "verified": true
 },
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/509714": {
+"base": "NHL Philadelphia Flyers",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"NBC Sports Phil",
+"CHSN"
+],
+"confidence": 98,
+"event_id": "401893005",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "2026-12-27T20:00:00+00:00",
+"programme_title": "NHL Hockey Philadelphia Flyers at Chicago Blackhawks",
+"start": "2026-12-27T20:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-27T23:30:00+00:00",
+"title": "NHL Hockey Philadelphia Flyers at Chicago Blackhawks",
+"verified": true
+},
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/552925": {
 "base": "Altitude Sports 2",
 "broadcast_match": "",
@@ -5288,6 +5276,26 @@
 "status": "upcoming",
 "stop": "2026-12-28T05:00:00+00:00",
 "title": "Minnesota Timberwolves @ Golden State Warriors",
+"verified": true
+},
+"https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558717_gqzm.m3u8?auth_key=1798390191-0-0-14ead0b31de757872c503febb2154875&token=b6c38ec54a50d6de&device=4&platform=rrty": {
+"base": "[English Premier League] Manchester United vs Nottingham Forest 2 (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Tele"
+],
+"confidence": 98,
+"event_id": "401879195",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-27T16:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Nottingham Forest at Manchester United",
 "verified": true
 },
 "https://sportsgrid-plex.amagi.tv/playlist.m3u8": {

@@ -1,38 +1,4 @@
 {
-"http://193.47.62.44/hls/DNNNAA.m3u8": {
-"base": "[Portugal Primeira Liga] FC Porto vs Nacional (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401885352",
-"feed": true,
-"label": "Live: Soccer - Primeira Liga",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-28T20:45:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "C.D. Nacional at FC Porto",
-"verified": true
-},
-"http://193.47.62.50/hls/cfff.m3u8": {
-"base": "Minnesota Wild vs Vegas Golden Knights [2:00 PM CT]",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401893012",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-28T19:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Vegas Golden Knights at Minnesota Wild",
-"verified": false
-},
 "http://193.47.62.59/hls/DNNN.m3u8": {
 "base": "[Portugal Primeira Liga] Gil Vicente vs Arouca (FAWA)",
 "broadcast_match": "",
@@ -1065,22 +1031,63 @@
 "title": "New York Giants vs. Detroit Lions NFL Football In-Game Live Monday Night Gameday",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/63537/load-playlist": {
-"base": "[NHL] Minnesota Wild vs Vegas Golden Knights (iSTRMEAST)",
+"https://chatgpt.hereisman.net/playlist/63545/load-playlist": {
+"base": "[NCAA Men] Longwood vs Lynchburg College Hornets (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"ESPN+"
+],
 "confidence": 98,
-"event_id": "401893012",
+"event_id": "401922053",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Basketball - College Basketball",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-28T19:00:00+00:00",
-"status": "completed",
+"start": "2026-12-28T22:00:00+00:00",
+"status": "in_progress",
 "stop": "",
-"title": "Vegas Golden Knights at Minnesota Wild",
-"verified": false
+"title": "Lynchburg Hornets at Longwood Lancers",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63551/load-playlist": {
+"base": "[HD] Duke Blue Devils vs Syracuse Orange \u2014 5:00 PM CT Dec 28 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ACC Network"
+],
+"confidence": 98,
+"event_id": "401918268",
+"feed": true,
+"label": "Live: Basketball - Women's College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-28T23:00:00+00:00",
+"status": "delayed",
+"stop": "",
+"title": "Syracuse Orange at Duke Blue Devils",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63553/load-playlist": {
+"base": "[HD] Detroit Lions vs New York Giants \u2014 7:15 PM CT Dec 28 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN",
+"ABC"
+],
+"confidence": 98,
+"event_id": "401873155",
+"feed": true,
+"label": "Live: Football - NFL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-29T01:15:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "New York Giants at Detroit Lions",
+"verified": true
 },
 "https://dbrb49pjoymg4.cloudfront.net/10001/99951586/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951586&ads.xumo_streamId=99951586&ads.channelId=99951586&ads.channelName=SportsGrid&ads.caid=SportsGrid&ads.csid=xumo_web_SportsGrid_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4520&ads.xumo_contentName=SportsGrid&ads.xumo_providerId=4520&ads.xumo_providerName=SportsGrid&ads.asnw=&ads.xumo_channelName=SportsGrid&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=7565de75-c8df-403b-95cf-996f76999680&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo": {
 "base": "SportsGrid",
@@ -1137,23 +1144,6 @@
 "verified": true
 },
 "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=kjs44EnVx2dHvyFEhsAg": {
-"base": "PGA TOUR",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-29T10:00:00+00:00",
-"programme_title": "Rafael Campos Secures an Emotional Win at the Butterfield Bermuda Championship",
-"start": "2026-12-29T10:00:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-29T11:00:00+00:00",
-"title": "Rafael Campos Secures an Emotional Win at the Butterfield Bermuda Championship",
-"verified": true
-},
-"https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=sa457hb-C-3fXqMGxjiB": {
 "base": "PGA TOUR",
 "broadcast_match": "",
 "broadcast_networks": [],
@@ -1510,39 +1500,25 @@
 "title": "Minnesota Timberwolves at Denver Nuggets",
 "verified": true
 },
-"https://live-ng.kinescopecdn.net/a4a26e48-dd35-4021-a572-1e8dd5c68669/master.m3u8": {
-"base": "[NHL Hockey] Minnesota Wild vs Vegas Golden Knights (FAWA)",
+"https://pl.playlist6.space/playlist/63553/simplefuturetower92/caxi": {
+"base": "[HD] Detroit Lions vs New York Giants \u2014 7:15 PM CT Dec 28 (Source 2)",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"ESPN",
+"ABC"
+],
 "confidence": 98,
-"event_id": "401893012",
+"event_id": "401873155",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Football - NFL",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-28T19:00:00+00:00",
-"status": "completed",
+"start": "2026-12-29T01:15:00+00:00",
+"status": "upcoming",
 "stop": "",
-"title": "Vegas Golden Knights at Minnesota Wild",
-"verified": false
-},
-"https://node-3e533f5f.mlb9.com/6b33293e.279e8066i5c3b601d.20ec6.b5743f5d/free.live.sportsnet/master.m3u8": {
-"base": "[NHL] Vegas Golden Knights vs Minnesota Wild (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401893012",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-28T19:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Vegas Golden Knights at Minnesota Wild",
-"verified": false
+"title": "New York Giants at Detroit Lions",
+"verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/21556": {
 "base": "FL | Miami | CW WSFL SD",

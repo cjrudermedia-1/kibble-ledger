@@ -20,6 +20,7 @@ on:
       - scripts/**
       - config/**
       - .github/workflows/sync.yml
+      - .github/actions/boomerang-guide/**
   workflow_dispatch:
     inputs:
       trigger:
@@ -73,6 +74,7 @@ jobs:
       matrix: ${{ steps.plan.outputs.matrix }}
       revision: ${{ steps.revision.outputs.sha }}
       mode: ${{ steps.gate.outputs.mode }}
+      recover_guide: ${{ steps.boomerang_health.outputs.needs_refresh }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -97,7 +99,7 @@ jobs:
         run: |
           set -euo pipefail
           if [ -z "$GH_TOKEN" ]; then
-            echo "::notice::Optional Boomerang guide-dispatch token is not configured; native guide scheduling remains active."
+            echo "::notice::Ledger will check the schedule independently in its read-only guide job."
             exit 0
           fi
           if ! runs=$(gh api "repos/$BOOMERANG_REPO/actions/workflows/build-epg.yml/runs?per_page=20"); then
@@ -281,12 +283,18 @@ jobs:
           key: ${{ steps.cache_key.outputs.key }}
           restore-keys: ledger-epg-v1-
 
+      - name: Independently refresh Boomerang Classic XMLTV
+        if: needs.fetch.outputs.recover_guide == 'true'
+        continue-on-error: true
+        timeout-minutes: 3
+        uses: ./.github/actions/boomerang-guide
       - name: Build or incrementally refresh guide
         id: build
         env:
           EPG_SOURCE_CACHE: work/epg-cache
           GUIDE_TRIGGER: ${{ github.event.inputs.trigger }}
         run: |
+          if [ -n "${BOOMERANG_RECOVERED_XML:-}" ]; then export GUIDE_TRIGGER=boomerang; fi
           python3 scripts/guide_sync.py --work work
           if [ -f work/guide-built ]; then echo "built=true" >> "$GITHUB_OUTPUT"; fi
 

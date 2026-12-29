@@ -1,0 +1,31 @@
+name: Verify Boomerang recovery
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/boomerang-check.yml
+      - .github/actions/boomerang-guide/**
+      - scripts/recover_boomerang.py
+      - scripts/boomerang_health.py
+      - scripts/test_boomerang_health.py
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Test channel recovery and XMLTV selection
+        env:
+          EVENTS_OFFLINE: "1"
+        run: |
+          python3 scripts/test_boomerang_health.py
+          python3 scripts/test_pipeline.py
+          python3 scripts/test_optimization.py
+      - uses: ./.github/actions/boomerang-guide
+      - name: Confirm validated guide is available to Ledger
+        run: test -s "$BOOMERANG_RECOVERED_XML"

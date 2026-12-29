@@ -51,6 +51,18 @@ def main():
             assert {e.url for e in run.parse(run.OUTPUT.read_text())}=={news}
             assert run.stage_publish(prep,results)==0
             assert {e.url for e in run.parse(run.OUTPUT.read_text())}=={direct,news}
+            # Ended broadcasts remain excluded on an inconclusive probe.
+            # The verified replacement must return with its stable channel ID.
+            key = guide.BOOMERANG_STREAM
+            prep["entries"].append([1, f'#EXTINF:-1 tvg-id="{guide.BOOMERANG_ID}" group-title="Kids",Boomerang Classic', key, []])
+            for verdict in (run.VOD, run.UNKNOWN, run.ALIVE):
+                assert run.stage_publish(prep,{**results,key:[verdict,"fixture"]})==0
+                classic = [e for e in run.parse(run.OUTPUT.read_text()) if e.url == key]
+                if verdict == run.ALIVE:
+                    assert len(classic)==1 and classic[0].attr("tvg-id")==run.stable_id(key)
+                    assert run.load_health()[key]["h"]=="P"
+                else:
+                    assert not classic and run.load_health()[key]["vod"]
             print("Direct stream, duplicate filtering, exclusions, guide generation, production candidate and stable ID integration passed.")
         finally:os.chdir(old)
 if __name__=="__main__":main()

@@ -1816,6 +1816,11 @@ def stage_publish(prep: dict, results: dict[str, list[str]]) -> int:
                 hist = rec.get("h", "")
                 was_good = is_good(hist)
                 verdict, reason = results.get(key, (None, ""))
+                # A finite previous broadcast says nothing about its newly
+                # verified live replacement. Only a real pass clears quarantine.
+                if rec.get("vod") and verdict == ALIVE and sync_policy.classic(key, item[1]):
+                    hist = ""
+                    rec.pop("why", None)
                 if key in throttles:
                     rec.update(sync_policy.throttle(rec,now_ts,key in previous_keys))
                 if verdict is not None:

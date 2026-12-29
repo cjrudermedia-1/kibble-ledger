@@ -1,0 +1,21 @@
+name: Independent Boomerang XMLTV
+description: Rebuild and validate current listings from the broadcaster's schedule
+runs:
+  using: composite
+  steps:
+      - name: Check out pinned Boomerang schedule parser
+        id: parser
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: cjrudermedia-1/boomerang-classic-epg
+          ref: 0315cb752f531500d75d052924731ca7ff12f569
+          path: boomerang-parser
+          persist-credentials: false
+      - name: Independently refresh Boomerang Classic XMLTV
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/boomerang"
+          "$RUNNER_TEMP/boomerang/bin/python" -m pip install --quiet requests beautifulsoup4
+          "$RUNNER_TEMP/boomerang/bin/python" scripts/recover_boomerang.py
+          echo "BOOMERANG_RECOVERED_XML=work/boomerang-recovered.xml" >> "$GITHUB_ENV"

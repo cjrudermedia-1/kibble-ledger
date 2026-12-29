@@ -8,8 +8,15 @@ def select_mode(timed,last_full,now):
     # Pushes, manual triggers and recovery always receive a comprehensive run.
     return "light" if timed and 0<=now-last_full<55*60 else "full"
 
+BOOMERANG_MASTER = "https://raw.githubusercontent.com/cjrudermedia-1/boomerang-classic-epg/main/live.m3u8"
+
+def classic(key,entry):
+    return (key==BOOMERANG_MASTER and entry is not None
+            and entry.attr("tvg-id")=="boomerang-classic-jpuffle5")
+
 def due(key,entry,record,published,mode,event,now):
-    if published or event:
+    # A rolling master can change broadcasts while the URL stays the same.
+    if published or event or classic(key,entry):
         # Priority coverage is deliberately not deferred by long dead-stream backoff.
         return now>=float(record.get("retry_at",0))
     if mode=="light":return False

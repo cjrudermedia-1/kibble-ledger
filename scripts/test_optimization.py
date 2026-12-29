@@ -171,6 +171,16 @@ def test_boomerang_recovery():
     oldmap={key:{"verified":False,"current_real_until":""}}
     assert guide_sync.expired_real_keys(prep,{key},oldmap,now)=={key}
     assert not guide.boomerang_classic(key,"Boomerang.us")
+    e = list(run.prep_entries(prep))[0][1]
+    h = {"vod":True,"h":"F","checked":1000}
+    for mode in ("light","full"):
+        assert sync_policy.due(key,e,h,False,mode,False,1200)
+        assert not sync_policy.due(key,e,dict(h,retry_at=1300),False,mode,False,1200)
+        assert not sync_policy.due(key+"x",e,h,False,mode,False,1200)
+        assert not sync_policy.due(key,run.Entry('#EXTINF:-1,Other',key),h,False,mode,False,1200)
+    assert guide_sync.scope(prep,{key:[run.ALIVE,"ok"]},set(),{key:h})=={key}
+    for verdict in (run.VOD,run.UNKNOWN,run.DEAD):
+        assert not guide_sync.scope(prep,{key:[verdict,"failed"]},set(),{key:h})
     assert guide_sync.event_refresh_keys(prep,{key},"boomerang")=={key}
     assert guide_sync.event_refresh_keys(prep,{key},"timer")==set()
     assert guide_sync.event_refresh_keys(prep,set(),"boomerang")==set()
@@ -186,6 +196,12 @@ def test_boomerang_recovery():
             p.write_bytes(b"new");return {"ETag":'"new"'}
         assert guide_cache.obtain(url,target,updated)["kind"]=="fresh"
         assert target.read_bytes()==b"new"
+        local=Path(temp)/"recovered.xml"
+        local.write_bytes(b"verified local")
+        with patch.dict(os.environ,{"BOOMERANG_RECOVERED_XML":str(local)}):
+            assert guide_cache.obtain(url,target,None)=="recovered"
+            assert target.read_bytes()==b"verified local"
+            assert guide_cache.paths(url)[0].read_bytes()==b"old"
 
 if __name__=="__main__":
     test_boomerang_recovery();test_expired_real_keys();test_prune();test_fuzzy();test_incremental();test_schedule();test_source_cache();test_scoped_build();test_execute_full_reuse_incremental()

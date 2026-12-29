@@ -50,6 +50,12 @@ def valid(blob,data,age):
     except (OSError,ValueError,TypeError,AttributeError):return False
 
 def obtain(url,dest,download):
+    if url == BOOMERANG_GUIDE and os.getenv("BOOMERANG_RECOVERED_XML"):
+        recovered = Path(os.environ["BOOMERANG_RECOVERED_XML"])
+        if recovered.is_file() and not recovered.is_symlink() and 0 < recovered.stat().st_size <= 2097152:
+            shutil.copyfile(recovered, dest)
+            # This file is not an HTTP response. Never cache it with upstream validators.
+            return "recovered"
     blob,record=paths(url)
     data=meta(record)
     fresh = 0 if url == BOOMERANG_GUIDE else FRESH

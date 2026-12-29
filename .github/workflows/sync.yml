@@ -84,6 +84,40 @@ jobs:
         id: revision
         run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
+      # Check the dedicated guide even when the playlist sync will be skipped.
+      - name: Check Boomerang guide heartbeat
+        id: boomerang_health
+        run: python3 scripts/boomerang_health.py
+
+      - name: Request guide-only recovery when stale
+        if: steps.boomerang_health.outputs.needs_refresh == 'true' && (github.event_name == 'schedule' || github.event.inputs.trigger == 'timer')
+        env:
+          GH_TOKEN: ${{ secrets.BOOMERANG_GUIDE_DISPATCH_TOKEN }}
+          BOOMERANG_REPO: cjrudermedia-1/boomerang-classic-epg
+        run: |
+          set -euo pipefail
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::notice::Optional Boomerang guide-dispatch token is not configured; native guide scheduling remains active."
+            exit 0
+          fi
+          if ! runs=$(gh api "repos/$BOOMERANG_REPO/actions/workflows/build-epg.yml/runs?per_page=20"); then
+            echo "::warning::Cannot inspect Boomerang workflow; deferring recovery."
+            exit 0
+          fi
+          active=$(jq '[.workflow_runs[] | select(.status != "completed")] | length' <<< "$runs")
+          last=$(jq -r '[.workflow_runs[].created_at] | max // empty' <<< "$runs")
+          if [ "$active" -ne 0 ]; then
+            echo "Boomerang workflow already active; recovery not duplicated."
+            exit 0
+          fi
+          if [ -n "$last" ] && [ $(( $(date +%s) - $(date -d "$last" +%s) )) -lt 900 ]; then
+            echo "Boomerang checked within 15 minutes; recovery deferred."
+            exit 0
+          fi
+          if ! gh workflow run build-epg.yml --repo "$BOOMERANG_REPO" --ref main -f guide_only=true; then
+            echo "::warning::Guide-only recovery dispatch failed; native scheduler remains active."
+          fi
+
       - name: Skip if a timed run just happened
         id: gate
         env:
@@ -122,6 +156,7 @@ jobs:
           python3 scripts/test_optimization.py
           python3 scripts/test_lineup_policy.py
           python3 scripts/test_watchdog.py
+          python3 scripts/test_boomerang_health.py
 
       - name: Fetch and merge sources
         id: plan

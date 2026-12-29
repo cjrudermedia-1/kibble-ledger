@@ -16,23 +16,6 @@
 "title": "NFL Race to the End Zone",
 "verified": true
 },
-"http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5de94dacb394a300099fa22a/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2ac630-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=6c2b7359-0375-4f34-996b-4fb9429ead78": {
-"base": "PGA Tour",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-29T15:00:00+00:00",
-"programme_title": "The Showdown at the Grant Thornton Invitational",
-"start": "2026-12-29T15:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-29T16:00:00+00:00",
-"title": "The Showdown at the Grant Thornton Invitational",
-"verified": true
-},
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/63a0e33a45264d000850ed7e/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c291880-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=38bc0031-c914-4d68-b55f-12d8ef870e44": {
 "base": "Golazo Network",
 "broadcast_match": "",
@@ -658,19 +641,23 @@
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40081.ts": {
 "base": "Los Angeles Lakers (PXM)\u24e7",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"NBC",
+"Spectrum Sports Net",
+"Spectrum Sports Net +"
+],
 "confidence": 98,
-"event_id": "401910206",
+"event_id": "401910219",
 "feed": true,
-"label": "Sports - Completed Events",
+"label": "Live: Basketball - NBA",
 "method": "schedule + guide",
-"programme_start": "2026-12-28T02:00:00+00:00",
-"programme_title": "Memphis Grizzlies @ Los Angeles Lakers",
-"start": "2026-12-28T02:00:00+00:00",
-"status": "completed",
-"stop": "2026-12-28T05:30:00+00:00",
-"title": "Memphis Grizzlies @ Los Angeles Lakers",
-"verified": false
+"programme_start": "2026-12-30T03:30:00+00:00",
+"programme_title": "Houston Rockets @ Los Angeles Lakers",
+"start": "2026-12-30T03:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-30T07:00:00+00:00",
+"title": "Houston Rockets @ Los Angeles Lakers",
+"verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40082.ts": {
 "base": "Los Angeles Clippers (PXM)\u24e7",
@@ -712,6 +699,27 @@
 "status": "upcoming",
 "stop": "2026-12-30T03:30:00+00:00",
 "title": "LA Clippers @ Indiana Pacers",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40084.ts": {
+"base": "Houston Rockets(PXM)\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC",
+"Spectrum Sports Net",
+"Spectrum Sports Net +"
+],
+"confidence": 98,
+"event_id": "401910219",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-30T03:30:00+00:00",
+"programme_title": "Houston Rockets @ Los Angeles Lakers",
+"start": "2026-12-30T03:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-30T07:00:00+00:00",
+"title": "Houston Rockets @ Los Angeles Lakers",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/40086.ts": {
@@ -1098,6 +1106,26 @@
 "title": "NHL Hockey Philadelphia Flyers at Seattle Kraken",
 "verified": true
 },
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/67006.ts": {
+"base": "Pittsburgh Penguins (PXM)\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"CARNHL"
+],
+"confidence": 98,
+"event_id": "401893023",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "2026-12-30T00:00:00+00:00",
+"programme_title": "NHL Hockey Carolina Hurricanes at Pittsburgh Penguins",
+"start": "2026-12-30T00:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-30T03:30:00+00:00",
+"title": "NHL Hockey Carolina Hurricanes at Pittsburgh Penguins",
+"verified": true
+},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/67007.ts": {
 "base": "San Jose Sharks (PXM)\u24e7",
 "broadcast_match": "",
@@ -1116,6 +1144,29 @@
 "status": "upcoming",
 "stop": "2026-12-30T04:30:00+00:00",
 "title": "NHL Hockey San Jose Sharks at Calgary Flames",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/67008.ts": {
+"base": "St. Louis Blues (PXM)\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"Blues App",
+"BN+",
+"Altitude Sports",
+"KTVD-TV (My20)"
+],
+"confidence": 98,
+"event_id": "401893026",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "2026-12-30T02:00:00+00:00",
+"programme_title": "NHL Hockey St. Louis Blues at Colorado Avalanche",
+"start": "2026-12-30T02:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-30T05:30:00+00:00",
+"title": "NHL Hockey St. Louis Blues at Colorado Avalanche",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/78546.ts": {
@@ -1679,6 +1730,27 @@
 "title": "Philadelphia 76ers at Sacramento Kings",
 "verified": true
 },
+"https://admin2.formaturamaxi.com.br/nba9.m3u8": {
+"base": "Houston Rockets vs Los Angeles Lakers - Dec 29 (9:30 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC",
+"Spectrum Sports Net",
+"Spectrum Sports Net +"
+],
+"confidence": 98,
+"event_id": "401910219",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-30T03:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Houston Rockets at Los Angeles Lakers",
+"verified": true
+},
 "https://admin2.formaturamaxi.com.br/nhl.m3u8": {
 "base": "Columbus Blue Jackets vs Montreal Canadiens - Dec 29 (6:00 PM CT)",
 "broadcast_match": "",
@@ -1877,23 +1949,6 @@
 "title": "Miami Heat vs. Dallas Mavericks NBA Basketball In-Game Live Gameday",
 "verified": true
 },
-"https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8": {
-"base": "PGA Tour",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-29T15:00:00+00:00",
-"programme_title": "The Showdown at the Grant Thornton Invitational",
-"start": "2026-12-29T15:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-29T16:00:00+00:00",
-"title": "The Showdown at the Grant Thornton Invitational",
-"verified": true
-},
 "https://dbrb49pjoymg4.cloudfront.net/10001/99951586/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951586&ads.xumo_streamId=99951586&ads.channelId=99951586&ads.channelName=SportsGrid&ads.caid=SportsGrid&ads.csid=xumo_web_SportsGrid_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4520&ads.xumo_contentName=SportsGrid&ads.xumo_providerId=4520&ads.xumo_providerName=SportsGrid&ads.asnw=&ads.xumo_channelName=SportsGrid&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=4720e7ed-7daa-4889-8f5d-ad30e7a60947&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo": {
 "base": "SportsGrid",
 "broadcast_match": "",
@@ -1928,74 +1983,6 @@
 "status": "upcoming",
 "stop": "2026-12-30T00:00:04+00:00",
 "title": "AHA Hockey: Yale vs Sacred Heart - Men's",
-"verified": true
-},
-"https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=dMKxgLfVDQWUDHrAVUpR": {
-"base": "PGA TOUR",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": true,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-29T15:00:00+00:00",
-"programme_title": "The Showdown at the Grant Thornton Invitational",
-"start": "2026-12-29T15:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-29T16:00:00+00:00",
-"title": "The Showdown at the Grant Thornton Invitational",
-"verified": true
-},
-"https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=UmQu4pz_DJ2jZ9ZCTxR_": {
-"base": "PGA TOUR",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-29T15:00:00+00:00",
-"programme_title": "The Showdown at the Grant Thornton Invitational",
-"start": "2026-12-29T15:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-29T16:00:00+00:00",
-"title": "The Showdown at the Grant Thornton Invitational",
-"verified": true
-},
-"https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=gsuwbNyTmnKHQ9z55Mr3": {
-"base": "PGA TOUR",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-29T15:00:00+00:00",
-"programme_title": "The Showdown at the Grant Thornton Invitational",
-"start": "2026-12-29T15:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-29T16:00:00+00:00",
-"title": "The Showdown at the Grant Thornton Invitational",
-"verified": true
-},
-"https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=BeiXnNR3VsuoycZx3fxw": {
-"base": "PGA TOUR",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2026-12-29T15:00:00+00:00",
-"programme_title": "The Showdown at the Grant Thornton Invitational",
-"start": "2026-12-29T15:00:00+00:00",
-"status": "in_progress",
-"stop": "2026-12-29T16:00:00+00:00",
-"title": "The Showdown at the Grant Thornton Invitational",
 "verified": true
 },
 "https://jmp2.uk/stvp-AT1700001Y3": {
@@ -2068,26 +2055,6 @@
 "confidence": 98,
 "event_id": "401879192",
 "feed": false,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + guide",
-"programme_start": "2026-12-29T19:24:30+00:00",
-"programme_title": "Matchday Live | Everton v Man City | Premier League",
-"start": "2026-12-29T20:15:00+00:00",
-"status": "upcoming",
-"stop": "2026-12-29T23:17:00+00:00",
-"title": "Matchday Live | Everton v Man City | Premier League",
-"verified": true
-},
-"https://jmp2.uk/stvp-FR17000038V": {
-"base": "Manchester City",
-"broadcast_match": "",
-"broadcast_networks": [
-"USA Net",
-"Universo"
-],
-"confidence": 98,
-"event_id": "401879192",
-"feed": true,
 "label": "Live: Soccer - Premier League",
 "method": "schedule + guide",
 "programme_start": "2026-12-29T19:24:30+00:00",
@@ -2757,6 +2724,90 @@
 "title": "Philadelphia 76ers at Sacramento Kings",
 "verified": true
 },
+"https://khala.futvivosk.com/global/nba9/index.m3u8?token=6f899dc1aa5cc1f1d07a15d33619e8ab66287dd0-e4-1798554615-1798500615": {
+"base": "[NBA] Houston Rockets vs Los Angeles Lakers | NBA League Pass 9 (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC",
+"Spectrum Sports Net",
+"Spectrum Sports Net +"
+],
+"confidence": 98,
+"event_id": "401910219",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-30T03:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Houston Rockets at Los Angeles Lakers",
+"verified": true
+},
+"https://khala.futvivosk.com/global/nba9/index.m3u8?token=77cfca43f0f0ca160f9fc56b116ae2d25e58c061-f9-1798594213-1798540213": {
+"base": "[NBA] Houston Rockets vs Los Angeles Lakers | NBA League Pass 9 (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC",
+"Spectrum Sports Net",
+"Spectrum Sports Net +"
+],
+"confidence": 98,
+"event_id": "401910219",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-30T03:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Houston Rockets at Los Angeles Lakers",
+"verified": true
+},
+"https://khala.futvivosk.com/global/tntsports/index.m3u8?token=277603bf93aa82498a113c4dd2564248bd451f62-c3-1798554614-1798500614": {
+"base": "[NBA] Houston Rockets vs Los Angeles Lakers | TNT Sports AR (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC",
+"Spectrum Sports Net",
+"Spectrum Sports Net +"
+],
+"confidence": 98,
+"event_id": "401910219",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-30T03:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Houston Rockets at Los Angeles Lakers",
+"verified": true
+},
+"https://khala.futvivosk.com/global/tntsports/index.m3u8?token=70cc3926ff187da66b7d094981baddbb7784fe37-2b-1798594212-1798540212": {
+"base": "[NBA] Houston Rockets vs Los Angeles Lakers | TNT Sports AR (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC",
+"Spectrum Sports Net",
+"Spectrum Sports Net +"
+],
+"confidence": 98,
+"event_id": "401910219",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-30T03:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Houston Rockets at Los Angeles Lakers",
+"verified": true
+},
 "https://khala.futvivosk.com/global/tntsports/index.m3u8?token=9480f99b08b8cee2eccb6d7dbfc43647132db188-08-1798554608-1798500608": {
 "base": "[NBA] Miami Heat vs Dallas Mavericks | TNT Sports AR (STRMXHD)",
 "broadcast_match": "",
@@ -2852,6 +2903,43 @@
 "status": "upcoming",
 "stop": "",
 "title": "Brighton & Hove Albion at Tottenham Hotspur",
+"verified": true
+},
+"https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs": {
+"base": "03:15 30/12 Everton vs Manchester City | Bong da | Premier League | BLV BLV Kho Coc | Main",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Universo"
+],
+"confidence": 98,
+"event_id": "401879192",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-29T20:15:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Manchester City at Everton",
+"verified": true
+},
+"https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615": {
+"base": "03:45 30/12 Benfica vs Sporting CP | Bong da | Primeira Liga | BLV BLV Kho Cay | Main",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401885350",
+"feed": true,
+"label": "Live: Soccer - Primeira Liga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-29T20:45:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Sporting CP at Benfica",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/2553": {
@@ -3270,6 +3358,27 @@
 "status": "upcoming",
 "stop": "2026-12-30T03:30:00+00:00",
 "title": "LA Clippers @ Indiana Pacers",
+"verified": true
+},
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89072": {
+"base": "[NBA] LOS ANGELES LAKERS",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC",
+"Spectrum Sports Net",
+"Spectrum Sports Net +"
+],
+"confidence": 98,
+"event_id": "401910219",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-30T03:30:00+00:00",
+"programme_title": "Houston Rockets @ Los Angeles Lakers",
+"start": "2026-12-30T03:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-30T07:00:00+00:00",
+"title": "Houston Rockets @ Los Angeles Lakers",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89073": {
@@ -4132,6 +4241,27 @@
 "title": "LA Clippers @ Indiana Pacers",
 "verified": true
 },
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89072": {
+"base": "NBA Los Angeles Lakers",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC",
+"Spectrum Sports Net",
+"Spectrum Sports Net +"
+],
+"confidence": 98,
+"event_id": "401910219",
+"feed": false,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "2026-12-30T03:30:00+00:00",
+"programme_title": "Houston Rockets @ Los Angeles Lakers",
+"start": "2026-12-30T03:30:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-30T07:00:00+00:00",
+"title": "Houston Rockets @ Los Angeles Lakers",
+"verified": true
+},
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/89073": {
 "base": "NBA Memphis Grizzlies",
 "broadcast_match": "",
@@ -4897,6 +5027,27 @@
 "title": "Next game: Miami Heat at Dallas Mavericks at 12/29/2026 7:00 PM CT",
 "verified": true
 },
+"https://vt-ip.vodep39240327.workers.dev/5063.ts": {
+"base": "NBA: HOUSTON ROCKETS 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC",
+"Spectrum Sports Net",
+"Spectrum Sports Net +"
+],
+"confidence": 98,
+"event_id": "401910219",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-30T03:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Houston Rockets at Los Angeles Lakers at 12/29/2026 9:30 PM CT",
+"verified": true
+},
 "https://vt-ip.vodep39240327.workers.dev/5064.ts": {
 "base": "NBA: INDIANA PACERS 4K",
 "broadcast_match": "",
@@ -4916,6 +5067,27 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: LA Clippers at Indiana Pacers at 12/29/2026 6:00 PM CT",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/5065.ts": {
+"base": "NBA: LOS ANGELES LAKERS 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC",
+"Spectrum Sports Net",
+"Spectrum Sports Net +"
+],
+"confidence": 98,
+"event_id": "401910219",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-30T03:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Houston Rockets at Los Angeles Lakers at 12/29/2026 9:30 PM CT",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/5067.ts": {

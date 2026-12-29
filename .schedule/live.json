@@ -1,11 +1,11 @@
 {
 "http://193.47.62.44/hls/Y999.m3u8": {
-"base": "Wrexham vs Blackburn Rovers [1:00 PM CT]",
+"base": "[English Championship] Wrexham vs Blackburn Rovers 1 (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 98,
 "event_id": "401879666",
-"feed": true,
+"feed": false,
 "label": "Live: Soccer - EFL Championship",
 "method": "schedule + event feed",
 "programme_start": "",
@@ -17,7 +17,7 @@
 "verified": true
 },
 "http://193.47.62.44/hls/Y999AA.m3u8": {
-"base": "Watford vs Wolves [2:45 PM CT]",
+"base": "[English Championship] Watford vs Wolves (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 98,
@@ -28,13 +28,13 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-29T19:45:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Wolverhampton Wanderers at Watford",
 "verified": true
 },
 "http://193.47.62.55/hls/L111.m3u8": {
-"base": "Derby County vs Sheffield United [2:45 PM CT]",
+"base": "[English Championship] Derby County vs Sheffield United (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 98,
@@ -45,13 +45,13 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-29T19:45:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Sheffield United at Derby County",
 "verified": true
 },
 "http://193.47.62.59/hls/B666.m3u8": {
-"base": "Bristol City vs Stoke City [2:45 PM CT]",
+"base": "[English Championship] Bristol City vs Stoke City (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 98,
@@ -62,13 +62,13 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-29T19:45:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Stoke City at Bristol City",
 "verified": true
 },
 "http://193.47.62.59/hls/B666A.m3u8": {
-"base": "Millwall vs Portsmouth [2:45 PM CT]",
+"base": "[English Championship] Millwall vs Portsmouth (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [],
 "confidence": 98,
@@ -79,7 +79,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-29T19:45:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Portsmouth at Millwall",
 "verified": true
@@ -176,6 +176,26 @@
 "status": "upcoming",
 "stop": "2026-12-29T22:25:00+00:00",
 "title": "Premier League (T26/27): Everton - Manchester City",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/1134.ts": {
+"base": "TSN 2\u24e7",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"CBJNHL"
+],
+"confidence": 98,
+"event_id": "401893019",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "2026-12-30T00:00:00+00:00",
+"programme_title": "NHL Hockey Columbus Blue Jackets at Montreal Canadiens",
+"start": "2026-12-30T00:00:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-30T02:30:00+00:00",
+"title": "NHL Hockey Columbus Blue Jackets at Montreal Canadiens",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/1137.ts": {
@@ -1280,6 +1300,26 @@
 "title": "NHL: Philadelphia Flyers at Seattle Kraken",
 "verified": true
 },
+"https://1.ftlly.com:443/espn/mono.m3u8?token=76a1d821d57d15b45dea28824b6a3ffc3263c730-cb-1798586107-1798568107": {
+"base": "[Premier League] Everton vs Manchester City | ESPN AR\u2503OP2 (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Universo"
+],
+"confidence": 98,
+"event_id": "401879192",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-29T20:15:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Manchester City at Everton",
+"verified": true
+},
 "https://10.ftlly.com:443/espn/mono.m3u8?token=ba9ae8c85dec9d08d4cab216c804c237fb0b706e-76-1798566306-1798548306": {
 "base": "[Premier League] Everton vs Manchester City | ESPN AR\u2503OP3 (TVF90)",
 "broadcast_match": "",
@@ -1320,23 +1360,61 @@
 "title": "Manchester City at Everton",
 "verified": true
 },
-"https://14.ftlly.com:443/espn2/mono.m3u8?token=e431171546d53ef497055a8633163f4ac90eec83-e9-1798566305-1798548305": {
-"base": "[Premier League] Tottenham Hotspur vs Brighton & Hove Albion | ESPN 2 | OP2 (TVF90)",
+"https://11.ftlly.com:443/espn/mono.m3u8?token=2b254fc405ac571628ca8df9c3f5f3134ac5e1fe-a8-1798586107-1798568107": {
+"base": "[Premier League] Everton vs Manchester City | ESPN AR\u2503OP3 (TVF90)",
 "broadcast_match": "",
 "broadcast_networks": [
-"Peacock"
+"USA Net",
+"Universo"
 ],
 "confidence": 98,
-"event_id": "401879186",
+"event_id": "401879192",
 "feed": true,
 "label": "Live: Soccer - Premier League",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-29T19:30:00+00:00",
+"start": "2026-12-29T20:15:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Brighton & Hove Albion at Tottenham Hotspur",
+"title": "Manchester City at Everton",
+"verified": true
+},
+"https://13.ftlly.com:443/espn/mono.m3u8?token=9d59bc0917295588ca48729d1035c1d90b5f5320-6c-1798586107-1798568107": {
+"base": "[Premier League] Everton vs Manchester City | ESPN (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Universo"
+],
+"confidence": 98,
+"event_id": "401879192",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-29T20:15:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Manchester City at Everton",
+"verified": true
+},
+"https://3.ftlly.com:443/dsports/mono.m3u8?token=c3859d16df28aa23fc8ccf0128e32f06b497abb6-28-1798586109-1798568109": {
+"base": "[Primeira Liga] Benfica vs Sporting CP | DSports | OP3 (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401885350",
+"feed": true,
+"label": "Live: Soccer - Primeira Liga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-29T20:45:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Sporting CP at Benfica",
 "verified": true
 },
 "https://3.ftlly.com:443/dsports/mono.m3u8?token=f75e0c38f1cff8beda686f1feab0270608b7114d-1b-1798566307-1798548307": {
@@ -1376,42 +1454,38 @@
 "title": "Manchester City at Everton",
 "verified": true
 },
-"https://4.ftlly.com:443/espn2/mono.m3u8?token=fa45e696a27aad9df7e881516cfb98beda707930-ce-1798566305-1798548305": {
-"base": "[Premier League] Tottenham Hotspur vs Brighton & Hove Albion | ESPN 2 (TVF90)",
+"https://4.ftlly.com:443/dsports/mono.m3u8?token=0f76b342b2f9a02262d4d074b719808143d7773a-86-1798586108-1798568108": {
+"base": "[Primeira Liga] Benfica vs Sporting CP | DSports (TVF90)",
 "broadcast_match": "",
-"broadcast_networks": [
-"Peacock"
-],
+"broadcast_networks": [],
 "confidence": 98,
-"event_id": "401879186",
+"event_id": "401885350",
 "feed": true,
-"label": "Live: Soccer - Premier League",
+"label": "Live: Soccer - Primeira Liga",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-29T19:30:00+00:00",
+"start": "2026-12-29T20:45:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Brighton & Hove Albion at Tottenham Hotspur",
+"title": "Sporting CP at Benfica",
 "verified": true
 },
-"https://5.ftlly.com:443/espn2/mono.m3u8?token=76ad6c0f93d2905bd6bb8b5ebe07a0a9802de2f6-e8-1798566305-1798548305": {
-"base": "[Premier League] Tottenham Hotspur vs Brighton & Hove Albion | ESPN 2 | HD (TVF90)",
+"https://5.ftlly.com:443/dsports/mono.m3u8?token=2807a4219f64c1d19e9e97ccaa261476be922c94-78-1798586108-1798568108": {
+"base": "[Primeira Liga] Benfica vs Sporting CP | DSports | OP2 (TVF90)",
 "broadcast_match": "",
-"broadcast_networks": [
-"Peacock"
-],
+"broadcast_networks": [],
 "confidence": 98,
-"event_id": "401879186",
+"event_id": "401885350",
 "feed": true,
-"label": "Live: Soccer - Premier League",
+"label": "Live: Soccer - Primeira Liga",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-29T19:30:00+00:00",
+"start": "2026-12-29T20:45:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Brighton & Hove Albion at Tottenham Hotspur",
+"title": "Sporting CP at Benfica",
 "verified": true
 },
 "https://6.ftlly.com:443/dsports/mono.m3u8?token=0c223f59ab446a5300b450d2d40da55b4a21e681-5e-1798566307-1798548307": {
@@ -1448,61 +1522,45 @@
 "title": "Sporting CP at Benfica",
 "verified": true
 },
-"https://8.ftlly.com:443/espn2/mono.m3u8?token=118c30967439636b6328ede0b1adad068536b1fc-13-1798566305-1798548305": {
-"base": "[Premier League] Tottenham Hotspur vs Brighton & Hove Albion | ESPN 2 | OP3 (TVF90)",
+"https://93.domhsd.com:443/tntar/mono.m3u8?token=67d3b5b0629b7100013c104f2f3aee25be359759-bc-1798584307-1798566307": {
+"base": "[NBA] Rockets vs Lakers 1 (STP)",
 "broadcast_match": "",
 "broadcast_networks": [
-"Peacock"
+"NBC",
+"Spectrum Sports Net",
+"Spectrum Sports Net +"
 ],
 "confidence": 98,
-"event_id": "401879186",
+"event_id": "401910219",
 "feed": true,
-"label": "Live: Soccer - Premier League",
+"label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-29T19:30:00+00:00",
+"start": "2026-12-30T03:30:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Brighton & Hove Albion at Tottenham Hotspur",
+"title": "Houston Rockets at Los Angeles Lakers",
 "verified": true
 },
-"https://99.envivos85x.beer:443/disney1/mono.m3u8?token=aedfd27cb48092db191f803768676c7fe30a9a1e-a4-1798580705-1798562705": {
-"base": "[Premier League] Hull City vs Leeds United 1 (STRM85X)",
+"https://93.domhsd.com:443/universo/mono.m3u8?token=5f99dadf5a7ca4f2c34a3025b37b5d0d179b8f54-74-1798584306-1798566306": {
+"base": "[Premier League] Everton vs Manchester City 2 (STP)",
 "broadcast_match": "",
 "broadcast_networks": [
-"Peacock"
+"USA Net",
+"Universo"
 ],
 "confidence": 98,
-"event_id": "401879190",
+"event_id": "401879192",
 "feed": true,
 "label": "Live: Soccer - Premier League",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-29T19:30:00+00:00",
+"start": "2026-12-29T20:15:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Leeds United at Hull City",
-"verified": true
-},
-"https://99.envivos85x.beer:443/disney2/mono.m3u8?token=53d0f8d27ef4f979cf1e740c6d2f4b33f1ddb372-47-1798580705-1798562705": {
-"base": "[Premier League] Tottenham Hotspur vs Brighton & Hove Albion 1 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Peacock"
-],
-"confidence": 98,
-"event_id": "401879186",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-29T19:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Brighton & Hove Albion at Tottenham Hotspur",
+"title": "Manchester City at Everton",
 "verified": true
 },
 "https://99.envivos85x.beer:443/disney3/mono.m3u8?token=f7c57bec891aeb848f466e4d4aab8a1afa952033-c1-1798580705-1798562705": {
@@ -1579,44 +1637,6 @@
 "title": "Manchester City at Everton",
 "verified": true
 },
-"https://99.envivos85x.beer:443/espn2/mono.m3u8?token=7a0ad459bd2f249da997ffac8bb69fc2e2bbce3a-d5-1798580705-1798562705": {
-"base": "[Premier League] Tottenham Hotspur vs Brighton & Hove Albion 4 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Peacock"
-],
-"confidence": 98,
-"event_id": "401879186",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-29T19:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Brighton & Hove Albion at Tottenham Hotspur",
-"verified": true
-},
-"https://99.envivos85x.beer:443/espn2ar/mono.m3u8?token=c91357c7e3a25bddca9a8d2cff49b1bbd192b7ea-c4-1798580705-1798562705": {
-"base": "[Premier League] Tottenham Hotspur vs Brighton & Hove Albion 3 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Peacock"
-],
-"confidence": 98,
-"event_id": "401879186",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-29T19:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Brighton & Hove Albion at Tottenham Hotspur",
-"verified": true
-},
 "https://99.envivos85x.beer:443/espnar/mono.m3u8?token=681a0bd26a15e9806c10bd04b9506537cad874f8-24-1798580705-1798562705": {
 "base": "[Premier League] Everton vs Manchester City 2 (STRM85X)",
 "broadcast_match": "",
@@ -1635,44 +1655,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Manchester City at Everton",
-"verified": true
-},
-"https://99.envivos85x.beer:443/foxone1/mono.m3u8?token=62bea503b1447f90dd974568d3980be85af86156-6d-1798580705-1798562705": {
-"base": "[Premier League] Hull City vs Leeds United 2 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Peacock"
-],
-"confidence": 98,
-"event_id": "401879190",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-29T19:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Leeds United at Hull City",
-"verified": true
-},
-"https://99.envivos85x.beer:443/foxone2/mono.m3u8?token=78bcd0540f8cfb125d1afc3fc062c259e8ef63dd-6d-1798580705-1798562705": {
-"base": "[Premier League] Tottenham Hotspur vs Brighton & Hove Albion 2 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Peacock"
-],
-"confidence": 98,
-"event_id": "401879186",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-29T19:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Brighton & Hove Albion at Tottenham Hotspur",
 "verified": true
 },
 "https://99.envivos85x.beer:443/ivc/mono.m3u8?token=4da72e6de49b647d2b94030bfde7a358e15975c6-96-1798580706-1798562706": {
@@ -1913,23 +1895,6 @@
 "title": "Sporting CP at Benfica",
 "verified": true
 },
-"https://admin2.formaturamaxi.com.br/burnley.m3u8": {
-"base": "Burnley vs Lincoln City - Dec 29 (1:45 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401879675",
-"feed": true,
-"label": "Live: Soccer - EFL Championship",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-29T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Lincoln City at Burnley",
-"verified": true
-},
 "https://admin2.formaturamaxi.com.br/cbssn.m3u8": {
 "base": "Birmingham City vs Cardiff City - Dec 29 (2:00 PM CT)",
 "broadcast_match": "",
@@ -1945,23 +1910,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Cardiff City at Birmingham City",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/middle.m3u8": {
-"base": "Middlesbrough vs Bolton Wanderers - Dec 29 (1:45 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401879673",
-"feed": true,
-"label": "Live: Soccer - EFL Championship",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-29T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Bolton Wanderers at Middlesbrough",
 "verified": true
 },
 "https://admin2.formaturamaxi.com.br/nba.m3u8": {
@@ -2272,23 +2220,6 @@
 "title": "Manchester City at Everton",
 "verified": true
 },
-"https://admin2.formaturamaxi.com.br/wolves.m3u8": {
-"base": "Watford vs Wolves - Dec 29 (1:45 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401879668",
-"feed": true,
-"label": "Live: Soccer - EFL Championship",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-29T19:45:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Wolverhampton Wanderers at Watford",
-"verified": true
-},
 "https://amg01438-amg01438c15-vizio-us-10864.playouts.now.amagi.tv/playlist.m3u8": {
 "base": "NBC (1080p)",
 "broadcast_match": "NBC",
@@ -2308,7 +2239,7 @@
 "title": "Miami Heat vs. Dallas Mavericks",
 "verified": true
 },
-"https://amgx0019-amagicontentplu-sportsgridnetwork-tcl-ideo-dpenc.amagi.tv/playlist/amgx0019-amagicontentplu-sportsgridnetwork-tcl-ideo/playlist.m3u8?ap=1&app_bundle=REPLACE_ME&app_name=REPLACE_ME&app_store_url=REPLACE_ME&brand_name=TCL&cb=1798507099&channel_name=SportsGrid&coppa=0&device%5Bdid%5D=REPLACE_ME&device%5Bdnt%5D=REPLACE_ME&device_make=REPLACE_ME&device_model=REPLACE_ME&gdpr=0&gdpr_consent=0&gender=REPLACE_ME&genre=REPLACE_ME&ic=IAB17&ifa_type=REPLACEME&mute=0&network_name=TCL&placement=1&schain=REPLACE_ME&skip=0&url=REPLACE_ME&us_privacy=1YN-": {
+"https://amgx0019-amagicontentplu-sportsgridnetwork-tcl-ideo-dpenc.amagi.tv/playlist/amgx0019-amagicontentplu-sportsgridnetwork-tcl-ideo/playlist.m3u8?ap=1&app_bundle=REPLACE_ME&app_name=REPLACE_ME&app_store_url=REPLACE_ME&brand_name=TCL&cb=1798552902&channel_name=SportsGrid&coppa=0&device%5Bdid%5D=REPLACE_ME&device%5Bdnt%5D=REPLACE_ME&device_make=REPLACE_ME&device_model=REPLACE_ME&gdpr=0&gdpr_consent=0&gender=REPLACE_ME&genre=REPLACE_ME&ic=IAB17&ifa_type=REPLACEME&mute=0&network_name=TCL&placement=1&schain=REPLACE_ME&skip=0&url=REPLACE_ME&us_privacy=1YN-": {
 "base": "SportsGrid",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -2327,61 +2258,148 @@
 "title": "Miami Heat vs. Dallas Mavericks NBA Basketball In-Game Live Gameday",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/63594/load-playlist": {
-"base": "[HD] Clemson Tigers vs Virginia Cavaliers \u2014 In Progress (Source 1)",
+"https://candyshop.st/live3/tv401885357/index.m3u8?st=l4fXMadiX5b-WgIMCGZDzg&e=1798579808": {
+"base": "[POR 1] FC Famalicao vs Casa Pia | English (STRMGATE)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN2"
-],
+"broadcast_networks": [],
 "confidence": 98,
-"event_id": "401918095",
+"event_id": "401885357",
 "feed": true,
-"label": "Live: Basketball - College Basketball",
+"label": "Live: Soccer - Primeira Liga",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-29T17:00:00+00:00",
+"start": "2026-12-29T18:45:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "Virginia Cavaliers at Clemson Tigers",
+"title": "FC Famalicao at Casa Pia",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/63595/load-playlist": {
-"base": "[HD] Ohio Bobcats vs Ohio Wesleyan Battling Bishops \u2014 In Progress (Source 1)",
+"https://chatgpt.hereisman.net/playlist/63599/load-playlist": {
+"base": "[HD] Bryant Bulldogs vs Harvard Crimson \u2014 1:00 PM CT Dec 29 (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
 "ESPN+"
 ],
 "confidence": 98,
-"event_id": "401929153",
+"event_id": "401920361",
 "feed": true,
-"label": "Live: Basketball - Women's College Basketball",
+"label": "Live: Basketball - College Basketball",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-29T17:00:00+00:00",
+"start": "2026-12-29T19:00:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "Ohio Wesleyan Battling Bishops at Ohio Bobcats",
+"title": "Harvard Crimson at Bryant Bulldogs",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/63596/load-playlist": {
-"base": "[HD] Illinois Fighting Illini vs Iowa Hawkeyes \u2014 12:00 PM CT Dec 29 (Source 1)",
+"https://chatgpt.hereisman.net/playlist/63601/load-playlist": {
+"base": "[HD] Wrexham vs Blackburn Rovers \u2014 In Progress (Source 1)",
 "broadcast_match": "",
-"broadcast_networks": [
-"NBCSN"
-],
+"broadcast_networks": [],
 "confidence": 98,
-"event_id": "401921856",
+"event_id": "401879666",
 "feed": true,
-"label": "Live: Basketball - Women's College Basketball",
+"label": "Live: Soccer - EFL Championship",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2026-12-29T18:00:00+00:00",
 "status": "in_progress",
 "stop": "",
-"title": "Iowa Hawkeyes at Illinois Fighting Illini",
+"title": "Blackburn Rovers at Wrexham",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63601/load-playlist-multi": {
+"base": "[Championship] Wrexham vs Blackburn Rovers (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401879666",
+"feed": false,
+"label": "Live: Soccer - EFL Championship",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-29T18:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Blackburn Rovers at Wrexham",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63602/load-playlist": {
+"base": "[HD] Hull City vs Leeds United \u2014 1:30 PM CT Dec 29 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Peacock"
+],
+"confidence": 98,
+"event_id": "401879190",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-29T19:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Leeds United at Hull City",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63603/load-playlist": {
+"base": "[HD] Tottenham Hotspur vs Brighton & Hove Albion \u2014 1:30 PM CT Dec 29 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Peacock"
+],
+"confidence": 98,
+"event_id": "401879186",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-29T19:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Brighton & Hove Albion at Tottenham Hotspur",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63605/load-playlist": {
+"base": "[HD] Burnley vs Lincoln City \u2014 1:45 PM CT Dec 29 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401879675",
+"feed": true,
+"label": "Live: Soccer - EFL Championship",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-29T19:45:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Lincoln City at Burnley",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63608/load-playlist": {
+"base": "[HD] Wisconsin Badgers vs USC Trojans \u2014 2:00 PM CT Dec 29 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Peacock"
+],
+"confidence": 98,
+"event_id": "401922062",
+"feed": true,
+"label": "Live: Basketball - Women's College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-29T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "USC Trojans at Wisconsin Badgers",
 "verified": true
 },
 "https://dbrb49pjoymg4.cloudfront.net/10001/99951586/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951586&ads.xumo_streamId=99951586&ads.channelId=99951586&ads.channelName=SportsGrid&ads.caid=SportsGrid&ads.csid=xumo_web_SportsGrid_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4520&ads.xumo_contentName=SportsGrid&ads.xumo_providerId=4520&ads.xumo_providerName=SportsGrid&ads.asnw=&ads.xumo_channelName=SportsGrid&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=4720e7ed-7daa-4889-8f5d-ad30e7a60947&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo": {
@@ -2418,6 +2436,23 @@
 "status": "upcoming",
 "stop": "2026-12-30T00:00:04+00:00",
 "title": "AHA Hockey: Yale vs Sacred Heart - Men's",
+"verified": true
+},
+"https://edge2.candyshop.st/live3/tv401879666/index.m3u8?st=iwCChhJO2bCvrE_aHWe2Lw&e=1798578006": {
+"base": "[ENG 2] Blackburn Rovers vs Wrexham | English (STRMGATE)",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401879666",
+"feed": true,
+"label": "Live: Soccer - EFL Championship",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-29T18:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Blackburn Rovers at Wrexham",
 "verified": true
 },
 "https://jmp2.uk/stvp-AT1700001Y3": {
@@ -2540,6 +2575,26 @@
 "title": "Matchday Live | Everton v Man City | Premier League",
 "verified": true
 },
+"https://jmp2.uk/stvp-IT1700003KT": {
+"base": "Manchester City",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Universo"
+],
+"confidence": 98,
+"event_id": "401879192",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + guide",
+"programme_start": "2026-12-29T19:24:30+00:00",
+"programme_title": "Matchday Live | Everton v Man City | Premier League",
+"start": "2026-12-29T20:15:00+00:00",
+"status": "upcoming",
+"stop": "2026-12-29T23:17:00+00:00",
+"title": "Matchday Live | Everton v Man City | Premier League",
+"verified": true
+},
 "https://jmp2.uk/stvp-USBA300031OT": {
 "base": "SportsGrid",
 "broadcast_match": "",
@@ -2559,45 +2614,7 @@
 "title": "Miami Heat vs. Dallas Mavericks NBA Basketball In-Game Live Gameday",
 "verified": true
 },
-"https://khala.futvivosk.com/global/disney2/index.m3u8?token=12df4f86d0169b256d477e43067fc2136a26229f-0e-1798594231-1798540231": {
-"base": "[Premier League] Hull City vs Leeds United | Disney + (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Peacock"
-],
-"confidence": 98,
-"event_id": "401879190",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-29T19:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Leeds United at Hull City",
-"verified": true
-},
-"https://khala.futvivosk.com/global/disney2/index.m3u8?token=392d50279f9042a02a9fbca26e2b221b5a5bd32e-ec-1798554630-1798500630": {
-"base": "[Premier League] Hull City vs Leeds United | Disney + (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Peacock"
-],
-"confidence": 98,
-"event_id": "401879190",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-29T19:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Leeds United at Hull City",
-"verified": true
-},
-"https://khala.futvivosk.com/global/disney3/index.m3u8?token=d1ee6662d89c04997bf4c6b1ae2ae76aec9652b1-45-1798594232-1798540232": {
+"https://khala.futvivosk.com/global/disney3/index.m3u8?token=631b2b73f35d589052d9657b9ce972d878e6dd55-c5-1798614032-1798560032": {
 "base": "[Premier League] Everton vs Manchester City | Disney + (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -2617,7 +2634,7 @@
 "title": "Manchester City at Everton",
 "verified": true
 },
-"https://khala.futvivosk.com/global/disney3/index.m3u8?token=d526803ac3d9db74f15de32aadd5495df2ad5fa5-fd-1798554630-1798500630": {
+"https://khala.futvivosk.com/global/disney3/index.m3u8?token=d1ee6662d89c04997bf4c6b1ae2ae76aec9652b1-45-1798594232-1798540232": {
 "base": "[Premier League] Everton vs Manchester City | Disney + (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -2654,7 +2671,7 @@
 "title": "Sporting CP at Benfica",
 "verified": true
 },
-"https://khala.futvivosk.com/global/dsportsar/index.m3u8?token=5f13d12cbf9395c2c937ad03e2cdb6a5bd70006f-9a-1798554647-1798500647": {
+"https://khala.futvivosk.com/global/dsportsar/index.m3u8?token=b454a0d42088beedfff240bbe20799e083236f2f-d6-1798614049-1798560049": {
 "base": "[Primeira Liga] Benfica vs Sporting CP | DSports AR (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [],
@@ -2688,7 +2705,7 @@
 "title": "Sporting CP at Benfica",
 "verified": true
 },
-"https://khala.futvivosk.com/global/dsportscl/index.m3u8?token=7c81af71bd446b2d2e880b2ec290b05a86a420ea-f8-1798554645-1798500645": {
+"https://khala.futvivosk.com/global/dsportscl/index.m3u8?token=f979a72b6b30a6cd2310ab689b4f8ab4bfb98c83-3e-1798614048-1798560048": {
 "base": "[Primeira Liga] Benfica vs Sporting CP | DSports CL (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [],
@@ -2705,7 +2722,7 @@
 "title": "Sporting CP at Benfica",
 "verified": true
 },
-"https://khala.futvivosk.com/global/dsportscol/index.m3u8?token=13428a5ba2236aab85282280b9c5b8800726b0a1-62-1798554646-1798500646": {
+"https://khala.futvivosk.com/global/dsportscol/index.m3u8?token=27389362a5322fb9c79bb173c6813b1154cd1d93-11-1798614048-1798560048": {
 "base": "[Primeira Liga] Benfica vs Sporting CP | DSports COL (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [],
@@ -2739,7 +2756,7 @@
 "title": "Sporting CP at Benfica",
 "verified": true
 },
-"https://khala.futvivosk.com/global/dsportspe/index.m3u8?token=574d92e378833fdd4712e037dd9b2cbf730e9125-f9-1798554644-1798500644": {
+"https://khala.futvivosk.com/global/dsportspe/index.m3u8?token=5ef90ca6fbdc96b21c1863445691ee2628a75904-b2-1798594247-1798540247": {
 "base": "[Primeira Liga] Benfica vs Sporting CP | DSports PE (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [],
@@ -2756,7 +2773,7 @@
 "title": "Sporting CP at Benfica",
 "verified": true
 },
-"https://khala.futvivosk.com/global/dsportspe/index.m3u8?token=5ef90ca6fbdc96b21c1863445691ee2628a75904-b2-1798594247-1798540247": {
+"https://khala.futvivosk.com/global/dsportspe/index.m3u8?token=714970d354a3cf2a039bc070239b8ead784c5802-dc-1798614047-1798560047": {
 "base": "[Primeira Liga] Benfica vs Sporting CP | DSports PE (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [],
@@ -2771,6 +2788,26 @@
 "status": "upcoming",
 "stop": "",
 "title": "Sporting CP at Benfica",
+"verified": true
+},
+"https://khala.futvivosk.com/global/espn/index.m3u8?token=94b98dec1fc7ec1dab8b081a3544a4d0d0f142a4-53-1798614033-1798560033": {
+"base": "[Premier League] Everton vs Manchester City | ESPN (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Universo"
+],
+"confidence": 98,
+"event_id": "401879192",
+"feed": true,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-29T20:15:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Manchester City at Everton",
 "verified": true
 },
 "https://khala.futvivosk.com/global/espn/index.m3u8?token=9a96802995458091e79649552e14fb9c00f0b770-8a-1798594233-1798540233": {
@@ -2793,27 +2830,7 @@
 "title": "Manchester City at Everton",
 "verified": true
 },
-"https://khala.futvivosk.com/global/espn/index.m3u8?token=a6d927bcd95bd72647ab71b9a95564c0b10e794e-47-1798554631-1798500631": {
-"base": "[Premier League] Everton vs Manchester City | ESPN (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"USA Net",
-"Universo"
-],
-"confidence": 98,
-"event_id": "401879192",
-"feed": true,
-"label": "Live: Soccer - Premier League",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-29T20:15:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Manchester City at Everton",
-"verified": true
-},
-"https://khala.futvivosk.com/global/espnar/index.m3u8?token=157b5abeeca4840ee7443baf45f41203efb7abd1-1d-1798554632-1798500632": {
+"https://khala.futvivosk.com/global/espnar/index.m3u8?token=4a6b2875e5d4d4594528672f809119c7d90b9512-e1-1798614034-1798560034": {
 "base": "[Premier League] Everton vs Manchester City | ESPN AR (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -2853,7 +2870,7 @@
 "title": "Manchester City at Everton",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba1/index.m3u8?token=7d9d9d0871a04f2255317fcb7334bf093541a062-ce-1798554606-1798500606": {
+"https://khala.futvivosk.com/global/nba1/index.m3u8?token=202e815b78a84d1b9ee938e29ce906709c675b93-0b-1798614006-1798560006": {
 "base": "[NBA] Chicago Bulls vs Atlanta Hawks | NBA League Pass 1 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -2891,7 +2908,7 @@
 "title": "Chicago Bulls at Atlanta Hawks",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba2/index.m3u8?token=572af05b881c6fa9424b5068da7d19e2a14eddf0-41-1798554607-1798500607": {
+"https://khala.futvivosk.com/global/nba2/index.m3u8?token=4b62c03f8769530d83f20edfabc9adb5cfad9227-b1-1798614007-1798560007": {
 "base": "[NBA] Orlando Magic vs Charlotte Hornets | NBA League Pass 2 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -2929,7 +2946,7 @@
 "title": "Orlando Magic at Charlotte Hornets",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba3/index.m3u8?token=9864ea6fdcf293a869477e4c62dd56e87bf23d4f-ea-1798554608-1798500608": {
+"https://khala.futvivosk.com/global/nba3/index.m3u8?token=25ccd16d3802ecb219acb37f2465659105864ef9-0d-1798614008-1798560008": {
 "base": "[NBA] Los Angeles Clippers vs Indiana Pacers | NBA League Pass 3 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -2971,7 +2988,7 @@
 "title": "LA Clippers at Indiana Pacers",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba4/index.m3u8?token=08df13b3c8c4581edbfb7261795761d184e54ba8-24-1798554609-1798500609": {
+"https://khala.futvivosk.com/global/nba4/index.m3u8?token=0ec3fc3c44fd82710a56f843263df88cff88b56c-90-1798614010-1798560010": {
 "base": "[NBA] Miami Heat vs Dallas Mavericks | NBA League Pass 4 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -3030,7 +3047,7 @@
 "title": "San Antonio Spurs at Memphis Grizzlies",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba5/index.m3u8?token=b5546b1c7de4275b0b76d6949cb10afc10e5c19b-8c-1798554610-1798500610": {
+"https://khala.futvivosk.com/global/nba5/index.m3u8?token=bc10d98bbac7b9333b7108850040f3bd80fbca27-31-1798614011-1798560011": {
 "base": "[NBA] San Antonio Spurs vs Memphis Grizzlies | NBA League Pass 5 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -3074,7 +3091,7 @@
 "title": "Milwaukee Bucks at Oklahoma City Thunder",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba6/index.m3u8?token=abc992ef67d93ee49a41e3670c80a78506c27bd5-f7-1798554611-1798500611": {
+"https://khala.futvivosk.com/global/nba6/index.m3u8?token=c35a1b65b79c59a9af6e7984bad34a0f6da550da-b0-1798614012-1798560012": {
 "base": "[NBA] Milwaukee Bucks vs Oklahoma City Thunder | NBA League Pass 6 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -3097,7 +3114,7 @@
 "title": "Milwaukee Bucks at Oklahoma City Thunder",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba7/index.m3u8?token=25bd26cbb3e86d2e9ba9ecb5e4e27e50f3bcf459-bc-1798554612-1798500612": {
+"https://khala.futvivosk.com/global/nba7/index.m3u8?token=b43db822cb64d7cfd18dbfcc0d2485fecff87fe0-ed-1798614012-1798560012": {
 "base": "[NBA] Brooklyn Nets vs Portland Trail Blazers | NBA League Pass 7 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -3141,25 +3158,6 @@
 "title": "Brooklyn Nets at Portland Trail Blazers",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba8/index.m3u8?token=95024dde53c5754174542d6f4be9396de1766247-d8-1798554613-1798500613": {
-"base": "[NBA] Philadelphia 76ers vs Sacramento Kings | NBA League Pass 8 (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass"
-],
-"confidence": 98,
-"event_id": "401910218",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2026-12-30T03:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Philadelphia 76ers at Sacramento Kings",
-"verified": true
-},
 "https://khala.futvivosk.com/global/nba8/index.m3u8?token=a36ffd9e052672c73e5364e023d9e6d0543711c8-53-1798594211-1798540211": {
 "base": "[NBA] Philadelphia 76ers vs Sacramento Kings | NBA League Pass 8 (STRMXHD)",
 "broadcast_match": "",
@@ -3179,25 +3177,23 @@
 "title": "Philadelphia 76ers at Sacramento Kings",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba9/index.m3u8?token=6f899dc1aa5cc1f1d07a15d33619e8ab66287dd0-e4-1798554615-1798500615": {
-"base": "[NBA] Houston Rockets vs Los Angeles Lakers | NBA League Pass 9 (STRMXHD)",
+"https://khala.futvivosk.com/global/nba8/index.m3u8?token=ab7e43f8f7de3addbfe3f88684daccebeb3751c0-73-1798614013-1798560013": {
+"base": "[NBA] Philadelphia 76ers vs Sacramento Kings | NBA League Pass 8 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
-"NBC",
-"Spectrum Sports Net",
-"Spectrum Sports Net +"
+"NBA League Pass"
 ],
 "confidence": 98,
-"event_id": "401910219",
+"event_id": "401910218",
 "feed": true,
 "label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-30T03:30:00+00:00",
+"start": "2026-12-30T03:00:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Houston Rockets at Los Angeles Lakers",
+"title": "Philadelphia 76ers at Sacramento Kings",
 "verified": true
 },
 "https://khala.futvivosk.com/global/nba9/index.m3u8?token=77cfca43f0f0ca160f9fc56b116ae2d25e58c061-f9-1798594213-1798540213": {
@@ -3221,8 +3217,8 @@
 "title": "Houston Rockets at Los Angeles Lakers",
 "verified": true
 },
-"https://khala.futvivosk.com/global/tntsports/index.m3u8?token=277603bf93aa82498a113c4dd2564248bd451f62-c3-1798554614-1798500614": {
-"base": "[NBA] Houston Rockets vs Los Angeles Lakers | TNT Sports AR (STRMXHD)",
+"https://khala.futvivosk.com/global/nba9/index.m3u8?token=e2fc08b0a0d275b7094fcbbcbd88b5e4f56396ee-b3-1798614015-1798560015": {
+"base": "[NBA] Houston Rockets vs Los Angeles Lakers | NBA League Pass 9 (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
 "NBC",
@@ -3240,6 +3236,25 @@
 "status": "upcoming",
 "stop": "",
 "title": "Houston Rockets at Los Angeles Lakers",
+"verified": true
+},
+"https://khala.futvivosk.com/global/tntsports/index.m3u8?token=29b9915adf4330167dd2c08d10cf094208e4db5f-70-1798614009-1798560009": {
+"base": "[NBA] Miami Heat vs Dallas Mavericks | TNT Sports AR (STRMXHD)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC"
+],
+"confidence": 98,
+"event_id": "401910214",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-30T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Miami Heat at Dallas Mavericks",
 "verified": true
 },
 "https://khala.futvivosk.com/global/tntsports/index.m3u8?token=70cc3926ff187da66b7d094981baddbb7784fe37-2b-1798594212-1798540212": {
@@ -3263,23 +3278,25 @@
 "title": "Houston Rockets at Los Angeles Lakers",
 "verified": true
 },
-"https://khala.futvivosk.com/global/tntsports/index.m3u8?token=9480f99b08b8cee2eccb6d7dbfc43647132db188-08-1798554608-1798500608": {
-"base": "[NBA] Miami Heat vs Dallas Mavericks | TNT Sports AR (STRMXHD)",
+"https://khala.futvivosk.com/global/tntsports/index.m3u8?token=a9c8260444d577b8bc63cb79453882cee9c59750-ff-1798614014-1798560014": {
+"base": "[NBA] Houston Rockets vs Los Angeles Lakers | TNT Sports AR (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
-"NBC"
+"NBC",
+"Spectrum Sports Net",
+"Spectrum Sports Net +"
 ],
 "confidence": 98,
-"event_id": "401910214",
+"event_id": "401910219",
 "feed": true,
 "label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-30T01:00:00+00:00",
+"start": "2026-12-30T03:30:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Miami Heat at Dallas Mavericks",
+"title": "Houston Rockets at Los Angeles Lakers",
 "verified": true
 },
 "https://khala.futvivosk.com/global/tntsports/index.m3u8?token=bb58ba7389a80729d506e04bb810443d77f03e90-3a-1798594207-1798540207": {
@@ -3301,7 +3318,7 @@
 "title": "Miami Heat at Dallas Mavericks",
 "verified": true
 },
-"https://khala.futvivosk.com/global/universo/index.m3u8?token=3588d59a12de5b3e7d8880d5d81d10c019c20379-b0-1798554633-1798500633": {
+"https://khala.futvivosk.com/global/universo/index.m3u8?token=86fb18457fe5cf87473037a59ead967789e56942-ea-1798614035-1798560035": {
 "base": "[Premier League] Everton vs Manchester City | Universo (STRMXHD)",
 "broadcast_match": "",
 "broadcast_networks": [
@@ -3341,23 +3358,161 @@
 "title": "Manchester City at Everton",
 "verified": true
 },
-"https://lilive1.eu.cc/hls/ch-2d06af826ea054603eb71fd9a6686b88.m3u8": {
-"base": "02:30 30/12 [ - ] Tottenham Hotspur vs Brighton Hove Albion [English Premier League] [HLS]",
+"https://khala.futvivosk.com:443/dsports/mono.m3u8?token=530358d2f9533246559de18d8d402d58e02bf512-2e-1798584306-1798566306": {
+"base": "[Primeira Liga] Benfica vs Sporting CP 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401885350",
+"feed": true,
+"label": "Live: Soccer - Primeira Liga",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-29T20:45:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Sporting CP at Benfica",
+"verified": true
+},
+"https://khala.futvivosk.com:443/espn/mono.m3u8?token=b194a059808379f5260ba34bfbbf298d042c3c86-cc-1798584305-1798566305": {
+"base": "[Premier League] Everton vs Manchester City 1 (STP)",
 "broadcast_match": "",
 "broadcast_networks": [
-"Peacock"
+"USA Net",
+"Universo"
 ],
 "confidence": 98,
-"event_id": "401879186",
+"event_id": "401879192",
 "feed": true,
 "label": "Live: Soccer - Premier League",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2026-12-29T19:30:00+00:00",
+"start": "2026-12-29T20:15:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Brighton & Hove Albion at Tottenham Hotspur",
+"title": "Manchester City at Everton",
+"verified": true
+},
+"https://khala.futvivosk.com:443/nba1/mono.m3u8?token=fa883166433ce3d2ec24964935f12f0c2f14faf7-36-1798584306-1798566306": {
+"base": "[NBA] Bulls vs Hawks 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910211",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-30T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Chicago Bulls at Atlanta Hawks",
+"verified": true
+},
+"https://khala.futvivosk.com:443/nba2/mono.m3u8?token=dc39ac5005b903f8d58deb13d04a2eae14682a65-37-1798584306-1798566306": {
+"base": "[NBA] Magic vs Hornets 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910212",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-30T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Orlando Magic at Charlotte Hornets",
+"verified": true
+},
+"https://khala.futvivosk.com:443/nba3/mono.m3u8?token=d0f45d08c3dff81c9764c474300618362a1144ae-bc-1798584306-1798566306": {
+"base": "[NBA] Clippers vs Pacers 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"ClipperVision",
+"DAZN IND"
+],
+"confidence": 98,
+"event_id": "401910213",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-30T00:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "LA Clippers at Indiana Pacers",
+"verified": true
+},
+"https://khala.futvivosk.com:443/nba4/mono.m3u8?token=56f9f22d6ffccae18f7da4f8b7ba4f4771c558f1-8-1798584307-1798566307": {
+"base": "[NBA] Bucks vs Thunder 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"MyMi",
+"Bucks App",
+"KSBI",
+"Thunder App"
+],
+"confidence": 98,
+"event_id": "401910216",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-30T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Milwaukee Bucks at Oklahoma City Thunder",
+"verified": true
+},
+"https://khala.futvivosk.com:443/nba6/mono.m3u8?token=96a421ef806bea79b33debfce65d6af6fcf3b04f-be-1798584307-1798566307": {
+"base": "[NBA] 76ers vs Kings 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass"
+],
+"confidence": 98,
+"event_id": "401910218",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-30T03:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Philadelphia 76ers at Sacramento Kings",
+"verified": true
+},
+"https://khala.futvivosk.com:443/tntsports/mono.m3u8?token=0921dbaa07944eb20354f45e12ccd268f764df1d-2a-1798584307-1798566307": {
+"base": "[NBA] Heat vs Mavericks 1 (STP)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBC"
+],
+"confidence": 98,
+"event_id": "401910214",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-30T01:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Miami Heat at Dallas Mavericks",
 "verified": true
 },
 "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs": {
@@ -3395,6 +3550,25 @@
 "status": "upcoming",
 "stop": "",
 "title": "Sporting CP at Benfica",
+"verified": true
+},
+"https://pl.playlist6.space/playlist/63608/simplefuturetower92/caxi": {
+"base": "[HD] Wisconsin Badgers vs USC Trojans \u2014 2:00 PM CT Dec 29 (Source 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Peacock"
+],
+"confidence": 98,
+"event_id": "401922062",
+"feed": true,
+"label": "Live: Basketball - Women's College Basketball",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2026-12-29T20:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "USC Trojans at Wisconsin Badgers",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/2553": {

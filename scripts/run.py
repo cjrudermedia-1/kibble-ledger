@@ -1677,7 +1677,7 @@ def stage_check(prep: dict, shard: int = 0, shards: int = 1) -> dict[str, list[s
             f"checked this run; they keep their last status")
         return {}
     random.shuffle(mine)  # spread hosts over time
-    # Preserve established playback coverage before testing new candidates.
+    # Check the rolling Classic master, then established playback before new candidates.
     # Within each tier the randomized order still spreads host requests.
     previous_keys={e.url.split("|",1)[0] for e in parse(OUTPUT.read_text(encoding="utf-8"))} if OUTPUT.exists() else set()
     previous_keys.update(prep.get("published_keys",[]))
@@ -1699,6 +1699,14 @@ def stage_check(prep: dict, shard: int = 0, shards: int = 1) -> dict[str, list[s
         if is_throttled(verdict, reason):
             throttled += 1  # record a cooldown, never a failed playback sample
         results[futures[fut].url.split("|", 1)[0]] = [verdict, input_safety.redacted(reason)]
+    # Prior VOD records hide later failures from the candidate's normal logs.
+    # Report this exact source even if it is still absent from the lineup.
+    for entry in mine:
+        key = entry.url.split("|", 1)[0]
+        if sync_policy.classic(key, entry):
+            verdict, detail = results.get(key, (UNKNOWN, "probe exceeded the shard time budget"))
+            log(f"Boomerang Classic live probe: {verdict} ({detail})")
+            break
     if throttled:
         log(f"shard {shard + 1}/{shards}: {throttled} streams answered 'too many requests'; "
             f"they keep their last status")

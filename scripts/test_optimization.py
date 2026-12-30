@@ -172,6 +172,10 @@ def test_boomerang_recovery():
     assert guide_sync.expired_real_keys(prep,{key},oldmap,now)=={key}
     assert not guide.boomerang_classic(key,"Boomerang.us")
     e = list(run.prep_entries(prep))[0][1]
+    other = run.Entry('#EXTINF:-1,Other', "https://example.invalid/other")
+    wrong = run.Entry('#EXTINF:-1,Wrong ID', key)
+    previous = {other.url}
+    assert list(sync_policy.fair_order([wrong,other,e],previous)) == [e,other,wrong]
     h = {"vod":True,"h":"F","checked":1000}
     for mode in ("light","full"):
         assert sync_policy.due(key,e,h,False,mode,False,1200)

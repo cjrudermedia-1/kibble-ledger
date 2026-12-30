@@ -46,7 +46,10 @@ def fair_order(entries,previous):
     buckets=defaultdict(deque)
     for entry in entries:
         url=entry.url.split("|",1)[0]
-        priority=(url not in previous,not entry.attr("group-title").startswith("Local Stations - "))
+        # A replacement broadcast reuses its URL. Probe it early even while
+        # its predecessor is quarantined, without changing eligibility or cooldowns.
+        priority=(not classic(url,entry),url not in previous,
+                  not entry.attr("group-title").startswith("Local Stations - "))
         buckets[(priority,host(url))].append(entry)
     for priority in sorted({k[0] for k in buckets}):
         queues=deque(q for (p,_),q in buckets.items() if p==priority)

@@ -13,6 +13,8 @@ import input_safety
 import guide_cache
 import tempfile
 import urllib.request
+import urllib.error
+from email.utils import format_datetime
 
 
 def main():
@@ -37,6 +39,27 @@ def main():
         assert watchdog.priority_quality(data, manifest)[0] == ["Fox"]
     with patch.dict(os.environ, {"GITHUB_REPOSITORY":"fixture/repo"}), patch.object(watchdog, "check_once", side_effect=watchdog.GuideQualityError("fixture")) as check, patch.object(watchdog.time,"sleep"):
         assert watchdog.main()==1 and check.call_count==1
+    def unavailable(retry=""):
+        return urllib.error.HTTPError("https://example.org", 503, "Backend.max_conn reached",
+                                     {"Retry-After":retry}, None)
+
+    with patch.object(watchdog.random, "uniform", return_value=2):
+        assert watchdog.retry_delay(unavailable("invalid"), 0) == 17
+        assert watchdog.retry_delay(unavailable("59"), 0) == 59
+        future = dt.datetime.now(dt.timezone.utc) + dt.timedelta(seconds=85)
+        assert 80 < watchdog.retry_delay(unavailable(format_datetime(future)), 1) <= 85
+        assert watchdog.retry_delay(ValueError("mismatch"), 2) is None
+        with patch.dict(os.environ, {"GITHUB_REPOSITORY":"fixture/repo"}), patch.object(
+                watchdog, "check_once", side_effect=[unavailable() for _ in range(4)]+[{}]
+        ) as check, patch.object(watchdog.time,"sleep") as sleep:
+            assert watchdog.main() == 0 and check.call_count == 5
+            assert [c.args[0] for c in sleep.call_args_list] == [17,32,62,92]
+        for failure, attempts in ((unavailable("3600"),1), (unavailable(),5), (ValueError("bad digest"),3)):
+            with patch.dict(os.environ, {"GITHUB_REPOSITORY":"fixture/repo"}), patch.object(
+                    watchdog, "check_once", side_effect=failure
+            ) as check, patch.object(watchdog.time,"sleep") as sleep:
+                assert watchdog.main() == 1 and check.call_count == attempts
+                assert sleep.call_count == attempts-1
     # The decoder must not emit a truncated URL, token or provider response.
     assert run.safe_decode_reason("prefix-secret-fragment. HTTP error 403 Forbidden") == "HTTP 403"
     assert run.safe_decode_reason("opaque-secret 429 Too Many Requests") == "HTTP 429"

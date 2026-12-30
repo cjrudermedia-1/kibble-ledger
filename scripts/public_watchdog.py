@@ -7,6 +7,9 @@ import sys
 import tempfile
 import time
 import urllib.request
+import urllib.error
+import random
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 import guide
@@ -14,7 +17,30 @@ import input_safety
 import validate_publication as vp
 
 MAX_SECONDS = 275
-MAX_ATTEMPTS = 3
+MAX_ATTEMPTS = 5
+
+
+def retry_delay(error, attempt):
+    """Return a wait in seconds, or None when another attempt is inappropriate."""
+    if isinstance(error, urllib.error.HTTPError):
+        transient = error.code in (408, 429, 500, 502, 503, 504)
+    else:
+        transient = isinstance(error, (urllib.error.URLError, TimeoutError, ConnectionError))
+    if not transient:
+        # Allow the usual three reads for propagation across publication URLs.
+        return 30 if attempt < 2 else None
+    delay = min(90, 15 * 2**attempt) + random.uniform(0, 5)
+    headers = getattr(error, "headers", None)
+    value = (headers.get("Retry-After") if headers else None) or ""
+    if value:
+        try:
+            if value.isascii() and value.isdecimal():
+                return max(delay, int(value) if len(value) <= 9 else MAX_SECONDS)
+            until = parsedate_to_datetime(value)
+            return max(delay, (until - dt.datetime.now(dt.timezone.utc)).total_seconds())
+        except (ValueError, TypeError, OverflowError):
+            pass
+    return delay
 
 
 class GuideQualityError(ValueError):
@@ -115,10 +141,13 @@ def main():
         except Exception as err:
             print(f"Public integrity attempt {i+1}/{MAX_ATTEMPTS}: {type(err).__name__}: {input_safety.redacted(err)}", file=sys.stderr)
             remaining = deadline-time.monotonic()
-            if i+1 < MAX_ATTEMPTS and remaining > 35:
-                time.sleep(30)
-            else:
+            delay = retry_delay(err, i)
+            if isinstance(err, urllib.error.HTTPError):
+                err.close()
+            if i+1 >= MAX_ATTEMPTS or delay is None or remaining <= delay + 20:
                 break
+            print(f"Retrying public verification in {delay:.1f}s.", file=sys.stderr)
+            time.sleep(delay)
     print("::error::Public playlist/guide availability, freshness or integrity check failed.")
     return 1
 

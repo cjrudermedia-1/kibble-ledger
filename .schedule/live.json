@@ -1,4 +1,23 @@
 {
+"http://193.47.62.50/hls/BSSSAAAAAQQ.m3u8": {
+"base": "Millwall vs Wolves [7:30 AM CT]",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401879660",
+"feed": true,
+"label": "Live: Soccer - EFL Championship",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2027-01-01T12:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Wolverhampton Wanderers at Millwall",
+"verified": true
+},
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5de94dacb394a300099fa22a/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2ac630-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=6c2b7359-0375-4f34-996b-4fb9429ead78": {
 "base": "PGA Tour",
 "broadcast_match": "",
@@ -124,22 +143,25 @@
 "title": "New York Knicks @ Utah Jazz",
 "verified": false
 },
-"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/66991.ts": {
-"base": "USA | NHL | Colorado Avalanche\u24e7",
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/66998.ts": {
+"base": "USA | NHL | Minnesota Wild\u24e7",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"MINNHL",
+"NHL Net"
+],
 "confidence": 98,
-"event_id": "401891812",
-"feed": true,
-"label": "Sports - Completed Events",
+"event_id": "401893046",
+"feed": false,
+"label": "Live: Hockey - NHL",
 "method": "schedule + guide",
-"programme_start": "2026-12-31T23:00:00+00:00",
-"programme_title": "NHL Hockey Colorado Avalanche at Utah Mammoth",
-"start": "2026-12-31T23:00:00+00:00",
-"status": "completed",
-"stop": "2027-01-01T02:30:00+00:00",
-"title": "NHL Hockey Colorado Avalanche at Utah Mammoth",
-"verified": false
+"programme_start": "2027-01-01T23:00:00+00:00",
+"programme_title": "Minnesota Wild at Pittsburgh Penguins",
+"start": "2027-01-01T23:00:00+00:00",
+"status": "upcoming",
+"stop": "2027-01-02T01:30:00+00:00",
+"title": "Minnesota Wild at Pittsburgh Penguins",
+"verified": true
 },
 "https://admin.formaturamaxi.com.br/nba.m3u8": {
 "base": "San Antonio Spurs vs Washington Wizards - Jan 01 (4:00 PM CT) (Stream 2)",
@@ -162,6 +184,45 @@
 "title": "San Antonio Spurs at Washington Wizards",
 "verified": true
 },
+"https://admin.formaturamaxi.com.br/nhl.m3u8": {
+"base": "Florida Panthers vs Nashville Predators - Jan 01 (1:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"ESPN+",
+"Scripps Sports"
+],
+"confidence": 98,
+"event_id": "401893042",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2027-01-01T19:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Florida Panthers at Nashville Predators",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/birm.m3u8": {
+"base": "Birmingham City vs Portsmouth - Jan 01 (9:00 AM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"Paramount+"
+],
+"confidence": 98,
+"event_id": "401879665",
+"feed": true,
+"label": "Live: Soccer - EFL Championship",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2027-01-01T15:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Portsmouth at Birmingham City",
+"verified": true
+},
 "https://admin2.formaturamaxi.com.br/cbssn.m3u8": {
 "base": "Millwall vs Wolves - Jan 01 (6:30 AM CT)",
 "broadcast_match": "",
@@ -181,31 +242,14 @@
 "title": "Wolverhampton Wanderers at Millwall",
 "verified": true
 },
-"https://admin2.formaturamaxi.com.br/celtic.m3u8": {
-"base": "Norwich City vs Lincoln City - Jan 01 (9:00 AM CT)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401879659",
-"feed": true,
-"label": "Live: Soccer - EFL Championship",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-01T15:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Lincoln City at Norwich City",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/foot.m3u8": {
-"base": "Birmingham City vs Portsmouth - Jan 01 (9:00 AM CT)",
+"https://admin2.formaturamaxi.com.br/middle.m3u8": {
+"base": "Middlesbrough vs Preston North End - Jan 01 (9:00 AM CT)",
 "broadcast_match": "",
 "broadcast_networks": [
 "Paramount+"
 ],
 "confidence": 98,
-"event_id": "401879665",
+"event_id": "401879661",
 "feed": true,
 "label": "Live: Soccer - EFL Championship",
 "method": "schedule + event feed",
@@ -214,26 +258,7 @@
 "start": "2027-01-01T15:00:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Portsmouth at Birmingham City",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/liverpool.m3u8": {
-"base": "Wrexham vs Bolton Wanderers - Jan 01 (9:00 AM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401880564",
-"feed": true,
-"label": "Live: Soccer - EFL Championship",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-01T15:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Bolton Wanderers at Wrexham",
+"title": "Preston North End at Middlesbrough",
 "verified": true
 },
 "https://admin2.formaturamaxi.com.br/nba.m3u8": {
@@ -255,26 +280,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "San Antonio Spurs at Washington Wizards",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/nhl.m3u8": {
-"base": "Florida Panthers vs Nashville Predators - Jan 01 (1:00 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"Scripps Sports"
-],
-"confidence": 98,
-"event_id": "401893042",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-01T19:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Florida Panthers at Nashville Predators",
 "verified": true
 },
 "https://admin2.formaturamaxi.com.br/nhl2.m3u8": {
@@ -342,8 +347,45 @@
 "title": "Philadelphia Flyers at San Jose Sharks",
 "verified": true
 },
-"https://admin2.formaturamaxi.com.br/now.m3u8": {
-"base": "Wrexham vs Bolton Wanderers - Jan 01 (9:00 AM CT) (Stream 2)",
+"https://admin2.formaturamaxi.com.br/nhl5.m3u8": {
+"base": "Minnesota Wild vs Pittsburgh Penguins - Jan 01 (5:00 PM CT)",
+"broadcast_match": "",
+"broadcast_networks": [
+"MINNHL",
+"NHL Net"
+],
+"confidence": 98,
+"event_id": "401893046",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2027-01-01T23:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Minnesota Wild at Pittsburgh Penguins",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/norwich.m3u8": {
+"base": "Norwich City vs Lincoln City - Jan 01 (9:00 AM CT)",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401879659",
+"feed": true,
+"label": "Live: Soccer - EFL Championship",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2027-01-01T15:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Lincoln City at Norwich City",
+"verified": true
+},
+"https://admin2.formaturamaxi.com.br/wrexham.m3u8": {
+"base": "Wrexham vs Bolton Wanderers - Jan 01 (9:00 AM CT)",
 "broadcast_match": "",
 "broadcast_networks": [
 "Paramount+"
@@ -359,63 +401,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Bolton Wanderers at Wrexham",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/prem.m3u8": {
-"base": "Middlesbrough vs Preston North End - Jan 01 (9:00 AM CT) (Stream 2)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401879661",
-"feed": true,
-"label": "Live: Soccer - EFL Championship",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-01T15:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Preston North End at Middlesbrough",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/sky2.m3u8": {
-"base": "Birmingham City vs Portsmouth - Jan 01 (9:00 AM CT) (Stream 2)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401879665",
-"feed": true,
-"label": "Live: Soccer - EFL Championship",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-01T15:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Portsmouth at Birmingham City",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/usa.m3u8": {
-"base": "Middlesbrough vs Preston North End - Jan 01 (9:00 AM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"Paramount+"
-],
-"confidence": 98,
-"event_id": "401879661",
-"feed": true,
-"label": "Live: Soccer - EFL Championship",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-01T15:00:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Preston North End at Middlesbrough",
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/63817/load-playlist": {
@@ -503,23 +488,6 @@
 "title": "The Showdown at the Grant Thornton Invitational",
 "verified": true
 },
-"https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=Dqib8yyYEuQryvzzvjDX": {
-"base": "PGA TOUR",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2027-01-01T15:00:00+00:00",
-"programme_title": "The Showdown at the Grant Thornton Invitational",
-"start": "2027-01-01T15:00:00+00:00",
-"status": "upcoming",
-"stop": "2027-01-01T16:00:00+00:00",
-"title": "The Showdown at the Grant Thornton Invitational",
-"verified": true
-},
 "https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=B_JtUyPPsjzuPTYmUWbP": {
 "base": "PGA TOUR",
 "broadcast_match": "",
@@ -527,23 +495,6 @@
 "confidence": 95,
 "event_id": "",
 "feed": false,
-"label": "Live: Golf - PGA Tour",
-"method": "verified live guide",
-"programme_start": "2027-01-01T15:00:00+00:00",
-"programme_title": "The Showdown at the Grant Thornton Invitational",
-"start": "2027-01-01T15:00:00+00:00",
-"status": "upcoming",
-"stop": "2027-01-01T16:00:00+00:00",
-"title": "The Showdown at the Grant Thornton Invitational",
-"verified": true
-},
-"https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-68017ed20268b77d02a5f4bd.m3u8?X-Plex-Token=YPwCcyb6At81TMWsgmEX": {
-"base": "PGA TOUR",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 95,
-"event_id": "",
-"feed": true,
 "label": "Live: Golf - PGA Tour",
 "method": "verified live guide",
 "programme_start": "2027-01-01T15:00:00+00:00",
@@ -627,6 +578,26 @@
 "status": "upcoming",
 "stop": "2027-01-01T21:30:00+00:00",
 "title": "NHL Hockey Florida Panthers at Nashville Predators",
+"verified": true
+},
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/3672": {
+"base": "NHL Network HD",
+"broadcast_match": "",
+"broadcast_networks": [
+"MINNHL",
+"NHL Net"
+],
+"confidence": 98,
+"event_id": "401893046",
+"feed": false,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "2027-01-01T23:00:00+00:00",
+"programme_title": "NHL Hockey Minnesota Wild at Pittsburgh Penguins",
+"start": "2027-01-01T23:00:00+00:00",
+"status": "upcoming",
+"stop": "2027-01-02T02:00:00+00:00",
+"title": "NHL Hockey Minnesota Wild at Pittsburgh Penguins",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/3769": {
@@ -897,6 +868,26 @@
 "title": "NHL Hockey Boston Bruins at Chicago Blackhawks",
 "verified": true
 },
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/3672": {
+"base": "USA NHL Network UHD",
+"broadcast_match": "",
+"broadcast_networks": [
+"MINNHL",
+"NHL Net"
+],
+"confidence": 98,
+"event_id": "401893046",
+"feed": false,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "2027-01-01T23:00:00+00:00",
+"programme_title": "NHL Hockey Minnesota Wild at Pittsburgh Penguins",
+"start": "2027-01-01T23:00:00+00:00",
+"status": "upcoming",
+"stop": "2027-01-02T02:00:00+00:00",
+"title": "NHL Hockey Minnesota Wild at Pittsburgh Penguins",
+"verified": true
+},
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/3769": {
 "base": "USA NBC Sports Philadelphia",
 "broadcast_match": "",
@@ -937,6 +928,26 @@
 "status": "upcoming",
 "stop": "2027-01-01T23:30:00+00:00",
 "title": "NHL Hockey Philadelphia Flyers at San Jose Sharks",
+"verified": true
+},
+"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/401164": {
+"base": "US | SportsNet Pittsburgh SD",
+"broadcast_match": "",
+"broadcast_networks": [
+"MINNHL",
+"NHL Net"
+],
+"confidence": 98,
+"event_id": "401893046",
+"feed": false,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "2027-01-01T23:00:00+00:00",
+"programme_title": "NHL Hockey Minnesota Wild at Pittsburgh Penguins",
+"start": "2027-01-01T23:00:00+00:00",
+"status": "upcoming",
+"stop": "2027-01-02T01:30:00+00:00",
+"title": "NHL Hockey Minnesota Wild at Pittsburgh Penguins",
 "verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/433867": {
@@ -1084,6 +1095,26 @@
 "title": "Next game: Florida Panthers at Nashville Predators at 01/01/2027 1:00 PM CT",
 "verified": true
 },
+"https://vt-ip.vodep39240327.workers.dev/5002.ts": {
+"base": "NHL: MINNESOTA WILD 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"MINNHL",
+"NHL Net"
+],
+"confidence": 98,
+"event_id": "401893046",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2027-01-01T23:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Minnesota Wild at Pittsburgh Penguins at 01/01/2027 5:00 PM CT",
+"verified": true
+},
 "https://vt-ip.vodep39240327.workers.dev/5004.ts": {
 "base": "NHL: NASHVILLE PREDATORS 4K",
 "broadcast_match": "",
@@ -1146,6 +1177,26 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: Philadelphia Flyers at San Jose Sharks at 01/01/2027 3:00 PM CT",
+"verified": true
+},
+"https://vt-ip.vodep39240327.workers.dev/5010.ts": {
+"base": "NHL: PITTSBURGH PENGUINS 4K",
+"broadcast_match": "",
+"broadcast_networks": [
+"MINNHL",
+"NHL Net"
+],
+"confidence": 98,
+"event_id": "401893046",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "",
+"programme_title": "",
+"start": "2027-01-01T23:00:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Next game: Minnesota Wild at Pittsburgh Penguins at 01/01/2027 5:00 PM CT",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/5011.ts": {

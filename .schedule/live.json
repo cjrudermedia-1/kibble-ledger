@@ -1,23 +1,82 @@
 {
-"http://193.47.62.41/hls/VIIIAA.m3u8": {
-"base": "[NBA Basketball] Washington Wizards vs San Antonio Spurs 1 (FAWA)",
+"http://193.47.62.44/hls/NOOOAA.m3u8": {
+"base": "[NBA Basketball] Houston Rockets vs Dallas Mavericks (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [
 "NBA TV",
-"DAZN SAS",
-"MNMT"
+"NBA League Pass",
+"KFAA-TV",
+"MavsTV"
 ],
 "confidence": 98,
-"event_id": "401910235",
+"event_id": "401910239",
 "feed": true,
 "label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2027-01-01T22:00:00+00:00",
-"status": "in_progress",
+"start": "2027-01-02T01:30:00+00:00",
+"status": "upcoming",
 "stop": "",
-"title": "San Antonio Spurs at Washington Wizards",
+"title": "Dallas Mavericks at Houston Rockets",
+"verified": true
+},
+"http://193.47.62.50/hls/NOOO.m3u8": {
+"base": "[NBA Basketball] Detroit Pistons vs Orlando Magic (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [],
+"confidence": 98,
+"event_id": "401910236",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2027-01-02T00:30:00+00:00",
+"status": "delayed",
+"stop": "",
+"title": "Orlando Magic at Detroit Pistons",
+"verified": true
+},
+"http://193.47.62.55/hls/NOOOAAA.m3u8": {
+"base": "[NBA Basketball] Utah Jazz vs Boston Celtics (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"KJZZ-TV",
+"Jazz+"
+],
+"confidence": 98,
+"event_id": "401910240",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2027-01-02T02:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Boston Celtics at Utah Jazz",
+"verified": true
+},
+"http://193.47.62.59/hls/NOOOA.m3u8": {
+"base": "[NBA Basketball] Toronto Raptors vs Los Angeles Clippers (FAWA)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"ClipperVision"
+],
+"confidence": 98,
+"event_id": "401910237",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2027-01-02T00:30:00+00:00",
+"status": "delayed",
+"stop": "",
+"title": "LA Clippers at Toronto Raptors",
 "verified": true
 },
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/63a0e33a45264d000850ed7e/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c291880-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=38bc0031-c914-4d68-b55f-12d8ef870e44": {
@@ -35,6 +94,46 @@
 "status": "upcoming",
 "stop": "2027-01-02T03:00:00+00:00",
 "title": "EFL Championship",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/172349.ts": {
+"base": "DE | Sky Sport Premier League\u24e7 SD",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Tele"
+],
+"confidence": 98,
+"event_id": "401878728",
+"feed": false,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + guide",
+"programme_start": "2027-01-02T12:20:00+00:00",
+"programme_title": "Live PL: Brighton & Hove Albion - Manchester United, 19. Spieltag",
+"start": "2027-01-02T12:30:00+00:00",
+"status": "upcoming",
+"stop": "2027-01-02T14:50:00+00:00",
+"title": "Live PL: Brighton & Hove Albion - Manchester United, 19. Spieltag",
+"verified": true
+},
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/172354.ts": {
+"base": "DE | Sky Sport Top Event\u24e7 SD",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Tele"
+],
+"confidence": 98,
+"event_id": "401878728",
+"feed": false,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + guide",
+"programme_start": "2027-01-02T12:20:00+00:00",
+"programme_title": "Live PL: Brighton & Hove Albion - Manchester United, 19. Spieltag",
+"start": "2027-01-02T12:30:00+00:00",
+"status": "upcoming",
+"stop": "2027-01-02T14:50:00+00:00",
+"title": "Live PL: Brighton & Hove Albion - Manchester United, 19. Spieltag",
 "verified": true
 },
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/37347.ts": {
@@ -88,6 +187,26 @@
 "title": "New York Knicks @ Utah Jazz",
 "verified": false
 },
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/55305.ts": {
+"base": "DE | Sky Sport Premier League\u24e7 HD",
+"broadcast_match": "",
+"broadcast_networks": [
+"USA Net",
+"Tele"
+],
+"confidence": 98,
+"event_id": "401878728",
+"feed": false,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + guide",
+"programme_start": "2027-01-02T12:20:00+00:00",
+"programme_title": "Live PL: Brighton & Hove Albion - Manchester United, 19. Spieltag",
+"start": "2027-01-02T12:30:00+00:00",
+"status": "upcoming",
+"stop": "2027-01-02T14:50:00+00:00",
+"title": "Live PL: Brighton & Hove Albion - Manchester United, 19. Spieltag",
+"verified": true
+},
 "http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/66998.ts": {
 "base": "USA | NHL | Minnesota Wild\u24e7",
 "broadcast_match": "",
@@ -108,112 +227,128 @@
 "title": "Minnesota Wild at Pittsburgh Penguins",
 "verified": true
 },
-"https://93.domhsd.com:443/ivc/mono.m3u8?token=57af88853053b64bae7a167bb7b13d4b43b74f5f-77-1798859705-1798841705": {
-"base": "[NBA] Magic vs Pistons 1 (STP)",
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/78817.ts": {
+"base": "DE | Sky Sport Top Event\u24e7 FHD",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"USA Net",
+"Tele"
+],
 "confidence": 98,
-"event_id": "401910236",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-02T00:30:00+00:00",
+"event_id": "401878728",
+"feed": false,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + guide",
+"programme_start": "2027-01-02T12:20:00+00:00",
+"programme_title": "Live PL: Brighton & Hove Albion - Manchester United, 19. Spieltag",
+"start": "2027-01-02T12:30:00+00:00",
 "status": "upcoming",
-"stop": "",
-"title": "Orlando Magic at Detroit Pistons",
+"stop": "2027-01-02T14:50:00+00:00",
+"title": "Live PL: Brighton & Hove Albion - Manchester United, 19. Spieltag",
 "verified": true
 },
-"https://93.domhsd.com:443/ivc/mono.m3u8?token=a0a85f23b905c1c64b261490476948b5eb982754-68-1798839905-1798821905": {
-"base": "[NBA] Magic vs Pistons 1 (STP)",
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/79271.ts": {
+"base": "DE | Sky Sport Premier League\u24e7 FHD",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"USA Net",
+"Tele"
+],
 "confidence": 98,
-"event_id": "401910236",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-02T00:30:00+00:00",
+"event_id": "401878728",
+"feed": false,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + guide",
+"programme_start": "2027-01-02T12:20:00+00:00",
+"programme_title": "Live PL: Brighton & Hove Albion - Manchester United, 19. Spieltag",
+"start": "2027-01-02T12:30:00+00:00",
 "status": "upcoming",
-"stop": "",
-"title": "Orlando Magic at Detroit Pistons",
+"stop": "2027-01-02T14:50:00+00:00",
+"title": "Live PL: Brighton & Hove Albion - Manchester United, 19. Spieltag",
 "verified": true
 },
-"https://99.envivos85x.beer:443/ivc/mono.m3u8?token=716e83db284ce84f837c28b296d73068cd65acad-e8-1798852505-1798834505": {
-"base": "[NBA] Magic vs Pistons 1 (STRM85X)",
+"http://platinumxmedia.xyz:80/live/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/79272.ts": {
+"base": "DE | Sky Sport Top Event\u24e7 HD",
 "broadcast_match": "",
-"broadcast_networks": [],
+"broadcast_networks": [
+"USA Net",
+"Tele"
+],
 "confidence": 98,
-"event_id": "401910236",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-02T00:30:00+00:00",
+"event_id": "401878728",
+"feed": false,
+"label": "Live: Soccer - Premier League",
+"method": "schedule + guide",
+"programme_start": "2027-01-02T12:20:00+00:00",
+"programme_title": "Live PL: Brighton & Hove Albion - Manchester United, 19. Spieltag",
+"start": "2027-01-02T12:30:00+00:00",
 "status": "upcoming",
-"stop": "",
-"title": "Orlando Magic at Detroit Pistons",
+"stop": "2027-01-02T14:50:00+00:00",
+"title": "Live PL: Brighton & Hove Albion - Manchester United, 19. Spieltag",
 "verified": true
 },
-"https://99.envivos85x.beer:443/ivc/mono.m3u8?token=7456854e21664ad66c853f393b0a23cd0bab997c-c1-1798832706-1798814706": {
-"base": "[NBA] Magic vs Pistons 1 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910236",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-02T00:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Orlando Magic at Detroit Pistons",
-"verified": true
-},
-"https://99.envivos85x.beer:443/nba2/mono.m3u8?token=0ae9761368bc39f0564e85ab607232f8f8daf444-48-1798852505-1798834505": {
-"base": "[NBA] Clippers vs Raptors 1 (STRM85X)",
+"https://3.ftlly.com:443/nba04/mono.m3u8?token=70168c04b840d4ad4dc2d69cddd65151e9ce89d8-43-1798865104-1798847104": {
+"base": "[NBA] Milwaukee Bucks vs Philadelphia 76ers | NBA (TVF90)",
 "broadcast_match": "",
 "broadcast_networks": [
 "NBA League Pass",
-"ClipperVision"
+"MyMi",
+"Bucks App"
 ],
 "confidence": 98,
-"event_id": "401910237",
+"event_id": "401910238",
 "feed": true,
 "label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2027-01-02T00:30:00+00:00",
+"start": "2027-01-02T01:00:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "LA Clippers at Toronto Raptors",
+"title": "Philadelphia 76ers at Milwaukee Bucks",
 "verified": true
 },
-"https://99.envivos85x.beer:443/nba2/mono.m3u8?token=d57160c3f10b6f1a79c5134d90f479937624884c-36-1798832706-1798814706": {
-"base": "[NBA] Clippers vs Raptors 1 (STRM85X)",
+"https://8.ftlly.com:443/nba06/mono.m3u8?token=a495367a108cfb48658fed1eedadde33485bb051-e1-1798865104-1798847104": {
+"base": "[NBA] Utah Jazz vs Boston Celtics | NBA (TVF90)",
 "broadcast_match": "",
 "broadcast_networks": [
 "NBA League Pass",
-"ClipperVision"
+"KJZZ-TV",
+"Jazz+"
 ],
 "confidence": 98,
-"event_id": "401910237",
+"event_id": "401910240",
 "feed": true,
 "label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2027-01-02T00:30:00+00:00",
+"start": "2027-01-02T02:30:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "LA Clippers at Toronto Raptors",
+"title": "Boston Celtics at Utah Jazz",
+"verified": true
+},
+"https://9.ftlly.com:443/nba05/mono.m3u8?token=177b1f489bfa69be085953c8e5d2ef7d75d76070-8-1798865104-1798847104": {
+"base": "[NBA] Houston Rockets vs Dallas Mavericks | NBA (TVF90)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA TV",
+"NBA League Pass",
+"KFAA-TV",
+"MavsTV"
+],
+"confidence": 98,
+"event_id": "401910239",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2027-01-02T01:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Dallas Mavericks at Houston Rockets",
 "verified": true
 },
 "https://99.envivos85x.beer:443/nba3/mono.m3u8?token=699d708cc3831ac708d86a5f3454e281b1c6a89f-c0-1798852505-1798834505": {
@@ -344,43 +479,6 @@
 "title": "Boston Celtics at Utah Jazz",
 "verified": true
 },
-"https://admin2.formaturamaxi.com.br/nba2.m3u8": {
-"base": "Orlando Magic vs Detroit Pistons - Jan 01 (6:30 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910236",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-02T00:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Orlando Magic at Detroit Pistons",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/nba3.m3u8": {
-"base": "Los Angeles Clippers vs Toronto Raptors - Jan 01 (6:30 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"ClipperVision"
-],
-"confidence": 98,
-"event_id": "401910237",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-02T00:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "LA Clippers at Toronto Raptors",
-"verified": true
-},
 "https://admin2.formaturamaxi.com.br/nba4.m3u8": {
 "base": "Philadelphia 76ers vs Milwaukee Bucks - Jan 01 (7:00 PM CT)",
 "broadcast_match": "",
@@ -445,82 +543,8 @@
 "title": "Boston Celtics at Utah Jazz",
 "verified": true
 },
-"https://chatgpt.hereisman.net/playlist/63840/load-playlist": {
-"base": "[NHL] Anaheim Ducks vs New Jersey Devils (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"ESPN+",
-"MSGSN",
-"KCOP",
-"Prime Video (Local)",
-"Fox 11 Plus"
-],
-"confidence": 98,
-"event_id": "401893044",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-01T21:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "New Jersey Devils at Anaheim Ducks",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/63842/load-playlist": {
-"base": "[NCAA Men] Radford vs Presbyterian (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401924033",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-01T21:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Presbyterian Blue Hose at Radford Highlanders",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/63843/load-playlist": {
-"base": "[NHL] San Jose Sharks vs Philadelphia Flyers (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401893045",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-01T21:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Philadelphia Flyers at San Jose Sharks",
-"verified": false
-},
-"https://chatgpt.hereisman.net/playlist/63844/load-playlist": {
-"base": "[NCAA Men] Murray St. vs Drake (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401922526",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-01T21:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Drake Bulldogs at Murray State Racers",
-"verified": false
-},
 "https://chatgpt.hereisman.net/playlist/63852/load-playlist": {
-"base": "[HD] Pittsburgh Penguins vs Minnesota Wild \u2014 5:00 PM CT Jan 1 (Source 1)",
+"base": "[NHL] Pittsburgh Penguins vs Minnesota Wild (iSTRMEAST)",
 "broadcast_match": "",
 "broadcast_networks": [
 "MINNHL",
@@ -542,23 +566,19 @@
 "https://chatgpt.hereisman.net/playlist/63853/load-playlist": {
 "base": "[NBA] Washington Wizards vs San Antonio Spurs (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"NBA TV",
-"DAZN SAS",
-"MNMT"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401910235",
 "feed": true,
-"label": "Live: Basketball - NBA",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2027-01-01T22:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "San Antonio Spurs at Washington Wizards",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/63855/load-playlist": {
 "base": "[HD] Rider Broncs vs Fairfield Stags \u2014 6:00 PM CT Jan 1 (Source 1)",
@@ -574,83 +594,73 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2027-01-02T00:00:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Fairfield Stags at Rider Broncs",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba2/mono.m3u8?token=2f134c575a72a78f389d6c36c918e225c27f54e4-be-1798880407-1798826407": {
-"base": "[NBA] Orlando Magic vs Detroit Pistons | NBA League Pass 2 (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910236",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-02T00:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Orlando Magic at Detroit Pistons",
-"verified": true
-},
-"https://khala.futvivosk.com/global/nba2/mono.m3u8?token=b3bee7c2bf00516800cd50804d1de0e323705974-1b-1798860608-1798806608": {
-"base": "[NBA] Orlando Magic vs Detroit Pistons | NBA League Pass 2 (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910236",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-02T00:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Orlando Magic at Detroit Pistons",
-"verified": true
-},
-"https://khala.futvivosk.com/global/nba3/mono.m3u8?token=38449265ba444fbd9121473d0664762998786044-78-1798860609-1798806609": {
-"base": "[NBA] Los Angeles Clippers vs Toronto Raptors | NBA League Pass 3 (STRMXHD)",
+"https://chatgpt.hereisman.net/playlist/63860/load-playlist": {
+"base": "[HD] Milwaukee Bucks vs Philadelphia 76ers \u2014 7:00 PM CT Jan 1 (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
 "NBA League Pass",
-"ClipperVision"
+"MyMi",
+"Bucks App"
 ],
 "confidence": 98,
-"event_id": "401910237",
+"event_id": "401910238",
 "feed": true,
 "label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2027-01-02T00:30:00+00:00",
+"start": "2027-01-02T01:00:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "LA Clippers at Toronto Raptors",
+"title": "Philadelphia 76ers at Milwaukee Bucks",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba3/mono.m3u8?token=6b185d9286530825f822c909b3b9537e97a1e9af-f0-1798880408-1798826408": {
-"base": "[NBA] Los Angeles Clippers vs Toronto Raptors | NBA League Pass 3 (STRMXHD)",
+"https://chatgpt.hereisman.net/playlist/63862/load-playlist": {
+"base": "[HD] Houston Rockets vs Dallas Mavericks \u2014 7:30 PM CT Jan 1 (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA TV",
+"NBA League Pass",
+"KFAA-TV",
+"MavsTV"
+],
+"confidence": 98,
+"event_id": "401910239",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2027-01-02T01:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Dallas Mavericks at Houston Rockets",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63863/load-playlist": {
+"base": "[HD] Utah Jazz vs Boston Celtics \u2014 8:30 PM CT Jan 1 (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
 "NBA League Pass",
-"ClipperVision"
+"KJZZ-TV",
+"Jazz+"
 ],
 "confidence": 98,
-"event_id": "401910237",
+"event_id": "401910240",
 "feed": true,
 "label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2027-01-02T00:30:00+00:00",
+"start": "2027-01-02T02:30:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "LA Clippers at Toronto Raptors",
+"title": "Boston Celtics at Utah Jazz",
 "verified": true
 },
 "https://khala.futvivosk.com/global/nba4/mono.m3u8?token=0081cd7424483dd94b329acb358d1bfc3079a9ce-1b-1798860610-1798806610": {
@@ -781,46 +791,6 @@
 "title": "Boston Celtics at Utah Jazz",
 "verified": true
 },
-"https://khala.futvivosk.com:443/nba2/mono.m3u8?token=71d8c63231eed34c955956efcaeaae98420fc33f-73-1798839906-1798821906": {
-"base": "[NBA] Clippers vs Raptors 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"ClipperVision"
-],
-"confidence": 98,
-"event_id": "401910237",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-02T00:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "LA Clippers at Toronto Raptors",
-"verified": true
-},
-"https://khala.futvivosk.com:443/nba2/mono.m3u8?token=fda4b449e42688ba657b589b47fa2c4e14a81260-b-1798859705-1798841705": {
-"base": "[NBA] Clippers vs Raptors 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"ClipperVision"
-],
-"confidence": 98,
-"event_id": "401910237",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-02T00:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "LA Clippers at Toronto Raptors",
-"verified": true
-},
 "https://khala.futvivosk.com:443/nba3/mono.m3u8?token=121c9d3c1a73c55ebdbc0dd6fa352c398416a7f7-b7-1798839906-1798821906": {
 "base": "[NBA] 76ers vs Bucks 1 (STP)",
 "broadcast_match": "",
@@ -949,48 +919,47 @@
 "title": "Boston Celtics at Utah Jazz",
 "verified": true
 },
-"https://live-ng.kinescopecdn.net/24e56fab-b65f-4712-9c10-9999560f99e7/master.m3u8": {
-"base": "[NBA Basketball] Washington Wizards vs San Antonio Spurs 2 (FAWA)",
+"https://live-ng.kinescopecdn.net/5ee6b4b9-a6c6-4155-a5f0-eb9ac5be7e85/master.m3u8": {
+"base": "[NBA Basketball] Houston Rockets vs Dallas Mavericks 2 (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [
 "NBA TV",
-"DAZN SAS",
-"MNMT"
+"NBA League Pass",
+"KFAA-TV",
+"MavsTV"
 ],
 "confidence": 98,
-"event_id": "401910235",
+"event_id": "401910239",
 "feed": true,
 "label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2027-01-01T22:00:00+00:00",
-"status": "in_progress",
+"start": "2027-01-02T01:30:00+00:00",
+"status": "upcoming",
 "stop": "",
-"title": "San Antonio Spurs at Washington Wizards",
+"title": "Dallas Mavericks at Houston Rockets",
 "verified": true
 },
-"https://live-ng.kinescopecdn.net/4111081b-e31d-4d7f-aa14-7f3a6638a52f/master.m3u8": {
-"base": "[NHL Hockey] Anaheim Ducks New vs Jersey Devils (FAWA)",
+"https://live-ng.kinescopecdn.net/7677099d-e76c-4fe3-8e59-ea56d07a4f66/master.m3u8": {
+"base": "[NBA Basketball] Milwaukee Bucks vs Philadelphia 76ers 2 (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [
-"ESPN+",
-"MSGSN",
-"KCOP",
-"Prime Video (Local)",
-"Fox 11 Plus"
+"NBA League Pass",
+"MyMi",
+"Bucks App"
 ],
 "confidence": 98,
-"event_id": "401893044",
+"event_id": "401910238",
 "feed": true,
-"label": "Live: Hockey - NHL",
+"label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2027-01-01T21:00:00+00:00",
-"status": "in_progress",
+"start": "2027-01-02T01:00:00+00:00",
+"status": "upcoming",
 "stop": "",
-"title": "New Jersey Devils at Anaheim Ducks",
+"title": "Philadelphia 76ers at Milwaukee Bucks",
 "verified": true
 },
 "https://live-ng.kinescopecdn.net/928b6ceb-8c3b-44bb-ad59-0f207c9f7101/master.m3u8": {
@@ -1013,84 +982,146 @@
 "title": "Minnesota Wild at Pittsburgh Penguins",
 "verified": true
 },
-"https://node-59639d19.mlb9.com/6b388b5d.7abf5beci5c3b601d.21a5c.e51df3c4/free.live.sportsnet/master.m3u8": {
-"base": "[NHL] New Jersey Devils vs Anaheim Ducks (MP66)",
+"https://live-ng.kinescopecdn.net/ebca5768-6329-470e-afa8-8ebf3a1778d7/master.m3u8": {
+"base": "[NBA Basketball] Utah Jazz vs Boston Celtics 2 (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [
-"ESPN+",
-"MSGSN",
-"KCOP",
-"Prime Video (Local)",
-"Fox 11 Plus"
+"NBA League Pass",
+"KJZZ-TV",
+"Jazz+"
 ],
 "confidence": 98,
-"event_id": "401893044",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-01T21:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "New Jersey Devils at Anaheim Ducks",
-"verified": true
-},
-"https://node-59639d19.mlb9.com/6b388b5d.82df9046i5c3b601d.21a5d.560c8e05/free.live.sportsnet/master.m3u8": {
-"base": "[NHL] Philadelphia Flyers vs San Jose Sharks (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401893045",
-"feed": true,
-"label": "Sports - Completed Events",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-01T21:00:00+00:00",
-"status": "completed",
-"stop": "",
-"title": "Philadelphia Flyers at San Jose Sharks",
-"verified": false
-},
-"https://node-8bba18be.mlb9.com/6b389265.847fad61i5c3b601d.20ff3.39be7b7b/free.live.nba/master.m3u8": {
-"base": "[NBA] San Antonio Spurs vs Washington Wizards (MP66)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA TV",
-"DAZN SAS",
-"MNMT"
-],
-"confidence": 98,
-"event_id": "401910235",
+"event_id": "401910240",
 "feed": true,
 "label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2027-01-01T22:00:00+00:00",
-"status": "in_progress",
+"start": "2027-01-02T02:30:00+00:00",
+"status": "upcoming",
 "stop": "",
-"title": "San Antonio Spurs at Washington Wizards",
+"title": "Boston Celtics at Utah Jazz",
 "verified": true
 },
-"https://pl.playlist6.space/playlist/63855/simplefuturetower92/caxi": {
-"base": "[HD] Rider Broncs vs Fairfield Stags \u2014 6:00 PM CT Jan 1 (Source 2)",
+"https://node-8bba18be.mlb9.com/6b389265.847fad61i5c3b601d.20ff3.39be7b7b/free.live.nba/master.m3u8": {
+"base": "[NBA] San Antonio Spurs vs Washington Wizards (MP66)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
+"broadcast_networks": [],
 "confidence": 98,
-"event_id": "401924768",
+"event_id": "401910235",
 "feed": true,
-"label": "Live: Basketball - College Basketball",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2027-01-02T00:00:00+00:00",
+"start": "2027-01-01T22:00:00+00:00",
+"status": "completed",
+"stop": "",
+"title": "San Antonio Spurs at Washington Wizards",
+"verified": false
+},
+"https://node-b351e589.4587.website/6b38a075.fdce582ei5c3b601d.21a5e.44e67d9e/free.live.sportsnet/master.m3u8": {
+"base": "[NHL] Minnesota Wild vs Pittsburgh Penguins (MP66)",
+"broadcast_match": "",
+"broadcast_networks": [
+"MINNHL",
+"NHL Net"
+],
+"confidence": 98,
+"event_id": "401893046",
+"feed": true,
+"label": "Live: Hockey - NHL",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2027-01-01T23:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Minnesota Wild at Pittsburgh Penguins",
+"verified": true
+},
+"https://pl.playlist6.space/playlist/63860/simplefuturetower92/caxi": {
+"base": "[HD] Milwaukee Bucks vs Philadelphia 76ers \u2014 7:00 PM CT Jan 1 (Source 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"MyMi",
+"Bucks App"
+],
+"confidence": 98,
+"event_id": "401910238",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2027-01-02T01:00:00+00:00",
 "status": "upcoming",
 "stop": "",
-"title": "Fairfield Stags at Rider Broncs",
+"title": "Philadelphia 76ers at Milwaukee Bucks",
+"verified": true
+},
+"https://pl.playlist6.space/playlist/63862/simplefuturetower92/caxi": {
+"base": "[HD] Houston Rockets vs Dallas Mavericks \u2014 7:30 PM CT Jan 1 (Source 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA TV",
+"NBA League Pass",
+"KFAA-TV",
+"MavsTV"
+],
+"confidence": 98,
+"event_id": "401910239",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2027-01-02T01:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Dallas Mavericks at Houston Rockets",
+"verified": true
+},
+"https://pl.playlist6.space/playlist/63863/simplefuturetower92/caxi": {
+"base": "[HD] Utah Jazz vs Boston Celtics \u2014 8:30 PM CT Jan 1 (Source 2)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"KJZZ-TV",
+"Jazz+"
+],
+"confidence": 98,
+"event_id": "401910240",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2027-01-02T02:30:00+00:00",
+"status": "upcoming",
+"stop": "",
+"title": "Boston Celtics at Utah Jazz",
+"verified": true
+},
+"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/3672": {
+"base": "NHL Network HD",
+"broadcast_match": "",
+"broadcast_networks": [
+"MINNHL",
+"NHL Net"
+],
+"confidence": 98,
+"event_id": "401893046",
+"feed": false,
+"label": "Live: Hockey - NHL",
+"method": "schedule + guide",
+"programme_start": "2027-01-01T23:00:00+00:00",
+"programme_title": "NHL Hockey Minnesota Wild at Pittsburgh Penguins",
+"start": "2027-01-01T23:00:00+00:00",
+"status": "in_progress",
+"stop": "2027-01-02T02:00:00+00:00",
+"title": "NHL Hockey Minnesota Wild at Pittsburgh Penguins",
 "verified": true
 },
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/3769": {
@@ -1165,7 +1196,7 @@
 "programme_start": "2027-01-02T00:30:00+00:00",
 "programme_title": "Orlando Magic @ Detroit Pistons",
 "start": "2027-01-02T00:30:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2027-01-02T04:00:00+00:00",
 "title": "Orlando Magic @ Detroit Pistons",
 "verified": true
@@ -1185,7 +1216,7 @@
 "programme_start": "2027-01-02T00:30:00+00:00",
 "programme_title": "LA Clippers @ Toronto Raptors",
 "start": "2027-01-02T00:30:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2027-01-02T04:00:00+00:00",
 "title": "LA Clippers @ Toronto Raptors",
 "verified": true
@@ -1223,7 +1254,7 @@
 "programme_start": "2027-01-02T00:30:00+00:00",
 "programme_title": "Orlando Magic @ Detroit Pistons",
 "start": "2027-01-02T00:30:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2027-01-02T04:00:00+00:00",
 "title": "Orlando Magic @ Detroit Pistons",
 "verified": true
@@ -1249,27 +1280,6 @@
 "title": "Philadelphia 76ers @ Milwaukee Bucks",
 "verified": true
 },
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89085": {
-"base": "[NBA] SAN ANTONIO SPURS",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA TV",
-"DAZN SAS",
-"MNMT"
-],
-"confidence": 98,
-"event_id": "401910235",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2027-01-01T22:00:00+00:00",
-"programme_title": "San Antonio Spurs @ Washington Wizards",
-"start": "2027-01-01T22:00:00+00:00",
-"status": "in_progress",
-"stop": "2027-01-02T01:30:00+00:00",
-"title": "San Antonio Spurs @ Washington Wizards",
-"verified": true
-},
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89086": {
 "base": "[NBA] TORONTO RAPTORS",
 "broadcast_match": "",
@@ -1285,7 +1295,7 @@
 "programme_start": "2027-01-02T00:30:00+00:00",
 "programme_title": "LA Clippers @ Toronto Raptors",
 "start": "2027-01-02T00:30:00+00:00",
-"status": "upcoming",
+"status": "delayed",
 "stop": "2027-01-02T04:00:00+00:00",
 "title": "LA Clippers @ Toronto Raptors",
 "verified": true
@@ -1309,27 +1319,6 @@
 "status": "upcoming",
 "stop": "2027-01-02T06:00:00+00:00",
 "title": "Boston Celtics @ Utah Jazz",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/89088": {
-"base": "[NBA] WASHINGTON WIZARDS",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA TV",
-"DAZN SAS",
-"MNMT"
-],
-"confidence": 98,
-"event_id": "401910235",
-"feed": false,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "2027-01-01T22:00:00+00:00",
-"programme_title": "San Antonio Spurs @ Washington Wizards",
-"start": "2027-01-01T22:00:00+00:00",
-"status": "in_progress",
-"stop": "2027-01-02T01:30:00+00:00",
-"title": "San Antonio Spurs @ Washington Wizards",
 "verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/3672": {
@@ -1429,23 +1418,6 @@
 "title": "Next game: Dallas Mavericks at Houston Rockets at 01/01/2027 7:30 PM CT",
 "verified": true
 },
-"https://vt-ip.vodep39240327.workers.dev/5061.ts": {
-"base": "NBA: DETROIT PISTONS 4K",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910236",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-02T00:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Orlando Magic at Detroit Pistons at 01/01/2027 6:30 PM CT",
-"verified": true
-},
 "https://vt-ip.vodep39240327.workers.dev/5063.ts": {
 "base": "NBA: HOUSTON ROCKETS 4K",
 "broadcast_match": "",
@@ -1489,23 +1461,6 @@
 "title": "Next game: Philadelphia 76ers at Milwaukee Bucks at 01/01/2027 7:00 PM CT",
 "verified": true
 },
-"https://vt-ip.vodep39240327.workers.dev/5074.ts": {
-"base": "NBA: ORLANDO MAGIC 4K",
-"broadcast_match": "",
-"broadcast_networks": [],
-"confidence": 98,
-"event_id": "401910236",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-02T00:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Orlando Magic at Detroit Pistons at 01/01/2027 6:30 PM CT",
-"verified": true
-},
 "https://vt-ip.vodep39240327.workers.dev/5075.ts": {
 "base": "NBA: PHILADELPHIA 76ERS 4K",
 "broadcast_match": "",
@@ -1525,26 +1480,6 @@
 "status": "upcoming",
 "stop": "",
 "title": "Next game: Philadelphia 76ers at Milwaukee Bucks at 01/01/2027 7:00 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5080.ts": {
-"base": "NBA: TORONTO RAPTORS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"ClipperVision"
-],
-"confidence": 98,
-"event_id": "401910237",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-02T00:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: LA Clippers at Toronto Raptors at 01/01/2027 6:30 PM CT",
 "verified": true
 },
 "https://vt-ip.vodep39240327.workers.dev/5081.ts": {

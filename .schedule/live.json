@@ -16,7 +16,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2027-01-02T01:30:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "",
 "title": "Dallas Mavericks at Houston Rockets",
 "verified": true
@@ -54,7 +54,7 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2027-01-02T02:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Boston Celtics at Utah Jazz",
 "verified": true
@@ -267,128 +267,22 @@
 "title": "Live PL: Brighton & Hove Albion - Manchester United, 19. Spieltag",
 "verified": true
 },
-"https://8.ftlly.com:443/nba06/mono.m3u8?token=a495367a108cfb48658fed1eedadde33485bb051-e1-1798865104-1798847104": {
-"base": "[NBA] Utah Jazz vs Boston Celtics | NBA (TVF90)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"KJZZ-TV",
-"Jazz+"
-],
-"confidence": 98,
-"event_id": "401910240",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-02T02:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Boston Celtics at Utah Jazz",
-"verified": true
-},
-"https://99.envivos85x.beer:443/nba5/mono.m3u8?token=f57db1538384d0ae1e96e06c710e00ca68a5dc81-ca-1798832706-1798814706": {
-"base": "[NBA] Celtics vs Jazz 1 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"KJZZ-TV",
-"Jazz+"
-],
-"confidence": 98,
-"event_id": "401910240",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-02T02:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Boston Celtics at Utah Jazz",
-"verified": true
-},
-"https://99.envivos85x.beer:443/nba5/mono.m3u8?token=fbc4d97b004fd15302c0c5403a730e75e383e326-58-1798852505-1798834505": {
-"base": "[NBA] Celtics vs Jazz 1 (STRM85X)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"KJZZ-TV",
-"Jazz+"
-],
-"confidence": 98,
-"event_id": "401910240",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-02T02:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Boston Celtics at Utah Jazz",
-"verified": true
-},
-"https://admin2.formaturamaxi.com.br/nba6.m3u8": {
-"base": "Boston Celtics vs Utah Jazz - Jan 01 (8:30 PM CT)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"KJZZ-TV",
-"Jazz+"
-],
-"confidence": 98,
-"event_id": "401910240",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-02T02:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Boston Celtics at Utah Jazz",
-"verified": true
-},
-"https://chatgpt.hereisman.net/playlist/63852/load-playlist": {
-"base": "[NHL] Pittsburgh Penguins vs Minnesota Wild (iSTRMEAST)",
-"broadcast_match": "",
-"broadcast_networks": [
-"MINNHL",
-"NHL Net"
-],
-"confidence": 98,
-"event_id": "401893046",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-01T23:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Minnesota Wild at Pittsburgh Penguins",
-"verified": true
-},
 "https://chatgpt.hereisman.net/playlist/63855/load-playlist": {
 "base": "[NCAA Men] Rider vs Fairfield (iSTRMEAST)",
 "broadcast_match": "",
-"broadcast_networks": [
-"ESPN+"
-],
+"broadcast_networks": [],
 "confidence": 98,
 "event_id": "401924768",
 "feed": true,
-"label": "Live: Basketball - College Basketball",
+"label": "Sports - Completed Events",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
 "start": "2027-01-02T00:00:00+00:00",
-"status": "in_progress",
+"status": "completed",
 "stop": "",
 "title": "Fairfield Stags at Rider Broncs",
-"verified": true
+"verified": false
 },
 "https://chatgpt.hereisman.net/playlist/63856/load-playlist": {
 "base": "[NBA] Detroit Pistons vs Orlando Magic (iSTRMEAST)",
@@ -428,7 +322,7 @@
 "verified": true
 },
 "https://chatgpt.hereisman.net/playlist/63860/load-playlist": {
-"base": "[HD] Milwaukee Bucks vs Philadelphia 76ers \u2014 7:00 PM CT Jan 1 (Source 1)",
+"base": "[HD] Milwaukee Bucks vs Philadelphia 76ers \u2014 In Progress (Source 1)",
 "broadcast_match": "",
 "broadcast_networks": [
 "NBA League Pass",
@@ -448,6 +342,49 @@
 "title": "Philadelphia 76ers at Milwaukee Bucks",
 "verified": true
 },
+"https://chatgpt.hereisman.net/playlist/63861/load-playlist": {
+"base": "[NBA] Milwaukee Bucks vs Philadelphia 76ers (iSTRMEAST)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA League Pass",
+"MyMi",
+"Bucks App"
+],
+"confidence": 98,
+"event_id": "401910238",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2027-01-02T01:00:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Philadelphia 76ers at Milwaukee Bucks",
+"verified": true
+},
+"https://chatgpt.hereisman.net/playlist/63862/load-playlist": {
+"base": "[HD] Houston Rockets vs Dallas Mavericks \u2014 In Progress (Source 1)",
+"broadcast_match": "",
+"broadcast_networks": [
+"NBA TV",
+"NBA League Pass",
+"KFAA-TV",
+"MavsTV"
+],
+"confidence": 98,
+"event_id": "401910239",
+"feed": true,
+"label": "Live: Basketball - NBA",
+"method": "schedule + event feed",
+"programme_start": "",
+"programme_title": "",
+"start": "2027-01-02T01:30:00+00:00",
+"status": "in_progress",
+"stop": "",
+"title": "Dallas Mavericks at Houston Rockets",
+"verified": true
+},
 "https://chatgpt.hereisman.net/playlist/63863/load-playlist": {
 "base": "[HD] Utah Jazz vs Boston Celtics \u2014 8:30 PM CT Jan 1 (Source 1)",
 "broadcast_match": "",
@@ -464,93 +401,31 @@
 "programme_start": "",
 "programme_title": "",
 "start": "2027-01-02T02:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "",
 "title": "Boston Celtics at Utah Jazz",
 "verified": true
 },
-"https://khala.futvivosk.com/global/nba6/mono.m3u8?token=0d704e167c5aa3e732946bd5814780610a12dd07-7c-1798880411-1798826411": {
-"base": "[NBA] Boston Celtics vs Utah Jazz | NBA League Pass 6 (STRMXHD)",
+"https://live-ng.kinescopecdn.net/5ee6b4b9-a6c6-4155-a5f0-eb9ac5be7e85/master.m3u8": {
+"base": "[NBA Basketball] Houston Rockets vs Dallas Mavericks 2 (FAWA)",
 "broadcast_match": "",
 "broadcast_networks": [
+"NBA TV",
 "NBA League Pass",
-"KJZZ-TV",
-"Jazz+"
+"KFAA-TV",
+"MavsTV"
 ],
 "confidence": 98,
-"event_id": "401910240",
+"event_id": "401910239",
 "feed": true,
 "label": "Live: Basketball - NBA",
 "method": "schedule + event feed",
 "programme_start": "",
 "programme_title": "",
-"start": "2027-01-02T02:30:00+00:00",
-"status": "upcoming",
+"start": "2027-01-02T01:30:00+00:00",
+"status": "in_progress",
 "stop": "",
-"title": "Boston Celtics at Utah Jazz",
-"verified": true
-},
-"https://khala.futvivosk.com/global/nba6/mono.m3u8?token=a50847bf56887c560104670d026d229e5c21f7a6-33-1798860611-1798806611": {
-"base": "[NBA] Boston Celtics vs Utah Jazz | NBA League Pass 6 (STRMXHD)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"KJZZ-TV",
-"Jazz+"
-],
-"confidence": 98,
-"event_id": "401910240",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-02T02:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Boston Celtics at Utah Jazz",
-"verified": true
-},
-"https://khala.futvivosk.com:443/nba5/mono.m3u8?token=15675d7dcc5882b6f282ee0b29a3f14cefb191d5-b7-1798839906-1798821906": {
-"base": "[NBA] Celtics vs Jazz 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"KJZZ-TV",
-"Jazz+"
-],
-"confidence": 98,
-"event_id": "401910240",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-02T02:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Boston Celtics at Utah Jazz",
-"verified": true
-},
-"https://khala.futvivosk.com:443/nba5/mono.m3u8?token=6492957d0b06e57176c43a5a5a05d080a378a193-c0-1798859706-1798841706": {
-"base": "[NBA] Celtics vs Jazz 1 (STP)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"KJZZ-TV",
-"Jazz+"
-],
-"confidence": 98,
-"event_id": "401910240",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-02T02:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Boston Celtics at Utah Jazz",
+"title": "Dallas Mavericks at Houston Rockets",
 "verified": true
 },
 "https://live-ng.kinescopecdn.net/7677099d-e76c-4fe3-8e59-ea56d07a4f66/master.m3u8": {
@@ -574,26 +449,6 @@
 "title": "Philadelphia 76ers at Milwaukee Bucks",
 "verified": true
 },
-"https://live-ng.kinescopecdn.net/928b6ceb-8c3b-44bb-ad59-0f207c9f7101/master.m3u8": {
-"base": "[NHL Hockey] Pittsburgh Penguins vs Minnesota Wild (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [
-"MINNHL",
-"NHL Net"
-],
-"confidence": 98,
-"event_id": "401893046",
-"feed": true,
-"label": "Live: Hockey - NHL",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-01T23:00:00+00:00",
-"status": "in_progress",
-"stop": "",
-"title": "Minnesota Wild at Pittsburgh Penguins",
-"verified": true
-},
 "https://live-ng.kinescopecdn.net/b76744ad-cbf1-4780-b0d8-7c7c0ec34393/master.m3u8": {
 "base": "[NBA Basketball] Toronto Raptors vs Los Angeles Clippers 2 (FAWA)",
 "broadcast_match": "",
@@ -612,27 +467,6 @@
 "status": "in_progress",
 "stop": "",
 "title": "LA Clippers at Toronto Raptors",
-"verified": true
-},
-"https://live-ng.kinescopecdn.net/ebca5768-6329-470e-afa8-8ebf3a1778d7/master.m3u8": {
-"base": "[NBA Basketball] Utah Jazz vs Boston Celtics 2 (FAWA)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"KJZZ-TV",
-"Jazz+"
-],
-"confidence": 98,
-"event_id": "401910240",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-02T02:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Boston Celtics at Utah Jazz",
 "verified": true
 },
 "https://node-e4c190ee.4587.website/6b38b58d.5b8ebe82i5c3b601d.20fff.43adfa88/free.live.nba/master.m3u8": {
@@ -693,47 +527,6 @@
 "title": "Philadelphia 76ers at Milwaukee Bucks",
 "verified": true
 },
-"https://pl.playlist6.space/playlist/63863/simplefuturetower92/caxi": {
-"base": "[HD] Utah Jazz vs Boston Celtics \u2014 8:30 PM CT Jan 1 (Source 2)",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"KJZZ-TV",
-"Jazz+"
-],
-"confidence": 98,
-"event_id": "401910240",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + event feed",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-02T02:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Boston Celtics at Utah Jazz",
-"verified": true
-},
-"https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/3672": {
-"base": "NHL Network HD",
-"broadcast_match": "",
-"broadcast_networks": [
-"MINNHL",
-"NHL Net"
-],
-"confidence": 98,
-"event_id": "401893046",
-"feed": false,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2027-01-01T23:00:00+00:00",
-"programme_title": "NHL Hockey Minnesota Wild at Pittsburgh Penguins",
-"start": "2027-01-01T23:00:00+00:00",
-"status": "in_progress",
-"stop": "2027-01-02T02:00:00+00:00",
-"title": "NHL Hockey Minnesota Wild at Pittsburgh Penguins",
-"verified": true
-},
 "https://restream-live.realiptv.to/Dwabash/JDHk19713kds989898/3769": {
 "base": "NBC Sports Philadelphia",
 "broadcast_match": "",
@@ -767,7 +560,7 @@
 "programme_start": "2027-01-02T02:30:00+00:00",
 "programme_title": "Boston Celtics @ Utah Jazz",
 "start": "2027-01-02T02:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2027-01-02T06:00:00+00:00",
 "title": "Boston Celtics @ Utah Jazz",
 "verified": true
@@ -789,7 +582,7 @@
 "programme_start": "2027-01-02T01:30:00+00:00",
 "programme_title": "Dallas Mavericks @ Houston Rockets",
 "start": "2027-01-02T01:30:00+00:00",
-"status": "delayed",
+"status": "in_progress",
 "stop": "2027-01-02T05:00:00+00:00",
 "title": "Dallas Mavericks @ Houston Rockets",
 "verified": true
@@ -926,29 +719,9 @@
 "programme_start": "2027-01-02T02:30:00+00:00",
 "programme_title": "Boston Celtics @ Utah Jazz",
 "start": "2027-01-02T02:30:00+00:00",
-"status": "upcoming",
+"status": "in_progress",
 "stop": "2027-01-02T06:00:00+00:00",
 "title": "Boston Celtics @ Utah Jazz",
-"verified": true
-},
-"https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/3672": {
-"base": "USA NHL Network UHD",
-"broadcast_match": "",
-"broadcast_networks": [
-"MINNHL",
-"NHL Net"
-],
-"confidence": 98,
-"event_id": "401893046",
-"feed": false,
-"label": "Live: Hockey - NHL",
-"method": "schedule + guide",
-"programme_start": "2027-01-01T23:00:00+00:00",
-"programme_title": "NHL Hockey Minnesota Wild at Pittsburgh Penguins",
-"start": "2027-01-01T23:00:00+00:00",
-"status": "in_progress",
-"stop": "2027-01-02T02:00:00+00:00",
-"title": "NHL Hockey Minnesota Wild at Pittsburgh Penguins",
 "verified": true
 },
 "https://restream-live.realiptv.to/riptv1010/mpmoGhhOP8/3769": {
@@ -984,47 +757,5 @@
 "stop": "2026-12-31T21:30:00+00:00",
 "title": "San Antonio Spurs @ Charlotte Hornets",
 "verified": false
-},
-"https://vt-ip.vodep39240327.workers.dev/5054.ts": {
-"base": "NBA: BOSTON CELTICS 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"KJZZ-TV",
-"Jazz+"
-],
-"confidence": 98,
-"event_id": "401910240",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-02T02:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Boston Celtics at Utah Jazz at 01/01/2027 8:30 PM CT",
-"verified": true
-},
-"https://vt-ip.vodep39240327.workers.dev/5081.ts": {
-"base": "NBA: UTAH JAZZ 4K",
-"broadcast_match": "",
-"broadcast_networks": [
-"NBA League Pass",
-"KJZZ-TV",
-"Jazz+"
-],
-"confidence": 98,
-"event_id": "401910240",
-"feed": true,
-"label": "Live: Basketball - NBA",
-"method": "schedule + guide",
-"programme_start": "",
-"programme_title": "",
-"start": "2027-01-02T02:30:00+00:00",
-"status": "upcoming",
-"stop": "",
-"title": "Next game: Boston Celtics at Utah Jazz at 01/01/2027 8:30 PM CT",
-"verified": true
 }
 }
